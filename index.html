@@ -147,6 +147,21 @@
         <div class="h-2 w-full rounded-full bg-slate-950/90 overflow-hidden border border-slate-800/80">
           <div id="rank-progress-bar" class="h-full bg-gradient-to-r from-amber-500 via-yellow-400 to-emerald-400 transition-all duration-500" style="width: 0%"></div>
         </div>
+
+        <!-- Statistiques globales du profil + bouton détail par thème -->
+        <div class="flex items-center justify-between gap-2 pt-1 border-t border-slate-800/70">
+          <div id="profile-overall-accuracy" class="text-xs font-bold text-slate-300">
+            🎯 Réussite globale : <span class="text-emerald-400 font-black">—</span> <span class="text-slate-500 text-[11px]">(0/0)</span>
+          </div>
+          <button type="button" id="toggle-profile-stats-btn" class="rounded-xl border border-slate-700/80 bg-slate-950/80 px-2.5 py-1 text-[11px] font-extrabold text-indigo-300 hover:border-indigo-400/60 hover:text-white transition">
+            📊 Détail par thème ▾
+          </button>
+        </div>
+
+        <!-- Panneau dépliable : % de réussite par thème -->
+        <div id="profile-theme-stats-panel" class="hidden pt-2 space-y-2 border-t border-slate-800/70">
+          <div id="profile-theme-stats-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+        </div>
       </div>
 
       <!-- Carte Réglages Rapides -->
@@ -1261,29 +1276,32 @@
       return { ids: [], fps: [] };
     }
 
+    function createEmptyThemeStats() {
+      const stats = {};
+      THEMES.forEach(t => {
+        stats[t.id] = { correct: 0, total: 0 };
+      });
+      return stats;
+    }
+
+    function normalizeProfileStats(rawStats) {
+      const stats = createEmptyThemeStats();
+      if (rawStats && typeof rawStats === 'object') {
+        THEMES.forEach(t => {
+          const entry = rawStats[t.id];
+          if (entry && Number.isFinite(entry.total) && entry.total >= 0) {
+            stats[t.id] = {
+              correct: Number.isFinite(entry.correct) && entry.correct >= 0 ? Math.min(entry.correct, entry.total) : 0,
+              total: entry.total
+            };
+          }
+        });
+      }
+      return stats;
+    }
+
     function loadLegacyRecentHistory() {
-      try {
-        const raw = localStorage.getItem(HISTORY_STORAGE_KEY);
-        if (!raw) return createEmptyHistory();
-        const parsed = JSON.parse(raw);
-        return {
-          ids: Array.isArray(parsed.ids) ? parsed.ids.slice(-ANTI_REPEAT_WINDOW) : [],
-          fps: Array.isArray(parsed.fps) ? parsed.fps.slice(-ANTI_REPEAT_WINDOW) : []
-        };
-      } catch (err) {
-        return createEmptyHistory();
-      }
-    }
-
-    function loadLegacyTotalXp() {
-      try {
-        const val = parseInt(localStorage.getItem(XP_STORAGE_KEY), 10);
-        return Number.isFinite(val) && val >= 0 ? val : 0;
-      } catch (e) {
-        return 0;
-      }
-    }
-
+// ... existing code ... -->
     function loadProfilesStore() {
       try {
         const raw = localStorage.getItem(PROFILES_STORAGE_KEY);
@@ -1297,7 +1315,8 @@
               history: {
                 ids: Array.isArray(p.history?.ids) ? p.history.ids.slice(-ANTI_REPEAT_WINDOW) : [],
                 fps: Array.isArray(p.history?.fps) ? p.history.fps.slice(-ANTI_REPEAT_WINDOW) : []
-              }
+              },
+              stats: normalizeProfileStats(p.stats)
             }));
           }
         }
@@ -1308,38 +1327,14 @@
           id: 'player_1',
           name: 'Joueur 1',
           xp: loadLegacyTotalXp(),
-          history: loadLegacyRecentHistory()
+          history: loadLegacyRecentHistory(),
+          stats: createEmptyThemeStats()
         }
       ];
     }
 
     function saveProfilesStore() {
-      try {
-        localStorage.setItem(PROFILES_STORAGE_KEY, JSON.stringify(state.profiles));
-        localStorage.setItem(ACTIVE_PROFILE_STORAGE_KEY, state.activeProfileId);
-      } catch (e) {}
-    }
-
-    function getActiveProfile() {
-      let profile = state.profiles.find(p => p.id === state.activeProfileId);
-      if (!profile) {
-        profile = state.profiles[0];
-        state.activeProfileId = profile.id;
-      }
-      return profile;
-    }
-
-    function selectProfile(profileId) {
-      const target = state.profiles.find(p => p.id === profileId);
-      if (!target) return;
-      state.activeProfileId = target.id;
-      saveProfilesStore();
-      renderProfilesBar();
-      updateRankUI();
-      updateAntiRepeatUI();
-      playTone('click');
-    }
-
+// ... existing code ... -->
     function createNewProfile(rawName) {
       const cleanName = rawName.trim().replace(/\s+/g, ' ').slice(0, 20);
       if (!cleanName) return;
@@ -1347,7 +1342,8 @@
         id: `p_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
         name: cleanName,
         xp: 0,
-        history: createEmptyHistory()
+        history: createEmptyHistory(),
+        stats: createEmptyThemeStats()
       };
       state.profiles.push(newProfile);
       state.activeProfileId = newProfile.id;
@@ -1359,219 +1355,17 @@
     }
 
     let pendingDeleteProfileId = null;
-    let pendingDeleteTimer = null;
-
-    function deleteProfile(profileId) {
-      if (state.profiles.length <= 1) {
-        showToast('Impossible de supprimer le dernier profil.');
-        return;
-      }
-      if (pendingDeleteProfileId !== profileId) {
-        pendingDeleteProfileId = profileId;
-        clearTimeout(pendingDeleteTimer);
-        pendingDeleteTimer = setTimeout(() => {
-          pendingDeleteProfileId = null;
-          renderProfilesBar();
-        }, 3500);
-        renderProfilesBar();
-        return;
-      }
-
-      const target = state.profiles.find(p => p.id === profileId);
-      pendingDeleteProfileId = null;
-      clearTimeout(pendingDeleteTimer);
-      state.profiles = state.profiles.filter(p => p.id !== profileId);
-
-      if (state.activeProfileId === profileId) {
-        state.activeProfileId = state.profiles[0].id;
-      }
-      saveProfilesStore();
-      renderProfilesBar();
-      updateRankUI();
-      updateAntiRepeatUI();
-      playTone('click');
-      if (target) {
-        showToast(`🗑️ Profil « ${target.name} » supprimé.`);
-      }
-    }
-
-    function renderProfilesBar() {
-      const container = document.getElementById('profiles-list');
-      if (!container) return;
-      container.innerHTML = '';
-      const active = getActiveProfile();
-      const canDelete = state.profiles.length > 1;
-
-      state.profiles.forEach(profile => {
-        const isSelected = profile.id === active.id;
-        const isConfirmingDelete = pendingDeleteProfileId === profile.id;
-        const rank = getRankInfo(profile.xp).current;
-
-        const wrapper = document.createElement('div');
-        wrapper.className = isSelected
-          ? 'btn-3d rounded-2xl border-2 border-indigo-400 bg-indigo-600/30 pl-3 pr-2 py-2 flex items-center gap-2 transition'
-          : 'rounded-2xl border border-slate-700/80 bg-slate-900/80 pl-3 pr-2 py-2 flex items-center gap-2 hover:border-slate-600 transition';
-
-        const selectBtn = document.createElement('button');
-        selectBtn.type = 'button';
-        selectBtn.className = 'text-left flex items-center gap-2';
-        selectBtn.innerHTML = `
-          <span class="text-base">${rank.icon}</span>
-          <div>
-            <div class="text-xs font-black ${isSelected ? 'text-white' : 'text-slate-300'}">${profile.name}</div>
-            <div class="text-[10px] font-semibold ${isSelected ? 'text-indigo-200' : 'text-slate-500'}">Rang ${rank.level} • ${profile.xp.toLocaleString('fr-FR')} XP</div>
-          </div>
-        `;
-        selectBtn.addEventListener('click', () => selectProfile(profile.id));
-        wrapper.appendChild(selectBtn);
-
-        if (canDelete) {
-          const delBtn = document.createElement('button');
-          delBtn.type = 'button';
-          delBtn.title = isConfirmingDelete ? 'Cliquer à nouveau pour confirmer' : `Supprimer ${profile.name}`;
-          delBtn.className = isConfirmingDelete
-            ? 'ml-1 rounded-xl bg-rose-600 px-2 py-1 text-[10px] font-black text-white animate-pulse'
-            : 'ml-1 rounded-xl p-1.5 text-[11px] font-bold text-slate-400 hover:bg-rose-500/20 hover:text-rose-300 transition';
-          delBtn.textContent = isConfirmingDelete ? 'Suppr. ?' : '✕';
-          delBtn.addEventListener('click', e => {
-            e.stopPropagation();
-            deleteProfile(profile.id);
-          });
-          wrapper.appendChild(delBtn);
-        }
-
-        container.appendChild(wrapper);
+// ... existing code ... -->
+    function getProfileAccuracySummary(profile) {
+      const stats = normalizeProfileStats(profile.stats);
+      let totalCorrect = 0;
+      let totalAnswered = 0;
+      THEMES.forEach(t => {
+        totalCorrect += stats[t.id].correct;
+        totalAnswered += stats[t.id].total;
       });
-    }
-
-    function recordQuestionInSlidingWindow(question) {
-      const profile = getActiveProfile();
-      profile.history.ids.push(question.id);
-      profile.history.fps.push(question.fingerprint);
-      while (profile.history.ids.length > ANTI_REPEAT_WINDOW) {
-        profile.history.ids.shift();
-      }
-      while (profile.history.fps.length > ANTI_REPEAT_WINDOW) {
-        profile.history.fps.shift();
-      }
-      saveProfilesStore();
-      updateAntiRepeatUI();
-    }
-
-    function resetSlidingWindowHistory() {
-      const profile = getActiveProfile();
-      profile.history = createEmptyHistory();
-      saveProfilesStore();
-      updateAntiRepeatUI();
-      showToast(`Historique anti-doublon de ${profile.name} réinitialisé (0/300).`);
-    }
-
-    function pickNextQuestion(themeFilter, difficultyFilter) {
-      const profile = getActiveProfile();
-      const protectedIds = new Set(profile.history.ids);
-      const protectedFps = new Set(profile.history.fps);
-      const sessionIds = state.game ? state.game.sessionUsedIds : new Set();
-      const sessionFps = state.game ? state.game.sessionUsedFps : new Set();
-
-      const matchThemeAndDiff = q => {
-        const themeMatch = !themeFilter || themeFilter === 'mixed' || themeFilter === 'all' || q.theme === themeFilter;
-        const diffMatch = !difficultyFilter || difficultyFilter === 'all' || q.difficulty === difficultyFilter;
-        return themeMatch && diffMatch;
-      };
-
-      const isStrictlyFresh = q =>
-        !sessionIds.has(q.id) &&
-        !sessionFps.has(q.fingerprint) &&
-        !protectedIds.has(q.id) &&
-        !protectedFps.has(q.fingerprint);
-
-      let eligible = state.questionBank.filter(q => matchThemeAndDiff(q) && isStrictlyFresh(q));
-
-      if (eligible.length === 0) {
-        eligible = state.questionBank.filter(q => {
-          const themeMatch = !themeFilter || themeFilter === 'mixed' || themeFilter === 'all' || q.theme === themeFilter;
-          return themeMatch && isStrictlyFresh(q);
-        });
-      }
-
-      if (eligible.length === 0) {
-        eligible = state.questionBank.filter(q => isStrictlyFresh(q));
-      }
-
-      if (eligible.length === 0) {
-        eligible = state.questionBank.filter(q => !sessionIds.has(q.id) && !sessionFps.has(q.fingerprint));
-      }
-
-      if (eligible.length === 0) return null;
-
-      const randomIndex = Math.floor(Math.random() * eligible.length);
-      return eligible[randomIndex];
-    }
-
-    // =========================================================================
-    // 4. EFFETS SONORES SYNTHÉTISÉS (WEB AUDIO API)
-    // =========================================================================
-    let audioCtx = null;
-    function playTone(type) {
-      if (!state.soundEnabled) return;
-      try {
-        if (!audioCtx) {
-          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        }
-        const now = audioCtx.currentTime;
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-
-        if (type === 'correct') {
-          osc.type = 'triangle';
-          osc.frequency.setValueAtTime(523.25, now);
-          osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.14);
-          gain.gain.setValueAtTime(0.12, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
-          osc.start(now);
-          osc.stop(now + 0.19);
-        } else if (type === 'wrong') {
-          osc.type = 'sawtooth';
-          osc.frequency.setValueAtTime(220, now);
-          osc.frequency.exponentialRampToValueAtTime(140, now + 0.2);
-          gain.gain.setValueAtTime(0.1, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
-          osc.start(now);
-          osc.stop(now + 0.23);
-        } else {
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(440, now);
-          gain.gain.setValueAtTime(0.05, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
-          osc.start(now);
-          osc.stop(now + 0.08);
-        }
-      } catch (e) {}
-    }
-
-    // =========================================================================
-    // 5. ÉTAT GLOBAL & INTERACTIONS DU JEU
-    // =========================================================================
-    function getRankInfo(xp) {
-      let current = RANKS[0];
-      let next = null;
-      for (let i = 0; i < RANKS.length; i++) {
-        if (xp >= RANKS[i].minXp) {
-          current = RANKS[i];
-          next = RANKS[i + 1] || null;
-        } else {
-          break;
-        }
-      }
-      let progressPct = 100;
-      if (next) {
-        const span = next.minXp - current.minXp;
-        const done = xp - current.minXp;
-        progressPct = Math.min(100, Math.max(0, Math.round((done / span) * 100)));
-      }
-      return { current, next, progressPct };
+      const pct = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : null;
+      return { totalCorrect, totalAnswered, pct, stats };
     }
 
     function updateRankUI() {
@@ -1586,553 +1380,98 @@
         ? `${next.icon} ${next.minXp.toLocaleString('fr-FR')} XP`
         : 'Rang Max !';
       document.getElementById('rank-progress-bar').style.width = `${progressPct}%`;
+
+      // Taux global et détail par thème
+      const { totalCorrect, totalAnswered, pct, stats } = getProfileAccuracySummary(profile);
+      const overallEl = document.getElementById('profile-overall-accuracy');
+      if (overallEl) {
+        if (pct === null) {
+          overallEl.innerHTML = `🎯 Réussite globale : <span class="text-slate-400 font-black">—</span> <span class="text-slate-500 text-[11px]">(aucune question)</span>`;
+        } else {
+          const colorClass = pct >= 75 ? 'text-emerald-400' : pct >= 50 ? 'text-amber-300' : 'text-rose-400';
+          overallEl.innerHTML = `🎯 Réussite globale : <span class="${colorClass} font-black">${pct}%</span> <span class="text-slate-400 text-[11px]">(${totalCorrect}/${totalAnswered})</span>`;
+        }
+      }
+
+      const grid = document.getElementById('profile-theme-stats-grid');
+      if (grid) {
+        grid.innerHTML = '';
+        THEMES.forEach(theme => {
+          const entry = stats[theme.id];
+          const hasPlayed = entry.total > 0;
+          const themePct = hasPlayed ? Math.round((entry.correct / entry.total) * 100) : 0;
+          const barColor = !hasPlayed
+            ? 'bg-slate-700'
+            : themePct >= 75
+              ? 'bg-emerald-400'
+              : themePct >= 50
+                ? 'bg-amber-400'
+                : 'bg-rose-400';
+          const textColor = !hasPlayed
+            ? 'text-slate-500'
+            : themePct >= 75
+              ? 'text-emerald-400'
+              : themePct >= 50
+                ? 'text-amber-300'
+                : 'text-rose-400';
+
+          const card = document.createElement('div');
+          card.className = 'rounded-2xl border border-slate-800/90 bg-slate-950/75 px-3 py-2 space-y-1.5';
+          card.innerHTML = `
+            <div class="flex items-center justify-between gap-2">
+              <span class="truncate text-xs font-bold text-slate-200">${theme.icon} ${theme.name}</span>
+              <span class="shrink-0 text-xs font-black ${textColor} tabular-nums">
+                ${hasPlayed ? `${themePct}% <span class="text-[10px] font-semibold text-slate-400">(${entry.correct}/${entry.total})</span>` : '—'}
+              </span>
+            </div>
+            <div class="h-1.5 w-full rounded-full bg-slate-900 overflow-hidden">
+              <div class="h-full ${barColor} transition-all duration-300" style="width: ${hasPlayed ? themePct : 0}%"></div>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+      }
+    }
+
+    function recordProfileThemeAnswer(themeId, isCorrect) {
+      const profile = getActiveProfile();
+      if (!profile.stats) {
+        profile.stats = createEmptyThemeStats();
+      }
+      if (!profile.stats[themeId]) {
+        profile.stats[themeId] = { correct: 0, total: 0 };
+      }
+      profile.stats[themeId].total++;
+      if (isCorrect) {
+        profile.stats[themeId].correct++;
+      }
+      saveProfilesStore();
+      updateRankUI();
     }
 
     function addEarnedXp(points) {
-      if (points <= 0) return null;
-      const profile = getActiveProfile();
-      const before = getRankInfo(profile.xp).current;
-      profile.xp += points;
-      saveProfilesStore();
-      const after = getRankInfo(profile.xp).current;
-      updateRankUI();
-      renderProfilesBar();
-      if (after.level > before.level) {
-        showToast(`🎉 ${profile.name} débloque un nouveau grade : ${after.icon} ${after.title} (Rang ${after.level}) !`);
-        return after;
-      }
-      return null;
-    }
-
-    const initialProfiles = loadProfilesStore();
-    const savedActiveProfileId = localStorage.getItem(ACTIVE_PROFILE_STORAGE_KEY) || initialProfiles[0].id;
-
-    const state = {
-      questionBank: [],
-      profiles: initialProfiles,
-      activeProfileId: savedActiveProfileId,
-      confirmDeleteProfileId: null,
-      selectedDifficulty: 'intermediaire',
-      soundEnabled: true,
-      game: null
-    };
-
-    function updateAntiRepeatUI() {
-      const el = document.getElementById('anti-repeat-counter');
-      if (!el) return;
-      const profile = getActiveProfile();
-      const totalQ = (state.questionBank.length || THEMES.length * QUESTIONS_PER_THEME).toLocaleString('fr-FR');
-      const count = profile.history.ids.length;
-      el.textContent = `${totalQ} Q • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
-    }
-
-    let toastTimer = null;
-    function showToast(msg) {
-      const banner = document.getElementById('toast-banner');
-      const text = document.getElementById('toast-message');
-      if (!banner || !text) return;
-      text.textContent = msg;
-      banner.classList.remove('hidden');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        banner.classList.add('hidden');
-      }, 4200);
-    }
-
-    function renderThemesGrid() {
-      const grid = document.getElementById('themes-grid');
-      if (!grid) return;
-      grid.innerHTML = '';
-
-      THEMES.forEach(theme => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className =
-          'btn-3d rounded-2xl border border-slate-800/90 bg-slate-900/85 p-3 text-left hover:border-indigo-500/60 hover:bg-slate-800/90 flex items-center gap-2.5 transition';
-        btn.innerHTML = `
-          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-950/90 border border-slate-800 text-lg">
-            ${theme.icon}
-          </span>
-          <div class="min-w-0">
-            <div class="truncate text-xs font-extrabold text-white">${theme.name}</div>
-            <div class="text-[10px] font-semibold text-slate-400">1 000 questions</div>
-          </div>
-        `;
-        btn.addEventListener('click', () => {
-          playTone('click');
-          startSoloGame({
-            themeId: theme.id,
-            themeLabel: `${theme.icon} ${theme.name}`,
-            isMarathon: false
-          });
-        });
-        grid.appendChild(btn);
-      });
-    }
-
-    function updateDifficultyButtons() {
-      document.querySelectorAll('.diff-btn').forEach(btn => {
-        const active = btn.dataset.difficulty === state.selectedDifficulty;
-        btn.classList.toggle('border-2', active);
-        btn.classList.toggle('border-indigo-400', active);
-        btn.classList.toggle('bg-indigo-600/25', active);
-        btn.classList.toggle('border', !active);
-        btn.classList.toggle('border-slate-700/80', !active);
-        btn.classList.toggle('bg-slate-900/80', !active);
-      });
-    }
-
-    function getDifficultyMeta(diffId) {
-      if (diffId === 'all') {
-        return { id: 'all', label: 'Mix', basePoints: 140 };
-      }
-      return DIFFICULTIES.find(d => d.id === diffId) || DIFFICULTIES[1];
-    }
-
-    function startSoloGame({ themeId, themeLabel, isMarathon }) {
-      const lengthVal = document.getElementById('session-length-select').value;
-      const timerSec = parseInt(document.getElementById('timer-select').value, 10) || 0;
-      const isInfinite = lengthVal === 'infinite';
-      const maxQuestions = isInfinite ? Infinity : (parseInt(lengthVal, 10) || 20);
-
-      state.game = {
-        themeId,
-        themeLabel,
-        isMarathon,
-        marathonIndex: 0,
-        difficulty: state.selectedDifficulty,
-        isInfinite,
-        maxQuestions,
-        timerSec,
-        questionIndex: 0,
-        score: 0,
-        streak: 0,
-        correctCount: 0,
-        answeredCount: 0,
-        sessionUsedIds: new Set(),
-        sessionUsedFps: new Set(),
-        currentQuestion: null,
-        answered: false,
-        timerInterval: null,
-        timeLeft: timerSec,
-        jokers: {
-          fiftyFiftyUsed: false,
-          extraTimeUsed: false,
-          hintUsed: false
-        },
-        hintUsedOnCurrent: false,
-        perThemeStats: {}
-      };
-
-      THEMES.forEach(t => {
-        state.game.perThemeStats[t.id] = { correct: 0, total: 0, name: t.name, icon: t.icon };
-      });
-
-      switchView('game');
-      loadNextQuestion();
-    }
-
-    function updateJokerButtons() {
-      const g = state.game;
-      if (!g) return;
-      const btn5050 = document.getElementById('joker-5050-btn');
-      const btnTime = document.getElementById('joker-time-btn');
-      const btnHint = document.getElementById('joker-hint-btn');
-
-      btn5050.disabled = g.jokers.fiftyFiftyUsed || g.answered;
-      btnTime.disabled = g.jokers.extraTimeUsed || g.answered || g.timerSec <= 0;
-      btnHint.disabled = g.jokers.hintUsed || g.answered;
-
-      btnTime.title = g.timerSec <= 0 ? 'Disponible uniquement avec un chrono actif' : 'Ajouter 15 secondes';
-    }
-
-    function buildSmartHint(q) {
-      const correctText = q.options[q.answerIndex] || '';
-      const cleanAnswer = correctText.trim();
-      const firstChar = cleanAnswer.charAt(0).toUpperCase();
-      const wordCount = cleanAnswer.split(/\s+/).length;
-      const expSnippet = q.explanation
-        .replace(new RegExp(cleanAnswer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), '•••')
-        .trim();
-
-      return `💡 Indice : la réponse commence par « ${firstChar} » (${wordCount} mot${wordCount > 1 ? 's' : ''}). Contexte : ${expSnippet}`;
-    }
-
-    function useJoker5050() {
-      const g = state.game;
-      if (!g || g.answered || g.jokers.fiftyFiftyUsed) return;
-      const q = g.currentQuestion;
-      const wrongIndices = [0, 1, 2, 3].filter(idx => idx !== q.answerIndex);
-      for (let i = wrongIndices.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [wrongIndices[i], wrongIndices[j]] = [wrongIndices[j], wrongIndices[i]];
-      }
-      const toHide = new Set(wrongIndices.slice(0, 2));
-      const optionBtns = document.querySelectorAll('#options-container button');
-      optionBtns.forEach((btn, idx) => {
-        if (toHide.has(idx)) {
-          btn.disabled = true;
-          btn.classList.add('opacity-20', 'line-through', 'pointer-events-none');
-        }
-      });
-
-      g.jokers.fiftyFiftyUsed = true;
-      updateJokerButtons();
-      playTone('click');
-      showToast('✂️ Joker 50/50 utilisé : 2 mauvaises réponses éliminées !');
-    }
-
-    function useJokerExtraTime() {
-      const g = state.game;
-      if (!g || g.answered || g.jokers.extraTimeUsed || g.timerSec <= 0) return;
-      g.timeLeft += 15;
-      const badge = document.getElementById('game-timer-badge');
-      badge.textContent = `${g.timeLeft}s`;
-      g.jokers.extraTimeUsed = true;
-      updateJokerButtons();
-      playTone('click');
-      showToast('⏳ +15 secondes ajoutées au chronomètre !');
-    }
-
-    function useJokerHint() {
-      const g = state.game;
-      if (!g || g.answered || g.jokers.hintUsed) return;
-      const hintBanner = document.getElementById('hint-banner');
-      hintBanner.textContent = buildSmartHint(g.currentQuestion);
-      hintBanner.classList.remove('hidden');
-      g.jokers.hintUsed = true;
-      g.hintUsedOnCurrent = true;
-      updateJokerButtons();
-      playTone('click');
-    }
-
-    function loadNextQuestion() {
-      const g = state.game;
-      if (!g) return;
-
-      clearTimer();
-      g.answered = false;
-      g.hintUsedOnCurrent = false;
-      document.getElementById('feedback-box').classList.add('hidden');
-      document.getElementById('hint-banner').classList.add('hidden');
-
-      if (!g.isInfinite && g.questionIndex >= g.maxQuestions) {
-        finishGame();
-        return;
-      }
-
-      let activeThemeFilter = g.themeId;
-      let activeThemeLabel = g.themeLabel;
-      if (g.isMarathon) {
-        const currentTheme = THEMES[g.marathonIndex % THEMES.length];
-        activeThemeFilter = currentTheme.id;
-        activeThemeLabel = `${currentTheme.icon} ${currentTheme.name}`;
-        g.marathonIndex++;
-      }
-
-      const q = pickNextQuestion(activeThemeFilter, g.difficulty);
-      if (!q) {
-        showToast('Toutes les questions disponibles ont été jouées.');
-        finishGame();
-        return;
-      }
-
-      g.currentQuestion = q;
-      g.questionIndex++;
-      g.sessionUsedIds.add(q.id);
-      g.sessionUsedFps.add(q.fingerprint);
-      recordQuestionInSlidingWindow(q);
-
-      applyThemeAtmosphere(q.theme);
-
-      document.getElementById('game-theme-badge').textContent = activeThemeLabel;
-      const diffMeta = getDifficultyMeta(q.difficulty);
-      document.getElementById('game-difficulty-badge').textContent = diffMeta.label;
-
-      if (g.isInfinite) {
-        document.getElementById('game-progress-text').textContent = `#${g.questionIndex} ∞`;
-        document.getElementById('game-progress-bar').style.width = '100%';
-      } else {
-        document.getElementById('game-progress-text').textContent = `${g.questionIndex}/${g.maxQuestions}`;
-        const pct = Math.round((g.questionIndex / g.maxQuestions) * 100);
-        document.getElementById('game-progress-bar').style.width = `${pct}%`;
-      }
-
-      document.getElementById('game-score-badge').textContent = `${g.score} pts`;
-      document.getElementById('game-streak-badge').textContent = `🔥 ${g.streak}`;
-      document.getElementById('question-text').textContent = q.question;
-
-      const optionsContainer = document.getElementById('options-container');
-      optionsContainer.innerHTML = '';
-
-      q.options.forEach((optText, idx) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className =
-          'option-card w-full rounded-2xl border border-slate-700/90 bg-slate-900/90 p-3.5 text-left hover:border-indigo-400 hover:bg-slate-800/90 flex items-center gap-3';
-        btn.innerHTML = `
-          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-slate-950 border border-slate-800 text-xs font-black text-indigo-300">
-            ${idx + 1}
-          </span>
-          <span class="text-sm sm:text-base font-bold text-white">${optText}</span>
-        `;
-        btn.addEventListener('click', () => handleAnswer(idx));
-        optionsContainer.appendChild(btn);
-      });
-
-      if (g.timerSec > 0) {
-        startTimer();
-      } else {
-        document.getElementById('game-timer-badge').classList.add('hidden');
-      }
-      updateJokerButtons();
-    }
-
-    function startTimer() {
-      const g = state.game;
-      g.timeLeft = g.timerSec;
-      const badge = document.getElementById('game-timer-badge');
-      badge.classList.remove('hidden');
-      badge.textContent = `${g.timeLeft}s`;
-
-      g.timerInterval = setInterval(() => {
-        g.timeLeft--;
-        badge.textContent = `${g.timeLeft}s`;
-        if (g.timeLeft <= 0) {
-          clearTimer();
-          handleAnswer(-1);
-        }
-      }, 1000);
-    }
-
-    function clearTimer() {
-      if (state.game && state.game.timerInterval) {
-        clearInterval(state.game.timerInterval);
-        state.game.timerInterval = null;
-      }
-    }
-
-    function handleAnswer(selectedIdx) {
-      const g = state.game;
-      if (!g || g.answered) return;
-      g.answered = true;
-      clearTimer();
-      updateJokerButtons();
-
-      const q = g.currentQuestion;
-      const isCorrect = selectedIdx === q.answerIndex;
-      const diffMeta = getDifficultyMeta(q.difficulty);
-
+// ... existing code ... -->
       g.answeredCount++;
+      recordProfileThemeAnswer(q.theme, isCorrect);
       if (!g.perThemeStats[q.theme]) {
         g.perThemeStats[q.theme] = { correct: 0, total: 0, name: q.themeName, icon: '📌' };
       }
       g.perThemeStats[q.theme].total++;
-      if (isCorrect) {
-        g.perThemeStats[q.theme].correct++;
-        g.correctCount++;
-      }
-
-      const optionBtns = document.querySelectorAll('#options-container button');
-      optionBtns.forEach((btn, idx) => {
-        btn.disabled = true;
-        btn.classList.remove('hover:border-indigo-400', 'hover:bg-slate-800/90');
-        if (idx === q.answerIndex) {
-          btn.classList.add('border-emerald-500', 'bg-emerald-950/70');
-        } else if (idx === selectedIdx && !isCorrect) {
-          btn.classList.add('border-rose-500', 'bg-rose-950/70');
-        } else {
-          btn.classList.add('opacity-45');
-        }
-      });
-
-      let earnedPoints = 0;
-      if (isCorrect) {
-        g.streak++;
-        const streakBonus = Math.max(0, (g.streak - 1) * 25);
-        const rawPoints = diffMeta.basePoints + streakBonus;
-        earnedPoints = Math.round(g.hintUsedOnCurrent ? rawPoints * 0.8 : rawPoints);
-        g.score += earnedPoints;
-        addEarnedXp(earnedPoints);
-        playTone('correct');
-      } else {
-        g.streak = 0;
-        playTone('wrong');
-      }
-
-      document.getElementById('game-score-badge').textContent = `${g.score} pts`;
-      document.getElementById('game-streak-badge').textContent = `🔥 ${g.streak}`;
-
-      const feedbackBox = document.getElementById('feedback-box');
-      const feedbackTitle = document.getElementById('feedback-title');
-      const feedbackPoints = document.getElementById('feedback-points');
-
-      if (selectedIdx === -1) {
-        feedbackTitle.textContent = '⏱ Temps écoulé !';
-        feedbackTitle.className = 'text-sm font-black text-amber-300';
-        feedbackPoints.textContent = '+0 pts';
-      } else if (isCorrect) {
-        feedbackTitle.textContent = '✓ Bonne réponse !';
-        feedbackTitle.className = 'text-sm font-black text-emerald-400';
-        feedbackPoints.textContent = `+${earnedPoints} pts`;
-      } else {
-        feedbackTitle.textContent = '✕ Mauvaise réponse';
-        feedbackTitle.className = 'text-sm font-black text-rose-400';
-        feedbackPoints.textContent = '+0 pts';
-      }
-
-      document.getElementById('feedback-explanation').textContent = q.explanation;
-      feedbackBox.classList.remove('hidden');
-
-      const nextBtn = document.getElementById('next-question-btn');
-      nextBtn.textContent =
-        !g.isInfinite && g.questionIndex >= g.maxQuestions ? 'VOIR LES RÉSULTATS →' : 'CONTINUER →';
-    }
-
-    function finishGame() {
-      const g = state.game;
-      if (!g) return;
-      clearTimer();
-
-      const profile = getActiveProfile();
-      document.getElementById('summary-subtitle').textContent =
-        `${profile.name} • ${g.themeLabel} • ${getDifficultyMeta(g.difficulty).label}`;
-      document.getElementById('summary-score').textContent = `${g.score} pts`;
-
-      const pct = g.answeredCount > 0 ? Math.round((g.correctCount / g.answeredCount) * 100) : 0;
-      document.getElementById('summary-accuracy').textContent =
-        `${g.correctCount} / ${g.answeredCount} bonnes réponses (${pct}%)`;
-
-      const { current, next } = getRankInfo(profile.xp);
-      document.getElementById('summary-rank-status').textContent = next
-        ? `${profile.name} : ${current.icon} ${current.title} (Rang ${current.level}/18) • ${profile.xp.toLocaleString('fr-FR')} / ${next.minXp.toLocaleString('fr-FR')} XP`
-        : `${profile.name} : ${current.icon} ${current.title} (Rang Max) • ${profile.xp.toLocaleString('fr-FR')} XP`;
-
-      const breakdown = document.getElementById('summary-themes-breakdown');
-      breakdown.innerHTML = '';
-
-      Object.values(g.perThemeStats)
-        .filter(item => item.total > 0)
-        .forEach(item => {
-          const card = document.createElement('div');
-          card.className = 'rounded-xl border border-slate-800 bg-slate-950/70 px-3 py-2 flex items-center justify-between';
-          card.innerHTML = `
-            <span class="text-xs font-bold text-slate-200">${item.icon} ${item.name}</span>
-            <span class="text-xs font-black text-indigo-300">${item.correct}/${item.total}</span>
-          `;
-          breakdown.appendChild(card);
-        });
-
-      switchView('summary');
-    }
-
-    function applyThemeAtmosphere(themeId) {
-      const themeObj = THEMES.find(t => t.id === themeId);
-      const backdrop = document.getElementById('theme-backdrop');
-      const card = document.getElementById('question-card');
-      const corner = document.getElementById('card-theme-corner');
-      const badge = document.getElementById('game-theme-badge');
-
-      THEMES.forEach(t => {
-        if (t.accentBorder) card.classList.remove(t.accentBorder);
-      });
-
-      if (!themeObj) {
-        document.body.style.background = '#090d16';
-        backdrop.classList.remove('active');
-        backdrop.innerHTML = '';
-        corner.textContent = '';
-        return;
-      }
-
-      document.body.style.background = themeObj.bgGradient;
-      backdrop.innerHTML = `<div class="theme-watermark w-full h-full">${themeObj.svgDecor}</div>`;
-      backdrop.classList.add('active');
-      card.classList.add(themeObj.accentBorder);
-      corner.textContent = themeObj.icon;
-      badge.className = `rounded-xl border px-2.5 py-1 text-xs font-extrabold ${themeObj.badgeClass}`;
-    }
-
-    function resetThemeAtmosphere() {
-      applyThemeAtmosphere(null);
-    }
-
-    function switchView(viewName) {
-      document.getElementById('setup-view').classList.toggle('hidden', viewName !== 'setup');
-      document.getElementById('game-view').classList.toggle('hidden', viewName !== 'game');
-      document.getElementById('summary-view').classList.toggle('hidden', viewName !== 'summary');
-      if (viewName !== 'game') {
-        resetThemeAtmosphere();
-      }
-    }
-
-    function bindEvents() {
-      document.querySelectorAll('.diff-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          state.selectedDifficulty = btn.dataset.difficulty;
-          updateDifficultyButtons();
-          playTone('click');
-        });
-      });
-
-      document.getElementById('start-mixed-btn').addEventListener('click', () => {
-        startSoloGame({ themeId: 'mixed', themeLabel: '🎲 Mixte', isMarathon: false });
-      });
-
-      document.getElementById('start-marathon-btn').addEventListener('click', () => {
-        startSoloGame({ themeId: 'all', themeLabel: '🏆 Parcours', isMarathon: true });
-      });
-
-      document.getElementById('reset-history-btn').addEventListener('click', resetSlidingWindowHistory);
-
-      document.getElementById('joker-5050-btn').addEventListener('click', useJoker5050);
-      document.getElementById('joker-time-btn').addEventListener('click', useJokerExtraTime);
-      document.getElementById('joker-hint-btn').addEventListener('click', useJokerHint);
-
-      document.getElementById('next-question-btn').addEventListener('click', () => {
-        if (!state.game) return;
-        if (!state.game.isInfinite && state.game.questionIndex >= state.game.maxQuestions) {
-          finishGame();
-        } else {
-          loadNextQuestion();
-        }
-      });
-
-      document.getElementById('quit-game-btn').addEventListener('click', () => {
-        clearTimer();
-        switchView('setup');
-      });
-
-      document.getElementById('replay-same-btn').addEventListener('click', () => {
-        if (!state.game) return;
-        startSoloGame({
-          themeId: state.game.themeId,
-          themeLabel: state.game.themeLabel,
-          isMarathon: state.game.isMarathon
-        });
-      });
-
-      document.getElementById('back-to-menu-btn').addEventListener('click', () => switchView('setup'));
-      document.getElementById('home-logo-btn').addEventListener('click', () => {
-        clearTimer();
-        switchView('setup');
-      });
-
-      document.getElementById('toggle-sound-btn').addEventListener('click', () => {
-        state.soundEnabled = !state.soundEnabled;
-        document.getElementById('toggle-sound-btn').textContent = state.soundEnabled ? '🔊' : '🔇';
-      });
-
-      document.getElementById('toast-close').addEventListener('click', () => {
-        document.getElementById('toast-banner').classList.add('hidden');
-      });
-
+// ... existing code ... -->
       document.getElementById('toggle-add-profile-btn').addEventListener('click', () => {
         const form = document.getElementById('add-profile-form');
         form.classList.toggle('hidden');
         if (!form.classList.contains('hidden')) {
           document.getElementById('new-profile-input').focus();
         }
+      });
+
+      document.getElementById('toggle-profile-stats-btn').addEventListener('click', () => {
+        const panel = document.getElementById('profile-theme-stats-panel');
+        const btn = document.getElementById('toggle-profile-stats-btn');
+        const isHidden = panel.classList.toggle('hidden');
+        btn.textContent = isHidden ? '📊 Détail par thème ▾' : '📊 Masquer le détail ▴';
+        playTone('click');
       });
 
       document.getElementById('add-profile-form').addEventListener('submit', e => {
