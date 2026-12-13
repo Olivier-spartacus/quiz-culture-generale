@@ -96,6 +96,31 @@
 
     <!-- VUE 1 : ÉCRAN D'ACCUEIL DU JEU -->
     <section id="setup-view" class="space-y-5">
+      <!-- Carte Grade & XP Cumulée -->
+      <div class="game-card rounded-3xl border border-amber-500/25 bg-gradient-to-r from-slate-900/90 via-indigo-950/40 to-slate-900/90 p-4 space-y-2.5">
+        <div class="flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <div id="rank-icon-badge" class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-amber-500/15 border border-amber-400/30 text-2xl shadow-inner">
+              🌱
+            </div>
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span id="rank-level-pill" class="rounded-lg bg-amber-500/20 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-amber-300">Rang 1/18</span>
+                <span id="rank-xp-total" class="text-[11px] font-bold text-slate-400 tabular-nums">0 XP</span>
+              </div>
+              <div id="rank-title" class="truncate text-base font-black text-white mt-0.5">Novice Curieux</div>
+            </div>
+          </div>
+          <div class="text-right shrink-0">
+            <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Prochain grade</div>
+            <div id="rank-next-label" class="text-xs font-extrabold text-indigo-300">250 XP</div>
+          </div>
+        </div>
+        <div class="h-2 w-full rounded-full bg-slate-950/90 overflow-hidden border border-slate-800/80">
+          <div id="rank-progress-bar" class="h-full bg-gradient-to-r from-amber-500 via-yellow-400 to-emerald-400 transition-all duration-500" style="width: 0%"></div>
+        </div>
+      </div>
+
       <!-- Carte Réglages Rapides -->
       <div class="game-card rounded-3xl border border-slate-800/80 p-5 space-y-5">
         <!-- Difficulté en pilules -->
@@ -188,12 +213,28 @@
           <span id="game-progress-text" class="text-xs font-extrabold text-slate-400 tabular-nums">1/20</span>
           <span id="game-timer-badge" class="hidden rounded-lg bg-rose-500/20 border border-rose-500/40 px-2 py-0.5 text-xs font-black text-rose-300 tabular-nums">25s</span>
         </div>
+
+        <!-- Barre des 3 Jokers (1 utilisation par partie) -->
+        <div class="grid grid-cols-3 gap-2 pt-0.5">
+          <button type="button" id="joker-5050-btn" class="btn-3d rounded-xl border border-indigo-500/40 bg-indigo-950/70 px-2.5 py-2 text-xs font-extrabold text-indigo-200 hover:bg-indigo-900/70 disabled:opacity-35 disabled:cursor-not-allowed flex items-center justify-center gap-1.5">
+            <span>✂️</span><span>50 / 50</span>
+          </button>
+          <button type="button" id="joker-time-btn" class="btn-3d rounded-xl border border-cyan-500/40 bg-cyan-950/70 px-2.5 py-2 text-xs font-extrabold text-cyan-200 hover:bg-cyan-900/70 disabled:opacity-35 disabled:cursor-not-allowed flex items-center justify-center gap-1.5">
+            <span>⏳</span><span>+15s</span>
+          </button>
+          <button type="button" id="joker-hint-btn" class="btn-3d rounded-xl border border-amber-500/40 bg-amber-950/70 px-2.5 py-2 text-xs font-extrabold text-amber-200 hover:bg-amber-900/70 disabled:opacity-35 disabled:cursor-not-allowed flex items-center justify-center gap-1.5">
+            <span>💡</span><span>Indice</span>
+          </button>
+        </div>
       </div>
 
       <!-- Carte Question & Réponses -->
       <div id="question-card" class="game-card relative overflow-hidden rounded-3xl border border-slate-800/90 p-5 sm:p-7 space-y-5 my-auto transition-colors duration-300">
         <div id="card-theme-corner" class="pointer-events-none absolute -right-4 -top-4 text-7xl opacity-10 select-none"></div>
         <h2 id="question-text" class="relative z-10 text-lg sm:text-xl font-extrabold text-white leading-snug"></h2>
+
+        <!-- Encart d'indice (affiché si le joker Indice est activé) -->
+        <div id="hint-banner" class="hidden relative z-10 rounded-2xl border border-amber-400/40 bg-amber-950/60 px-3.5 py-2.5 text-xs sm:text-sm font-semibold text-amber-200"></div>
 
         <div id="options-container" class="relative z-10 grid grid-cols-1 gap-3"></div>
 
@@ -225,10 +266,10 @@
           <h2 class="text-2xl font-black text-white">Partie terminée !</h2>
           <p id="summary-subtitle" class="text-xs font-semibold text-slate-400 mt-1"></p>
         </div>
-
-        <div class="rounded-2xl border border-slate-800 bg-slate-950/80 py-4 px-6">
+        <div class="rounded-2xl border border-slate-800 bg-slate-950/80 py-4 px-6 space-y-1.5">
           <div id="summary-score" class="text-4xl font-black text-emerald-400">0 pts</div>
-          <div id="summary-accuracy" class="mt-1 text-xs font-bold text-slate-300">0 / 0 bonnes réponses</div>
+          <div id="summary-accuracy" class="text-xs font-bold text-slate-300">0 / 0 bonnes réponses</div>
+          <div id="summary-rank-status" class="pt-1 text-xs font-extrabold text-amber-300"></div>
         </div>
 
         <div id="summary-themes-breakdown" class="grid grid-cols-2 gap-2 text-left"></div>
@@ -463,9 +504,32 @@
       { id: 'difficile', label: 'Difficile', basePoints: 200 }
     ];
 
+    // 18 Grades évolutifs selon l'XP cumulée
+    const RANKS = [
+      { level: 1, title: 'Novice Curieux', icon: '🌱', minXp: 0 },
+      { level: 2, title: 'Apprenti Lecteur', icon: '📖', minXp: 250 },
+      { level: 3, title: 'Explorateur d’Idées', icon: '🧭', minXp: 600 },
+      { level: 4, title: 'Chercheur d’Indices', icon: '🔍', minXp: 1100 },
+      { level: 5, title: 'Amateur Éclairé', icon: '💡', minXp: 1800 },
+      { level: 6, title: 'Disciple du Savoir', icon: '🎓', minXp: 2700 },
+      { level: 7, title: 'Chroniqueur Averti', icon: '📜', minXp: 3800 },
+      { level: 8, title: 'Stratège de Culture', icon: '♟️', minXp: 5200 },
+      { level: 9, title: 'Érudit Confirmé', icon: '🏛️', minXp: 7000 },
+      { level: 10, title: 'Maître des Thèmes', icon: '🎯', minXp: 9200 },
+      { level: 11, title: 'Virtuose de la Mémoire', icon: '🧠', minXp: 12000 },
+      { level: 12, title: 'Savant Polyvalent', icon: '🔬', minXp: 15500 },
+      { level: 13, title: 'Encyclopédie Vivante', icon: '📚', minXp: 20000 },
+      { level: 14, title: 'Oracle de la Connaissance', icon: '🔮', minXp: 25500 },
+      { level: 15, title: 'Grand Champion', icon: '🏅', minXp: 32000 },
+      { level: 16, title: 'Légende du Quiz', icon: '⚡', minXp: 40000 },
+      { level: 17, title: 'Titan de l’Esprit', icon: '👑', minXp: 50000 },
+      { level: 18, title: 'Omniscient Suprême', icon: '🌌', minXp: 65000 }
+    ];
+
     const QUESTIONS_PER_THEME = 1000;
     const ANTI_REPEAT_WINDOW = 300;
     const HISTORY_STORAGE_KEY = 'quiz_cg_recent_history_300_v2';
+    const XP_STORAGE_KEY = 'quiz_cg_total_xp_v1';
 
     // =========================================================================
     // 2. GÉNÉRATEUR DE 7 000 QUESTIONS SANS RÉPÉTITION TEXTUELLE
@@ -1608,9 +1672,71 @@
     // =========================================================================
     // 5. ÉTAT GLOBAL & INTERACTIONS DU JEU
     // =========================================================================
+    function loadTotalXp() {
+      try {
+        const val = parseInt(localStorage.getItem(XP_STORAGE_KEY), 10);
+        return Number.isFinite(val) && val >= 0 ? val : 0;
+      } catch (e) {
+        return 0;
+      }
+    }
+
+    function saveTotalXp(xp) {
+      try {
+        localStorage.setItem(XP_STORAGE_KEY, String(Math.max(0, Math.round(xp))));
+      } catch (e) {}
+    }
+
+    function getRankInfo(xp) {
+      let current = RANKS[0];
+      let next = null;
+      for (let i = 0; i < RANKS.length; i++) {
+        if (xp >= RANKS[i].minXp) {
+          current = RANKS[i];
+          next = RANKS[i + 1] || null;
+        } else {
+          break;
+        }
+      }
+      let progressPct = 100;
+      if (next) {
+        const span = next.minXp - current.minXp;
+        const done = xp - current.minXp;
+        progressPct = Math.min(100, Math.max(0, Math.round((done / span) * 100)));
+      }
+      return { current, next, progressPct };
+    }
+
+    function updateRankUI() {
+      const { current, next, progressPct } = getRankInfo(state.totalXp);
+      document.getElementById('rank-icon-badge').textContent = current.icon;
+      document.getElementById('rank-level-pill').textContent = `Rang ${current.level}/${RANKS.length}`;
+      document.getElementById('rank-xp-total').textContent = `${state.totalXp.toLocaleString('fr-FR')} XP`;
+      document.getElementById('rank-title').textContent = current.title;
+      document.getElementById('rank-next-label').textContent = next
+        ? `${next.icon} ${next.minXp.toLocaleString('fr-FR')} XP`
+        : 'Rang Max !';
+      document.getElementById('rank-progress-bar').style.width = `${progressPct}%`;
+    }
+
+    function addEarnedXp(points) {
+      if (points <= 0) return null;
+      const before = getRankInfo(state.totalXp).current;
+      state.totalXp += points;
+      saveTotalXp(state.totalXp);
+      const after = getRankInfo(state.totalXp).current;
+      updateRankUI();
+      if (after.level > before.level) {
+        showToast(`🎉 Nouveau grade débloqué : ${after.icon} ${after.title} (Rang ${after.level}) !`);
+        return after;
+      }
+      return null;
+    }
+
     const state = {
       questionBank: [],
       recentHistory: loadRecentHistory(),
+      totalXp: loadTotalXp(),
       selectedDifficulty: 'intermediaire',
       soundEnabled: true,
       game: null
@@ -1704,6 +1830,12 @@
         answered: false,
         timerInterval: null,
         timeLeft: timerSec,
+        jokers: {
+          fiftyFiftyUsed: false,
+          extraTimeUsed: false,
+          hintUsed: false
+        },
+        hintUsedOnCurrent: false,
         perThemeStats: {}
       };
 
@@ -1715,13 +1847,90 @@
       loadNextQuestion();
     }
 
+    function updateJokerButtons() {
+      const g = state.game;
+      if (!g) return;
+      const btn5050 = document.getElementById('joker-5050-btn');
+      const btnTime = document.getElementById('joker-time-btn');
+      const btnHint = document.getElementById('joker-hint-btn');
+
+      btn5050.disabled = g.jokers.fiftyFiftyUsed || g.answered;
+      btnTime.disabled = g.jokers.extraTimeUsed || g.answered || g.timerSec <= 0;
+      btnHint.disabled = g.jokers.hintUsed || g.answered;
+
+      btnTime.title = g.timerSec <= 0 ? 'Disponible uniquement avec un chrono actif' : 'Ajouter 15 secondes';
+    }
+
+    function buildSmartHint(q) {
+      const correctText = q.options[q.answerIndex] || '';
+      const cleanAnswer = correctText.trim();
+      const firstChar = cleanAnswer.charAt(0).toUpperCase();
+      const wordCount = cleanAnswer.split(/\s+/).length;
+      const expSnippet = q.explanation
+        .replace(new RegExp(cleanAnswer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), '•••')
+        .trim();
+
+      return `💡 Indice : la réponse commence par « ${firstChar} » (${wordCount} mot${wordCount > 1 ? 's' : ''}). Contexte : ${expSnippet}`;
+    }
+
+    function useJoker5050() {
+      const g = state.game;
+      if (!g || g.answered || g.jokers.fiftyFiftyUsed) return;
+      const q = g.currentQuestion;
+      const wrongIndices = [0, 1, 2, 3].filter(idx => idx !== q.answerIndex);
+      // Mélange des mauvaises réponses pour en masquer deux
+      for (let i = wrongIndices.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [wrongIndices[i], wrongIndices[j]] = [wrongIndices[j], wrongIndices[i]];
+      }
+      const toHide = new Set(wrongIndices.slice(0, 2));
+      const optionBtns = document.querySelectorAll('#options-container button');
+      optionBtns.forEach((btn, idx) => {
+        if (toHide.has(idx)) {
+          btn.disabled = true;
+          btn.classList.add('opacity-20', 'line-through', 'pointer-events-none');
+        }
+      });
+
+      g.jokers.fiftyFiftyUsed = true;
+      updateJokerButtons();
+      playTone('click');
+      showToast('✂️ Joker 50/50 utilisé : 2 mauvaises réponses éliminées !');
+    }
+
+    function useJokerExtraTime() {
+      const g = state.game;
+      if (!g || g.answered || g.jokers.extraTimeUsed || g.timerSec <= 0) return;
+      g.timeLeft += 15;
+      const badge = document.getElementById('game-timer-badge');
+      badge.textContent = `${g.timeLeft}s`;
+      g.jokers.extraTimeUsed = true;
+      updateJokerButtons();
+      playTone('click');
+      showToast('⏳ +15 secondes ajoutées au chronomètre !');
+    }
+
+    function useJokerHint() {
+      const g = state.game;
+      if (!g || g.answered || g.jokers.hintUsed) return;
+      const hintBanner = document.getElementById('hint-banner');
+      hintBanner.textContent = buildSmartHint(g.currentQuestion);
+      hintBanner.classList.remove('hidden');
+      g.jokers.hintUsed = true;
+      g.hintUsedOnCurrent = true;
+      updateJokerButtons();
+      playTone('click');
+    }
+
     function loadNextQuestion() {
       const g = state.game;
       if (!g) return;
 
       clearTimer();
       g.answered = false;
+      g.hintUsedOnCurrent = false;
       document.getElementById('feedback-box').classList.add('hidden');
+      document.getElementById('hint-banner').classList.add('hidden');
 
       if (!g.isInfinite && g.questionIndex >= g.maxQuestions) {
         finishGame();
@@ -1792,6 +2001,7 @@
       } else {
         document.getElementById('game-timer-badge').classList.add('hidden');
       }
+      updateJokerButtons();
     }
 
     function startTimer() {
@@ -1823,6 +2033,7 @@
       if (!g || g.answered) return;
       g.answered = true;
       clearTimer();
+      updateJokerButtons();
 
       const q = g.currentQuestion;
       const isCorrect = selectedIdx === q.answerIndex;
@@ -1855,8 +2066,10 @@
       if (isCorrect) {
         g.streak++;
         const streakBonus = Math.max(0, (g.streak - 1) * 25);
-        earnedPoints = Math.round(diffMeta.basePoints + streakBonus);
+        const rawPoints = diffMeta.basePoints + streakBonus;
+        earnedPoints = Math.round(g.hintUsedOnCurrent ? rawPoints * 0.8 : rawPoints);
         g.score += earnedPoints;
+        addEarnedXp(earnedPoints);
         playTone('correct');
       } else {
         g.streak = 0;
@@ -1904,6 +2117,11 @@
       const pct = g.answeredCount > 0 ? Math.round((g.correctCount / g.answeredCount) * 100) : 0;
       document.getElementById('summary-accuracy').textContent =
         `${g.correctCount} / ${g.answeredCount} bonnes réponses (${pct}%)`;
+
+      const { current, next } = getRankInfo(state.totalXp);
+      document.getElementById('summary-rank-status').textContent = next
+        ? `${current.icon} ${current.title} (Rang ${current.level}/18) • ${state.totalXp.toLocaleString('fr-FR')} / ${next.minXp.toLocaleString('fr-FR')} XP`
+        : `${current.icon} ${current.title} (Rang Max) • ${state.totalXp.toLocaleString('fr-FR')} XP`;
 
       const breakdown = document.getElementById('summary-themes-breakdown');
       breakdown.innerHTML = '';
@@ -1983,6 +2201,10 @@
 
       document.getElementById('reset-history-btn').addEventListener('click', resetSlidingWindowHistory);
 
+      document.getElementById('joker-5050-btn').addEventListener('click', useJoker5050);
+      document.getElementById('joker-time-btn').addEventListener('click', useJokerExtraTime);
+      document.getElementById('joker-hint-btn').addEventListener('click', useJokerHint);
+
       document.getElementById('next-question-btn').addEventListener('click', () => {
         if (!state.game) return;
         if (!state.game.isInfinite && state.game.questionIndex >= state.game.maxQuestions) {
@@ -2040,6 +2262,7 @@
     window.addEventListener('DOMContentLoaded', () => {
       state.questionBank = buildFullQuestionBank();
       updateAntiRepeatUI();
+      updateRankUI();
       updateDifficultyButtons();
       renderThemesGrid();
       bindEvents();
