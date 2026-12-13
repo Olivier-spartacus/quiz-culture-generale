@@ -202,14 +202,14 @@
             ▶ JOUER (MODE MIXTE)
           </button>
           <button id="start-marathon-btn" class="btn-3d rounded-2xl border border-indigo-500/40 bg-indigo-950/60 py-3.5 px-4 text-sm font-extrabold text-indigo-200 hover:bg-indigo-900/60">
-            🏆 PARCOURS 9 THÈMES
+            🏆 PARCOURS 15 THÈMES
           </button>
         </div>
       </div>
 
-      <!-- Grille compacte des 9 thématiques -->
+      <!-- Grille compacte des 15 thématiques -->
       <div>
-        <span class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5 px-1">Ou choisir un thème</span>
+        <span class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5 px-1">Ou choisir un thème (15 rubriques)</span>
         <div id="themes-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
       </div>
     </section>
@@ -523,6 +523,113 @@
             <rect x="166" y="420" width="28" height="28" stroke="currentColor" stroke-width="2"/>
             <polygon points="650,410 685,470 615,470" stroke="currentColor" stroke-width="2.5"/>
           </svg>`
+      },
+      {
+        id: 'cinema',
+        name: 'Cinéma & Séries',
+        icon: '🎬',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #3b1322 0%, #090d16 70%)',
+        accentBorder: 'border-pink-500/40',
+        badgeClass: 'bg-pink-500/20 border-pink-400/40 text-pink-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.10] text-pink-300" viewBox="0 0 800 600" fill="none">
+            <!-- Pellicule cinéma & clap -->
+            <rect x="70" y="90" width="90" height="420" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="85" y="115" width="60" height="45" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="85" y="185" width="60" height="45" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="85" y="255" width="60" height="45" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="85" y="325" width="60" height="45" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="85" y="395" width="60" height="45" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="540" y="370" width="170" height="120" rx="8" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M540 370 L705 330 L712 356 L546 396 Z" stroke="currentColor" stroke-width="2.5"/>
+            <polygon points="615,410 650,432 615,454" stroke="currentColor" stroke-width="2.5"/>
+          </svg>`
+      },
+      {
+        id: 'sciences',
+        name: 'Sciences & Espace',
+        icon: '🔭',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #0b2442 0%, #090d16 70%)',
+        accentBorder: 'border-blue-500/40',
+        badgeClass: 'bg-blue-500/20 border-blue-400/40 text-blue-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.11] text-blue-300" viewBox="0 0 800 600" fill="none">
+            <!-- Atome & planète avec anneaux -->
+            <circle cx="170" cy="170" r="14" fill="currentColor"/>
+            <ellipse cx="170" cy="170" rx="95" ry="34" transform="rotate(30 170 170)" stroke="currentColor" stroke-width="2"/>
+            <ellipse cx="170" cy="170" rx="95" ry="34" transform="rotate(-30 170 170)" stroke="currentColor" stroke-width="2"/>
+            <ellipse cx="170" cy="170" rx="95" ry="34" transform="rotate(90 170 170)" stroke="currentColor" stroke-width="2"/>
+            <circle cx="630" cy="430" r="55" stroke="currentColor" stroke-width="2.5"/>
+            <ellipse cx="630" cy="430" rx="115" ry="26" transform="rotate(-20 630 430)" stroke="currentColor" stroke-width="2"/>
+          </svg>`
+      },
+      {
+        id: 'gastronomie',
+        name: 'Gastronomie',
+        icon: '🍽️',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #38200d 0%, #090d16 70%)',
+        accentBorder: 'border-orange-500/40',
+        badgeClass: 'bg-orange-500/20 border-orange-400/40 text-orange-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.10] text-orange-300" viewBox="0 0 800 600" fill="none">
+            <!-- Cloche gastronomique & assiette -->
+            <path d="M510 430 A 110 110 0 0 1 730 430 Z" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="620" cy="308" r="12" stroke="currentColor" stroke-width="2.5"/>
+            <line x1="490" y1="446" x2="750" y2="446" stroke="currentColor" stroke-width="3"/>
+            <circle cx="165" cy="180" r="78" stroke="currentColor" stroke-width="2"/>
+            <circle cx="165" cy="180" r="52" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5"/>
+          </svg>`
+      },
+      {
+        id: 'arts',
+        name: 'Arts & Architecture',
+        icon: '🎨',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #301736 0%, #090d16 70%)',
+        accentBorder: 'border-purple-500/40',
+        badgeClass: 'bg-purple-500/20 border-purple-400/40 text-purple-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.10] text-purple-300" viewBox="0 0 800 600" fill="none">
+            <!-- Arches architecturales & cadre -->
+            <path d="M90 490 V 260 A 65 65 0 0 1 220 260 V 490" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M220 490 V 260 A 65 65 0 0 1 350 260 V 490" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="520" y="100" width="180" height="220" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="540" y="120" width="140" height="180" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="610" cy="210" r="42" stroke="currentColor" stroke-width="2"/>
+          </svg>`
+      },
+      {
+        id: 'mangas',
+        name: 'Mangas, BD & Comics',
+        icon: '🦸',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #38121b 0%, #090d16 70%)',
+        accentBorder: 'border-red-500/40',
+        badgeClass: 'bg-red-500/20 border-red-400/40 text-red-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.11] text-red-300" viewBox="0 0 800 600" fill="none">
+            <!-- Cases de BD & bulle d'action -->
+            <rect x="75" y="95" width="210" height="150" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="305" y="95" width="140" height="150" stroke="currentColor" stroke-width="2.5"/>
+            <polygon points="620,340 645,390 705,380 665,425 700,475 640,460 610,510 590,455 530,465 570,420 535,375 595,390" stroke="currentColor" stroke-width="2.5"/>
+          </svg>`
+      },
+      {
+        id: 'nature',
+        name: 'Nature & Botanique',
+        icon: '🌱',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #0a2e23 0%, #090d16 70%)',
+        accentBorder: 'border-teal-500/40',
+        badgeClass: 'bg-teal-500/20 border-teal-400/40 text-teal-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.11] text-teal-300" viewBox="0 0 800 600" fill="none">
+            <!-- Feuille nervurée & fleur géométrique -->
+            <path d="M120 470 C 120 330, 220 260, 320 260 C 320 380, 240 470, 120 470 Z" stroke="currentColor" stroke-width="2.5"/>
+            <line x1="120" y1="470" x2="320" y2="260" stroke="currentColor" stroke-width="2"/>
+            <circle cx="640" cy="175" r="22" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="640" cy="125" r="24" stroke="currentColor" stroke-width="2"/>
+            <circle cx="640" cy="225" r="24" stroke="currentColor" stroke-width="2"/>
+            <circle cx="590" cy="175" r="24" stroke="currentColor" stroke-width="2"/>
+            <circle cx="690" cy="175" r="24" stroke="currentColor" stroke-width="2"/>
+          </svg>`
       }
     ];
 
@@ -798,6 +905,162 @@
           { q: "En quelle année est sorti « Pong », l'un des premiers jeux d'arcade à succès d'Atari ?", o: ["1972", "1968", "1978", "1981"], a: 0, e: "Pong a été commercialisé par Atari en novembre 1972." },
           { q: "Dans quel jeu indépendant incarne-t-on Madeline gravissant une montagne canadienne ?", o: ["Celeste", "Hollow Knight", "Ori and the Blind Forest", "Dead Cells"], a: 0, e: "Celeste (2018) est un jeu de plates-formes exigeant salué pour sa bande-son et son récit." }
         ]
+      },
+      cinema: {
+        facile: [
+          { q: "Qui a réalisé le film « Titanic » sorti en 1997 ?", o: ["James Cameron", "Steven Spielberg", "Christopher Nolan", "Ridley Scott"], a: 0, e: "James Cameron a réalisé Titanic, lauréat de 11 Oscars." },
+          { q: "Quel célèbre sorcier porte une cicatrice en forme d'éclair sur le front ?", o: ["Harry Potter", "Frodon Sacquet", "Luke Skywalker", "Percy Jackson"], a: 0, e: "Harry Potter est incarné au cinéma par Daniel Radcliffe." },
+          { q: "Dans quelle saga cinématographique entend-on la réplique « Que la Force soit avec toi » ?", o: ["Star Wars", "Star Trek", "Dune", "Matrix"], a: 0, e: "Cette réplique culte accompagne les Jedi dans Star Wars." },
+          { q: "Quel acteur français tient le rôle principal dans le film « Intouchables » aux côtés de François Cluzet ?", o: ["Omar Sy", "Jean Dujardin", "Vincent Cassel", "Gilles Lellouche"], a: 0, e: "Omar Sy a remporté le César du meilleur acteur en 2012 pour ce rôle." },
+          { q: "Dans la série « Stranger Things », comment s'appelle la jeune fille dotée de pouvoirs télékinésiques ?", o: ["Onze (Eleven)", "Max", "Nancy", "Joyce"], a: 0, e: "Onze (Eleven) est interprétée par Millie Bobby Brown." },
+          { q: "Quel studio d'animation a créé « Toy Story » et « Le Monde de Nemo » ?", o: ["Pixar", "DreamWorks", "Illumination", "Studio Ghibli"], a: 0, e: "Pixar a révolutionné l'animation 3D avec Toy Story en 1995." }
+        ],
+        intermediaire: [
+          { q: "Qui a composé la bande originale de « Star Wars », « Indiana Jones » et « Jurassic Park » ?", o: ["John Williams", "Hans Zimmer", "Ennio Morricone", "Howard Shore"], a: 0, e: "John Williams a remporté 5 Oscars pour ses musiques de films emblématiques." },
+          { q: "Quel réalisateur britannique a signé « Inception », « Interstellar » et « Oppenheimer » ?", o: ["Christopher Nolan", "Guy Ritchie", "Danny Boyle", "Sam Mendes"], a: 0, e: "Christopher Nolan est célèbre pour ses récits jouant sur le temps et la perception." },
+          { q: "Dans la série « Breaking Bad », quelle matière enseignait Walter White avant de devenir fabricant ?", o: ["La chimie", "La physique", "La biologie", "Les mathématiques"], a: 0, e: "Walter White était professeur de chimie au lycée d'Albuquerque." },
+          { q: "Quel film français en noir et blanc de Michel Hazanavicius a remporté l'Oscar du meilleur film en 2012 ?", o: ["The Artist", "Amélie Poulain", "La Haine", "Le Pianiste"], a: 0, e: "The Artist a valu à Jean Dujardin l'Oscar du meilleur acteur." },
+          { q: "Quel réalisateur japonais est le cofondateur du Studio Ghibli et créateur du « Voyage de Chihiro » ?", o: ["Hayao Miyazaki", "Isao Takahata", "Makoto Shinkai", "Akira Kurosawa"], a: 0, e: "Le Voyage de Chihiro a remporté l'Ours d'or à Berlin et l'Oscar du meilleur film d'animation." },
+          { q: "Dans « Le Seigneur des Anneaux », dans quel volcan l'Anneau Unique doit-il être détruit ?", o: ["La Montagne du Destin", "Le Gouffre de Helm", "Minas Tirith", "Fondcombe"], a: 0, e: "L'Anneau Unique a été forgé dans les flammes de la Montagne du Destin au Mordor." }
+        ],
+        difficile: [
+          { q: "Quel réalisateur a signé « 2001, l'Odyssée de l'espace » et « Shining » ?", o: ["Stanley Kubrick", "Alfred Hitchcock", "Francis Ford Coppola", "Martin Scorsese"], a: 0, e: "Stanley Kubrick est considéré comme l'un des cinéastes les plus influents du XXe siècle." },
+          { q: "Quel film de Bong Joon-ho est devenu en 2020 le premier long-métrage non anglophone à remporter l'Oscar du meilleur film ?", o: ["Parasite", "Memories of Murder", "Oldboy", "Snowpiercer"], a: 0, e: "Parasite a également remporté la Palme d'or à Cannes en 2019." },
+          { q: "Qui a réalisé « Pulp Fiction » et « Kill Bill » ?", o: ["Quentin Tarantino", "Robert Rodriguez", "David Fincher", "Joel Coen"], a: 0, e: "Quentin Tarantino a remporté la Palme d'or en 1994 pour Pulp Fiction." },
+          { q: "Quelle récompense suprême est décernée chaque année au Festival de Cannes ?", o: ["La Palme d'or", "Le Lion d'or", "L'Ours d'or", "Le Léopard d'or"], a: 0, e: "La Palme d'or récompense le meilleur film de la compétition officielle à Cannes." },
+          { q: "Dans « Blade Runner » (1982), comment appelle-t-on les androïdes bio-ingénierés traqués par Rick Deckard ?", o: ["Les Réplicants", "Les Cylons", "Les Synthétiques", "Les Hôtes"], a: 0, e: "Les Réplicants Nexus-6 ont une durée de vie limitée à quatre ans." },
+          { q: "Quel cinéaste français de la Nouvelle Vague a réalisé « À bout de souffle » en 1960 ?", o: ["Jean-Luc Godard", "François Truffaut", "Éric Rohmer", "Claude Chabrol"], a: 0, e: "À bout de souffle avec Jean-Paul Belmondo et Jean Seberg est un manifeste de la Nouvelle Vague." }
+        ]
+      },
+      sciences: {
+        facile: [
+          { q: "Quelle est la planète la plus proche du Soleil ?", o: ["Mercure", "Vénus", "Mars", "La Terre"], a: 0, e: "Mercure orbite à environ 58 millions de kilomètres du Soleil." },
+          { q: "Quel gaz les plantes absorbent-elles principalement lors de la photosynthèse ?", o: ["Le dioxyde de carbone (CO₂)", "L'azote", "L'hélium", "Le méthane"], a: 0, e: "Les plantes captent le CO₂ et rejettent du dioxygène grâce à la lumière." },
+          { q: "À quelle température l'eau pure bout-elle au niveau de la mer ?", o: ["100 °C", "90 °C", "80 °C", "120 °C"], a: 0, e: "Sous une pression atmosphérique normale (1 013 hPa), l'eau bout à 100 °C." },
+          { q: "Quel est le symbole chimique de l'or dans le tableau périodique ?", o: ["Au", "Ag", "Or", "Fe"], a: 0, e: "Au vient du latin « aurum »." },
+          { q: "Combien de planètes composent officiellement notre Système solaire ?", o: ["8", "9", "7", "10"], a: 0, e: "Depuis 2006, Pluton est classée parmi les planètes naines." },
+          { q: "Quel organe du corps humain pompe le sang dans tout l'organisme ?", o: ["Le cœur", "Le foie", "Les poumons", "La rate"], a: 0, e: "Le cœur bat environ 100 000 fois par jour chez un adulte au repos." }
+        ],
+        intermediaire: [
+          { q: "Quelle est la vitesse approximative de la lumière dans le vide ?", o: ["300 000 km/s", "30 000 km/s", "3 000 km/s", "150 000 km/s"], a: 0, e: "La vitesse exacte de la lumière dans le vide est de 299 792 458 m/s." },
+          { q: "Qui a découvert la radioactivité naturelle en 1896 ?", o: ["Henri Becquerel", "Marie Curie", "Albert Einstein", "Niels Bohr"], a: 0, e: "Henri Becquerel a observé le rayonnement spontané des sels d'uranium." },
+          { q: "Quel est l'os le plus long et le plus solide du corps humain ?", o: ["Le fémur", "Le tibia", "L'humérus", "Le radius"], a: 0, e: "Le fémur représente environ un quart de la taille d'un individu." },
+          { q: "Quelle molécule porte l'information génétique des êtres vivants ?", o: ["L'ADN", "L'ATP", "L'hémoglobine", "Le collagène"], a: 0, e: "L'ADN (acide désoxyribonucléique) forme une double hélice." },
+          { q: "Quelle est la planète la plus massive du Système solaire ?", o: ["Jupiter", "Saturne", "Neptune", "Uranus"], a: 0, e: "Jupiter est plus massive que toutes les autres planètes réunies." },
+          { q: "Quel scientifique a formulé les trois lois du mouvement et la gravitation universelle ?", o: ["Isaac Newton", "Galilée", "Johannes Kepler", "Blaise Pascal"], a: 0, e: "Isaac Newton publie ses Principia Mathematica en 1687." }
+        ],
+        difficile: [
+          { q: "Quelle particule subatomique a une charge électrique nulle ?", o: ["Le neutron", "Le proton", "L'électron", "Le positon"], a: 0, e: "Le neutron constitue le noyau atomique aux côtés des protons." },
+          { q: "Quel est l'élément chimique le plus abondant dans l'Univers observable ?", o: ["L'hydrogène", "L'hélium", "L'oxygène", "Le carbone"], a: 0, e: "L'hydrogène représente environ 75 % de la masse baryonique de l'Univers." },
+          { q: "Quelle est la valeur approximative du zéro absolu en degrés Celsius ?", o: ["-273,15 °C", "-100 °C", "-373,15 °C", "-196 °C"], a: 0, e: "0 Kelvin correspond à -273,15 °C, température théorique minimale." },
+          { q: "Quel effet explique le décalage de fréquence d'une onde lorsque sa source se déplace ?", o: ["L'effet Doppler", "L'effet photoélectrique", "L'effet Venturi", "L'effet Joule"], a: 0, e: "L'effet Doppler explique aussi bien le son d'une sirène que le décalage vers le rouge des galaxies." },
+          { q: "Combien de paires de chromosomes possède une cellule humaine normale ?", o: ["23 paires (46 chromosomes)", "22 paires", "24 paires", "46 paires"], a: 0, e: "L'être humain possède 22 paires d'autosomes et 1 paire de chromosomes sexuels." },
+          { q: "Quelle loi de la thermodynamique stipule que l'entropie d'un système isolé ne peut qu'augmenter ?", o: ["Le deuxième principe", "Le premier principe", "Le principe zéro", "Le troisième principe"], a: 0, e: "Le deuxième principe décrit l'irréversibilité des transformations thermiques." }
+        ]
+      },
+      gastronomie: {
+        facile: [
+          { q: "Quel ingrédient principal compose le guacamole mexicain ?", o: ["L'avocat", "La courgette", "Le pois chiche", "Le concombre"], a: 0, e: "Le guacamole est préparé à base d'avocat écrasé, de citron vert et de coriandre." },
+          { q: "De quel pays est originaire la paella ?", o: ["Espagne", "Italie", "Portugal", "Mexique"], a: 0, e: "La paella est originaire de la région de Valence en Espagne." },
+          { q: "Quel fromage italien est traditionnellement utilisé sur une pizza Margherita ?", o: ["La mozzarella", "Le gorgonzola", "Le mascarpone", "La ricotta"], a: 0, e: "La Margherita associe tomate, mozzarella et basilic aux couleurs du drapeau italien." },
+          { q: "Quel fruit séché permet d'obtenir des pruneaux ?", o: ["La prune", "Le raisin", "La figue", "L'abricot"], a: 0, e: "Les pruneaux d'Agen sont issus de la prune d'Ente séchée." },
+          { q: "Quelle épice très précieuse donne sa couleur jaune vif au risotto alla milanese ?", o: ["Le safran", "Le paprika", "La cannelle", "La muscade"], a: 0, e: "Le safran est extrait des stigmates de la fleur Crocus sativus." },
+          { q: "De quel pays provient le sushi ?", o: ["Japon", "Chine", "Thaïlande", "Corée du Sud"], a: 0, e: "Le sushi associe du riz vinaigré (shari) à du poisson cru ou d'autres garnitures." }
+        ],
+        intermediaire: [
+          { q: "Quelle sauce française classique est une émulsion chaude de beurre clarifié et de jaune d'œuf ?", o: ["La sauce hollandaise", "La sauce béchamel", "La sauce espagnole", "La sauce gribiche"], a: 0, e: "La sauce hollandaise accompagne traditionnellement les œufs Bénédicte et les asperges." },
+          { q: "Quel fromage français à pâte persillée est affiné dans les caves de l'Aveyron ?", o: ["Le roquefort", "Le comté", "Le camembert", "Le reblochon"], a: 0, e: "Le roquefort est élaboré exclusivement à partir de lait cru de brebis." },
+          { q: "Quel dessert français est composé de choux garnis de crème et nappés de caramel ?", o: ["Le croquembouche (pièce montée)", "Le fraisier", "Le Paris-Brest", "Le saint-honoré"], a: 0, e: "Le croquembouche est une pyramide de choux liés au caramel croquant." },
+          { q: "Dans quelle région française produit-on le cidre et le camembert ?", o: ["La Normandie", "La Bretagne", "L'Alsace", "La Bourgogne"], a: 0, e: "La Normandie est célèbre pour ses vergers de pommiers et ses fromages AOP." },
+          { q: "Quelle plante aromatique est l'ingrédient principal du pesto genovese ?", o: ["Le basilic", "Le persil", "L'estragon", "La menthe"], a: 0, e: "Le pesto associe basilic, pignons de pin, ail, parmesan, pecorino et huile d'olive." },
+          { q: "Que signifie le terme culinaire « blanchir » un légume ?", o: ["Le plonger brièvement dans l'eau bouillante puis le refroidir", "Le couvrir de farine", "Le cuire à la vapeur 1 heure", "Le faire mariner dans du lait"], a: 0, e: "Blanchir fixe la chlorophylle (couleur verte) et attendrit légèrement les légumes." }
+        ],
+        difficile: [
+          { q: "Quelle réaction chimique explique le brunissement et les arômes d'une viande grillée ?", o: ["La réaction de Maillard", "La fermentation lactique", "La saponification", "L'osmose"], a: 0, e: "Décrite par Louis-Camille Maillard en 1912, elle se produit entre sucres et acides aminés à chaud." },
+          { q: "Quel célèbre chef français a codifié la haute cuisine moderne dans « Le Guide culinaire » (1903) ?", o: ["Auguste Escoffier", "Paul Bocuse", "Marie-Antoine Carême", "Joël Robuchon"], a: 0, e: "Auguste Escoffier est surnommé le « roi des cuisiniers et cuisinier des rois »." },
+          { q: "Quel cépage blanc unique est utilisé pour élaborer le vin de Chablis en Bourgogne ?", o: ["Le chardonnay", "Le sauvignon blanc", "Le riesling", "Le chenin"], a: 0, e: "Le chablis est un vin blanc sec 100 % chardonnay." },
+          { q: "Quelle est la cinquième saveur fondamentale reconnue aux côtés du sucré, salé, acide et amer ?", o: ["L'umami", "L'astringent", "Le piquant", "Le métallique"], a: 0, e: "Identifié au Japon en 1908, l'umami signifie « goût savoureux »." },
+          { q: "Quel ingrédient distingue la sauce béarnaise de la sauce hollandaise ?", o: ["L'estragon et le cerfeuil (avec réduction d'échalote)", "La moutarde de Dijon", "La crème fraîche", "Le concentré de tomates"], a: 0, e: "La béarnaise est une émulsion parfumée à l'estragon et au cerfeuil." },
+          { q: "Quel champignon souterrain très prisé pousse en symbiose avec les racines des chênes et noisetiers ?", o: ["La truffe", "La morille", "Le cèpe de Bordeaux", "La girolle"], a: 0, e: "La truffe noire du Périgord (Tuber melanosporum) est récoltée grâce à des chiens truffiers." }
+        ]
+      },
+      arts: {
+        facile: [
+          { q: "Qui a peint « La Joconde » exposée au musée du Louvre ?", o: ["Léonard de Vinci", "Michel-Ange", "Raphaël", "Botticelli"], a: 0, e: "Léonard de Vinci a peint ce portrait de Mona Lisa au début du XVIe siècle." },
+          { q: "Quel peintre néerlandais s'est coupé une partie de l'oreille et a peint « La Nuit étoilée » ?", o: ["Vincent van Gogh", "Rembrandt", "Johannes Vermeer", "Piet Mondrian"], a: 0, e: "Vincent van Gogh a peint La Nuit étoilée à Saint-Rémy-de-Provence en 1889." },
+          { q: "Dans quelle ville se trouve la Sagrada Família conçue par Antoni Gaudí ?", o: ["Barcelone", "Madrid", "Séville", "Valence"], a: 0, e: "La construction de cette basilique emblématique de Barcelone a débuté en 1882." },
+          { q: "Quel sculpteur français a créé « Le Penseur » ?", o: ["Auguste Rodin", "Camille Claudel", "Constantin Brâncuși", "Alberto Giacometti"], a: 0, e: "Le Penseur d'Auguste Rodin faisait initialement partie de La Porte de l'Enfer." },
+          { q: "Quel mouvement artistique tire son nom d'un tableau de Claude Monet (« Impression, soleil levant ») ?", o: ["L'impressionnisme", "Le cubisme", "Le surréalisme", "Le fauvisme"], a: 0, e: "Claude Monet a peint Impression, soleil levant au Havre en 1872." },
+          { q: "Quel architecte a conçu la pyramide de verre de la cour Napoléon du Louvre ?", o: ["Ieoh Ming Pei", "Renzo Piano", "Jean Nouvel", "Le Corbusier"], a: 0, e: "La Pyramide du Louvre a été inaugurée en 1989." }
+        ],
+        intermediaire: [
+          { q: "Qui a peint le plafond de la chapelle Sixtine au Vatican ?", o: ["Michel-Ange", "Léonard de Vinci", "Le Caravage", "Titien"], a: 0, e: "Michel-Ange a réalisé ces fresques monumentales entre 1508 et 1512." },
+          { q: "Quel peintre espagnol a réalisé « Guernica » en 1937 ?", o: ["Pablo Picasso", "Salvador Dalí", "Joan Miró", "Francisco de Goya"], a: 0, e: "Guernica dénonce le bombardement de la ville basque durant la guerre d'Espagne." },
+          { q: "Quel peintre surréaliste est célèbre pour ses montres molles dans « La Persistance de la mémoire » ?", o: ["Salvador Dalí", "René Magritte", "Max Ernst", "Yves Tanguy"], a: 0, e: "Salvador Dalí a peint cette toile en 1931." },
+          { q: "Quel style architectural médiéval se caractérise par l'arc brisé, la croisée d'ogives et les grands vitraux ?", o: ["L'art gothique", "L'art roman", "L'art baroque", "L'art byzantin"], a: 0, e: "L'architecture gothique naît en Île-de-France au XIIe siècle." },
+          { q: "Qui a peint « La Jeune Fille à la perle » vers 1665 ?", o: ["Johannes Vermeer", "Rembrandt", "Frans Hals", "Jan van Eyck"], a: 0, e: "Johannes Vermeer est surnommé le « Sphinx de Delft »." },
+          { q: "Quel musée parisien installé dans une ancienne gare abrite la plus grande collection impressionniste ?", o: ["Le musée d'Orsay", "Le Centre Pompidou", "Le musée de l'Orangerie", "Le Petit Palais"], a: 0, e: "Le musée d'Orsay a ouvert ses portes en 1986 dans l'ancienne gare d'Orsay." }
+        ],
+        difficile: [
+          { q: "Quel peintre norvégien est l'auteur du célèbre tableau expressionniste « Le Cri » (1893) ?", o: ["Edvard Munch", "Egon Schiele", "Gustav Klimt", "Ernst Ludwig Kirchner"], a: 0, e: "Edvard Munch a réalisé plusieurs versions du Cri." },
+          { q: "Quel mouvement d'avant-garde fondé en Allemagne par Walter Gropius en 1919 a révolutionné le design ?", o: ["Le Bauhaus", "De Stijl", "Le Constructivisme", "L'Art nouveau"], a: 0, e: "Le Bauhaus unissait art, artisanat et architecture fonctionnelle." },
+          { q: "Quel peintre belge a peint « La Trahison des images » (« Ceci n'est pas une pipe ») ?", o: ["René Magritte", "Paul Delvaux", "James Ensor", "Pierre Alechinsky"], a: 0, e: "René Magritte questionne le rapport entre l'objet et sa représentation." },
+          { q: "Quelle technique picturale consiste à peindre sur un enduit de chaux encore frais ?", o: ["La fresque", "La tempera", "L'encaustique", "Le glacis"], a: 0, e: "En s'imprégnant dans l'enduit humide (« a fresco »), les pigments résistent aux siècles." },
+          { q: "Quel artiste américain est l'une des figures majeures du Pop Art avec ses boîtes de soupe Campbell ?", o: ["Andy Warhol", "Roy Lichtenstein", "Keith Haring", "Jean-Michel Basquiat"], a: 0, e: "Andy Warhol a popularisé la sérigraphie d'objets de consommation." },
+          { q: "Quel architecte suisse-français a conçu la Cité radieuse à Marseille et la chapelle de Ronchamp ?", o: ["Le Corbusier", "Auguste Perret", "Oscar Niemeyer", "Frank Lloyd Wright"], a: 0, e: "Charles-Édouard Jeanneret, dit Le Corbusier, est un pionnier de l'architecture moderne." }
+        ]
+      },
+      mangas: {
+        facile: [
+          { q: "Quel jeune ninja rêve de devenir Hokage du village de Konoha ?", o: ["Naruto Uzumaki", "Sasuke Uchiha", "Ichigo Kurosaki", "Gon Freecss"], a: 0, e: "Naruto a été créé par Masashi Kishimoto en 1999." },
+          { q: "Quel pirate au chapeau de paille souhaite trouver le trésor « One Piece » ?", o: ["Monkey D. Luffy", "Roronoa Zoro", "Portgas D. Ace", "Shanks"], a: 0, e: "One Piece d'Eiichirō Oda est le manga le plus vendu de l'histoire." },
+          { q: "Quel super-héros Marvel possède des pouvoirs d'araignée et s'appelle Peter Parker ?", o: ["Spider-Man", "Iron Man", "Daredevil", "Ant-Man"], a: 0, e: "Spider-Man a été créé par Stan Lee et Steve Ditko en 1962." },
+          { q: "Comment s'appelle le fidèle petit chien blanc d'Astérix et Obélix ?", o: ["Idéfix", "Milou", "Rantanplan", "Bill"], a: 0, e: "Idéfix accompagne Obélix depuis Le Tour de Gaule d'Astérix (1963)." },
+          { q: "Dans « Dragon Ball », combien de boules de cristal faut-il réunir pour invoquer le dragon Shenron ?", o: ["7", "5", "9", "12"], a: 0, e: "Les 7 Dragon Balls permettent d'exaucer un vœu." },
+          { q: "Dans quelle ville fictive opère le justicier Batman ?", o: ["Gotham City", "Metropolis", "Central City", "Star City"], a: 0, e: "Bruce Wayne protège Gotham City." }
+        ],
+        intermediaire: [
+          { q: "Qui est le créateur belge des « Aventures de Tintin » ?", o: ["Hergé", "Franquin", "Peyo", "Morris"], a: 0, e: "Georges Remi, dit Hergé, a créé Tintin en 1929." },
+          { q: "Dans « Death Note », comment s'appelle le dieu de la mort (Shinigami) qui laisse tomber son cahier ?", o: ["Ryuk", "Rem", "L", "Light"], a: 0, e: "Ryuk observe Light Yagami utiliser le Death Note." },
+          { q: "Quel auteur japonais a créé « Dragon Ball » et dessiné les personnages de « Dragon Quest » ?", o: ["Akira Toriyama", "Yoshihiro Togashi", "Tite Kubo", "Kentaro Miura"], a: 0, e: "Akira Toriyama est l'un des mangakas les plus influents au monde." },
+          { q: "Quel auteur belge de bande dessinée a créé « Gaston Lagaffe » et « Le Marsupilami » ?", o: ["André Franquin", "Uderzo", "Goscinny", "Jijé"], a: 0, e: "André Franquin a marqué l'âge d'or du journal Spirou." },
+          { q: "Dans « L'Attaque des Titans », comment s'appelle le héros principal ?", o: ["Eren Jäger", "Livaï Ackerman", "Armin Arlert", "Reiner Braun"], a: 0, e: "Eren Jäger vit initialement derrière les trois murs protecteurs de l'île de Paradis." },
+          { q: "Quel métal quasi indestructible recouvre le squelette et les griffes de Wolverine ?", o: ["L'adamantium", "Le vibranium", "Le mithril", "La kryptonite"], a: 0, e: "L'adamantium a été greffé sur le squelette de Logan lors du programme Arme X." }
+        ],
+        difficile: [
+          { q: "Qui a écrit et dessiné le manga de dark fantasy « Berserk » ?", o: ["Kentaro Miura", "Naoki Urasawa", "Takehiko Inoue", "Hirohiko Araki"], a: 0, e: "Kentaro Miura a débuté Berserk avec le guerrier Guts en 1989." },
+          { q: "Quel mangaka est l'auteur des thrillers psychologiques « Monster » et « 20th Century Boys » ?", o: ["Naoki Urasawa", "Tsugumi Ohba", "Sui Ishida", "Hajime Isayama"], a: 0, e: "Naoki Urasawa est reconnu pour ses intrigues policières et historiques complexes." },
+          { q: "Quel artiste japonais surnommé le « Dieu du manga » a créé « Astro Boy » et « Le Roi Léo » ?", o: ["Osamu Tezuka", "Shotaro Ishinomori", "Go Nagai", "Leiji Matsumoto"], a: 0, e: "Osamu Tezuka a posé les bases esthétiques et narratives du manga moderne." },
+          { q: "Dans « JoJo's Bizarre Adventure », comment appelle-t-on les manifestations psychiques combattantes apparues à partir de la partie 3 ?", o: ["Les Stands", "Le Nen", "Le Chakra", "Le Haki"], a: 0, e: "Les Stands ont été introduits par Hirohiko Araki dans Stardust Crusaders." },
+          { q: "Quel scénariste britannique a écrit le roman graphique culte « Watchmen » (1986) ?", o: ["Alan Moore", "Neil Gaiman", "Frank Miller", "Grant Morrison"], a: 0, e: "Watchmen a été écrit par Alan Moore et dessiné par Dave Gibbons." },
+          { q: "Quel manga cyberpunk de Katsuhiro Otomo se déroule à Neo-Tokyo en 2019 ?", o: ["Akira", "Ghost in the Shell", "Gunnm", "Blame!"], a: 0, e: "Akira a été publié dès 1982 et adapté en film d'animation en 1988." }
+        ]
+      },
+      nature: {
+        facile: [
+          { q: "Quel arbre produit des glands ?", o: ["Le chêne", "Le hêtre", "Le bouleau", "Le sapin"], a: 0, e: "Le gland est le fruit caractéristique du chêne." },
+          { q: "Quelle fleur jaune suit la course du Soleil au cours de la journée ?", o: ["Le tournesol", "La jonquille", "Le pissenlit", "Le mimosa"], a: 0, e: "Les jeunes tiges de tournesol s'orientent vers la lumière (héliotropisme)." },
+          { q: "Comment appelle-t-on un arbre qui perd ses feuilles en automne ?", o: ["Un arbre caduc (à feuillage caduc)", "Un arbre persistant", "Un conifère", "Un résineux"], a: 0, e: "Les arbres caducs perdent leurs feuilles pour résister au froid hivernal." },
+          { q: "Quelle plante urticante soulage pourtant les piqûres d'ortie lorsqu'on frotte ses feuilles ?", o: ["Le plantain", "Le lierre", "La fougère", "Le houx"], a: 0, e: "Le plantain pousse souvent à proximité des orties et apaise les démangeaisons." },
+          { q: "Quel phénomène météorologique produit un arc de couleurs après la pluie ?", o: ["Un arc-en-ciel", "Une aurore boréale", "Un mirage", "Une brume"], a: 0, e: "La lumière du Soleil est réfractée et réfléchie par les gouttes d'eau en suspension." },
+          { q: "Quelle partie de la plante absorbe l'eau et les sels minéraux dans le sol ?", o: ["Les racines", "Les pétales", "Les étamines", "L'écorce"], a: 0, e: "Les poils absorbants des racines puisent l'eau et les nutriments du sol." }
+        ],
+        intermediaire: [
+          { q: "Quel est l'arbre le plus haut du monde pouvant dépasser 115 mètres en Californie ?", o: ["Le séquoia à feuilles d'if (Hyperion)", "Le baobab", "L'eucalyptus", "Le cèdre du Liban"], a: 0, e: "Le séquoia sempervirens Hyperion culmine à plus de 115 mètres." },
+          { q: "Comment appelle-t-on la science qui étudie les champignons ?", o: ["La mycologie", "La botanique", "La bryologie", "L'entomologie"], a: 0, e: "Les champignons forment un règne distinct des plantes et des animaux." },
+          { q: "Quelle plante carnivore referme ses mâchoires dentées lorsqu'un insecte touche ses poils sensitifs ?", o: ["La dionée attrape-mouche", "La népenthès", "La grassette", "L'utriculaire"], a: 0, e: "La dionée est originaire des zones humides de Caroline du Nord et du Sud." },
+          { q: "Quel gaz est le principal composant de l'atmosphère terrestre (environ 78 %) ?", o: ["Le diazote (N₂)", "Le dioxygène (O₂)", "Le dioxyde de carbone", "L'argon"], a: 0, e: "L'air sec contient environ 78 % d'azote et 21 % d'oxygène." },
+          { q: "Quel arbre emblématique de Madagascar possède un tronc massif capable de stocker l'eau ?", o: ["Le baobab", "L'acacia", "Le banian", "Le jacaranda"], a: 0, e: "Six des huit espèces de baobabs sont endémiques de Madagascar." },
+          { q: "Comment s'appelle le pigment vert qui permet aux plantes de capter l'énergie lumineuse ?", o: ["La chlorophylle", "La mélanine", "Le carotène", "L'anthocyane"], a: 0, e: "La chlorophylle absorbe surtout les longueurs d'onde bleues et rouges." }
+        ],
+        difficile: [
+          { q: "Comment appelle-t-on l'association symbiotique entre un champignon et une algue ou cyanobactérie ?", o: ["Un lichen", "Une mousse", "Une fougère", "Une algue brune"], a: 0, e: "Les lichens sont d'excellents bio-indicateurs de la qualité de l'air." },
+          { q: "Quelle est la plus grande fleur individuelle du monde, pouvant peser 10 kg en Asie du Sud-Est ?", o: ["La rafflésie (Rafflesia arnoldii)", "L'arum titan", "Le nénuphar géant", "La passiflore"], a: 0, e: "Cette plante parasite dégage une odeur de viande pour attirer les insectes pollinisateurs." },
+          { q: "Comment s'appelle la couche de l'atmosphère où se situe l'essentiel de la couche d'ozone ?", o: ["La stratosphère", "La troposphère", "La mésosphère", "La thermosphère"], a: 0, e: "La stratosphère s'étend entre environ 12 et 50 km d'altitude." },
+          { q: "Quel terme désigne l'étude des cernes de croissance des arbres pour dater des événements passés ?", o: ["La dendrochronologie", "La palynologie", "La pédologie", "La phénologie"], a: 0, e: "Chaque anneau annuel renseigne sur l'âge de l'arbre et le climat de l'année." },
+          { q: "Quelle plante aquatique d'Amazonie possède des feuilles flottantes pouvant atteindre 3 mètres de diamètre ?", o: ["Le nénuphar géant (Victoria amazonica)", "Le lotus sacré", "La jacinthe d'eau", "Le papyrus"], a: 0, e: "Ses nervures inférieures renforcées peuvent supporter le poids d'un jeune enfant." },
+          { q: "Comment appelle-t-on les plantes capables de survivre dans des milieux extrêmement secs comme les déserts ?", o: ["Les xérophytes", "Les hydrophytes", "Les épiphytes", "Les halophytes"], a: 0, e: "Les cactus et agaves sont des exemples typiques de xérophytes." }
+        ]
       }
     };
 
@@ -829,50 +1092,50 @@
         { q: "Combien de cordes possède un violon ?", ans: "4", decoys: ["5", "6", "3"], exp: "Les quatre cordes du violon sont accordées en Sol, Ré, La, Mi.", diff: "facile" },
         { q: "Quel chanteur surnommé « The King » a popularisé « Jailhouse Rock » ?", ans: "Elvis Presley", decoys: ["Chuck Berry", "Johnny Cash", "Buddy Holly"], exp: "Elvis Presley est une figure fondatrice du rock'n'roll.", diff: "facile" },
         { q: "Qui a composé « La Flûte enchantée » en 1791 ?", ans: "Wolfgang Amadeus Mozart", decoys: ["Joseph Haydn", "Antonio Salieri", "Ludwig van Beethoven"], exp: "La Flûte enchantée est le dernier opéra achevé par Mozart.", diff: "intermediaire" },
-        { q: "Quel groupe britannique a enregistré l'album « Abbey Road » ?", ans: ["The Beatles", "The Who", "The Kinks", "Oasis"], exp: "Abbey Road est sorti en septembre 1969.", diff: "intermediaire" },
-        { q: "Quel compositeur français a écrit « Clair de lune » (Suite bergamasque) ?", ans: "Claude Debussy", decoys: ["Maurice Ravel", "Erik Satie", "Camille Saint-Saëns"], exp: "Claude Debussy achève la Suite bergamasque en 1905.", diff: "difficile" }
+        { q: "Quel jeu d'arcade de 1980 met en scène une sphère jaune mangeant des pac-gommes ?", ans: "Pac-Man", decoys: ["Space Invaders", "Donkey Kong", "Galaga"], exp: "Pac-Man a été conçu par Toru Iwatani chez Namco en 1980.", diff: "facile" },
+        { q: "Dans « Hollow Knight », quel royaume souterrain peuplé d'insectes explore-t-on ?", ans: "Hallownest", decoys: ["Hyrule", "Lordran", "Rapture"], exp: "Hallownest est le royaume déchu imaginé par le studio australien Team Cherry.", diff: "difficile" }
       ],
-      francais: [
-        { q: "Quel est l'antonyme de « prolixe » (bavard) ?", ans: ["Laconique", "Loquace", "Verbeux", "Éloquent"], exp: "Être laconique signifie s'exprimer en très peu de mots.", diff: "difficile" },
-        { q: "Quel dramaturge français a écrit « Le Malade imaginaire » ?", ans: "Molière", decoys: ["Racine", "Corneille", "Marivaux"], exp: "Molière crée Le Malade imaginaire en février 1673.", diff: "facile" },
-        { q: "Comment écrit-on correctement l'adverbe dérivé de « gentil » ?", ans: ["Gentiment", "Gentillement", "Gentilment", "Gentillement"], exp: "Gentiment s'écrit avec un seul « l » et sans « e ».", diff: "intermediaire" },
-        { q: "Quel héros de roman écrit par Alexandre Dumas s'appelle Edmond Dantès ?", ans: "Le Comte de Monte-Cristo", decoys: ["D'Artagnan", "Jean Valjean", "Cyrano de Bergerac"], exp: "Edmond Dantès s'évade du château d'If dans Le Comte de Monte-Cristo.", diff: "intermediaire" },
-        { q: "Que signifie l'adjectif « ineffable » ?", ans: ["Qui ne peut être exprimé par des paroles", "Qui est facile à effacer", "Qui est très bruyant", "Qui est maladroit"], exp: "Ineffable qualifie une émotion trop intense pour être décrite avec des mots.", diff: "difficile" }
+      cinema: [
+        { q: "Quel acteur incarne Jack Sparrow dans la saga « Pirates des Caraïbes » ?", ans: "Johnny Depp", decoys: ["Orlando Bloom", "Geoffrey Rush", "Javier Bardem"], exp: "Johnny Depp interprète le capitaine Jack Sparrow depuis 2003.", diff: "facile" },
+        { q: "Dans quelle série médiévale-fantastique plusieurs familles nobles se disputent-elles le Trône de Fer ?", ans: "Game of Thrones", decoys: ["The Witcher", "Vikings", "Le Seigneur des Anneaux"], exp: "Game of Thrones est adaptée des romans de George R. R. Martin.", diff: "facile" },
+        { q: "Quel film de science-fiction de 1999 met en scène Neo découvrant une simulation informatique ?", ans: "Matrix", decoys: ["Inception", "Blade Runner", "Minority Report"], exp: "Matrix a été réalisé par Lana et Lilly Wachowski.", diff: "intermediaire" },
+        { q: "Quel réalisateur a signé « Les Dents de la mer », « E.T. » et « La Liste de Schindler » ?", ans: "Steven Spielberg", decoys: ["George Lucas", "Martin Scorsese", "Francis Ford Coppola"], exp: "Steven Spielberg est l'un des cinéastes les plus célèbres d'Hollywood.", diff: "intermediaire" },
+        { q: "Quel film italien de Roberto Benigni a remporté 3 Oscars en 1999 ?", ans: "La vie est belle", decoys: ["Cinema Paradiso", "Le Voleur de bicyclette", "La Dolce Vita"], exp: "Roberto Benigni a reçu l'Oscar du meilleur acteur et celui du meilleur film étranger.", diff: "difficile" }
       ],
-      informatique: [
-        { q: "Que signifie l'acronyme URL ?", ans: ["Uniform Resource Locator", "Universal Routing Link", "User Resource List", "Unified Register Location"], exp: "Une URL désigne l'adresse web d'une ressource sur Internet.", diff: "facile" },
-        { q: "Quel langage de feuilles de style met en forme les pages HTML ?", ans: ["CSS", "SQL", "PHP", "Bash"], exp: "CSS (Cascading Style Sheets) gère la présentation visuelle du web.", diff: "facile" },
-        { q: "Quelle unité correspond à 1 024 mégaoctets (en notation binaire) ?", ans: ["1 gibioctet (Gio)", "1 téraoctet", "1 kilooctet", "1 pétaoctet"], exp: "1 Gio = 1 024 Mio = 2³⁰ octets.", diff: "intermediaire" },
-        { q: "Quel protocole attribue automatiquement une adresse IP sur un réseau local ?", ans: ["DHCP", "DNS", "SMTP", "ICMP"], exp: "DHCP (Dynamic Host Configuration Protocol) configure automatiquement les hôtes IP.", diff: "intermediaire" },
-        { q: "Quel algorithme de tri a une complexité moyenne en O(n log n) et utilise un pivot ?", ans: ["Le tri rapide (Quicksort)", "Le tri à bulles", "Le tri par insertion", "Le tri par sélection"], exp: "Quicksort partitionne le tableau autour d'un élément pivot.", diff: "difficile" }
+      sciences: [
+        { q: "Quel est le symbole chimique de l'eau ?", ans: "H₂O", decoys: ["CO₂", "O₂", "NaCl"], exp: "Une molécule d'eau associe deux atomes d'hydrogène et un atome d'oxygène.", diff: "facile" },
+        { q: "Quel astre tourne autour de la Terre en environ 27,3 jours ?", ans: "La Lune", decoys: ["Mars", "Vénus", "Phobos"], exp: "La Lune est l'unique satellite naturel de la Terre.", diff: "facile" },
+        { q: "Quel instrument permet d'observer des cellules et des micro-organismes invisibles à l'œil nu ?", ans: "Le microscope", decoys: ["Le télescope", "Le baromètre", "Le spectroscope"], exp: "Le microscope optique grossit les échantillons grâce à un jeu de lentilles.", diff: "intermediaire" },
+        { q: "Quelle planète du Système solaire est célèbre pour ses spectaculaires anneaux de glace et de poussière ?", ans: "Saturne", decoys: ["Mercure", "Vénus", "Mars"], exp: "Les anneaux de Saturne sont visibles dès une petite lunette astronomique.", diff: "facile" },
+        { q: "Quel physicien a énoncé la célèbre équivalence masse-énergie E = mc² ?", ans: "Albert Einstein", decoys: ["Max Planck", "Erwin Schrödinger", "Werner Heisenberg"], exp: "Albert Einstein publie cette formule dans le cadre de la relativité restreinte en 1905.", diff: "intermediaire" }
       ],
-      anglais: [
-        { q: "Comment dit-on « parapluie » en anglais ?", ans: "Umbrella", decoys: ["Rainbow", "Raincoat", "Cloud"], exp: "« Umbrella » signifie parapluie.", diff: "facile" },
-        { q: "Quel est le prétérit du verbe « to teach » (enseigner) ?", ans: "Taught", decoys: ["Teached", "Thought", "Tought"], exp: "To teach → taught (à ne pas confondre avec « thought », prétérit de « to think »).", diff: "intermediaire" },
-        { q: "Que signifie l'expression « under the weather » ?", ans: "Se sentir patraque / un peu malade", decoys: ["Regarder la météo", "Être sous un abri", "Être en retard"], exp: "« To feel under the weather » signifie ne pas être dans son assiette.", diff: "intermediaire" },
-        { q: "Que signifie le nom « caveat » en anglais soutenu ?", ans: "Une mise en garde / réserve", decoys: ["Une cave à vin", "Un compliment", "Une récompense"], exp: "Emprunté au latin, « caveat » signifie avertissement ou condition.", diff: "difficile" }
+      gastronomie: [
+        { q: "Quel ingrédient de base sert à fabriquer le chocolat ?", ans: "La fève de cacao", decoys: ["Le grain de café", "La noisette", "La caroube"], exp: "Les cabosses du cacaoyer renferment les fèves de cacao.", diff: "facile" },
+        { q: "Quelle viennoiserie française en forme de croissant est préparée avec une pâte levée feuilletée ?", ans: "Le croissant", decoys: ["La brioche", "Le chausson aux pommes", "Le cannelé"], exp: "Le croissant au beurre utilise une pâte levée feuilletée.", diff: "facile" },
+        { q: "De quel pays est originaire le tiramisu ?", ans: ["Italie", "France", "Autriche", "Suisse"], exp: "Le tiramisu est un dessert italien à base de mascarpone, café et biscuits.", diff: "facile" },
+        { q: "Quelle pâtisserie bordelaise à la croûte caramélisée est parfumée au rhum et à la vanille ?", ans: "Le cannelé", decoys: ["Le macaron", "Le kouign-amann", "La tarte Tatin"], exp: "Le cannelé est cuit dans un moule cannelé en cuivre étamé.", diff: "intermediaire" },
+        { q: "Quel fruit entre dans la composition traditionnelle du guacamole et de l'huile d'avocat ?", ans: "L'avocat", decoys: ["La mangue", "La papaye", "Le kiwi"], exp: "L'avocatier est originaire d'Amérique centrale.", diff: "facile" }
       ],
-      animaux: [
-        { q: "Quel grand félin d'Amérique est le troisième plus grand au monde après le tigre et le lion ?", ans: "Le jaguar", decoys: ["Le puma", "L'ocelot", "Le lynx"], exp: "Le jaguar vit principalement dans les forêts tropicales d'Amérique centrale et du Sud.", diff: "facile" },
-        { q: "Quel animal marin possède une longue dent torsadée pouvant mesurer 3 mètres ?", ans: "Le narval", decoys: ["L'espadon", "Le béluga", "Le morse"], exp: "La défense du narval est en réalité une canine supérieure gauche allongée.", diff: "intermediaire" },
-        { q: "Quel amphibien mexicain est célèbre pour sa capacité à régénérer ses membres ?", ans: "L'axolotl", decoys: ["La rainette", "Le triton alpestre", "Le crapaud buffle"], exp: "L'axolotl conserve ses branchies externes à l'âge adulte (néoténie).", diff: "intermediaire" },
-        { q: "Quel est le plus grand oiseau vivant du monde par sa taille et son poids ?", ans: "L'autruche", decoys: ["L'émeu", "Le casoar", "Le condor des Andes"], exp: "L'autruche peut atteindre 2,75 m de haut et peser plus de 130 kg.", diff: "facile" },
-        { q: "Comment appelle-t-on le groupe social formé par des lions ?", ans: "Une troupe (ou pride)", decoys: ["Une meute", "Un banc", "Une harde"], exp: "Les lions vivent en troupes composées de femelles apparentées, de leurs petits et de quelques mâles.", diff: "difficile" }
+      arts: [
+        { q: "Dans quelle ville italienne se trouve la galerie des Offices (Uffizi) ?", ans: "Florence", decoys: ["Rome", "Venise", "Milan"], exp: "Florence est le berceau de la Renaissance italienne.", diff: "intermediaire" },
+        { q: "Quel monument parisien en fer puddlé a été construit pour l'Exposition universelle de 1889 ?", ans: "La tour Eiffel", decoys: ["L'Arc de Triomphe", "Le Grand Palais", "La tour Montparnasse"], exp: "Gustave Eiffel et ses ingénieurs l'ont érigée en deux ans.", diff: "facile" },
+        { q: "Quelle célèbre statue grecque antique exposée au Louvre n'a plus de bras ?", ans: "La Vénus de Milo", decoys: ["La Victoire de Samothrace", "Le Discobole", "L'Apollon du Belvédère"], exp: "La Vénus de Milo a été découverte sur l'île grecque de Milos en 1820.", diff: "facile" },
+        { q: "Quel peintre français a peint de nombreuses séries de « Nymphéas » dans son jardin de Giverny ?", ans: "Claude Monet", decoys: ["Auguste Renoir", "Edgar Degas", "Camille Pissarro"], exp: "Claude Monet a vécu à Giverny de 1883 jusqu'à sa mort en 1926.", diff: "intermediaire" },
+        { q: "Quel temple antique dédié à la déesse Athéna domine l'Acropole d'Athènes ?", ans: "Le Parthénon", decoys: ["Le Panthéon", "Le Colisée", "Le temple d'Artémis"], exp: "Le Parthénon a été édifié au Ve siècle av. J.-C. sous Périclès.", diff: "intermediaire" }
       ],
-      animaux: [
-        { q: "Quel grand félin d'Amérique est le troisième plus grand au monde après le tigre et le lion ?", ans: ["Le jaguar", "Le puma", "L'ocelot", "Le lynx"], exp: "Le jaguar vit principalement dans les forêts tropicales d'Amérique centrale et du Sud.", diff: "facile" },
-        { q: "Quel animal marin possède une longue dent torsadée pouvant mesurer 3 mètres ?", ans: ["Le narval", "L'espadon", "Le béluga", "Le morse"], exp: "La défense du narval est en réalité une canine supérieure gauche allongée.", diff: "intermediaire" },
-        { q: "Quel amphibien mexicain est célèbre pour sa capacité à régénérer ses membres ?", ans: ["L'axolotl", "La rainette", "Le triton alpestre", "Le crapaud buffle"], exp: "L'axolotl conserve ses branchies externes à l'âge adulte (néoténie).", diff: "intermediaire" },
-        { q: "Quel est le plus grand oiseau vivant du monde par sa taille et son poids ?", ans: ["L'autruche", "L'émeu", "Le casoar", "Le condor des Andes"], exp: "L'autruche peut atteindre 2,75 m de haut et peser plus de 130 kg.", diff: "facile" },
-        { q: "Comment appelle-t-on le groupe social formé par des lions ?", o: ["Une troupe (ou pride)", "Une meute", "Un banc", "Une harde"], exp: "Les lions vivent en troupes composées de femelles apparentées, de leurs petits et de quelques mâles.", diff: "difficile" }
+      mangas: [
+        { q: "Comment s'appelle le compagnon reporter à houppette accompagné de son chien Milou ?", ans: "Tintin", decoys: ["Spirou", "Blake", "Astérix"], exp: "Tintin voyage aux quatre coins du monde dans 24 albums.", diff: "facile" },
+        { q: "Dans « Demon Slayer », quel est le prénom du jeune héros qui veut sauver sa sœur Nezuko ?", ans: "Tanjirō", decoys: ["Zenitsu", "Inosuke", "Kyōjurō"], exp: "Tanjirō Kamado devient pourfendeur de démons dans le Japon de l'ère Taishō.", diff: "intermediaire" },
+        { q: "Quel auteur français a créé le monde fantastique de « Valérian » avec Pierre Christin ?", ans: "Jean-Claude Mézières", decoys: ["Moebius", "Enki Bilal", "Jacques Tardi"], exp: "Valérian et Laureline a inspiré de nombreuses œuvres de science-fiction.", diff: "difficile" },
+        { q: "Quel village gaulois résiste encore et toujours à l'envahisseur romain ?", ans: "Le village d'Astérix (en Armorique)", decoys: ["Lutèce", "Gergovie", "Alésia"], exp: "Grâce à la potion magique préparée par le druide Panoramix.", diff: "facile" },
+        { q: "Quel super-héros DC Comics vient de la planète Krypton ?", ans: "Superman", decoys: ["Batman", "Flash", "Green Lantern"], exp: "Kal-El, alias Clark Kent, tire ses pouvoirs du Soleil jaune de la Terre.", diff: "facile" }
       ],
-      jeuxvideo: [
-        { q: "Dans quel jeu de Nintendo capture-t-on des créatures dans des Poké Balls ?", ans: ["Pokémon", "Digimon", "Monster Hunter", "Animal Crossing"], exp: "La série Pokémon a débuté au Japon en 1996 sur Game Boy.", diff: "facile" },
-        { q: "Quelle héroïne archéologue explore des tombeaux antiques depuis 1996 ?", ans: ["Lara Croft", "Ellie", "Chloe Frazer", "Claire Redfield"], exp: "Lara Croft est la protagoniste de la saga Tomb Raider.", diff: "facile" },
-        { q: "Quel jeu de survie et d'action se déroule dans un monde post-apocalyptique avec Joel et Ellie ?", ans: ["The Last of Us", "Days Gone", "Metro Exodus", "Fallout 4"], a: 0, ans: "The Last of Us", decoys: ["Days Gone", "Metro Exodus", "Fallout 4"], exp: "Développé par Naughty Dog, The Last of Us est sorti en 2013.", diff: "intermediaire" },
-        { q: "Quel studio a créé la saga « Grand Theft Auto » et « Red Dead Redemption » ?", ans: ["Rockstar Games", "Electronic Arts", "Bethesda", "Activision"], exp: "Rockstar Games est célèbre pour ses jeux d'action-aventure en monde ouvert.", diff: "intermediaire" },
-        { q: "Quel jeu d'arcade de 1980 met en scène une sphère jaune mangeant des pac-gommes ?", ans: ["Pac-Man", "Space Invaders", "Donkey Kong", "Galaga"], exp: "Pac-Man a été conçu par Toru Iwatani chez Namco en 1980.", diff: "facile" },
-        { q: "Dans « Hollow Knight », quel royaume souterrain peuplé d'insectes explore-t-on ?", ans: ["Hallownest", "Hyrule", "Lordran", "Rapture"], exp: "Hallownest est le royaume déchu imaginé par le studio australien Team Cherry.", diff: "difficile" }
+      nature: [
+        { q: "Quel insecte pollinisateur fabrique du miel dans une ruche ?", ans: ["L'abeille", "La guêpe", "Le bourdon", "Le frelon"], exp: "Les abeilles mellifères jouent un rôle essentiel dans la pollinisation.", diff: "facile" },
+        { q: "Quel conifère est traditionnellement décoré en Europe pour les fêtes de Noël ?", ans: ["Le sapin (ou l'épicéa)", "Le peuplier", "Le saule pleureur", "Le platane"], a: 0, ans: "Le sapin (ou l'épicéa)", decoys: ["Le peuplier", "Le saule pleureur", "Le platane"], exp: "Le sapin conserve ses aiguilles vertes en plein hiver.", diff: "facile" },
+        { q: "Quelle couche superficielle fertile de la Terre résulte de la décomposition de matière organique ?", ans: ["L'humus", "Le granit", "Le basalte", "Le calcaire"], exp: "L'humus enrichit le sol et retient l'humidité.", diff: "intermediaire" },
+        { q: "Comment appelle-t-on le transfert du pollen des étamines vers le pistil d'une fleur ?", ans: ["La pollinisation", "La germination", "La transpiration", "La greffe"], exp: "La pollinisation peut être assurée par le vent ou par les insectes.", diff: "intermediaire" },
+        { q: "Quel phénomène naturel correspond à la fonte des neiges et à la montée des eaux d'un fleuve ?", ans: ["Une crue", "Un étiage", "Un tsunami", "Un alizé"], exp: "L'étiage désigne à l'inverse le niveau le plus bas d'un cours d'eau.", diff: "difficile" }
       ]
     };
 
@@ -1122,29 +1385,90 @@
       showToast(`👤 Profil « ${cleanName} » créé et activé !`);
     }
 
+    let pendingDeleteProfileId = null;
+    let pendingDeleteTimer = null;
+
+    function deleteProfile(profileId) {
+      if (state.profiles.length <= 1) {
+        showToast('Impossible de supprimer le dernier profil.');
+        return;
+      }
+      // Confirmation douce en 2 clics sans confirm()
+      if (pendingDeleteProfileId !== profileId) {
+        pendingDeleteProfileId = profileId;
+        clearTimeout(pendingDeleteTimer);
+        pendingDeleteTimer = setTimeout(() => {
+          pendingDeleteProfileId = null;
+          renderProfilesBar();
+        }, 3500);
+        renderProfilesBar();
+        return;
+      }
+
+      const target = state.profiles.find(p => p.id === profileId);
+      pendingDeleteProfileId = null;
+      clearTimeout(pendingDeleteTimer);
+      state.profiles = state.profiles.filter(p => p.id !== profileId);
+
+      if (state.activeProfileId === profileId) {
+        state.activeProfileId = state.profiles[0].id;
+      }
+      saveProfilesStore();
+      renderProfilesBar();
+      updateRankUI();
+      updateAntiRepeatUI();
+      playTone('click');
+      if (target) {
+        showToast(`🗑️ Profil « ${target.name} » supprimé.`);
+      }
+    }
+
     function renderProfilesBar() {
       const container = document.getElementById('profiles-list');
       if (!container) return;
       container.innerHTML = '';
       const active = getActiveProfile();
+      const canDelete = state.profiles.length > 1;
 
       state.profiles.forEach(profile => {
         const isSelected = profile.id === active.id;
+        const isConfirmingDelete = pendingDeleteProfileId === profile.id;
         const rank = getRankInfo(profile.xp).current;
-        const chip = document.createElement('button');
-        chip.type = 'button';
-        chip.className = isSelected
-          ? 'btn-3d rounded-2xl border-2 border-indigo-400 bg-indigo-600/30 px-3 py-2 text-left flex items-center gap-2 transition'
-          : 'rounded-2xl border border-slate-700/80 bg-slate-900/80 px-3 py-2 text-left flex items-center gap-2 hover:border-slate-600 transition';
-        chip.innerHTML = `
+
+        const wrapper = document.createElement('div');
+        wrapper.className = isSelected
+          ? 'btn-3d rounded-2xl border-2 border-indigo-400 bg-indigo-600/30 pl-3 pr-2 py-2 flex items-center gap-2 transition'
+          : 'rounded-2xl border border-slate-700/80 bg-slate-900/80 pl-3 pr-2 py-2 flex items-center gap-2 hover:border-slate-600 transition';
+
+        const selectBtn = document.createElement('button');
+        selectBtn.type = 'button';
+        selectBtn.className = 'text-left flex items-center gap-2';
+        selectBtn.innerHTML = `
           <span class="text-base">${rank.icon}</span>
           <div>
             <div class="text-xs font-black ${isSelected ? 'text-white' : 'text-slate-300'}">${profile.name}</div>
             <div class="text-[10px] font-semibold ${isSelected ? 'text-indigo-200' : 'text-slate-500'}">Rang ${rank.level} • ${profile.xp.toLocaleString('fr-FR')} XP</div>
           </div>
         `;
-        chip.addEventListener('click', () => selectProfile(profile.id));
-        container.appendChild(chip);
+        selectBtn.addEventListener('click', () => selectProfile(profile.id));
+        wrapper.appendChild(selectBtn);
+
+        if (canDelete) {
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.title = isConfirmingDelete ? 'Cliquer à nouveau pour confirmer' : `Supprimer ${profile.name}`;
+          delBtn.className = isConfirmingDelete
+            ? 'ml-1 rounded-xl bg-rose-600 px-2 py-1 text-[10px] font-black text-white animate-pulse'
+            : 'ml-1 rounded-xl p-1.5 text-[11px] font-bold text-slate-400 hover:bg-rose-500/20 hover:text-rose-300 transition';
+          delBtn.textContent = isConfirmingDelete ? 'Suppr. ?' : '✕';
+          delBtn.addEventListener('click', e => {
+            e.stopPropagation();
+            deleteProfile(profile.id);
+          });
+          wrapper.appendChild(delBtn);
+        }
+
+        container.appendChild(wrapper);
       });
     }
 
@@ -1324,52 +1648,62 @@
       questionBank: [],
       profiles: initialProfiles,
       activeProfileId: savedActiveProfileId,
+      confirmDeleteProfileId: null,
       selectedDifficulty: 'intermediaire',
       soundEnabled: true,
       game: null
     };
 
-    function showToast(msg) {
-      const banner = document.getElementById('toast-banner');
-      document.getElementById('toast-message').textContent = msg;
-      banner.classList.remove('hidden');
-      clearTimeout(banner._hideTimer);
-      banner._hideTimer = setTimeout(() => banner.classList.add('hidden'), 3500);
+    function updateAntiRepeatUI() {
+      const el = document.getElementById('anti-repeat-counter');
+      if (!el) return;
+      const profile = getActiveProfile();
+      const totalQ = (state.questionBank.length || THEMES.length * QUESTIONS_PER_THEME).toLocaleString('fr-FR');
+      const count = profile.history.ids.length;
+      el.textContent = `${totalQ} Q • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
     }
 
-    function updateAntiRepeatUI() {
-      const profile = getActiveProfile();
-      const count = profile.history.ids.length;
-      document.getElementById('anti-repeat-counter').textContent =
-        `${profile.name} • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
+    let toastTimer = null;
+    function showToast(msg) {
+      const banner = document.getElementById('toast-banner');
+      const text = document.getElementById('toast-message');
+      if (!banner || !text) return;
+      text.textContent = msg;
+      banner.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+      }, 4200);
     }
 
     function renderThemesGrid() {
       const grid = document.getElementById('themes-grid');
+      if (!grid) return;
       grid.innerHTML = '';
 
       THEMES.forEach(theme => {
-        const card = document.createElement('button');
-        card.type = 'button';
-        card.className =
-          'btn-3d game-card rounded-2xl border border-slate-800/90 p-3.5 text-left hover:border-indigo-500/60 flex items-center gap-3';
-        card.innerHTML = `
-          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-slate-950/90 text-2xl border border-slate-800">
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className =
+          'btn-3d rounded-2xl border border-slate-800/90 bg-slate-900/85 p-3 text-left hover:border-indigo-500/60 hover:bg-slate-800/90 flex items-center gap-2.5 transition';
+        btn.innerHTML = `
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-950/90 border border-slate-800 text-lg">
             ${theme.icon}
           </span>
           <div class="min-w-0">
-            <div class="truncate text-sm font-extrabold text-white">${theme.name}</div>
-            <div class="text-[11px] font-semibold text-indigo-400">1 000 Q →</div>
+            <div class="truncate text-xs font-extrabold text-white">${theme.name}</div>
+            <div class="text-[10px] font-semibold text-slate-400">1 000 questions</div>
           </div>
         `;
-        card.addEventListener('click', () => {
+        btn.addEventListener('click', () => {
+          playTone('click');
           startSoloGame({
             themeId: theme.id,
             themeLabel: `${theme.icon} ${theme.name}`,
             isMarathon: false
           });
         });
-        grid.appendChild(card);
+        grid.appendChild(btn);
       });
     }
 
