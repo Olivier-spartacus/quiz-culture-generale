@@ -34,9 +34,35 @@
       transform: translateY(2px);
       box-shadow: 0 1px 0 0 rgba(15, 23, 42, 0.8);
     }
+    /* Décors thématiques dynamiques en arrière-plan du jeu */
+    body {
+      transition: background 0.45s ease;
+    }
+    #theme-backdrop {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    #theme-backdrop.active {
+      opacity: 1;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(2deg); }
+    }
+    .theme-watermark {
+      animation: floatSlow 9s ease-in-out infinite;
+    }
   </style>
 </head>
-<body class="min-h-screen text-slate-100 antialiased selection:bg-indigo-500 selection:text-white flex flex-col">
+<body class="min-h-screen text-slate-100 antialiased selection:bg-indigo-500 selection:text-white flex flex-col relative">
+  <!-- Arrière-plan décoratif thématique (SVG + motifs) -->
+  <div id="theme-backdrop" aria-hidden="true"></div>
+
   <!-- Barre d'application minimaliste -->
   <header class="sticky top-0 z-30 border-b border-slate-800/60 bg-slate-950/85 backdrop-blur-lg">
     <div class="mx-auto flex max-w-2xl items-center justify-between px-4 py-3">
@@ -46,7 +72,7 @@
         </div>
         <div>
           <span class="block text-base font-black tracking-tight text-white leading-none">Culture Quiz</span>
-          <span id="anti-repeat-counter" class="mt-1 block text-[11px] font-semibold text-emerald-400">7 000 Q • Protégées : 0/300</span>
+          <span id="anti-repeat-counter" class="mt-1 block text-[11px] font-semibold text-emerald-400">9 000 Q • Protégées : 0/300</span>
         </div>
       </button>
 
@@ -61,7 +87,7 @@
     </div>
   </header>
 
-  <main class="mx-auto w-full max-w-2xl flex-1 px-4 py-5 flex flex-col justify-between">
+  <main class="relative z-10 mx-auto w-full max-w-2xl flex-1 px-4 py-5 flex flex-col justify-between">
     <!-- Notification compacte -->
     <div id="toast-banner" class="hidden mb-4 rounded-2xl border border-indigo-500/40 bg-indigo-950/80 px-4 py-2.5 text-xs font-semibold text-indigo-200 flex items-center justify-between gap-2 shadow-lg">
       <span id="toast-message"></span>
@@ -123,12 +149,12 @@
             ▶ JOUER (MODE MIXTE)
           </button>
           <button id="start-marathon-btn" class="btn-3d rounded-2xl border border-indigo-500/40 bg-indigo-950/60 py-3.5 px-4 text-sm font-extrabold text-indigo-200 hover:bg-indigo-900/60">
-            🏆 PARCOURS 7 THÈMES
+            🏆 PARCOURS 9 THÈMES
           </button>
         </div>
       </div>
 
-      <!-- Grille compacte des 7 thématiques -->
+      <!-- Grille compacte des 9 thématiques -->
       <div>
         <span class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5 px-1">Ou choisir un thème</span>
         <div id="themes-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
@@ -165,10 +191,11 @@
       </div>
 
       <!-- Carte Question & Réponses -->
-      <div class="game-card rounded-3xl border border-slate-800/90 p-5 sm:p-7 space-y-5 my-auto">
-        <h2 id="question-text" class="text-lg sm:text-xl font-extrabold text-white leading-snug"></h2>
+      <div id="question-card" class="game-card relative overflow-hidden rounded-3xl border border-slate-800/90 p-5 sm:p-7 space-y-5 my-auto transition-colors duration-300">
+        <div id="card-theme-corner" class="pointer-events-none absolute -right-4 -top-4 text-7xl opacity-10 select-none"></div>
+        <h2 id="question-text" class="relative z-10 text-lg sm:text-xl font-extrabold text-white leading-snug"></h2>
 
-        <div id="options-container" class="grid grid-cols-1 gap-3"></div>
+        <div id="options-container" class="relative z-10 grid grid-cols-1 gap-3"></div>
 
         <!-- Explication & Bouton Suivant -->
         <div id="feedback-box" class="hidden rounded-2xl border border-slate-700/80 bg-slate-950/90 p-4 space-y-3">
@@ -220,16 +247,214 @@
 
   <script>
     // =========================================================================
-    // 1. THÉMATIQUES & DIFFICULTÉS
+    // 1. THÉMATIQUES, DÉCORS VISUELS & DIFFICULTÉS
     // =========================================================================
     const THEMES = [
-      { id: 'histoire', name: 'Histoire', icon: '🏛️' },
-      { id: 'geographie', name: 'Géographie', icon: '🌍' },
-      { id: 'sport', name: 'Sport', icon: '🏅' },
-      { id: 'musique', name: 'Musique', icon: '🎵' },
-      { id: 'francais', name: 'Français', icon: '✍️' },
-      { id: 'informatique', name: 'Informatique', icon: '💻' },
-      { id: 'anglais', name: 'Anglais', icon: '🇬🇧' }
+      {
+        id: 'histoire',
+        name: 'Histoire',
+        icon: '🏛️',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #2b1d0e 0%, #090d16 70%)',
+        accentBorder: 'border-amber-500/40',
+        badgeClass: 'bg-amber-500/20 border-amber-400/40 text-amber-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.09] text-amber-300" viewBox="0 0 800 600" fill="none">
+            <path d="M120 110 L400 30 L680 110 Z" stroke="currentColor" stroke-width="3"/>
+            <rect x="140" y="110" width="520" height="22" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="175" y="132" width="36" height="340" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="295" y="132" width="36" height="340" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="469" y="132" width="36" height="340" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="589" y="132" width="36" height="340" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="130" y="472" width="540" height="24" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="670" cy="460" r="70" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6"/>
+          </svg>`
+      },
+      {
+        id: 'geographie',
+        name: 'Géographie',
+        icon: '🌍',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #082f35 0%, #090d16 70%)',
+        accentBorder: 'border-cyan-500/40',
+        badgeClass: 'bg-cyan-500/20 border-cyan-400/40 text-cyan-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.11] text-cyan-300" viewBox="0 0 800 600" fill="none">
+            <!-- Grille de carte / méridiens et parallèles -->
+            <circle cx="640" cy="140" r="115" stroke="currentColor" stroke-width="2"/>
+            <ellipse cx="640" cy="140" rx="55" ry="115" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="525" y1="140" x2="755" y2="140" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="540" y1="90" x2="740" y2="90" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="540" y1="190" x2="740" y2="190" stroke="currentColor" stroke-width="1.2"/>
+            <!-- Rose des vents -->
+            <g transform="translate(130, 460)">
+              <circle cx="0" cy="0" r="68" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 4"/>
+              <polygon points="0,-82 12,-12 82,0 12,12 0,82 -12,12 -82,0 -12,-12" stroke="currentColor" stroke-width="2" fill="none"/>
+            </g>
+            <!-- Courbes topographiques -->
+            <path d="M40 160 Q 180 110, 310 180 T 560 220" stroke="currentColor" stroke-width="1.5" stroke-dasharray="8 6"/>
+            <path d="M20 210 Q 190 160, 330 230 T 620 270" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M240 430 L 340 390 L 450 440 L 560 380" stroke="currentColor" stroke-width="2" stroke-dasharray="5 5"/>
+            <circle cx="340" cy="390" r="6" fill="currentColor"/>
+            <circle cx="560" cy="380" r="6" fill="currentColor"/>
+          </svg>`
+      },
+      {
+        id: 'sport',
+        name: 'Sport',
+        icon: '🏅',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #331414 0%, #090d16 70%)',
+        accentBorder: 'border-rose-500/40',
+        badgeClass: 'bg-rose-500/20 border-rose-400/40 text-rose-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.10] text-rose-300" viewBox="0 0 800 600" fill="none">
+            <!-- Couloirs de piste d'athlétisme -->
+            <rect x="60" y="90" width="680" height="420" rx="210" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="95" y="125" width="610" height="350" rx="175" stroke="currentColor" stroke-width="2"/>
+            <rect x="130" y="160" width="540" height="280" rx="140" stroke="currentColor" stroke-width="2"/>
+            <line x1="400" y1="90" x2="400" y2="510" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 6"/>
+            <circle cx="400" cy="300" r="55" stroke="currentColor" stroke-width="2"/>
+          </svg>`
+      },
+      {
+        id: 'musique',
+        name: 'Musique',
+        icon: '🎵',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #2a1238 0%, #090d16 70%)',
+        accentBorder: 'border-fuchsia-500/40',
+        badgeClass: 'bg-fuchsia-500/20 border-fuchsia-400/40 text-fuchsia-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.10] text-fuchsia-300" viewBox="0 0 800 600" fill="none">
+            <!-- Portées musicales ondulées -->
+            <path d="M0 130 Q 200 90, 400 130 T 800 130" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M0 148 Q 200 108, 400 148 T 800 148" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M0 166 Q 200 126, 400 166 T 800 166" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M0 184 Q 200 144, 400 184 T 800 184" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M0 202 Q 200 162, 400 202 T 800 202" stroke="currentColor" stroke-width="1.5"/>
+            <!-- Notes -->
+            <circle cx="190" cy="166" r="12" fill="currentColor"/>
+            <line x1="201" y1="166" x2="201" y2="95" stroke="currentColor" stroke-width="3"/>
+            <circle cx="540" cy="148" r="12" fill="currentColor"/>
+            <line x1="551" y1="148" x2="551" y2="78" stroke="currentColor" stroke-width="3"/>
+            <circle cx="610" cy="135" r="12" fill="currentColor"/>
+            <line x1="621" y1="135" x2="621" y2="65" stroke="currentColor" stroke-width="3"/>
+            <line x1="551" y1="78" x2="621" y2="65" stroke="currentColor" stroke-width="6"/>
+            <circle cx="650" cy="450" r="85" stroke="currentColor" stroke-width="2"/>
+            <circle cx="650" cy="450" r="24" stroke="currentColor" stroke-width="2"/>
+          </svg>`
+      },
+      {
+        id: 'francais',
+        name: 'Français',
+        icon: '✍️',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #141e3b 0%, #090d16 70%)',
+        accentBorder: 'border-sky-500/40',
+        badgeClass: 'bg-sky-500/20 border-sky-400/40 text-sky-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.10] text-sky-300" viewBox="0 0 800 600" fill="none">
+            <!-- Lignes de cahier & marge -->
+            <line x1="120" y1="0" x2="120" y2="600" stroke="currentColor" stroke-width="2"/>
+            <line x1="0" y1="120" x2="800" y2="120" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="0" y1="180" x2="800" y2="180" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="0" y1="240" x2="800" y2="240" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="0" y1="300" x2="800" y2="300" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="0" y1="360" x2="800" y2="360" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="0" y1="420" x2="800" y2="420" stroke="currentColor" stroke-width="1.2"/>
+            <line x1="0" y1="480" x2="800" y2="480" stroke="currentColor" stroke-width="1.2"/>
+            <!-- Plume calligraphique -->
+            <path d="M580 460 C 620 360, 690 250, 720 140 C 650 180, 580 270, 560 390 Z" stroke="currentColor" stroke-width="2.5"/>
+            <line x1="545" y1="495" x2="685" y2="195" stroke="currentColor" stroke-width="2"/>
+          </svg>`
+      },
+      {
+        id: 'informatique',
+        name: 'Informatique',
+        icon: '💻',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #072c22 0%, #090d16 70%)',
+        accentBorder: 'border-emerald-500/40',
+        badgeClass: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.11] text-emerald-300" viewBox="0 0 800 600" fill="none">
+            <!-- Pistes de circuit imprimé -->
+            <path d="M60 120 H 220 L 260 160 H 420" stroke="currentColor" stroke-width="2"/>
+            <circle cx="420" cy="160" r="6" fill="currentColor"/>
+            <path d="M740 140 H 580 L 540 180 H 480" stroke="currentColor" stroke-width="2"/>
+            <circle cx="480" cy="180" r="6" fill="currentColor"/>
+            <path d="M80 470 H 240 L 290 420 H 460" stroke="currentColor" stroke-width="2"/>
+            <circle cx="460" cy="420" r="6" fill="currentColor"/>
+            <path d="M720 450 H 560 L 520 410" stroke="currentColor" stroke-width="2"/>
+            <rect x="610" y="230" width="90" height="90" rx="12" stroke="currentColor" stroke-width="2"/>
+            <text x="85" y="250" fill="currentColor" font-family="monospace" font-size="20">01001011 10110</text>
+            <text x="530" y="520" fill="currentColor" font-family="monospace" font-size="20">&lt;code/&gt; 10101</text>
+          </svg>`
+      },
+      {
+        id: 'anglais',
+        name: 'Anglais',
+        icon: '🇬🇧',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #171f42 0%, #090d16 70%)',
+        accentBorder: 'border-indigo-500/40',
+        badgeClass: 'bg-indigo-500/20 border-indigo-400/40 text-indigo-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.09] text-indigo-300" viewBox="0 0 800 600" fill="none">
+            <!-- Motif géométrique Union Jack stylisé & horloge Big Ben -->
+            <line x1="0" y1="0" x2="800" y2="600" stroke="currentColor" stroke-width="2"/>
+            <line x1="800" y1="0" x2="0" y2="600" stroke="currentColor" stroke-width="2"/>
+            <circle cx="650" cy="160" r="85" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="650" cy="160" r="70" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 6"/>
+            <line x1="650" y1="160" x2="650" y2="110" stroke="currentColor" stroke-width="3"/>
+            <line x1="650" y1="160" x2="688" y2="160" stroke="currentColor" stroke-width="3"/>
+          </svg>`
+      },
+      {
+        id: 'animaux',
+        name: 'Animaux',
+        icon: '🐾',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #132e18 0%, #090d16 70%)',
+        accentBorder: 'border-lime-500/40',
+        badgeClass: 'bg-lime-500/20 border-lime-400/40 text-lime-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.10] text-lime-300" viewBox="0 0 800 600" fill="none">
+            <!-- Empreintes de pattes & feuillage -->
+            <g transform="translate(130, 140) rotate(-18)">
+              <ellipse cx="0" cy="16" rx="22" ry="18" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="-22" cy="-10" r="8" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="-7" cy="-20" r="8" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="9" cy="-20" r="8" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="23" cy="-10" r="8" stroke="currentColor" stroke-width="2.5"/>
+            </g>
+            <g transform="translate(650, 440) rotate(22)">
+              <ellipse cx="0" cy="16" rx="24" ry="20" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="-24" cy="-10" r="9" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="-8" cy="-22" r="9" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="9" cy="-22" r="9" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="24" cy="-10" r="9" stroke="currentColor" stroke-width="2.5"/>
+            </g>
+            <path d="M620 90 C 690 90, 730 140, 730 200 C 670 200, 620 150, 620 90 Z" stroke="currentColor" stroke-width="2"/>
+            <line x1="620" y1="90" x2="730" y2="200" stroke="currentColor" stroke-width="1.5"/>
+          </svg>`
+      },
+      {
+        id: 'jeuxvideo',
+        name: 'Jeux vidéo',
+        icon: '🎮',
+        bgGradient: 'radial-gradient(circle at 50% 0%, #241445 0%, #090d16 70%)',
+        accentBorder: 'border-violet-500/40',
+        badgeClass: 'bg-violet-500/20 border-violet-400/40 text-violet-200',
+        svgDecor: `
+          <svg class="w-full h-full opacity-[0.11] text-violet-300" viewBox="0 0 800 600" fill="none">
+            <!-- Croix directionnelle & boutons arcade -->
+            <path d="M120 150 H 150 V 120 H 180 V 150 H 210 V 180 H 180 V 210 H 150 V 180 H 120 Z" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="650" cy="150" r="16" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="695" cy="185" r="16" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="605" cy="185" r="16" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="650" cy="220" r="16" stroke="currentColor" stroke-width="2.5"/>
+            <!-- Pixel art / grille rétro -->
+            <rect x="110" y="420" width="28" height="28" stroke="currentColor" stroke-width="2"/>
+            <rect x="138" y="420" width="28" height="28" stroke="currentColor" stroke-width="2"/>
+            <rect x="138" y="392" width="28" height="28" stroke="currentColor" stroke-width="2"/>
+            <rect x="166" y="420" width="28" height="28" stroke="currentColor" stroke-width="2"/>
+            <polygon points="650,410 685,470 615,470" stroke="currentColor" stroke-width="2.5"/>
+          </svg>`
+      }
     ];
 
     const DIFFICULTIES = [
@@ -502,32 +727,93 @@
             { q: 'Que signifie « once in a blue moon » ?', a: 'Très rarement', d: ['Chaque nuit', 'Tous les mois', 'À minuit'], exp: 'Un événement exceptionnellement rare.' },
             { q: 'Comment dit-on « équivoque / ambigu » en anglais ?', a: 'ambiguous', d: ['ambitious', 'amenable', 'amiable'], exp: 'Ambiguous.' }
           ]
+        },
+        animaux: {
+          facile: [
+            { q: 'Quel est le plus grand animal vivant sur Terre ?', a: 'La baleine bleue', d: ['L’éléphant d’Afrique', 'Le requin-baleine', 'La girafe'], exp: 'La baleine bleue peut dépasser 30 mètres de long et 150 tonnes.' },
+            { q: 'Quel félin est l’animal terrestre le plus rapide à la course ?', a: 'Le guépard', d: ['Le lion', 'Le léopard', 'Le tigre'], exp: 'Le guépard peut atteindre des pointes à plus de 100 km/h.' },
+            { q: 'Combien de pattes possède une araignée ?', a: '8 pattes', d: ['6 pattes', '10 pattes', '12 pattes'], exp: 'Les arachnides possèdent quatre paires de pattes, contrairement aux insectes (6).' },
+            { q: 'Quel oiseau incapable de voler vit principalement en Antarctique ?', a: 'Le manchot', d: ['Le pélican', 'L’albatros', 'Le macareux'], exp: 'Les manchots sont parfaitement adaptés à la nage dans les eaux glacées.' },
+            { q: 'Comment appelle-t-on le petit de la biche et du cerf ?', a: 'Le faon', d: ['Le marcassin', 'Le levraut', 'L’oisillon'], exp: 'Le faon porte souvent une robe tachetée durant ses premiers mois.' },
+            { q: 'Quel animal produit le miel dans une ruche ?', a: 'L’abeille', d: ['La guêpe', 'Le bourdon', 'Le frelon'], exp: 'Les abeilles butinent le nectar des fleurs pour élaborer le miel.' },
+            { q: 'Quel mammifère marin possède une longue défense spiralée ?', a: 'Le narval', d: ['Le béluga', 'Le lamantin', 'L’orque'], exp: 'La défense du narval est en réalité une canine très allongée.' },
+            { q: 'Quel reptile change de couleur pour communiquer et réguler sa température ?', a: 'Le caméléon', d: ['L’iguane', 'Le gecko', 'Le varan'], exp: 'Le caméléon modifie ses pigments cutanés selon son état et son environnement.' }
+          ],
+          intermediaire: [
+            { q: 'Combien de cœurs possède une pieuvre ?', a: '3 cœurs', d: ['1 cœur', '2 cœurs', '4 cœurs'], exp: 'Deux cœurs branchiaux irriguent les branchies et un cœur systémique irrigue le reste du corps.' },
+            { q: 'Quel mammifère australien pond des œufs ?', a: 'L’ornithorynque', d: ['Le koala', 'Le wombat', 'Le kangourou'], exp: 'L’ornithorynque et l’échidné sont des monotrèmes, mammifères ovipares.' },
+            { q: 'Quel est le seul mammifère capable de voler activement ?', a: 'La chauve-souris', d: ['L’écureuil volant', 'Le phalanger', 'Le colugo'], exp: 'Les chiroptères possèdent de véritables ailes formées par une membrane cutanée.' },
+            { q: 'Dans quel pays vit à l’état sauvage le panda géant ?', a: 'La Chine', d: ['Le Japon', 'La Corée du Sud', 'La Thaïlande'], exp: 'Le panda géant vit dans les forêts montagneuses de bambous du centre de la Chine.' },
+            { q: 'Comment appelle-t-on un animal actif principalement la nuit ?', a: 'Nocturne', d: ['Diurne', 'Arboricole', 'Grégaire'], exp: 'Les espèces nocturnes chassent ou se déplacent durant la nuit.' },
+            { q: 'Quel oiseau détient le record de la plus grande envergure ?', a: 'L’albatros hurleur', d: ['Le condor des Andes', 'Le cygne tuberculé', 'L’aigle royal'], exp: 'L’envergure de l’albatros hurleur peut atteindre 3,50 mètres.' },
+            { q: 'De quoi se nourrit principalement un animal qualifié de piscivore ?', a: 'De poissons', d: ['D’insectes', 'De fruits', 'De feuilles'], exp: 'Piscivore désigne un régime alimentaire composé essentiellement de poissons.' },
+            { q: 'Quel animal terrestre possède la plus longue gestation (environ 22 mois) ?', a: 'L’éléphant', d: ['La girafe', 'Le rhinocéros', 'L’hippopotame'], exp: 'La gestation de l’éléphante dure entre 20 et 22 mois.' }
+          ],
+          difficile: [
+            { q: 'Comment appelle-t-on l’étude scientifique des oiseaux ?', a: 'L’ornithologie', d: ['L’entomologie', 'L’ichtyologie', 'L’herpétologie'], exp: 'L’ornithologie est la branche de la zoologie consacrée aux oiseaux.' },
+            { q: 'Quel phénomène permet aux dauphins et chauves-souris de se repérer par ultrasons ?', a: 'L’écholocalisation', d: ['La bioluminescence', 'L’électroréception', 'La magnétoréception'], exp: 'Ils émettent des clics sonores et analysent l’écho renvoyé par les obstacles ou proies.' },
+            { q: 'Quel poisson est capable de changer de sexe au cours de sa vie dans son groupe ?', a: 'Le poisson-clown', d: ['Le saumon atlantique', 'L’esturgeon', 'Le thon rouge'], exp: 'Chez le poisson-clown, le mâle dominant devient femelle si la femelle disparaît.' },
+            { q: 'Quel animal possède les yeux les plus grands du règne animal ?', a: 'Le calmar colossal', d: ['Le cachalot', 'L’autruche', 'Le hibou grand-duc'], exp: 'Les yeux du calmar colossal peuvent mesurer près de 27 cm de diamètre.' },
+            { q: 'Comment nomme-t-on un animal dont la température corporelle dépend du milieu extérieur ?', a: 'Ectotherme (poïkilotherme)', d: ['Endotherme', 'Homéotherme', 'Vivipare'], exp: 'Les reptiles et amphibiens sont des animaux ectothermes.' },
+            { q: 'Quel rapace nocturne est le plus grand d’Europe ?', a: 'Le hibou grand-duc', d: ['La chouette effraie', 'Le hibou moyen-duc', 'La chouette hulotte'], exp: 'Le hibou grand-duc d’Europe peut atteindre 1,80 m d’envergure.' },
+            { q: 'Quelle espèce de requin filtre le plancton et est le plus grand poisson actuel ?', a: 'Le requin-baleine', d: ['Le grand requin blanc', 'Le requin-tigre', 'Le requin-marteau'], exp: 'Inoffensif pour l’homme, le requin-baleine peut dépasser 12 mètres.' },
+            { q: 'Quel nom porte le cri du renard ?', a: 'Le glapissement', d: ['Le brame', 'Le feulement', 'Le barrissement'], exp: 'On dit que le renard glapit ou jappe.' }
+          ]
+        },
+        jeuxvideo: {
+          facile: [
+            { q: 'Quel plombier moustachu est la mascotte emblématique de Nintendo ?', a: 'Mario', d: ['Sonic', 'Link', 'Crash Bandicoot'], exp: 'Créé par Shigeru Miyamoto, Mario est apparu en 1981 dans Donkey Kong.' },
+            { q: 'Dans quel jeu cubique collecte-t-on des ressources pour bâtir et survivre ?', a: 'Minecraft', d: ['Terraria', 'Roblox', 'Fortnite'], exp: 'Développé par Mojang, Minecraft est le jeu vidéo le plus vendu de l’histoire.' },
+            { q: 'Quelle couleur caractérise le hérisson ultra-rapide Sonic ?', a: 'Bleu', d: ['Rouge', 'Jaune', 'Vert'], exp: 'Sonic the Hedgehog est le célèbre hérisson bleu de Sega.' },
+            { q: 'Quelle princesse Link doit-il souvent sauver dans le royaume d’Hyrule ?', a: 'La princesse Zelda', d: ['La princesse Peach', 'La princesse Daisy', 'Samus Aran'], exp: 'La saga s’intitule The Legend of Zelda.' },
+            { q: 'Dans quel jeu de football virtuel d’EA Sports s’affrontent les plus grands clubs ?', a: 'EA Sports FC (ex-FIFA)', d: ['NBA 2K', 'Rocket League', 'Gran Turismo'], exp: 'Anciennement appelée FIFA, la franchise s’appelle EA Sports FC depuis 2023.' },
+            { q: 'Quel jeu de battle royale populaire propose de construire des structures en combat ?', a: 'Fortnite', d: ['Apex Legends', 'Overwatch', 'Valorant'], exp: 'Édité par Epic Games, Fortnite est sorti en 2017.' },
+            { q: 'Quelle créature jaune électrique est la mascotte la plus célèbre de Pokémon ?', a: 'Pikachu', d: ['Salamèche', 'Carapuce', 'Évoli'], exp: 'Pikachu est le Pokémon n° 025 de type Électrik.' },
+            { q: 'Dans quel jeu d’arcade de 1980 dirige-t-on une boule jaune mangeant des pac-gommes ?', a: 'Pac-Man', d: ['Tetris', 'Space Invaders', 'Galaga'], exp: 'Pac-Man a été créé par Toru Iwatani chez Namco.' }
+          ],
+          intermediaire: [
+            { q: 'Quel studio polonais a développé The Witcher 3: Wild Hunt et Cyberpunk 2077 ?', a: 'CD Projekt Red', d: ['BioWare', 'Bethesda', 'Ubisoft'], exp: 'CD Projekt Red est basé à Varsovie.' },
+            { q: 'Quelle console portable lancée par Nintendo en 1989 était livrée avec Tetris ?', a: 'La Game Boy', d: ['La Game Gear', 'La Nintendo DS', 'La PSP'], exp: 'La Game Boy originale affichait un écran monochrome vert-gris.' },
+            { q: 'Dans quel jeu incarne-t-on Geralt de Riv, un chasseur de monstres mutant ?', a: 'The Witcher', d: ['Dragon Age', 'Dark Souls', 'Skyrim'], exp: 'Adaptation des romans d’Andrzej Sapkowski.' },
+            { q: 'Quel jeu indépendant de cartes poker roguelike a rencontré un immense succès en 2024 ?', a: 'Balatro', d: ['Slay the Spire', 'Hades', 'Inscryption'], exp: 'Balatro combine mains de poker et jokers modificateurs.' },
+            { q: 'Quel constructeur japonais a lancé la console PlayStation en 1994 ?', a: 'Sony', d: ['Sega', 'Nintendo', 'NEC'], exp: 'La première PlayStation est sortie au Japon en décembre 1994.' },
+            { q: 'Dans quel jeu incarne-t-on Arthur Morgan au sein de la bande de Dutch van der Linde ?', a: 'Red Dead Redemption 2', d: ['Grand Theft Auto V', 'Mafia II', 'Call of Juarez'], exp: 'Développé par Rockstar Games et sorti en 2018.' },
+            { q: 'Quel jeu de course arcade oppose des voitures propulsées par fusées autour d’un ballon ?', a: 'Rocket League', d: ['TrackMania', 'Burnout Paradise', 'Mario Kart 8'], exp: 'Développé par Psyonix.' },
+            { q: 'Quelle héroïne explore des tombeaux antiques à travers le monde depuis 1996 ?', a: 'Lara Croft (Tomb Raider)', d: ['Aloy', 'Jill Valentine', 'Ellie'], exp: 'Lara Croft est l’héroïne de la saga Tomb Raider.' }
+          ],
+          difficile: [
+            { q: 'Quel créateur japonais est à l’origine de Demon’s Souls, Dark Souls et Elden Ring ?', a: 'Hidetaka Miyazaki', d: ['Hideo Kojima', 'Shinji Mikami', 'Hideki Kamiya'], exp: 'Hidetaka Miyazaki dirige le studio FromSoftware.' },
+            { q: 'En quelle année est sorti le jeu vidéo Tetris créé par Alekseï Pajitnov ?', a: '1985', d: ['1979', '1991', '1994'], exp: 'Alekseï Pajitnov a conçu Tetris à Moscou sur un ordinateur Elektronika 60.' },
+            { q: 'Quel célèbre code de triche commence par « Haut, Haut, Bas, Bas, Gauche, Droite... » ?', a: 'Le code Konami', d: ['Le code Capcom', 'Le code Sega', 'Le code Atari'], exp: 'Inventé par Kazuhisa Hashimoto en 1986 pour Gradius.' },
+            { q: 'Quel moteur de jeu développé par Epic Games est utilisé pour Fortnite et de nombreux AAA ?', a: 'Unreal Engine', d: ['Unity', 'Godot', 'CryEngine'], exp: 'L’Unreal Engine est l’un des moteurs 3D les plus répandus.' },
+            { q: 'Dans quel jeu de rôle de 1997 affronte-t-on Séphiroth à Midgar ?', a: 'Final Fantasy VII', d: ['Chrono Trigger', 'Xenogears', 'Dragon Quest VIII'], exp: 'Final Fantasy VII est sorti sur PlayStation en 1997.' },
+            { q: 'Quel studio a créé la série Half-Life, Portal et la plateforme Steam ?', a: 'Valve', d: ['id Software', 'Blizzard Entertainment', 'Sierra'], exp: 'Valve Corporation a été fondé par Gabe Newell et Mike Harrington.' },
+            { q: 'Quel jeu d’exploration spatiale en boucle temporelle de 22 minutes est signé Mobius Digital ?', a: 'Outer Wilds', d: ['No Man’s Sky', 'Subnautica', 'Starfield'], exp: 'Outer Wilds est sorti en 2019.' },
+            { q: 'Quelle console de Sega sortie en 1998-1999 fut sa dernière machine de salon ?', a: 'La Dreamcast', d: ['La Saturn', 'La Mega Drive', 'La Master System'], exp: 'La Dreamcast a été arrêtée en 2001.' }
+          ]
         }
       };
       return bases[themeId];
     }
 
     /**
-     * Génère des questions distinctes par thème (1 000 par thème) en combinant
-     * les bases factuelles et des générateurs dynamiques (dates, calculs binaires,
-     * capitales, conversions, etc.) pour éviter les textes identiques.
+     * Génère des questions variées par thème (1 000 par thème) avec plusieurs
+     * familles de questions par rubrique afin d'éviter la répétition d'un même schéma.
      */
     function generateDynamicQuestion(themeId, diff, index, rng) {
       if (themeId === 'informatique') {
-        if (diff === 'facile') {
+        const subType = index % 4;
+        if (subType === 0) {
           const val = (index % 240) + 12;
           const bin = val.toString(2);
-          const d1 = (val + 1).toString(2);
-          const d2 = (val ^ 2).toString(2);
-          const d3 = (val + 4).toString(2);
           return {
             q: `Quelle est l’écriture binaire du nombre décimal ${val} ?`,
             a: bin,
-            d: [d1, d2, d3],
+            d: [(val + 1).toString(2), (val ^ 2).toString(2), (val + 4).toString(2)],
             exp: `${val} en base 10 s’écrit ${bin} en base 2.`
           };
         }
-        if (diff === 'intermediaire') {
+        if (subType === 1) {
           const val = (index % 230) + 20;
           const hex = val.toString(16).toUpperCase();
           return {
@@ -535,6 +821,28 @@
             a: `0x${hex}`,
             d: [`0x${(val + 1).toString(16).toUpperCase()}`, `0x${(val + 3).toString(16).toUpperCase()}`, `0x${(val - 2).toString(16).toUpperCase()}`],
             exp: `${val} divisé par 16 donne ${hex} en hexadécimal.`
+          };
+        }
+        if (subType === 2) {
+          const ports = [
+            { proto: 'HTTP', port: '80', wrong: ['443', '22', '25'] },
+            { proto: 'HTTPS', port: '443', wrong: ['80', '8080', '21'] },
+            { proto: 'SSH', port: '22', wrong: ['21', '23', '80'] },
+            { proto: 'FTP (contrôle)', port: '21', wrong: ['22', '25', '110'] },
+            { proto: 'SMTP', port: '25', wrong: ['110', '143', '53'] },
+            { proto: 'DNS', port: '53', wrong: ['67', '80', '443'] },
+            { proto: 'POP3', port: '110', wrong: ['143', '25', '993'] },
+            { proto: 'IMAP', port: '143', wrong: ['110', '25', '389'] },
+            { proto: 'RDP (Bureau à distance)', port: '3389', wrong: ['22', '5900', '445'] },
+            { proto: 'MySQL', port: '3306', wrong: ['5432', '27017', '6379'] },
+            { proto: 'PostgreSQL', port: '5432', wrong: ['3306', '1521', '1433'] }
+          ];
+          const pt = ports[Math.floor(index / 4) % ports.length];
+          return {
+            q: `Quel est le port réseau TCP/UDP standard associé au protocole ${pt.proto} ?`,
+            a: `Port ${pt.port}`,
+            d: pt.wrong.map(w => `Port ${w}`),
+            exp: `Le protocole ${pt.proto} utilise par défaut le port ${pt.port}.`
           };
         }
         const bits = (index % 12) + 5;
@@ -574,9 +882,35 @@
           { ev: 'le débarquement allié en Normandie', yr: 1944 },
           { ev: 'la création de la Ve République française', yr: 1958 }
         ];
-        const item = events[index % events.length];
-        const mode = Math.floor(index / events.length) % 3;
-        if (mode === 0) {
+        const rulers = [
+          { who: 'Louis XIV', feat: 'a fait construire le château de Versailles et régné 72 ans', wrong: ['Louis XVI', 'François Ier', 'Napoléon III'] },
+          { who: 'Charlemagne', feat: 'a été couronné empereur d’Occident à Rome en l’an 800', wrong: ['Clovis', 'Hugues Capet', 'Philippe Auguste'] },
+          { who: 'Jules César', feat: 'a mené la conquête de la Gaule et vaincu Vercingétorix à Alésia', wrong: ['Auguste', 'Néron', 'Trajan'] },
+          { who: 'Jeanne d’Arc', feat: 'a contribué à libérer Orléans en 1429 pendant la guerre de Cent Ans', wrong: ['Aliénor d’Aquitaine', 'Catherine de Médicis', 'Blanche de Castille'] },
+          { who: 'Gutenberg', feat: 'a mis au point l’imprimerie à caractères mobiles métalliques en Europe vers 1450', wrong: ['Léonard de Vinci', 'Galilée', 'Copernic'] },
+          { who: 'Simone Veil', feat: 'a porté la loi dépénalisant l’IVG en France en 1974 et présidé le Parlement européen', wrong: ['Olympe de Gouges', 'Louise Michel', 'Marie Curie'] }
+        ];
+        const subType = index % 4;
+        if (subType === 0) {
+          const item = events[index % events.length];
+          return {
+            q: `En quelle année exacte a eu lieu ${item.ev} ?`,
+            a: `${item.yr}`,
+            d: [`${item.yr - 12}`, `${item.yr + 9}`, `${item.yr + 21}`],
+            exp: `${item.ev.charAt(0).toUpperCase() + item.ev.slice(1)} date de ${item.yr}.`
+          };
+        }
+        if (subType === 1) {
+          const rl = rulers[Math.floor(index / 4) % rulers.length];
+          return {
+            q: `Quel personnage historique ${rl.feat} ?`,
+            a: rl.who,
+            d: rl.wrong,
+            exp: `${rl.who} ${rl.feat}.`
+          };
+        }
+        if (subType === 2) {
+          const item = events[(index + 5) % events.length];
           const centuries = ['Ve siècle', 'VIIIe siècle', 'IXe siècle', 'XIIIe siècle', 'XVe siècle', 'XVIe siècle', 'XVIIe siècle', 'XVIIIe siècle', 'XIXe siècle', 'XXe siècle'];
           const cIdx = Math.floor((item.yr - 1) / 100);
           const roman = ['Ier', 'IIe', 'IIIe', 'IVe', 'Ve', 'VIe', 'VIIe', 'VIIIe', 'IXe', 'Xe', 'XIe', 'XIIe', 'XIIIe', 'XIVe', 'XVe', 'XVIe', 'XVIIe', 'XVIIIe', 'XIXe', 'XXe'][cIdx] + ' siècle';
@@ -587,14 +921,7 @@
             exp: `${item.ev.charAt(0).toUpperCase() + item.ev.slice(1)} a eu lieu en ${item.yr} (${roman}).`
           };
         }
-        if (mode === 1) {
-          return {
-            q: `En quelle année exacte a eu lieu ${item.ev} ?`,
-            a: `${item.yr}`,
-            d: [`${item.yr - 12}`, `${item.yr + 9}`, `${item.yr + 21}`],
-            exp: `${item.ev.charAt(0).toUpperCase() + item.ev.slice(1)} date de ${item.yr}.`
-          };
-        }
+        const item = events[(index + 11) % events.length];
         return {
           q: `Combien d’années séparent ${item.ev} (${item.yr}) de l’an 2000 ?`,
           a: `${2000 - item.yr} ans`,
@@ -624,9 +951,21 @@
           { country: 'l’Indonésie', cap: 'Jakarta', cont: 'Asie', wrong: ['Kuala Lumpur', 'Manille', 'Singapour'] },
           { country: 'la Nouvelle-Zélande', cap: 'Wellington', cont: 'Océanie', wrong: ['Auckland', 'Canberra', 'Sydney'] }
         ];
-        const p = pairs[index % pairs.length];
-        const mode = Math.floor(index / pairs.length) % 3;
-        if (mode === 0) {
+        const landmarks = [
+          { feat: 'le Machu Picchu, ancienne cité inca perchée dans les Andes', country: 'Le Pérou', wrong: ['La Bolivie', 'L’Équateur', 'Le Chili'] },
+          { feat: 'le mont Fuji, volcan sacré culminant à 3 776 m', country: 'Le Japon', wrong: ['La Corée du Sud', 'Taïwan', 'La Chine'] },
+          { feat: 'le fleuve Amazone à son embouchure dans l’Atlantique', country: 'Le Brésil', wrong: ['La Colombie', 'Le Venezuela', 'L’Argentine'] },
+          { feat: 'le canal de Suez reliant la Méditerranée à la mer Rouge', country: 'L’Égypte', wrong: ['La Jordanie', 'L’Arabie saoudite', 'La Tunisie'] },
+          { feat: 'les chutes Victoria sur le fleuve Zambèze', country: 'La Zambie et le Zimbabwe', wrong: ['La Tanzanie et le Kenya', 'L’Afrique du Sud et la Namibie', 'L’Ouganda et le Rwanda'] },
+          { feat: 'le détroit du Bosphore séparant l’Europe et l’Asie', country: 'La Turquie', wrong: ['La Grèce', 'La Bulgarie', 'La Géorgie'] },
+          { feat: 'le désert d’Atacama, l’un des plus arides au monde', country: 'Le Chili', wrong: ['Le Mexique', 'L’Australie', 'La Namibie'] },
+          { feat: 'l’archipel des Galápagos dans l’océan Pacifique', country: 'L’Équateur', wrong: ['Le Costa Rica', 'Le Panama', 'Le Pérou'] },
+          { feat: 'le massif du Mont-Blanc partagé avec l’Italie et la Suisse', country: 'La France', wrong: ['L’Autriche', 'L’Allemagne', 'La Slovénie'] },
+          { feat: 'la Grande Barrière de corail au large du Queensland', country: 'L’Australie', wrong: ['La Nouvelle-Zélande', 'Les Fidji', 'L’Indonésie'] }
+        ];
+        const subType = index % 4;
+        if (subType === 0) {
+          const p = pairs[index % pairs.length];
           return {
             q: `Quelle est la capitale de ${p.country} ?`,
             a: p.cap,
@@ -634,7 +973,17 @@
             exp: `${p.cap} est la capitale de ${p.country}.`
           };
         }
-        if (mode === 1) {
+        if (subType === 1) {
+          const lm = landmarks[Math.floor(index / 4) % landmarks.length];
+          return {
+            q: `Dans quel pays trouve-t-on ${lm.feat} ?`,
+            a: lm.country,
+            d: lm.wrong,
+            exp: `${lm.feat.charAt(0).toUpperCase() + lm.feat.slice(1)} se situe en/au ${lm.country}.`
+          };
+        }
+        if (subType === 2) {
+          const p = pairs[(index + 4) % pairs.length];
           const otherCountries = pairs.filter(x => x.country !== p.country).map(x => x.country).slice(0, 3);
           return {
             q: `De quel pays ${p.cap} est-elle la capitale ?`,
@@ -643,9 +992,10 @@
             exp: `${p.cap} est la capitale de ${p.country}.`
           };
         }
+        const p = pairs[(index + 9) % pairs.length];
         const continents = ['Europe', 'Asie', 'Afrique', 'Amérique du Sud', 'Océanie'];
         return {
-          q: `Sur quel continent se situe ${p.country} (capitale : ${p.cap}) ?`,
+          q: `Sur quel continent se situe ${p.country} ?`,
           a: p.cont,
           d: continents.filter(c => c !== p.cont).slice(0, 3),
           exp: `${p.country.charAt(0).toUpperCase() + p.country.slice(1)} se trouve en ${p.cont}.`
@@ -665,10 +1015,7 @@
           { yr: 1992, city: 'Barcelone', country: 'Espagne' },
           { yr: 1988, city: 'Séoul', country: 'Corée du Sud' },
           { yr: 1984, city: 'Los Angeles', country: 'États-Unis' },
-          { yr: 1976, city: 'Montréal', country: 'Canada' },
-          { yr: 1968, city: 'Mexico', country: 'Mexique' },
-          { yr: 1960, city: 'Rome', country: 'Italie' },
-          { yr: 1924, city: 'Paris', country: 'France' }
+          { yr: 1976, city: 'Montréal', country: 'Canada' }
         ];
         const sportsRules = [
           { sport: 'le basket-ball FIBA', players: '5 joueurs', duration: '4 quart-temps de 10 min' },
@@ -680,8 +1027,40 @@
           { sport: 'le water-polo', players: '7 joueurs', duration: '4 périodes de 8 min' },
           { sport: 'le futsal', players: '5 joueurs', duration: '2 mi-temps de 20 min' }
         ];
-        if (index % 2 === 0) {
-          const jo = olympics[(index / 2) % olympics.length];
+        const legends = [
+          { athlete: 'Usain Bolt', disc: 'le sprint (100 m et 200 m)', fact: 'détient les records du monde du 100 m (9,58 s) et du 200 m (19,19 s)', wrong: ['Carl Lewis', 'Yohan Blake', 'Justin Gatlin'] },
+          { athlete: 'Rafael Nadal', disc: 'le tennis', fact: 'a remporté 14 titres en simple à Roland-Garros', wrong: ['Roger Federer', 'Novak Djokovic', 'Björn Borg'] },
+          { athlete: 'Teddy Riner', disc: 'le judo', fact: 'a décroché de multiples titres olympiques et mondiaux chez les poids lourds', wrong: ['David Douillet', 'Clarisse Agbegnenou', 'Shohei Ono'] },
+          { athlete: 'Serena Williams', disc: 'le tennis', fact: 'a remporté 23 titres du Grand Chelem en simple', wrong: ['Venus Williams', 'Steffi Graf', 'Maria Sharapova'] },
+          { athlete: 'Lionel Messi', disc: 'le football', fact: 'a remporté 8 Ballons d’Or et la Coupe du monde 2022 avec l’Argentine', wrong: ['Cristiano Ronaldo', 'Zinédine Zidane', 'Neymar'] },
+          { athlete: 'Simone Biles', disc: 'la gymnastique artistique', fact: 'est la gymnaste la plus médaillée de l’histoire des Championnats du monde', wrong: ['Nadia Comăneci', 'Suni Lee', 'Gabrielle Douglas'] },
+          { athlete: 'Wayne Gretzky', disc: 'le hockey sur glace', fact: 'est surnommé « The Great One » et détient le record de points en NHL', wrong: ['Sidney Crosby', 'Mario Lemieux', 'Alexander Ovechkin'] },
+          { athlete: 'Martin Fourcade', disc: 'le biathlon', fact: 'a remporté 5 titres olympiques et 7 gros globes de cristal consécutifs', wrong: ['Ole Einar Bjørndalen', 'Johannes Thingnes Bø', 'Quentin Fillon Maillet'] }
+        ];
+        const subType = index % 4;
+        if (subType === 0) {
+          const lg = legends[Math.floor(index / 4) % legends.length];
+          return {
+            q: `Quel champion de ${lg.disc} ${lg.fact} ?`,
+            a: lg.athlete,
+            d: lg.wrong,
+            exp: `${lg.athlete} est une légende de ${lg.disc}.`
+          };
+        }
+        if (subType === 1) {
+          const sr = sportsRules[Math.floor(index / 4) % sportsRules.length];
+          const wrongPlayers = ['4 joueurs', '5 joueurs', '6 joueurs', '7 joueurs', '9 joueurs', '11 joueurs', '13 joueurs', '15 joueurs']
+            .filter(p => p !== sr.players)
+            .slice(0, 3);
+          return {
+            q: `Combien de joueurs par équipe sont alignés simultanément sur le terrain dans ${sr.sport} ?`,
+            a: sr.players,
+            d: wrongPlayers,
+            exp: `Une équipe de ${sr.sport} compte ${sr.players} sur le terrain (${sr.duration}).`
+          };
+        }
+        if (subType === 2) {
+          const jo = olympics[Math.floor(index / 4) % olympics.length];
           const wrongCities = olympics.filter(o => o.city !== jo.city).map(o => o.city).slice(0, 3);
           return {
             q: `Quelle ville a accueilli les Jeux olympiques d’été de ${jo.yr} ?`,
@@ -690,15 +1069,20 @@
             exp: `Les Jeux olympiques d’été ${jo.yr} ont eu lieu à ${jo.city} (${jo.country}).`
           };
         }
-        const sr = sportsRules[Math.floor(index / 2) % sportsRules.length];
-        const wrongPlayers = ['4 joueurs', '5 joueurs', '6 joueurs', '7 joueurs', '9 joueurs', '11 joueurs', '13 joueurs', '15 joueurs']
-          .filter(p => p !== sr.players)
-          .slice(0, 3);
+        const trophies = [
+          { trophy: 'Le Saladier d’argent', sport: 'Le tennis (Coupe Davis)', wrong: ['Le rugby (Tournoi des Six Nations)', 'Le golf (Ryder Cup)', 'La voile (Coupe de l’America)'] },
+          { trophy: 'Le Bouclier de Brennus', sport: 'Le rugby à XV (Championnat de France)', wrong: ['Le football (Ligue 1)', 'Le handball (Starligue)', 'Le cyclisme (Paris-Nice)'] },
+          { trophy: 'La Coupe Stanley', sport: 'Le hockey sur glace (NHL)', wrong: ['Le basket-ball (NBA)', 'Le baseball (MLB)', 'Le football américain (NFL)'] },
+          { trophy: 'Le Maillot jaune', sport: 'Le cyclisme (Tour de France)', wrong: ['Le Tour d’Italie (Giro)', 'Le Tour d’Espagne (Vuelta)', 'Les Championnats du monde'] },
+          { trophy: 'Le Trophée Vince-Lombardi', sport: 'Le football américain (Super Bowl)', wrong: ['Le rugby à XIII', 'Le basket-ball universitaire', 'Le cricket'] },
+          { trophy: 'La Coupe Webb Ellis', sport: 'Le rugby à XV (Coupe du monde)', wrong: ['Le football (Coupe du monde)', 'Le tennis (Wimbledon)', 'Le golf (Masters)'] }
+        ];
+        const tr = trophies[Math.floor(index / 4) % trophies.length];
         return {
-          q: `Combien de joueurs par équipe sont alignés simultanément sur le terrain dans ${sr.sport} ?`,
-          a: sr.players,
-          d: wrongPlayers,
-          exp: `Une équipe de ${sr.sport} compte ${sr.players} sur le terrain (${sr.duration}).`
+          q: `À quelle compétition ou discipline associe-t-on le trophée suivant : « ${tr.trophy} » ?`,
+          a: tr.sport,
+          d: tr.wrong,
+          exp: `${tr.trophy} récompense le vainqueur en ${tr.sport}.`
         };
       }
 
@@ -727,21 +1111,41 @@
           { title: 'Casse-Noisette', comp: 'Piotr Ilitch Tchaïkovski', wrong: ['Maurice Ravel', 'Claude Debussy', 'Edvard Grieg'] },
           { title: 'Peer Gynt (Dans l’antre du roi de la montagne)', comp: 'Edvard Grieg', wrong: ['Jean Sibelius', 'Antonín Dvořák', 'Bedřich Smetana'] }
         ];
-        if (index % 2 === 0) {
-          const sc = scales[(index / 2) % scales.length];
+        const popAlbums = [
+          { album: 'Thriller (1982)', artist: 'Michael Jackson', wrong: ['Prince', 'Stevie Wonder', 'George Michael'] },
+          { album: 'The Dark Side of the Moon (1973)', artist: 'Pink Floyd', wrong: ['Led Zeppelin', 'The Doors', 'Genesis'] },
+          { album: 'Bohemian Rhapsody / A Night at the Opera (1975)', artist: 'Queen', wrong: ['David Bowie', 'Elton John', 'The Who'] },
+          { album: 'Nevermind (1991)', artist: 'Nirvana', wrong: ['Pearl Jam', 'Soundgarden', 'Radiohead'] },
+          { album: 'Random Access Memories (2013)', artist: 'Daft Punk', wrong: ['Justice', 'Kavinsky', 'Air'] },
+          { album: '21 (2011)', artist: 'Adele', wrong: ['Amy Winehouse', 'Alicia Keys', 'Beyoncé'] },
+          { album: 'Back in Black (1980)', artist: 'AC/DC', wrong: ['Metallica', 'Iron Maiden', 'Deep Purple'] },
+          { album: 'Kind of Blue (1959)', artist: 'Miles Davis', wrong: ['John Coltrane', 'Louis Armstrong', 'Duke Ellington'] }
+        ];
+        const subType = index % 3;
+        if (subType === 0) {
+          const wk = works[Math.floor(index / 3) % works.length];
           return {
-            q: `Quelle est l’armure à la clé de la tonalité de ${sc.key} ?`,
-            a: sc.sig,
-            d: sc.wrong,
-            exp: `La tonalité de ${sc.key} comporte ${sc.sig}.`
+            q: `Qui a composé l’œuvre musicale célèbre « ${wk.title} » ?`,
+            a: wk.comp,
+            d: wk.wrong,
+            exp: `« ${wk.title} » est une œuvre majeure de ${wk.comp}.`
           };
         }
-        const wk = works[Math.floor(index / 2) % works.length];
+        if (subType === 1) {
+          const al = popAlbums[Math.floor(index / 3) % popAlbums.length];
+          return {
+            q: `Quel artiste ou groupe est l’auteur de l’album culte « ${al.album} » ?`,
+            a: al.artist,
+            d: al.wrong,
+            exp: `« ${al.album} » est signé par ${al.artist}.`
+          };
+        }
+        const sc = scales[Math.floor(index / 3) % scales.length];
         return {
-          q: `Qui a composé l’œuvre musicale célèbre « ${wk.title} » ?`,
-          a: wk.comp,
-          d: wk.wrong,
-          exp: `« ${wk.title} » est une œuvre majeure de ${wk.comp}.`
+          q: `Quelle est l’armure à la clé de la tonalité de ${sc.key} ?`,
+          a: sc.sig,
+          d: sc.wrong,
+          exp: `La tonalité de ${sc.key} comporte ${sc.sig}.`
         };
       }
 
@@ -772,8 +1176,19 @@
           { word: 'ubuesque', def: 'D’un comique absurde et grotesque', wrong: ['Tragique', 'Sobre', 'Mélancolique'] },
           { word: 'sibyllin', def: 'Mystérieux, énigmatique et difficile à comprendre', wrong: ['Limpide', 'Évident', 'Banal'] }
         ];
-        if (index % 2 === 0) {
-          const vb = verbs[(index / 2) % verbs.length];
+        const authors = [
+          { book: 'Les Misérables (1862)', author: 'Victor Hugo', wrong: ['Émile Zola', 'Honoré de Balzac', 'Gustave Flaubert'] },
+          { book: 'Madame Bovary (1857)', author: 'Gustave Flaubert', wrong: ['Stendhal', 'Guy de Maupassant', 'Victor Hugo'] },
+          { book: 'Germinal (1885)', author: 'Émile Zola', wrong: ['Alphonse Daudet', 'Jules Verne', 'Alexandre Dumas'] },
+          { book: 'Le Petit Prince (1943)', author: 'Antoine de Saint-Exupéry', wrong: ['Albert Camus', 'Boris Vian', 'Marcel Pagnol'] },
+          { book: 'L’Étranger (1942)', author: 'Albert Camus', wrong: ['Jean-Paul Sartre', 'André Malraux', 'Louis-Ferdinand Céline'] },
+          { book: 'Les Fleurs du mal (1857)', author: 'Charles Baudelaire', wrong: ['Arthur Rimbaud', 'Paul Verlaine', 'Stéphane Mallarmé'] },
+          { book: 'Cyrano de Bergerac (1897)', author: 'Edmond Rostand', wrong: ['Molière', 'Pierre Corneille', 'Jean Racine'] },
+          { book: 'Le Comte de Monte-Cristo (1844)', author: 'Alexandre Dumas', wrong: ['Victor Hugo', 'Théophile Gautier', 'Eugène Sue'] }
+        ];
+        const subType = index % 3;
+        if (subType === 0) {
+          const vb = verbs[Math.floor(index / 3) % verbs.length];
           return {
             q: `Quel est le participe passé au masculin singulier du verbe « ${vb.inf} » ?`,
             a: vb.pp,
@@ -781,7 +1196,16 @@
             exp: `Le participe passé de « ${vb.inf} » est « ${vb.pp} ».`
           };
         }
-        const vc = vocab[Math.floor(index / 2) % vocab.length];
+        if (subType === 1) {
+          const au = authors[Math.floor(index / 3) % authors.length];
+          return {
+            q: `Quel écrivain français est l’auteur de « ${au.book} » ?`,
+            a: au.author,
+            d: au.wrong,
+            exp: `« ${au.book} » a été écrit par ${au.author}.`
+          };
+        }
+        const vc = vocab[Math.floor(index / 3) % vocab.length];
         return {
           q: `Que signifie l’adjectif français « ${vc.word} » ?`,
           a: vc.def,
@@ -817,8 +1241,19 @@
           { en: 'A blessing in disguise', fr: 'Un mal pour un bien', wrong: ['Un déguisement', 'Une malchance totale', 'Un cadeau empoisonné'] },
           { en: 'On the fence', fr: 'Indécis / hésitant entre deux choix', wrong: ['En danger', 'Très décidé', 'À la campagne'] }
         ];
-        if (index % 2 === 0) {
-          const vb = irreg[(index / 2) % irreg.length];
+        const falseFriends = [
+          { word: 'eventually', meaning: 'Finalement / à terme', wrong: ['Éventuellement', 'Peut-être', 'Rarement'] },
+          { word: 'sensible', meaning: 'Raisonnable / censé', wrong: ['Sensible (émotif)', 'Fragile', 'Doux'] },
+          { word: 'sympathetic', meaning: 'Compatissant / compréhensif', wrong: ['Sympathique (amical)', 'Drôle', 'Poli'] },
+          { word: 'attend', meaning: 'Assister à / fréquenter', wrong: ['Attendre', 'Entendre', 'Atteindre'] },
+          { word: 'bless', meaning: 'Bénir', wrong: ['Blesser', 'Caresser', 'Soigner'] },
+          { word: 'resume', meaning: 'Reprendre', wrong: ['Résumer', 'Assumer', 'Consommer'] },
+          { word: 'deception', meaning: 'Tromperie / supercherie', wrong: ['Déception', 'Réception', 'Perte'] },
+          { word: 'agenda', meaning: 'Ordre du jour / programme', wrong: ['Agenda papier', 'Calendrier mural', 'Annuaire'] }
+        ];
+        const subType = index % 3;
+        if (subType === 0) {
+          const vb = irreg[Math.floor(index / 3) % irreg.length];
           return {
             q: `Quel est le prétérit (simple past) du verbe irrégulier anglais « ${vb.base} » ?`,
             a: vb.past,
@@ -826,12 +1261,137 @@
             exp: `Conjugaison : ${vb.base} – ${vb.past} – ${vb.pp}.`
           };
         }
-        const idm = idioms[Math.floor(index / 2) % idioms.length];
+        if (subType === 1) {
+          const ff = falseFriends[Math.floor(index / 3) % falseFriends.length];
+          return {
+            q: `Attention au faux ami ! Que signifie le mot anglais « ${ff.word} » ?`,
+            a: ff.meaning,
+            d: ff.wrong,
+            exp: `En anglais, « ${ff.word} » signifie : ${ff.meaning.toLowerCase()}.`
+          };
+        }
+        const idm = idioms[Math.floor(index / 3) % idioms.length];
         return {
           q: `Que signifie l’expression idiomatique anglaise « ${idm.en} » ?`,
           a: idm.fr,
           d: idm.wrong,
           exp: `« ${idm.en} » se traduit par : ${idm.fr.toLowerCase()}.`
+        };
+      }
+
+      if (themeId === 'animaux') {
+        const species = [
+          { name: 'le koala', habitat: 'les forêts d’eucalyptus d’Australie', diet: 'herbivore (feuilles d’eucalyptus)', className: 'mammifère marsupial', wrongHab: ['la savane africaine', 'la forêt amazonienne', 'la toundra arctique'] },
+          { name: 'le manchot empereur', habitat: 'la banquise de l’Antarctique', diet: 'piscivore (poissons et krill)', className: 'oiseau marin', wrongHab: ['le désert du Sahara', 'les Alpes européennes', 'la jungle de Bornéo'] },
+          { name: 'le jaguar', habitat: 'les forêts tropicales d’Amérique centrale et du Sud', diet: 'carnivore', className: 'mammifère félin', wrongHab: ['la savane d’Afrique de l’Est', 'les steppes de Mongolie', 'les forêts de Sibérie'] },
+          { name: 'le dragon de Komodo', habitat: 'quelques îles volcaniques d’Indonésie', diet: 'carnivore', className: 'reptile (varan)', wrongHab: ['les îles Galápagos', 'Madagascar', 'la Nouvelle-Zélande'] },
+          { name: 'le lémur catta (maki)', habitat: 'les forêts du sud de Madagascar', diet: 'omnivore à dominante frugivore', className: 'mammifère primate', wrongHab: ['l’île de Sumatra', 'le bassin du Congo', 'la Cordillère des Andes'] },
+          { name: 'le harfang des neiges', habitat: 'la toundra arctique', diet: 'carnivore (lemmings et petits rongeurs)', className: 'oiseau rapace', wrongHab: ['le désert d’Atacama', 'la savane australienne', 'les marais de Floride'] },
+          { name: 'l’axolotl', habitat: 'les lacs d’altitude du centre du Mexique', diet: 'carnivore (vers et petits crustacés)', className: 'amphibien (urodèle)', wrongHab: ['le lac Baïkal en Russie', 'le fleuve Nil', 'les récifs de la mer Rouge'] },
+          { name: 'le gypaète barbu', habitat: 'les hautes montagnes d’Europe et d’Asie', diet: 'charognard ostéophage (moelle et os)', className: 'oiseau rapace', wrongHab: ['les mangroves tropicales', 'les plaines du Serengeti', 'la banquise arctique'] },
+          { name: 'le tapir terrestre', habitat: 'les forêts humides d’Amérique du Sud', diet: 'herbivore', className: 'mammifère périssodactyle', wrongHab: ['les montagnes Rocheuses', 'le désert de Gobi', 'la taïga canadienne'] },
+          { name: 'le diable de Tasmanie', habitat: 'l’île de Tasmanie au sud de l’Australie', diet: 'carnivore et charognard', className: 'mammifère marsupial', wrongHab: ['l’île de Java', 'la Patagonie', 'l’archipel d’Hawaï'] }
+        ];
+        const animalCries = [
+          { animal: 'le cerf', cry: 'brame', wrong: ['barrit', 'feule', 'glapit'] },
+          { animal: 'l’éléphant', cry: 'barrit', wrong: ['brame', 'hennit', 'rugir'] },
+          { animal: 'le tigre', cry: 'feule', wrong: ['aboie', 'glapit', 'trompette'] },
+          { animal: 'le cheval', cry: 'hennit', wrong: ['brait', 'meugle', 'bêle'] },
+          { animal: 'l’âne', cry: 'brait', wrong: ['hennit', 'grogne', 'glousse'] },
+          { animal: 'le mouton', cry: 'bêle', wrong: ['meugle', 'caquette', 'coasse'] },
+          { animal: 'la grenouille', cry: 'coasse', wrong: ['croasse', 'roucoule', 'piaille'] },
+          { animal: 'le corbeau', cry: 'croasse', wrong: ['coasse', 'hulule', 'gazouille'] },
+          { animal: 'le pigeon', cry: 'roucoule', wrong: ['hulule', 'caquette', 'siffle'] },
+          { animal: 'la chouette', cry: 'hulule', wrong: ['roucoule', 'croasse', 'glousse'] }
+        ];
+        const sp = species[index % species.length];
+        const mode = Math.floor(index / species.length) % 3;
+        if (mode === 0) {
+          return {
+            q: `Quel est l’habitat naturel principal de ${sp.name} ?`,
+            a: sp.habitat.charAt(0).toUpperCase() + sp.habitat.slice(1),
+            d: sp.wrongHab.map(h => h.charAt(0).toUpperCase() + h.slice(1)),
+            exp: `${sp.name.charAt(0).toUpperCase() + sp.name.slice(1)} vit naturellement dans ${sp.habitat}.`
+          };
+        }
+        if (mode === 1) {
+          const classes = ['mammifère marsupial', 'oiseau marin', 'mammifère félin', 'reptile (varan)', 'mammifère primate', 'oiseau rapace', 'amphibien (urodèle)', 'mammifère périssodactyle'];
+          return {
+            q: `À quelle classe ou famille zoologique appartient ${sp.name} ?`,
+            a: sp.className.charAt(0).toUpperCase() + sp.className.slice(1),
+            d: classes.filter(c => c !== sp.className).slice(0, 3).map(c => c.charAt(0).toUpperCase() + c.slice(1)),
+            exp: `${sp.name.charAt(0).toUpperCase() + sp.name.slice(1)} est un ${sp.className}.`
+          };
+        }
+        const cr = animalCries[index % animalCries.length];
+        return {
+          q: `Quel verbe désigne le cri caractéristique poussé par ${cr.animal} ?`,
+          a: `Il ${cr.cry}`,
+          d: cr.wrong.map(w => `Il ${w}`),
+          exp: `On dit que ${cr.animal} ${cr.cry}.`
+        };
+      }
+
+      if (themeId === 'jeuxvideo') {
+        const heroes = [
+          { hero: 'Link', franchise: 'The Legend of Zelda', wrong: ['Fire Emblem', 'Xenoblade Chronicles', 'Metroid'] },
+          { hero: 'Samus Aran', franchise: 'Metroid', wrong: ['Star Fox', 'F-Zero', 'Kid Icarus'] },
+          { hero: 'Kratos', franchise: 'God of War', wrong: ['Devil May Cry', 'Assassin’s Creed', 'Prince of Persia'] },
+          { hero: 'Master Chief (John-117)', franchise: 'Halo', wrong: ['Gears of War', 'Destiny', 'Mass Effect'] },
+          { hero: 'Solid Snake', franchise: 'Metal Gear Solid', wrong: ['Splinter Cell', 'Hitman', 'Syphon Filter'] },
+          { hero: 'Aloy', franchise: 'Horizon Zero Dawn', wrong: ['The Last of Us', 'Uncharted', 'Days Gone'] },
+          { hero: 'Cloud Strife', franchise: 'Final Fantasy VII', wrong: ['Kingdom Hearts', 'Dragon Quest', 'Persona 5'] },
+          { hero: 'Gordon Freeman', franchise: 'Half-Life', wrong: ['Doom', 'Quake', 'Bioshock'] },
+          { hero: 'Ezio Auditore', franchise: 'Assassin’s Creed II', wrong: ['Dishonored', 'Thief', 'Ghost of Tsushima'] },
+          { hero: 'Nathan Drake', franchise: 'Uncharted', wrong: ['Tomb Raider', 'Indiana Jones', 'Far Cry'] }
+        ];
+        const studios = [
+          { game: 'The Elder Scrolls V: Skyrim', studio: 'Bethesda Game Studios', wrong: ['Obsidian Entertainment', 'BioWare', 'Larian Studios'] },
+          { game: 'Baldur’s Gate 3', studio: 'Larian Studios', wrong: ['CD Projekt Red', 'Square Enix', 'Blizzard'] },
+          { game: 'Hades', studio: 'Supergiant Games', wrong: ['Team Cherry', 'Motion Twin', 'Devolver Digital'] },
+          { game: 'Hollow Knight', studio: 'Team Cherry', wrong: ['Moon Studios', 'Supergiant Games', 'Playdead'] },
+          { game: 'Overwatch', studio: 'Blizzard Entertainment', wrong: ['Riot Games', 'Valve', 'Bungie'] },
+          { game: 'League of Legends', studio: 'Riot Games', wrong: ['Valve', 'Blizzard Entertainment', 'Hi-Rez Studios'] },
+          { game: 'Grand Theft Auto V', studio: 'Rockstar North', wrong: ['Naughty Dog', 'Ubisoft Montréal', 'Volition'] },
+          { game: 'The Last of Us', studio: 'Naughty Dog', wrong: ['Santa Monica Studio', 'Insomniac Games', 'Guerrilla Games'] },
+          { game: 'Dark Souls', studio: 'FromSoftware', wrong: ['Capcom', 'Konami', 'PlatinumGames'] },
+          { game: 'Resident Evil 4', studio: 'Capcom', wrong: ['Konami', 'Square Enix', 'Sega'] }
+        ];
+        const worlds = [
+          { place: 'la cité sous-marine de Rapture', game: 'BioShock', wrong: ['Dishonored', 'Prey', 'System Shock'] },
+          { place: 'la cité de Los Santos', game: 'Grand Theft Auto V', wrong: ['Watch Dogs 2', 'Saints Row', 'Cyberpunk 2077'] },
+          { place: 'le royaume d’Hyrule', game: 'The Legend of Zelda', wrong: ['Elden Ring', 'Dragon Quest', 'Fable'] },
+          { place: 'la ville futuriste de Night City', game: 'Cyberpunk 2077', wrong: ['Deus Ex', 'Shadowrun', 'Detroit: Become Human'] },
+          { place: 'le laboratoire Aperture Science', game: 'Portal', wrong: ['Half-Life', 'Control', 'The Talos Principle'] },
+          { place: 'l’Entre-terre (The Lands Between)', game: 'Elden Ring', wrong: ['Dark Souls III', 'Bloodborne', 'Demon’s Souls'] },
+          { place: 'la cité victorienne de Yharnam', game: 'Bloodborne', wrong: ['Lies of P', 'Sekiro', 'Vampyr'] },
+          { place: 'le village de Bourg Palette', game: 'Pokémon Rouge et Bleu', wrong: ['Animal Crossing', 'Stardew Valley', 'EarthBound'] }
+        ];
+        const subType = index % 3;
+        if (subType === 0) {
+          const hr = heroes[Math.floor(index / 3) % heroes.length];
+          return {
+            q: `De quelle franchise de jeux vidéo ${hr.hero} est-il le protagoniste emblématique ?`,
+            a: hr.franchise,
+            d: hr.wrong,
+            exp: `${hr.hero} est le héros emblématique de la saga ${hr.franchise}.`
+          };
+        }
+        if (subType === 1) {
+          const st = studios[Math.floor(index / 3) % studios.length];
+          return {
+            q: `Quel studio a développé le jeu vidéo « ${st.game} » ?`,
+            a: st.studio,
+            d: st.wrong,
+            exp: `« ${st.game} » a été développé par ${st.studio}.`
+          };
+        }
+        const wl = worlds[Math.floor(index / 3) % worlds.length];
+        return {
+          q: `Dans quel jeu vidéo explore-t-on ${wl.place} ?`,
+          a: wl.game,
+          d: wl.wrong,
+          exp: `${wl.place.charAt(0).toUpperCase() + wl.place.slice(1)} est le décor principal de ${wl.game}.`
         };
       }
 
@@ -1067,7 +1627,7 @@
     function updateAntiRepeatUI() {
       const count = state.recentHistory.ids.length;
       document.getElementById('anti-repeat-counter').textContent =
-        `7 000 Q • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
+        `${state.questionBank.length.toLocaleString('fr-FR')} Q • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
     }
 
     function renderThemesGrid() {
@@ -1189,6 +1749,8 @@
       g.sessionUsedIds.add(q.id);
       g.sessionUsedFps.add(q.fingerprint);
       recordQuestionInSlidingWindow(q);
+
+      applyThemeAtmosphere(q.theme);
 
       document.getElementById('game-theme-badge').textContent = activeThemeLabel;
       const diffMeta = getDifficultyMeta(q.difficulty);
@@ -1326,40 +1888,80 @@
       feedbackBox.classList.remove('hidden');
 
       const nextBtn = document.getElementById('next-question-btn');
-      const isLast = !g.isInfinite && g.questionIndex >= g.maxQuestions;
-      nextBtn.textContent = isLast ? 'VOIR MON SCORE →' : 'CONTINUER →';
+      nextBtn.textContent =
+        !g.isInfinite && g.questionIndex >= g.maxQuestions ? 'VOIR LES RÉSULTATS →' : 'CONTINUER →';
     }
 
     function finishGame() {
-      clearTimer();
       const g = state.game;
-      switchView('summary');
+      if (!g) return;
+      clearTimer();
 
       document.getElementById('summary-subtitle').textContent =
         `${g.themeLabel} • ${getDifficultyMeta(g.difficulty).label}`;
       document.getElementById('summary-score').textContent = `${g.score} pts`;
+
       const pct = g.answeredCount > 0 ? Math.round((g.correctCount / g.answeredCount) * 100) : 0;
       document.getElementById('summary-accuracy').textContent =
         `${g.correctCount} / ${g.answeredCount} bonnes réponses (${pct}%)`;
 
       const breakdown = document.getElementById('summary-themes-breakdown');
       breakdown.innerHTML = '';
-      Object.values(g.perThemeStats).forEach(st => {
-        if (st.total === 0) return;
-        const card = document.createElement('div');
-        card.className = 'rounded-2xl border border-slate-800 bg-slate-950/80 p-3 flex items-center justify-between';
-        card.innerHTML = `
-          <span class="text-xs font-bold text-white">${st.icon} ${st.name}</span>
-          <span class="text-xs font-black text-indigo-400">${st.correct}/${st.total}</span>
-        `;
-        breakdown.appendChild(card);
+
+      Object.values(g.perThemeStats)
+        .filter(item => item.total > 0)
+        .forEach(item => {
+          const card = document.createElement('div');
+          card.className = 'rounded-xl border border-slate-800 bg-slate-950/70 px-3 py-2 flex items-center justify-between';
+          card.innerHTML = `
+            <span class="text-xs font-bold text-slate-200">${item.icon} ${item.name}</span>
+            <span class="text-xs font-black text-indigo-300">${item.correct}/${item.total}</span>
+          `;
+          breakdown.appendChild(card);
+        });
+
+      switchView('summary');
+    }
+
+    function applyThemeAtmosphere(themeId) {
+      const themeObj = THEMES.find(t => t.id === themeId);
+      const backdrop = document.getElementById('theme-backdrop');
+      const card = document.getElementById('question-card');
+      const corner = document.getElementById('card-theme-corner');
+      const badge = document.getElementById('game-theme-badge');
+
+      // Réinitialiser les bordures d'accent précédentes
+      THEMES.forEach(t => {
+        if (t.accentBorder) card.classList.remove(t.accentBorder);
       });
+
+      if (!themeObj) {
+        document.body.style.background = '#090d16';
+        backdrop.classList.remove('active');
+        backdrop.innerHTML = '';
+        corner.textContent = '';
+        return;
+      }
+
+      document.body.style.background = themeObj.bgGradient;
+      backdrop.innerHTML = `<div class="theme-watermark w-full h-full">${themeObj.svgDecor}</div>`;
+      backdrop.classList.add('active');
+      card.classList.add(themeObj.accentBorder);
+      corner.textContent = themeObj.icon;
+      badge.className = `rounded-xl border px-2.5 py-1 text-xs font-extrabold ${themeObj.badgeClass}`;
+    }
+
+    function resetThemeAtmosphere() {
+      applyThemeAtmosphere(null);
     }
 
     function switchView(viewName) {
       document.getElementById('setup-view').classList.toggle('hidden', viewName !== 'setup');
       document.getElementById('game-view').classList.toggle('hidden', viewName !== 'game');
       document.getElementById('summary-view').classList.toggle('hidden', viewName !== 'summary');
+      if (viewName !== 'game') {
+        resetThemeAtmosphere();
+      }
     }
 
     function bindEvents() {
