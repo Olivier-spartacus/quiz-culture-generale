@@ -1301,22 +1301,47 @@
     }
 
     function loadLegacyRecentHistory() {
-// ... existing code ... -->
+      try {
+        const raw = localStorage.getItem(HISTORY_STORAGE_KEY);
+        if (!raw) return createEmptyHistory();
+        const parsed = JSON.parse(raw);
+        if (parsed && Array.isArray(parsed.ids)) {
+          return {
+            ids: parsed.ids.slice(-ANTI_REPEAT_WINDOW),
+            fps: Array.isArray(parsed.fps) ? parsed.fps.slice(-ANTI_REPEAT_WINDOW) : []
+          };
+        }
+      } catch (e) {}
+      return createEmptyHistory();
+    }
+
+    function loadLegacyTotalXp() {
+      try {
+        const raw = localStorage.getItem(XP_STORAGE_KEY);
+        const parsed = parseInt(raw || '0', 10);
+        return Number.isFinite(parsed) && parsed > 0 ? parsed : 0;
+      } catch (e) {
+        return 0;
+      }
+    }
+
     function loadProfilesStore() {
       try {
         const raw = localStorage.getItem(PROFILES_STORAGE_KEY);
         if (raw) {
           const parsed = JSON.parse(raw);
           if (Array.isArray(parsed) && parsed.length > 0) {
-            return parsed.map(p => ({
-              id: p.id || `p_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
-              name: String(p.name || 'Joueur').slice(0, 20),
-              xp: Number.isFinite(p.xp) && p.xp >= 0 ? p.xp : 0,
-              history: {
-                ids: Array.isArray(p.history?.ids) ? p.history.ids.slice(-ANTI_REPEAT_WINDOW) : [],
-                fps: Array.isArray(p.history?.fps) ? p.history.fps.slice(-ANTI_REPEAT_WINDOW) : []
-              },
-              stats: normalizeProfileStats(p.stats)
+            return parsed.map((p, idx) => ({
+              id: p && p.id ? String(p.id) : `player_${idx + 1}`,
+              name: p && p.name ? String(p.name) : `Joueur ${idx + 1}`,
+              xp: p && Number.isFinite(p.xp) && p.xp >= 0 ? p.xp : 0,
+              history: p && p.history && Array.isArray(p.history.ids)
+                ? {
+                    ids: p.history.ids.slice(-ANTI_REPEAT_WINDOW),
+                    fps: Array.isArray(p.history.fps) ? p.history.fps.slice(-ANTI_REPEAT_WINDOW) : []
+                  }
+                : createEmptyHistory(),
+              stats: normalizeProfileStats(p ? p.stats : null)
             }));
           }
         }
@@ -1324,7 +1349,7 @@
 
       return [
         {
-          id: 'player_1',
+          id: 'player_default',
           name: 'Joueur 1',
           xp: loadLegacyTotalXp(),
           history: loadLegacyRecentHistory(),
@@ -1334,12 +1359,72 @@
     }
 
     function saveProfilesStore() {
-// ... existing code ... -->
-    function createNewProfile(rawName) {
-      const cleanName = rawName.trim().replace(/\s+/g, ' ').slice(0, 20);
-      if (!cleanName) return;
+      try {
+        localStorage.setItem(PROFILES_STORAGE_KEY, JSON.stringify(state.profiles));
+        localStorage.setItem(ACTIVE_PROFILE_STORAGE_KEY, state.activeProfileId);
+      } catch (e) {}
+    }
+
+    function loadActiveProfileId(profiles) {
+      try {
+        const saved = localStorage.getItem(ACTIVE_PROFILE_STORAGE_KEY);
+        if (saved && profiles.some(p => p.id === saved)) return saved;
+      } catch (e) {}
+      return profiles[0].id;
+    }
+
+    const initialProfiles = loadProfilesStore();
+    const initialActiveId = loadActiveProfileId(initialProfiles);
+
+    const state = {
+      allQuestions: buildFullQuestionBank(),
+      profiles: initialProfiles,
+      activeProfileId: initialActiveId,
+      pendingDeleteProfileId: null,
+      showProfileStats: false,
+      selectedDifficulty: 'intermediaire',
+      soundEnabled: true,
+      audioCtx: null,
+      session: null,
+      timerInterval: null,
+      lastConfig: null
+    };
+
+    function getActiveProfile() {
+      let profile = state.profiles.find(p => p.id === state.activeProfileId);
+      if (!profile) {
+        profile = state.profiles[0];
+        state.activeProfileId = profile.id;
+      }
+      if (!profile.history) profile.history = createEmptyHistory();
+      if (!profile.stats) profile.stats = createEmptyThemeStats();
+      return profile;
+    }
+
+    function selectProfile(profileId) {
+      if (!state.profiles.some(p => p.id === profileId)) return;
+      state.activeProfileId = profileId;
+      state.pendingDeleteProfileId = null;
+      saveProfilesStore();
+      renderProfilesBar();
+      updateRankUI();
+      updateAntiRepeatUI();
+    }
+
+    function createProfile(rawName) {
+      const cleanName = String(rawName || '').trim().slice(0, 20);
+      if (!cleanName) {
+        showToast('Entre un pseudo valide.');
+        return;
+      }
+      const existing = state.profiles.find(p => p.name.toLowerCase() === cleanName.toLowerCase());
+      if (existing) {
+        selectProfile(existing.id);
+        showToast(`Profil « ${existing.name} » sélectionné.`);
+        return;
+      }
       const newProfile = {
-        id: `p_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+        id: 'player_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6),
         name: cleanName,
         xp: 0,
         history: createEmptyHistory(),
@@ -1351,113 +1436,649 @@
       renderProfilesBar();
       updateRankUI();
       updateAntiRepeatUI();
-      showToast(`👤 Profil « ${cleanName} » créé et activé !`);
+      showToast(`Nouveau profil « ${cleanName} » créé !`);
     }
 
-    let pendingDeleteProfileId = null;
-// ... existing code ... -->
-    function getProfileAccuracySummary(profile) {
-      const stats = normalizeProfileStats(profile.stats);
-      let totalCorrect = 0;
-      let totalAnswered = 0;
-      THEMES.forEach(t => {
-        totalCorrect += stats[t.id].correct;
-        totalAnswered += stats[t.id].total;
+    function deleteProfile(profileId) {
+      if (state.profiles.length <= 1) {
+        showToast('Impossible de supprimer le dernier profil.');
+        return;
+      }
+      if (state.pendingDeleteProfileId !== profileId) {
+        state.pendingDeleteProfileId = profileId;
+        renderProfilesBar();
+        return;
+      }
+      const target = state.profiles.find(p => p.id === profileId);
+      state.profiles = state.profiles.filter(p => p.id !== profileId);
+      state.pendingDeleteProfileId = null;
+      if (state.activeProfileId === profileId) {
+        state.activeProfileId = state.profiles[0].id;
+      }
+      saveProfilesStore();
+      renderProfilesBar();
+      updateRankUI();
+      updateAntiRepeatUI();
+      if (target) showToast(`Profil « ${target.name} » supprimé.`);
+    }
+
+    function recordQuestionResult(themeId, isCorrect) {
+      const profile = getActiveProfile();
+      if (!profile.stats[themeId]) {
+        profile.stats[themeId] = { correct: 0, total: 0 };
+      }
+      profile.stats[themeId].total += 1;
+      if (isCorrect) {
+        profile.stats[themeId].correct += 1;
+      }
+      saveProfilesStore();
+    }
+
+    function markQuestionAsPlayed(question) {
+      const profile = getActiveProfile();
+      const hist = profile.history;
+      if (!hist.ids.includes(question.id)) {
+        hist.ids.push(question.id);
+        if (hist.ids.length > ANTI_REPEAT_WINDOW) hist.ids.shift();
+      }
+      if (!hist.fps.includes(question.fingerprint)) {
+        hist.fps.push(question.fingerprint);
+        if (hist.fps.length > ANTI_REPEAT_WINDOW) hist.fps.shift();
+      }
+      saveProfilesStore();
+      updateAntiRepeatUI();
+    }
+
+    function resetAntiRepeatHistory() {
+      const profile = getActiveProfile();
+      profile.history = createEmptyHistory();
+      saveProfilesStore();
+      updateAntiRepeatUI();
+      showToast(`Historique anti-doublon réinitialisé pour ${profile.name}.`);
+    }
+
+    function updateAntiRepeatUI() {
+      const profile = getActiveProfile();
+      const count = profile.history ? profile.history.ids.length : 0;
+      const el = document.getElementById('anti-repeat-counter');
+      if (el) {
+        el.textContent = `15 000 Q • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
+      }
+    }
+
+    function getRankForXp(xp) {
+      let current = RANKS[0];
+      let next = null;
+      for (let i = 0; i < RANKS.length; i++) {
+        if (xp >= RANKS[i].minXp) {
+          current = RANKS[i];
+          next = RANKS[i + 1] || null;
+        } else {
+          break;
+        }
+      }
+      return { current, next };
+    }
+
+    function addEarnedXp(points) {
+      if (points <= 0) return { leveledUp: false, current: getRankForXp(getActiveProfile().xp).current };
+      const profile = getActiveProfile();
+      const before = getRankForXp(profile.xp).current;
+      profile.xp += points;
+      saveProfilesStore();
+      const afterInfo = getRankForXp(profile.xp);
+      updateRankUI();
+      return {
+        leveledUp: afterInfo.current.level > before.level,
+        current: afterInfo.current
+      };
+    }
+
+    function renderProfilesBar() {
+      const container = document.getElementById('profiles-list');
+      if (!container) return;
+      container.innerHTML = '';
+      const canDelete = state.profiles.length > 1;
+
+      state.profiles.forEach(profile => {
+        const isActive = profile.id === state.activeProfileId;
+        const isConfirming = state.pendingDeleteProfileId === profile.id;
+        const rank = getRankForXp(profile.xp).current;
+
+        const wrapper = document.createElement('div');
+        wrapper.className = `inline-flex items-center rounded-2xl border transition ${
+          isActive
+            ? 'border-indigo-400 bg-indigo-600/30 shadow-md shadow-indigo-500/15'
+            : 'border-slate-700/80 bg-slate-900/85 hover:border-slate-600'
+        }`;
+
+        const selectBtn = document.createElement('button');
+        selectBtn.type = 'button';
+        selectBtn.className = 'flex items-center gap-1.5 px-3 py-1.5 text-xs font-extrabold text-white';
+        selectBtn.innerHTML = `<span>${rank.icon}</span><span>${profile.name}</span><span class="text-[10px] font-bold text-slate-300">Nv.${rank.level}</span>`;
+        selectBtn.addEventListener('click', () => selectProfile(profile.id));
+        wrapper.appendChild(selectBtn);
+
+        if (canDelete) {
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          delBtn.className = isConfirming
+            ? 'mr-1.5 rounded-lg bg-rose-600 px-1.5 py-0.5 text-[10px] font-black text-white'
+            : 'mr-1.5 rounded-lg px-1.5 py-0.5 text-[10px] font-bold text-slate-400 hover:bg-rose-500/20 hover:text-rose-300';
+          delBtn.textContent = isConfirming ? 'Suppr. ?' : '✕';
+          delBtn.title = 'Supprimer ce profil';
+          delBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            deleteProfile(profile.id);
+          });
+          wrapper.appendChild(delBtn);
+        }
+
+        container.appendChild(wrapper);
       });
-      const pct = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : null;
-      return { totalCorrect, totalAnswered, pct, stats };
     }
 
     function updateRankUI() {
       const profile = getActiveProfile();
-      const { current, next, progressPct } = getRankInfo(profile.xp);
+      const { current, next } = getRankForXp(profile.xp);
+
       document.getElementById('rank-icon-badge').textContent = current.icon;
       document.getElementById('rank-player-name').textContent = profile.name;
       document.getElementById('rank-level-pill').textContent = `Rang ${current.level}/${RANKS.length}`;
       document.getElementById('rank-xp-total').textContent = `${profile.xp.toLocaleString('fr-FR')} XP`;
       document.getElementById('rank-title').textContent = current.title;
-      document.getElementById('rank-next-label').textContent = next
-        ? `${next.icon} ${next.minXp.toLocaleString('fr-FR')} XP`
-        : 'Rang Max !';
-      document.getElementById('rank-progress-bar').style.width = `${progressPct}%`;
 
-      // Taux global et détail par thème
-      const { totalCorrect, totalAnswered, pct, stats } = getProfileAccuracySummary(profile);
+      if (next) {
+        const span = next.minXp - current.minXp;
+        const progress = Math.min(100, Math.max(0, Math.round(((profile.xp - current.minXp) / span) * 100)));
+        document.getElementById('rank-next-label').textContent = `${next.minXp.toLocaleString('fr-FR')} XP`;
+        document.getElementById('rank-progress-bar').style.width = `${progress}%`;
+      } else {
+        document.getElementById('rank-next-label').textContent = 'Rang Max';
+        document.getElementById('rank-progress-bar').style.width = '100%';
+      }
+
+      // Calcul du taux global de réussite & détail par thème
+      let totalCorrect = 0;
+      let totalAnswered = 0;
+      THEMES.forEach(t => {
+        const s = profile.stats[t.id] || { correct: 0, total: 0 };
+        totalCorrect += s.correct;
+        totalAnswered += s.total;
+      });
+
       const overallEl = document.getElementById('profile-overall-accuracy');
       if (overallEl) {
-        if (pct === null) {
-          overallEl.innerHTML = `🎯 Réussite globale : <span class="text-slate-400 font-black">—</span> <span class="text-slate-500 text-[11px]">(aucune question)</span>`;
+        if (totalAnswered === 0) {
+          overallEl.innerHTML = `🎯 Réussite globale : <span class="text-slate-400 font-black">—</span> <span class="text-slate-500 text-[11px]">(0/0)</span>`;
         } else {
+          const pct = Math.round((totalCorrect / totalAnswered) * 100);
           const colorClass = pct >= 75 ? 'text-emerald-400' : pct >= 50 ? 'text-amber-300' : 'text-rose-400';
-          overallEl.innerHTML = `🎯 Réussite globale : <span class="${colorClass} font-black">${pct}%</span> <span class="text-slate-400 text-[11px]">(${totalCorrect}/${totalAnswered})</span>`;
+          overallEl.innerHTML = `🎯 Réussite globale : <span class="${colorClass} font-black">${pct} %</span> <span class="text-slate-400 text-[11px]">(${totalCorrect}/${totalAnswered})</span>`;
         }
       }
 
-      const grid = document.getElementById('profile-theme-stats-grid');
-      if (grid) {
-        grid.innerHTML = '';
-        THEMES.forEach(theme => {
-          const entry = stats[theme.id];
-          const hasPlayed = entry.total > 0;
-          const themePct = hasPlayed ? Math.round((entry.correct / entry.total) * 100) : 0;
-          const barColor = !hasPlayed
-            ? 'bg-slate-700'
-            : themePct >= 75
-              ? 'bg-emerald-400'
-              : themePct >= 50
-                ? 'bg-amber-400'
-                : 'bg-rose-400';
-          const textColor = !hasPlayed
-            ? 'text-slate-500'
-            : themePct >= 75
-              ? 'text-emerald-400'
-              : themePct >= 50
-                ? 'text-amber-300'
-                : 'text-rose-400';
+      const statsGrid = document.getElementById('profile-theme-stats-grid');
+      if (statsGrid) {
+        statsGrid.innerHTML = '';
+        THEMES.forEach(t => {
+          const s = profile.stats[t.id] || { correct: 0, total: 0 };
+          const hasData = s.total > 0;
+          const pct = hasData ? Math.round((s.correct / s.total) * 100) : 0;
+          const badgeText = hasData ? `${pct} %` : '—';
+          const barColor = !hasData ? 'bg-slate-700' : pct >= 75 ? 'bg-emerald-400' : pct >= 50 ? 'bg-amber-400' : 'bg-rose-400';
+          const textColor = !hasData ? 'text-slate-500' : pct >= 75 ? 'text-emerald-400' : pct >= 50 ? 'text-amber-300' : 'text-rose-400';
 
-          const card = document.createElement('div');
-          card.className = 'rounded-2xl border border-slate-800/90 bg-slate-950/75 px-3 py-2 space-y-1.5';
-          card.innerHTML = `
-            <div class="flex items-center justify-between gap-2">
-              <span class="truncate text-xs font-bold text-slate-200">${theme.icon} ${theme.name}</span>
-              <span class="shrink-0 text-xs font-black ${textColor} tabular-nums">
-                ${hasPlayed ? `${themePct}% <span class="text-[10px] font-semibold text-slate-400">(${entry.correct}/${entry.total})</span>` : '—'}
-              </span>
+          const row = document.createElement('div');
+          row.className = 'rounded-xl border border-slate-800/90 bg-slate-950/75 px-3 py-2 space-y-1';
+          row.innerHTML = `
+            <div class="flex items-center justify-between text-xs">
+              <span class="font-bold text-slate-200 truncate">${t.icon} ${t.name}</span>
+              <span class="font-black ${textColor} tabular-nums">${badgeText} <span class="text-[10px] font-semibold text-slate-500">(${s.correct}/${s.total})</span></span>
             </div>
-            <div class="h-1.5 w-full rounded-full bg-slate-900 overflow-hidden">
-              <div class="h-full ${barColor} transition-all duration-300" style="width: ${hasPlayed ? themePct : 0}%"></div>
+            <div class="h-1.5 w-full rounded-full bg-slate-800 overflow-hidden">
+              <div class="h-full ${barColor} transition-all duration-300" style="width: ${hasData ? pct : 0}%"></div>
             </div>
           `;
-          grid.appendChild(card);
+          statsGrid.appendChild(row);
         });
       }
     }
 
-    function recordProfileThemeAnswer(themeId, isCorrect) {
-      const profile = getActiveProfile();
-      if (!profile.stats) {
-        profile.stats = createEmptyThemeStats();
-      }
-      if (!profile.stats[themeId]) {
-        profile.stats[themeId] = { correct: 0, total: 0 };
-      }
-      profile.stats[themeId].total++;
-      if (isCorrect) {
-        profile.stats[themeId].correct++;
-      }
-      saveProfilesStore();
-      updateRankUI();
+    // =========================================================================
+    // 4. AUDIO SYNTHÉTIQUE LÉGER & NOTIFICATIONS
+    // =========================================================================
+    function playTone(type) {
+      if (!state.soundEnabled) return;
+      try {
+        if (!state.audioCtx) {
+          state.audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        const ctx = state.audioCtx;
+        if (ctx.state === 'suspended') ctx.resume();
+
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+
+        const now = ctx.currentTime;
+        if (type === 'correct') {
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(523.25, now);
+          osc.frequency.setValueAtTime(659.25, now + 0.08);
+          osc.frequency.setValueAtTime(783.99, now + 0.16);
+          gain.gain.setValueAtTime(0.14, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+          osc.start(now);
+          osc.stop(now + 0.35);
+        } else if (type === 'wrong') {
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(220, now);
+          osc.frequency.linearRampToValueAtTime(140, now + 0.25);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+          osc.start(now);
+          osc.stop(now + 0.28);
+        } else if (type === 'joker') {
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(587.33, now);
+          osc.frequency.setValueAtTime(880, now + 0.09);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.start(now);
+          osc.stop(now + 0.24);
+        }
+      } catch (e) {}
     }
 
-    function addEarnedXp(points) {
-// ... existing code ... -->
-      g.answeredCount++;
-      recordProfileThemeAnswer(q.theme, isCorrect);
-      if (!g.perThemeStats[q.theme]) {
-        g.perThemeStats[q.theme] = { correct: 0, total: 0, name: q.themeName, icon: '📌' };
+    let toastTimeout = null;
+    function showToast(msg) {
+      const banner = document.getElementById('toast-banner');
+      const text = document.getElementById('toast-message');
+      if (!banner || !text) return;
+      text.textContent = msg;
+      banner.classList.remove('hidden');
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => banner.classList.add('hidden'), 4000);
+    }
+
+    // =========================================================================
+    // 5. MOTEUR DE SÉLECTION DE QUESTIONS & DÉROULEMENT DE PARTIE
+    // =========================================================================
+    function pickNextQuestion(session) {
+      const profile = getActiveProfile();
+      const recentIds = new Set(profile.history.ids);
+      const recentFps = new Set(profile.history.fps);
+
+      let targetThemeId = session.themeId;
+      if (session.mode === 'marathon') {
+        targetThemeId = THEMES[session.index % THEMES.length].id;
       }
-      g.perThemeStats[q.theme].total++;
-// ... existing code ... -->
+
+      const matchesFilter = (q) => {
+        if (targetThemeId && targetThemeId !== 'mixed' && q.theme !== targetThemeId) return false;
+        if (session.difficulty !== 'all' && q.difficulty !== session.difficulty) return false;
+        return true;
+      };
+
+      const pool = state.allQuestions.filter(matchesFilter);
+      const notInSession = pool.filter(q => !session.usedIds.has(q.id) && !session.usedFps.has(q.fingerprint));
+      const strictFresh = notInSession.filter(q => !recentIds.has(q.id) && !recentFps.has(q.fingerprint));
+
+      let candidates = strictFresh;
+      if (candidates.length === 0) candidates = notInSession;
+      if (candidates.length === 0) {
+        candidates = pool.filter(q => !session.usedIds.has(q.id));
+      }
+      if (candidates.length === 0) {
+        session.usedIds.clear();
+        session.usedFps.clear();
+        candidates = pool;
+      }
+
+      const chosen = candidates[Math.floor(Math.random() * candidates.length)];
+      session.usedIds.add(chosen.id);
+      session.usedFps.add(chosen.fingerprint);
+      markQuestionAsPlayed(chosen);
+      return chosen;
+    }
+
+    function applyThemeAtmosphere(themeObj) {
+      const backdrop = document.getElementById('theme-backdrop');
+      const card = document.getElementById('question-card');
+      const badge = document.getElementById('game-theme-badge');
+      const corner = document.getElementById('card-theme-corner');
+
+      if (!themeObj) {
+        document.body.style.background = '#090d16';
+        backdrop.classList.remove('active');
+        backdrop.innerHTML = '';
+        return;
+      }
+
+      document.body.style.background = themeObj.bgGradient;
+      backdrop.innerHTML = `<div class="theme-watermark w-full h-full">${themeObj.svgDecor}</div>`;
+      backdrop.classList.add('active');
+
+      card.className = `game-card relative overflow-hidden rounded-3xl border ${themeObj.accentBorder} p-5 sm:p-7 space-y-5 my-auto transition-colors duration-300`;
+      badge.className = `rounded-xl border px-2.5 py-1 text-xs font-extrabold ${themeObj.badgeClass}`;
+      badge.textContent = `${themeObj.icon} ${themeObj.name}`;
+      corner.textContent = themeObj.icon;
+    }
+
+    function switchView(viewName) {
+      document.getElementById('setup-view').classList.toggle('hidden', viewName !== 'setup');
+      document.getElementById('game-view').classList.toggle('hidden', viewName !== 'game');
+      document.getElementById('summary-view').classList.toggle('hidden', viewName !== 'summary');
+      if (viewName !== 'game') {
+        stopTimer();
+        applyThemeAtmosphere(null);
+      }
+    }
+
+    function startSession(config) {
+      const lengthRaw = document.getElementById('session-length-select').value;
+      const timerSec = parseInt(document.getElementById('timer-select').value, 10) || 0;
+
+      state.lastConfig = config;
+      state.session = {
+        mode: config.mode || 'single',
+        themeId: config.themeId || 'mixed',
+        difficulty: state.selectedDifficulty,
+        maxQuestions: lengthRaw === 'infinite' ? Infinity : parseInt(lengthRaw, 10),
+        timerSeconds: timerSec,
+        timeLeft: timerSec,
+        index: 0,
+        score: 0,
+        streak: 0,
+        correctCount: 0,
+        answered: false,
+        hintUsedOnCurrent: false,
+        currentQuestion: null,
+        usedIds: new Set(),
+        usedFps: new Set(),
+        jokers: { fifty: true, time: true, hint: true },
+        themeStats: {}
+      };
+
+      switchView('game');
+      renderNextQuestion();
+    }
+
+    function stopTimer() {
+      if (state.timerInterval) {
+        clearInterval(state.timerInterval);
+        state.timerInterval = null;
+      }
+    }
+
+    function startTimerForQuestion() {
+      stopTimer();
+      const s = state.session;
+      const badge = document.getElementById('game-timer-badge');
+      if (!s || s.timerSeconds <= 0) {
+        badge.classList.add('hidden');
+        return;
+      }
+      s.timeLeft = s.timerSeconds;
+      badge.classList.remove('hidden');
+      badge.textContent = `${s.timeLeft}s`;
+
+      state.timerInterval = setInterval(() => {
+        if (!state.session || state.session.answered) {
+          stopTimer();
+          return;
+        }
+        state.session.timeLeft -= 1;
+        badge.textContent = `${Math.max(0, state.session.timeLeft)}s`;
+        if (state.session.timeLeft <= 0) {
+          stopTimer();
+          handleAnswer(-1, true);
+        }
+      }, 1000);
+    }
+
+    function updateJokersUI() {
+      const s = state.session;
+      if (!s) return;
+      document.getElementById('joker-5050-btn').disabled = !s.jokers.fifty || s.answered;
+      document.getElementById('joker-time-btn').disabled = !s.jokers.time || s.answered || s.timerSeconds <= 0;
+      document.getElementById('joker-hint-btn').disabled = !s.jokers.hint || s.answered;
+    }
+
+    function useJokerFiftyFifty() {
+      const s = state.session;
+      if (!s || !s.jokers.fifty || s.answered) return;
+      const q = s.currentQuestion;
+      const wrongIndices = [0, 1, 2, 3].filter(i => i !== q.answerIndex);
+      // Garde 1 mauvaise réponse et masque les 2 autres
+      const keepWrong = wrongIndices[Math.floor(Math.random() * wrongIndices.length)];
+      const buttons = document.querySelectorAll('#options-container button');
+      wrongIndices.forEach(idx => {
+        if (idx !== keepWrong && buttons[idx]) {
+          buttons[idx].disabled = true;
+          buttons[idx].classList.add('opacity-25', 'line-through');
+        }
+      });
+      s.jokers.fifty = false;
+      playTone('joker');
+      updateJokersUI();
+    }
+
+    function useJokerAddTime() {
+      const s = state.session;
+      if (!s || !s.jokers.time || s.answered || s.timerSeconds <= 0) return;
+      s.timeLeft += 15;
+      document.getElementById('game-timer-badge').textContent = `${s.timeLeft}s`;
+      s.jokers.time = false;
+      playTone('joker');
+      updateJokersUI();
+      showToast('⏳ +15 secondes ajoutées au chrono !');
+    }
+
+    function useJokerHint() {
+      const s = state.session;
+      if (!s || !s.jokers.hint || s.answered) return;
+      const q = s.currentQuestion;
+      const correctText = String(q.options[q.answerIndex]);
+      const wordsCount = correctText.split(/\s+/).length;
+      const hintBanner = document.getElementById('hint-banner');
+      hintBanner.innerHTML = `💡 <strong>Indice :</strong> La bonne réponse commence par « <strong>${correctText.charAt(0)}</strong> » et comporte <strong>${wordsCount}</strong> mot${wordsCount > 1 ? 's' : ''} (${correctText.length} caractères).`;
+      hintBanner.classList.remove('hidden');
+      s.jokers.hint = false;
+      s.hintUsedOnCurrent = true;
+      playTone('joker');
+      updateJokersUI();
+    }
+
+    function renderNextQuestion() {
+      const s = state.session;
+      if (!s) return;
+
+      if (s.index >= s.maxQuestions) {
+        finishGame();
+        return;
+      }
+
+      const q = pickNextQuestion(s);
+      s.currentQuestion = q;
+      s.answered = false;
+      s.hintUsedOnCurrent = false;
+
+      const themeObj = THEMES.find(t => t.id === q.theme) || THEMES[0];
+      const diffObj = DIFFICULTIES.find(d => d.id === q.difficulty) || DIFFICULTIES[1];
+      applyThemeAtmosphere(themeObj);
+
+      document.getElementById('game-difficulty-badge').textContent = diffObj.label;
+      document.getElementById('game-streak-badge').textContent = `🔥 ${s.streak}`;
+      document.getElementById('game-score-badge').textContent = `${s.score} pts`;
+
+      const currentNum = s.index + 1;
+      if (Number.isFinite(s.maxQuestions)) {
+        document.getElementById('game-progress-text').textContent = `${currentNum}/${s.maxQuestions}`;
+        document.getElementById('game-progress-bar').style.width = `${Math.round((currentNum / s.maxQuestions) * 100)}%`;
+      } else {
+        document.getElementById('game-progress-text').textContent = `Q.${currentNum} • ∞`;
+        document.getElementById('game-progress-bar').style.width = '100%';
+      }
+
+      document.getElementById('question-text').textContent = q.question;
+      document.getElementById('hint-banner').classList.add('hidden');
+      document.getElementById('feedback-box').classList.add('hidden');
+
+      const optionsContainer = document.getElementById('options-container');
+      optionsContainer.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+
+      q.options.forEach((optText, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'option-card w-full rounded-2xl border border-slate-700/80 bg-slate-900/90 px-4 py-3.5 text-left flex items-center gap-3 hover:border-indigo-400/70 hover:bg-slate-800/90';
+        btn.innerHTML = `
+          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-slate-800 text-xs font-black text-indigo-300">${letters[idx]}</span>
+          <span class="text-sm sm:text-base font-bold text-slate-100">${optText}</span>
+        `;
+        btn.addEventListener('click', () => handleAnswer(idx, false));
+        optionsContainer.appendChild(btn);
+      });
+
+      updateJokersUI();
+      startTimerForQuestion();
+    }
+
+    function handleAnswer(selectedIndex, isTimeout) {
+      const s = state.session;
+      if (!s || s.answered) return;
+      s.answered = true;
+      stopTimer();
+      updateJokersUI();
+
+      const q = s.currentQuestion;
+      const isCorrect = !isTimeout && selectedIndex === q.answerIndex;
+      const diffObj = DIFFICULTIES.find(d => d.id === q.difficulty) || DIFFICULTIES[1];
+
+      if (!s.themeStats[q.theme]) {
+        s.themeStats[q.theme] = { correct: 0, total: 0 };
+      }
+      s.themeStats[q.theme].total += 1;
+      recordQuestionResult(q.theme, isCorrect);
+
+      const buttons = document.querySelectorAll('#options-container button');
+      buttons.forEach((btn, idx) => {
+        btn.disabled = true;
+        if (idx === q.answerIndex) {
+          btn.className = 'option-card w-full rounded-2xl border-2 border-emerald-400 bg-emerald-950/70 px-4 py-3.5 text-left flex items-center gap-3';
+        } else if (idx === selectedIndex) {
+          btn.className = 'option-card w-full rounded-2xl border-2 border-rose-500 bg-rose-950/70 px-4 py-3.5 text-left flex items-center gap-3';
+        } else {
+          btn.classList.add('opacity-50');
+        }
+      });
+
+      let earnedPoints = 0;
+      const feedbackTitle = document.getElementById('feedback-title');
+      const feedbackPoints = document.getElementById('feedback-points');
+
+      if (isCorrect) {
+        s.streak += 1;
+        s.correctCount += 1;
+        s.themeStats[q.theme].correct += 1;
+        const streakBonus = Math.min(50, (s.streak - 1) * 10);
+        const rawPoints = diffObj.basePoints + streakBonus;
+        earnedPoints = s.hintUsedOnCurrent ? Math.round(rawPoints * 0.8) : rawPoints;
+        s.score += earnedPoints;
+
+        feedbackTitle.textContent = '✅ Bonne réponse !';
+        feedbackTitle.className = 'text-sm font-black text-emerald-400';
+        feedbackPoints.textContent = `+${earnedPoints} pts`;
+        feedbackPoints.className = 'text-xs font-black text-emerald-400';
+        playTone('correct');
+      } else {
+        s.streak = 0;
+        feedbackTitle.textContent = isTimeout ? '⏰ Temps écoulé !' : '❌ Mauvaise réponse';
+        feedbackTitle.className = 'text-sm font-black text-rose-400';
+        feedbackPoints.textContent = '+0 pts';
+        feedbackPoints.className = 'text-xs font-black text-slate-400';
+        playTone('wrong');
+      }
+
+      document.getElementById('game-streak-badge').textContent = `🔥 ${s.streak}`;
+      document.getElementById('game-score-badge').textContent = `${s.score} pts`;
+      document.getElementById('feedback-explanation').textContent = q.explanation;
+      document.getElementById('feedback-box').classList.remove('hidden');
+
+      s.index += 1;
+    }
+
+    function finishGame() {
+      const s = state.session;
+      if (!s) return;
+      stopTimer();
+
+      const profile = getActiveProfile();
+      const xpResult = addEarnedXp(s.score);
+      const totalAnswered = s.index;
+      const pct = totalAnswered > 0 ? Math.round((s.correctCount / totalAnswered) * 100) : 0;
+
+      document.getElementById('summary-subtitle').textContent = `Joueur : ${profile.name} • ${pct} % de réussite`;
+      document.getElementById('summary-score').textContent = `${s.score} pts`;
+      document.getElementById('summary-accuracy').textContent = `${s.correctCount} / ${totalAnswered} bonnes réponses`;
+      document.getElementById('summary-rank-status').textContent = xpResult.leveledUp
+        ? `🎉 Nouveau grade débloqué : ${xpResult.current.icon} ${xpResult.current.title} (Rang ${xpResult.current.level}) !`
+        : `${xpResult.current.icon} ${xpResult.current.title} • ${profile.xp.toLocaleString('fr-FR')} XP`;
+
+      const breakdown = document.getElementById('summary-themes-breakdown');
+      breakdown.innerHTML = '';
+      Object.entries(s.themeStats).forEach(([tId, stat]) => {
+        const tObj = THEMES.find(t => t.id === tId);
+        if (!tObj) return;
+        const tPct = stat.total > 0 ? Math.round((stat.correct / stat.total) * 100) : 0;
+        const card = document.createElement('div');
+        card.className = 'rounded-xl border border-slate-800 bg-slate-950/70 px-3 py-2 flex items-center justify-between text-xs';
+        card.innerHTML = `<span class="font-bold text-slate-200 truncate">${tObj.icon} ${tObj.name}</span><span class="font-black text-indigo-300">${stat.correct}/${stat.total} (${tPct}%)</span>`;
+        breakdown.appendChild(card);
+      });
+
+      switchView('summary');
+    }
+
+    function renderThemesGrid() {
+      const grid = document.getElementById('themes-grid');
+      if (!grid) return;
+      grid.innerHTML = '';
+      THEMES.forEach(theme => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'btn-3d rounded-2xl border border-slate-800 bg-slate-900/85 p-3.5 text-left hover:border-indigo-400/60 hover:bg-slate-800/90 flex items-center gap-2.5';
+        btn.innerHTML = `
+          <span class="text-2xl">${theme.icon}</span>
+          <div class="min-w-0">
+            <div class="truncate text-xs sm:text-sm font-extrabold text-white">${theme.name}</div>
+            <div class="text-[10px] font-semibold text-slate-400">1 000 questions</div>
+          </div>
+        `;
+        btn.addEventListener('click', () => startSession({ mode: 'single', themeId: theme.id }));
+        grid.appendChild(btn);
+      });
+    }
+
+    // =========================================================================
+    // 6. ÉVÉNEMENTS & INITIALISATION
+    // =========================================================================
+    function bindEvents() {
+      document.getElementById('home-logo-btn').addEventListener('click', () => switchView('setup'));
+      document.getElementById('toast-close').addEventListener('click', () => {
+        document.getElementById('toast-banner').classList.add('hidden');
+      });
+
+      document.getElementById('reset-history-btn').addEventListener('click', resetAntiRepeatHistory);
+      document.getElementById('toggle-sound-btn').addEventListener('click', (e) => {
+        state.soundEnabled = !state.soundEnabled;
+        e.currentTarget.textContent = state.soundEnabled ? '🔊' : '🔇';
+      });
+
+      // Profils joueurs
       document.getElementById('toggle-add-profile-btn').addEventListener('click', () => {
         const form = document.getElementById('add-profile-form');
         form.classList.toggle('hidden');
@@ -1466,44 +2087,75 @@
         }
       });
 
-      document.getElementById('toggle-profile-stats-btn').addEventListener('click', () => {
-        const panel = document.getElementById('profile-theme-stats-panel');
-        const btn = document.getElementById('toggle-profile-stats-btn');
-        const isHidden = panel.classList.toggle('hidden');
-        btn.textContent = isHidden ? '📊 Détail par thème ▾' : '📊 Masquer le détail ▴';
-        playTone('click');
-      });
-
-      document.getElementById('add-profile-form').addEventListener('submit', e => {
+      document.getElementById('add-profile-form').addEventListener('submit', (e) => {
         e.preventDefault();
         const input = document.getElementById('new-profile-input');
-        createNewProfile(input.value);
+        createProfile(input.value);
         input.value = '';
         document.getElementById('add-profile-form').classList.add('hidden');
       });
 
-      document.addEventListener('keydown', e => {
-        const gameVisible = !document.getElementById('game-view').classList.contains('hidden');
-        if (!gameVisible || !state.game) return;
+      // Panneau % de réussite par thème dans le profil
+      document.getElementById('toggle-profile-stats-btn').addEventListener('click', (e) => {
+        state.showProfileStats = !state.showProfileStats;
+        const panel = document.getElementById('profile-theme-stats-panel');
+        panel.classList.toggle('hidden', !state.showProfileStats);
+        e.currentTarget.textContent = state.showProfileStats ? '📊 Détail par thème ▴' : '📊 Détail par thème ▾';
+      });
 
-        if (!state.game.answered && ['1', '2', '3', '4'].includes(e.key)) {
-          handleAnswer(parseInt(e.key, 10) - 1);
-        } else if (state.game.answered && (e.key === 'Enter' || e.key === ' ')) {
-          e.preventDefault();
-          document.getElementById('next-question-btn').click();
+      // Sélecteur de difficulté
+      document.querySelectorAll('.diff-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedDifficulty = btn.dataset.difficulty;
+          document.querySelectorAll('.diff-btn').forEach(b => {
+            b.className = 'diff-btn rounded-2xl border border-slate-700/80 bg-slate-900/80 py-2.5 px-2 text-center transition';
+          });
+          btn.className = 'diff-btn rounded-2xl border-2 border-indigo-400 bg-indigo-600/25 py-2.5 px-2 text-center transition';
+        });
+      });
+
+      // Boutons de lancement
+      document.getElementById('start-mixed-btn').addEventListener('click', () => startSession({ mode: 'mixed', themeId: 'mixed' }));
+      document.getElementById('start-marathon-btn').addEventListener('click', () => startSession({ mode: 'marathon', themeId: 'mixed' }));
+
+      // Jokers & navigation en partie
+      document.getElementById('joker-5050-btn').addEventListener('click', useJokerFiftyFifty);
+      document.getElementById('joker-time-btn').addEventListener('click', useJokerAddTime);
+      document.getElementById('joker-hint-btn').addEventListener('click', useJokerHint);
+
+      document.getElementById('next-question-btn').addEventListener('click', renderNextQuestion);
+      document.getElementById('quit-game-btn').addEventListener('click', () => {
+        if (state.session && state.session.index > 0) {
+          finishGame();
+        } else {
+          switchView('setup');
+        }
+      });
+
+      document.getElementById('replay-same-btn').addEventListener('click', () => {
+        if (state.lastConfig) startSession(state.lastConfig);
+        else switchView('setup');
+      });
+      document.getElementById('back-to-menu-btn').addEventListener('click', () => switchView('setup'));
+
+      // Raccourcis clavier (1-4 et Entrée)
+      document.addEventListener('keydown', (e) => {
+        if (document.getElementById('game-view').classList.contains('hidden')) return;
+        if (!state.session) return;
+        if (!state.session.answered && ['1', '2', '3', '4'].includes(e.key)) {
+          const idx = parseInt(e.key, 10) - 1;
+          const btn = document.querySelectorAll('#options-container button')[idx];
+          if (btn && !btn.disabled) handleAnswer(idx, false);
+        } else if (state.session.answered && e.key === 'Enter') {
+          renderNextQuestion();
         }
       });
     }
 
-    // =========================================================================
-    // 6. INITIALISATION
-    // =========================================================================
     window.addEventListener('DOMContentLoaded', () => {
-      state.questionBank = buildFullQuestionBank();
       renderProfilesBar();
-      updateAntiRepeatUI();
       updateRankUI();
-      updateDifficultyButtons();
+      updateAntiRepeatUI();
       renderThemesGrid();
       bindEvents();
     });
