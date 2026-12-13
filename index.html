@@ -560,17 +560,39 @@
           { ev: 'la signature du traité de Rome', yr: 1957 },
           { ev: 'les premiers pas de Neil Armstrong sur la Lune', yr: 1969 },
           { ev: 'la Révolution russe d’Octobre', yr: 1917 },
-          { ev: 'la proclamation de la IIIe République française', yr: 1870 }
+          { ev: 'la proclamation de la IIIe République française', yr: 1870 },
+          { ev: 'la bataille d’Austerlitz', yr: 1805 },
+          { ev: 'la bataille de Waterloo', yr: 1815 },
+          { ev: 'l’abolition définitive de l’esclavage en France', yr: 1848 },
+          { ev: 'la Déclaration universelle des droits de l’homme', yr: 1948 },
+          { ev: 'le traité de Westphalie', yr: 1648 },
+          { ev: 'la bataille de Poitiers menée par Charles Martel', yr: 732 },
+          { ev: 'le baptême de Clovis à Reims', yr: 496 },
+          { ev: 'le couronnement impérial de Charlemagne', yr: 800 },
+          { ev: 'la signature de la Magna Carta en Angleterre', yr: 1215 },
+          { ev: 'la prise de Constantinople par les Ottomans', yr: 1453 },
+          { ev: 'le débarquement allié en Normandie', yr: 1944 },
+          { ev: 'la création de la Ve République française', yr: 1958 }
         ];
         const item = events[index % events.length];
-        const centuries = ['XVe siècle', 'XVIe siècle', 'XVIIIe siècle', 'XIXe siècle', 'XXe siècle'];
-        const correctCentury = item.yr < 1500 ? 'XVe siècle' : item.yr < 1600 ? 'XVIe siècle' : item.yr < 1800 ? 'XVIIIe siècle' : item.yr < 1900 ? 'XIXe siècle' : 'XXe siècle';
-        if (index % 2 === 0) {
+        const mode = Math.floor(index / events.length) % 3;
+        if (mode === 0) {
+          const centuries = ['Ve siècle', 'VIIIe siècle', 'IXe siècle', 'XIIIe siècle', 'XVe siècle', 'XVIe siècle', 'XVIIe siècle', 'XVIIIe siècle', 'XIXe siècle', 'XXe siècle'];
+          const cIdx = Math.floor((item.yr - 1) / 100);
+          const roman = ['Ier', 'IIe', 'IIIe', 'IVe', 'Ve', 'VIe', 'VIIe', 'VIIIe', 'IXe', 'Xe', 'XIe', 'XIIe', 'XIIIe', 'XIVe', 'XVe', 'XVIe', 'XVIIe', 'XVIIIe', 'XIXe', 'XXe'][cIdx] + ' siècle';
           return {
             q: `Au cours de quel siècle s’est déroulée ${item.ev} ?`,
-            a: correctCentury,
-            d: centuries.filter(c => c !== correctCentury).slice(0, 3),
-            exp: `${item.ev.charAt(0).toUpperCase() + item.ev.slice(1)} a eu lieu en ${item.yr} (${correctCentury}).`
+            a: roman,
+            d: centuries.filter(c => c !== roman).slice(0, 3),
+            exp: `${item.ev.charAt(0).toUpperCase() + item.ev.slice(1)} a eu lieu en ${item.yr} (${roman}).`
+          };
+        }
+        if (mode === 1) {
+          return {
+            q: `En quelle année exacte a eu lieu ${item.ev} ?`,
+            a: `${item.yr}`,
+            d: [`${item.yr - 12}`, `${item.yr + 9}`, `${item.yr + 21}`],
+            exp: `${item.ev.charAt(0).toUpperCase() + item.ev.slice(1)} date de ${item.yr}.`
           };
         }
         return {
@@ -583,24 +605,28 @@
 
       if (themeId === 'geographie') {
         const pairs = [
-          { country: 'la Norvège', cap: 'Oslo', wrong: ['Stockholm', 'Helsinki', 'Copenhague'] },
-          { country: 'la Suède', cap: 'Stockholm', wrong: ['Oslo', 'Riga', 'Tallinn'] },
-          { country: 'la Finlande', cap: 'Helsinki', wrong: ['Oslo', 'Stockholm', 'Vilnius'] },
-          { country: 'la Pologne', cap: 'Varsovie', wrong: ['Prague', 'Cracovie', 'Budapest'] },
-          { country: 'la Hongrie', cap: 'Budapest', wrong: ['Bucarest', 'Vienne', 'Sofia'] },
-          { country: 'la Roumanie', cap: 'Bucarest', wrong: ['Budapest', 'Belgrade', 'Chisinau'] },
-          { country: 'le Pérou', cap: 'Lima', wrong: ['Quito', 'La Paz', 'Bogota'] },
-          { country: 'la Colombie', cap: 'Bogota', wrong: ['Caracas', 'Lima', 'Quito'] },
-          { country: 'le Chili', cap: 'Santiago', wrong: ['Buenos Aires', 'Montevideo', 'Lima'] },
-          { country: 'l’Argentine', cap: 'Buenos Aires', wrong: ['Santiago', 'Montevideo', 'Asuncion'] },
-          { country: 'le Maroc', cap: 'Rabat', wrong: ['Casablanca', 'Marrakech', 'Fès'] },
-          { country: 'la Thaïlande', cap: 'Bangkok', wrong: ['Hanoï', 'Manille', 'Jakarta'] },
-          { country: 'le Vietnam', cap: 'Hanoï', wrong: ['Bangkok', 'Phnom Penh', 'Vientiane'] },
-          { country: 'la Corée du Sud', cap: 'Séoul', wrong: ['Busan', 'Tokyo', 'Taipei'] },
-          { country: 'la Nouvelle-Zélande', cap: 'Wellington', wrong: ['Auckland', 'Canberra', 'Sydney'] }
+          { country: 'la Norvège', cap: 'Oslo', cont: 'Europe', wrong: ['Stockholm', 'Helsinki', 'Copenhague'] },
+          { country: 'la Suède', cap: 'Stockholm', cont: 'Europe', wrong: ['Oslo', 'Riga', 'Tallinn'] },
+          { country: 'la Finlande', cap: 'Helsinki', cont: 'Europe', wrong: ['Oslo', 'Stockholm', 'Vilnius'] },
+          { country: 'la Pologne', cap: 'Varsovie', cont: 'Europe', wrong: ['Prague', 'Cracovie', 'Budapest'] },
+          { country: 'la Hongrie', cap: 'Budapest', cont: 'Europe', wrong: ['Bucarest', 'Vienne', 'Sofia'] },
+          { country: 'la Roumanie', cap: 'Bucarest', cont: 'Europe', wrong: ['Budapest', 'Belgrade', 'Chisinau'] },
+          { country: 'le Pérou', cap: 'Lima', cont: 'Amérique du Sud', wrong: ['Quito', 'La Paz', 'Bogota'] },
+          { country: 'la Colombie', cap: 'Bogota', cont: 'Amérique du Sud', wrong: ['Caracas', 'Lima', 'Quito'] },
+          { country: 'le Chili', cap: 'Santiago', cont: 'Amérique du Sud', wrong: ['Buenos Aires', 'Montevideo', 'Lima'] },
+          { country: 'l’Argentine', cap: 'Buenos Aires', cont: 'Amérique du Sud', wrong: ['Santiago', 'Montevideo', 'Asuncion'] },
+          { country: 'le Maroc', cap: 'Rabat', cont: 'Afrique', wrong: ['Casablanca', 'Marrakech', 'Fès'] },
+          { country: 'le Sénégal', cap: 'Dakar', cont: 'Afrique', wrong: ['Bamako', 'Conakry', 'Abidjan'] },
+          { country: 'le Kenya', cap: 'Nairobi', cont: 'Afrique', wrong: ['Kampala', 'Dodoma', 'Addis-Abeba'] },
+          { country: 'la Thaïlande', cap: 'Bangkok', cont: 'Asie', wrong: ['Hanoï', 'Manille', 'Jakarta'] },
+          { country: 'le Vietnam', cap: 'Hanoï', cont: 'Asie', wrong: ['Bangkok', 'Phnom Penh', 'Vientiane'] },
+          { country: 'la Corée du Sud', cap: 'Séoul', cont: 'Asie', wrong: ['Busan', 'Tokyo', 'Taipei'] },
+          { country: 'l’Indonésie', cap: 'Jakarta', cont: 'Asie', wrong: ['Kuala Lumpur', 'Manille', 'Singapour'] },
+          { country: 'la Nouvelle-Zélande', cap: 'Wellington', cont: 'Océanie', wrong: ['Auckland', 'Canberra', 'Sydney'] }
         ];
         const p = pairs[index % pairs.length];
-        if (index % 2 === 0) {
+        const mode = Math.floor(index / pairs.length) % 3;
+        if (mode === 0) {
           return {
             q: `Quelle est la capitale de ${p.country} ?`,
             a: p.cap,
@@ -608,12 +634,204 @@
             exp: `${p.cap} est la capitale de ${p.country}.`
           };
         }
-        const otherCountries = pairs.filter(x => x.country !== p.country).map(x => x.country).slice(0, 3);
+        if (mode === 1) {
+          const otherCountries = pairs.filter(x => x.country !== p.country).map(x => x.country).slice(0, 3);
+          return {
+            q: `De quel pays ${p.cap} est-elle la capitale ?`,
+            a: p.country.charAt(0).toUpperCase() + p.country.slice(1),
+            d: otherCountries.map(c => c.charAt(0).toUpperCase() + c.slice(1)),
+            exp: `${p.cap} est la capitale de ${p.country}.`
+          };
+        }
+        const continents = ['Europe', 'Asie', 'Afrique', 'Amérique du Sud', 'Océanie'];
         return {
-          q: `De quel pays ${p.cap} est-elle la capitale ?`,
-          a: p.country.charAt(0).toUpperCase() + p.country.slice(1),
-          d: otherCountries.map(c => c.charAt(0).toUpperCase() + c.slice(1)),
-          exp: `${p.cap} est la capitale de ${p.country}.`
+          q: `Sur quel continent se situe ${p.country} (capitale : ${p.cap}) ?`,
+          a: p.cont,
+          d: continents.filter(c => c !== p.cont).slice(0, 3),
+          exp: `${p.country.charAt(0).toUpperCase() + p.country.slice(1)} se trouve en ${p.cont}.`
+        };
+      }
+
+      if (themeId === 'sport') {
+        const olympics = [
+          { yr: 2024, city: 'Paris', country: 'France' },
+          { yr: 2021, city: 'Tokyo', country: 'Japon' },
+          { yr: 2016, city: 'Rio de Janeiro', country: 'Brésil' },
+          { yr: 2012, city: 'Londres', country: 'Royaume-Uni' },
+          { yr: 2008, city: 'Pékin', country: 'Chine' },
+          { yr: 2004, city: 'Athènes', country: 'Grèce' },
+          { yr: 2000, city: 'Sydney', country: 'Australie' },
+          { yr: 1996, city: 'Atlanta', country: 'États-Unis' },
+          { yr: 1992, city: 'Barcelone', country: 'Espagne' },
+          { yr: 1988, city: 'Séoul', country: 'Corée du Sud' },
+          { yr: 1984, city: 'Los Angeles', country: 'États-Unis' },
+          { yr: 1976, city: 'Montréal', country: 'Canada' },
+          { yr: 1968, city: 'Mexico', country: 'Mexique' },
+          { yr: 1960, city: 'Rome', country: 'Italie' },
+          { yr: 1924, city: 'Paris', country: 'France' }
+        ];
+        const sportsRules = [
+          { sport: 'le basket-ball FIBA', players: '5 joueurs', duration: '4 quart-temps de 10 min' },
+          { sport: 'le football', players: '11 joueurs', duration: '2 mi-temps de 45 min' },
+          { sport: 'le rugby à XV', players: '15 joueurs', duration: '2 mi-temps de 40 min' },
+          { sport: 'le handball', players: '7 joueurs', duration: '2 mi-temps de 30 min' },
+          { sport: 'le volley-ball', players: '6 joueurs', duration: '3 sets gagnants' },
+          { sport: 'le hockey sur glace', players: '6 joueurs', duration: '3 tiers-temps de 20 min' },
+          { sport: 'le water-polo', players: '7 joueurs', duration: '4 périodes de 8 min' },
+          { sport: 'le futsal', players: '5 joueurs', duration: '2 mi-temps de 20 min' }
+        ];
+        if (index % 2 === 0) {
+          const jo = olympics[(index / 2) % olympics.length];
+          const wrongCities = olympics.filter(o => o.city !== jo.city).map(o => o.city).slice(0, 3);
+          return {
+            q: `Quelle ville a accueilli les Jeux olympiques d’été de ${jo.yr} ?`,
+            a: jo.city,
+            d: wrongCities,
+            exp: `Les Jeux olympiques d’été ${jo.yr} ont eu lieu à ${jo.city} (${jo.country}).`
+          };
+        }
+        const sr = sportsRules[Math.floor(index / 2) % sportsRules.length];
+        const wrongPlayers = ['4 joueurs', '5 joueurs', '6 joueurs', '7 joueurs', '9 joueurs', '11 joueurs', '13 joueurs', '15 joueurs']
+          .filter(p => p !== sr.players)
+          .slice(0, 3);
+        return {
+          q: `Combien de joueurs par équipe sont alignés simultanément sur le terrain dans ${sr.sport} ?`,
+          a: sr.players,
+          d: wrongPlayers,
+          exp: `Une équipe de ${sr.sport} compte ${sr.players} sur le terrain (${sr.duration}).`
+        };
+      }
+
+      if (themeId === 'musique') {
+        const scales = [
+          { key: 'Sol majeur', sig: '1 dièse (Fa♯)', wrong: ['Aucun dièse ni bémol', '2 dièses', '1 bémol'] },
+          { key: 'Ré majeur', sig: '2 dièses (Fa♯, Do♯)', wrong: ['1 dièse', '3 dièses', '2 bémols'] },
+          { key: 'La majeur', sig: '3 dièses (Fa♯, Do♯, Sol♯)', wrong: ['2 dièses', '4 dièses', '1 bémol'] },
+          { key: 'Mi majeur', sig: '4 dièses', wrong: ['3 dièses', '5 dièses', '2 bémols'] },
+          { key: 'Fa majeur', sig: '1 bémol (Si♭)', wrong: ['1 dièse', '2 bémols', 'Aucune altération'] },
+          { key: 'Si bémol majeur', sig: '2 bémols (Si♭, Mi♭)', wrong: ['1 bémol', '3 bémols', '2 dièses'] },
+          { key: 'Mi bémol majeur', sig: '3 bémols (Si♭, Mi♭, La♭)', wrong: ['2 bémols', '4 bémols', '1 dièse'] },
+          { key: 'La mineur', sig: 'Aucune altération (0)', wrong: ['1 dièse', '1 bémol', '2 dièses'] },
+          { key: 'Mi mineur', sig: '1 dièse (Fa♯)', wrong: ['Aucune altération', '2 dièses', '1 bémol'] },
+          { key: 'Ré mineur', sig: '1 bémol (Si♭)', wrong: ['1 dièse', '2 bémols', '3 bémols'] }
+        ];
+        const works = [
+          { title: 'La Flûte enchantée', comp: 'Wolfgang Amadeus Mozart', wrong: ['Ludwig van Beethoven', 'Giuseppe Verdi', 'Richard Wagner'] },
+          { title: 'Le Lac des cygnes', comp: 'Piotr Ilitch Tchaïkovski', wrong: ['Igor Stravinsky', 'Sergueï Prokofiev', 'Antonín Dvořák'] },
+          { title: 'Carmen', comp: 'Georges Bizet', wrong: ['Camille Saint-Saëns', 'Claude Debussy', 'Hector Berlioz'] },
+          { title: 'La Symphonie du Nouveau Monde', comp: 'Antonín Dvořák', wrong: ['Johannes Brahms', 'Gustav Mahler', 'Franz Schubert'] },
+          { title: 'Le Carnaval des animaux', comp: 'Camille Saint-Saëns', wrong: ['Maurice Ravel', 'Gabriel Fauré', 'Erik Satie'] },
+          { title: 'Clair de lune (Suite bergamasque)', comp: 'Claude Debussy', wrong: ['Frédéric Chopin', 'Maurice Ravel', 'Franz Liszt'] },
+          { title: 'Les Quatre Saisons', comp: 'Antonio Vivaldi', wrong: ['Johann Sebastian Bach', 'Georg Friedrich Haendel', 'Tomaso Albinoni'] },
+          { title: 'La Chevauchée des Walkyries', comp: 'Richard Wagner', wrong: ['Richard Strauss', 'Ludwig van Beethoven', 'Johannes Brahms'] },
+          { title: 'Casse-Noisette', comp: 'Piotr Ilitch Tchaïkovski', wrong: ['Maurice Ravel', 'Claude Debussy', 'Edvard Grieg'] },
+          { title: 'Peer Gynt (Dans l’antre du roi de la montagne)', comp: 'Edvard Grieg', wrong: ['Jean Sibelius', 'Antonín Dvořák', 'Bedřich Smetana'] }
+        ];
+        if (index % 2 === 0) {
+          const sc = scales[(index / 2) % scales.length];
+          return {
+            q: `Quelle est l’armure à la clé de la tonalité de ${sc.key} ?`,
+            a: sc.sig,
+            d: sc.wrong,
+            exp: `La tonalité de ${sc.key} comporte ${sc.sig}.`
+          };
+        }
+        const wk = works[Math.floor(index / 2) % works.length];
+        return {
+          q: `Qui a composé l’œuvre musicale célèbre « ${wk.title} » ?`,
+          a: wk.comp,
+          d: wk.wrong,
+          exp: `« ${wk.title} » est une œuvre majeure de ${wk.comp}.`
+        };
+      }
+
+      if (themeId === 'francais') {
+        const verbs = [
+          { inf: 'courir', pp: 'couru', wrong: ['courut', 'couri', 'courus'] },
+          { inf: 'mourir', pp: 'mort', wrong: ['mouri', 'mouru', 'mourt'] },
+          { inf: 'peindre', pp: 'peint', wrong: ['peindu', 'peigné', 'peind'] },
+          { inf: 'craindre', pp: 'craint', wrong: ['craindu', 'craigné', 'craind'] },
+          { inf: 'écrire', pp: 'écrit', wrong: ['écri', 'écrivu', 'écris'] },
+          { inf: 'vivre', pp: 'vécu', wrong: ['vécus', 'vivu', 'vivé'] },
+          { inf: 'plaire', pp: 'plu', wrong: ['plut', 'plaisé', 'plait'] },
+          { inf: 'acquérir', pp: 'acquis', wrong: ['acquéri', 'acquéru', 'acquit'] },
+          { inf: 'mouvoir', pp: 'mû', wrong: ['mouvu', 'mué', 'mout'] },
+          { inf: 'coudre', pp: 'cousu', wrong: ['coudé', 'cousi', 'coud'] },
+          { inf: 'moudre', pp: 'moulu', wrong: ['moudé', 'moudu', 'mousu'] },
+          { inf: 'absoudre', pp: 'absous', wrong: ['absolu', 'absoudé', 'absoutte'] }
+        ];
+        const vocab = [
+          { word: 'prolixe', def: 'Qui s’exprime avec trop de mots, bavard', wrong: ['Très concis', 'Silencieux', 'Hésitant'] },
+          { word: 'taciturne', def: 'Qui parle peu, d’humeur silencieuse', wrong: ['Exubérant', 'Bavard', 'Colérique'] },
+          { word: 'perspicace', def: 'Qui saisit vite et avec finesse ce qui échappe aux autres', wrong: ['Naïf', 'Distrait', 'Indécis'] },
+          { word: 'obséquieux', def: 'D’une politesse excessive et intéressée', wrong: ['Insolent', 'Indifférent', 'Timide'] },
+          { word: 'indolent', def: 'Nonchalant, qui manque d’énergie', wrong: ['Hyperactif', 'Nerveux', 'Impulsif'] },
+          { word: 'laconique', def: 'Qui s’exprime en très peu de mots', wrong: ['Bavard', 'Lyrique', 'Confus'] },
+          { word: 'magnanime', def: 'Généreux et indulgent envers autrui', wrong: ['Rancunier', 'Avare', 'Mesquin'] },
+          { word: 'véhément', def: 'Qui s’exprime avec fougue et emportement', wrong: ['Calme', 'Apaisé', 'Flegmatique'] },
+          { word: 'ubuesque', def: 'D’un comique absurde et grotesque', wrong: ['Tragique', 'Sobre', 'Mélancolique'] },
+          { word: 'sibyllin', def: 'Mystérieux, énigmatique et difficile à comprendre', wrong: ['Limpide', 'Évident', 'Banal'] }
+        ];
+        if (index % 2 === 0) {
+          const vb = verbs[(index / 2) % verbs.length];
+          return {
+            q: `Quel est le participe passé au masculin singulier du verbe « ${vb.inf} » ?`,
+            a: vb.pp,
+            d: vb.wrong,
+            exp: `Le participe passé de « ${vb.inf} » est « ${vb.pp} ».`
+          };
+        }
+        const vc = vocab[Math.floor(index / 2) % vocab.length];
+        return {
+          q: `Que signifie l’adjectif français « ${vc.word} » ?`,
+          a: vc.def,
+          d: vc.wrong,
+          exp: `« ${vc.word.charAt(0).toUpperCase() + vc.word.slice(1)} » signifie : ${vc.def.toLowerCase()}.`
+        };
+      }
+
+      if (themeId === 'anglais') {
+        const irreg = [
+          { base: 'to teach', past: 'taught', pp: 'taught', wrong: ['teached', 'thought', 'tought'] },
+          { base: 'to catch', past: 'caught', pp: 'caught', wrong: ['catched', 'coughed', 'cought'] },
+          { base: 'to seek', past: 'sought', pp: 'sought', wrong: ['seeked', 'saught', 'sook'] },
+          { base: 'to bring', past: 'brought', pp: 'brought', wrong: ['bringed', 'bought', 'brang'] },
+          { base: 'to choose', past: 'chose', pp: 'chosen', wrong: ['choosed', 'chosed', 'choose'] },
+          { base: 'to freeze', past: 'froze', pp: 'frozen', wrong: ['freezed', 'frozed', 'frose'] },
+          { base: 'to steal', past: 'stole', pp: 'stolen', wrong: ['stealed', 'stoled', 'stallen'] },
+          { base: 'to hide', past: 'hid', pp: 'hidden', wrong: ['hided', 'hidded', 'hode'] },
+          { base: 'to shake', past: 'shook', pp: 'shaken', wrong: ['shaked', 'shooked', 'shoken'] },
+          { base: 'to forbid', past: 'forbade', pp: 'forbidden', wrong: ['forbidded', 'forbadeed', 'forbid'] },
+          { base: 'to withdraw', past: 'withdrew', pp: 'withdrawn', wrong: ['withdrawed', 'withdrewed', 'withdrown'] },
+          { base: 'to swear', past: 'swore', pp: 'sworn', wrong: ['sweared', 'swored', 'swarn'] }
+        ];
+        const idioms = [
+          { en: 'Under the weather', fr: 'Se sentir patraque / légèrement malade', wrong: ['Sous la pluie', 'Très en colère', 'En avance'] },
+          { en: 'Cost an arm and a leg', fr: 'Coûter les yeux de la tête / très cher', wrong: ['Être gratuit', 'Se blesser', 'Faire du sport'] },
+          { en: 'Hit the nail on the head', fr: 'Mettre dans le mille / viser juste', wrong: ['Se tromper lourdement', 'Bricoler', 'Perdre patience'] },
+          { en: 'Spill the beans', fr: 'Vendre la mèche / révéler un secret', wrong: ['Renverser son repas', 'Cuisiner', 'Garder le silence'] },
+          { en: 'Let the cat out of the bag', fr: 'Dévoiler un secret par inadvertance', wrong: ['Adopter un animal', 'Ouvrir une valise', 'Partir en voyage'] },
+          { en: 'Burn the midnight oil', fr: 'Travailler ou étudier tard dans la nuit', wrong: ['Allumer un feu', 'Économiser l’énergie', 'Dormir tôt'] },
+          { en: 'Beat around the bush', fr: 'Tourner autour du pot', wrong: ['Aller droit au but', 'Jardiner', 'Courir vite'] },
+          { en: 'Call it a day', fr: 'Arrêter le travail pour la journée', wrong: ['Commencer tôt', 'Prendre rendez-vous', 'Fêter un anniversaire'] },
+          { en: 'A blessing in disguise', fr: 'Un mal pour un bien', wrong: ['Un déguisement', 'Une malchance totale', 'Un cadeau empoisonné'] },
+          { en: 'On the fence', fr: 'Indécis / hésitant entre deux choix', wrong: ['En danger', 'Très décidé', 'À la campagne'] }
+        ];
+        if (index % 2 === 0) {
+          const vb = irreg[(index / 2) % irreg.length];
+          return {
+            q: `Quel est le prétérit (simple past) du verbe irrégulier anglais « ${vb.base} » ?`,
+            a: vb.past,
+            d: vb.wrong,
+            exp: `Conjugaison : ${vb.base} – ${vb.past} – ${vb.pp}.`
+          };
+        }
+        const idm = idioms[Math.floor(index / 2) % idioms.length];
+        return {
+          q: `Que signifie l’expression idiomatique anglaise « ${idm.en} » ?`,
+          a: idm.fr,
+          d: idm.wrong,
+          exp: `« ${idm.en} » se traduit par : ${idm.fr.toLowerCase()}.`
         };
       }
 
@@ -773,7 +991,7 @@
         eligible = state.questionBank.filter(q => isStrictlyFresh(q));
       }
 
-      // 4. Ultime filet : jamais posée dans la partie en cours
+      // 4. Ultime filet : jamais posée dans la partie en cours (aucune retombée sur un sujet déjà posé dans la session)
       if (eligible.length === 0) {
         eligible = state.questionBank.filter(q => !sessionIds.has(q.id) && !sessionFps.has(q.fingerprint));
       }
