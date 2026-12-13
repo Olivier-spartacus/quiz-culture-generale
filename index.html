@@ -549,7 +549,7 @@
       nature: `<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="nat-p" width="140" height="140" patternUnits="userSpaceOnUse"><path d="M70 110 C35 90 35 45 70 25 C105 45 105 90 70 110 Z" fill="none" stroke="#22c55e" stroke-width="1.2"/><line x1="70" y1="25" x2="70" y2="115" stroke="#22c55e" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#nat-p)"/></svg>`
     };
 
-    // ==================== 3. BANQUES DE QUESTIONS (15 THÈMES) ====================
+    // ==================== 3. BANQUES DE QUESTIONS RICHES & GÉNÉRATEURS AUTHENTIQUES ====================
     const BASE_BANK = {
       geographie: [
         { d: 'facile', q: 'Quelle est la capitale de l’Australie ?', a: 'Canberra', o: ['Sydney', 'Melbourne', 'Perth'], e: 'Canberra a été choisie en 1908 comme compromis entre Sydney et Melbourne.' },
@@ -558,15 +558,20 @@
         { d: 'facile', q: 'Quel océan borde la côte ouest de la France ?', a: 'Océan Atlantique', o: ['Océan Indien', 'Océan Pacifique', 'Océan Arctique'], e: 'La façade atlantique française s’étend de la Bretagne au Pays basque.' },
         { d: 'facile', q: 'Quel est le plus petit État indépendant du monde ?', a: 'Le Vatican', o: ['Monaco', 'Saint-Marin', 'Le Liechtenstein'], e: 'Le Vatican couvre 0,44 km² au cœur de Rome.' },
         { d: 'facile', q: 'Sur quel continent se situe le désert d’Atacama ?', a: 'Amérique du Sud', o: ['Afrique', 'Asie', 'Océanie'], e: 'Situé au Chili, c’est l’un des déserts les plus arides de la planète.' },
+        { d: 'facile', q: 'Quelle chaîne de montagnes sépare naturellement la France de l’Espagne ?', a: 'Les Pyrénées', o: ['Les Alpes', 'Le Jura', 'Les Vosges'], e: 'Les Pyrénées s’étendent sur 430 km de l’Atlantique à la Méditerranée.' },
+        { d: 'facile', q: 'Quel est le plus grand pays du monde par sa superficie ?', a: 'La Russie', o: ['Le Canada', 'La Chine', 'Les États-Unis'], e: 'La Russie couvre plus de 17 millions de km² sur deux continents.' },
         { d: 'moyen', q: 'Quel détroit sépare l’Espagne du Maroc ?', a: 'Détroit de Gibraltar', o: ['Détroit d’Ormuz', 'Détroit de Béring', 'Détroit du Bosphore'], e: 'Large d’environ 14 km, il relie l’océan Atlantique à la mer Méditerranée.' },
         { d: 'moyen', q: 'Quelle est la capitale du Canada ?', a: 'Ottawa', o: ['Toronto', 'Montréal', 'Vancouver'], e: 'Ottawa est située en Ontario, à la frontière avec le Québec.' },
         { d: 'moyen', q: 'Quel désert couvre une grande partie du nord de l’Afrique ?', a: 'Le Sahara', o: ['Le Gobi', 'Le Kalahari', 'L’Atacama'], e: 'Le Sahara est le plus vaste désert chaud du monde.' },
         { d: 'moyen', q: 'Quel fleuve traverse Paris, Rouen et Le Havre ?', a: 'La Seine', o: ['La Loire', 'Le Rhône', 'La Garonne'], e: 'La Seine mesure 777 km et se jette dans la Manche.' },
         { d: 'moyen', q: 'Quel pays a pour capitale Reykjavik ?', a: 'L’Islande', o: ['La Norvège', 'La Finlande', 'Le Danemark'], e: 'Reykjavik est la capitale la plus septentrionale d’un État souverain.' },
+        { d: 'moyen', q: 'Quel canal relie la mer Méditerranée à la mer Rouge ?', a: 'Le canal de Suez', o: ['Le canal de Panama', 'Le canal de Kiel', 'Le canal de Corinthe'], e: 'Inauguré en 1869 en Égypte, il évite de contourner l’Afrique.' },
+        { d: 'moyen', q: 'Quel est le point culminant de l’Union européenne ?', a: 'Le mont Blanc', o: ['Le mont Elbrouz', 'Le Cervin', 'Le Mulhacén'], e: 'Le mont Blanc culmine à 4 806 mètres dans les Alpes.' },
         { d: 'difficile', q: 'Quel pays possède le plus grand nombre d’îles au monde ?', a: 'La Suède', o: ['L’Indonésie', 'Les Philippines', 'La Norvège'], e: 'La Suède compte plus de 267 000 îles.' },
         { d: 'difficile', q: 'Quelle est la capitale du Kazakhstan ?', a: 'Astana', o: ['Almaty', 'Tachkent', 'Bichkek'], e: 'Astana (brièvement appelée Nour-Soultan) est la capitale depuis 1997.' },
         { d: 'difficile', q: 'Quel lac d’Asie centrale est le plus profond du monde ?', a: 'Le lac Baïkal', o: ['La mer Caspienne', 'Le lac Balkhach', 'Le lac Issyk-Koul'], e: 'Situé en Sibérie, le lac Baïkal atteint 1 642 mètres de profondeur.' },
-        { d: 'difficile', q: 'Quel pays d’Afrique est entièrement enclavé à l’intérieur de l’Afrique du Sud ?', a: 'Le Lesotho', o: ['L’Eswatini', 'Le Botswana', 'La Namibie'], e: 'Le Lesotho est surnommé le « royaume dans le ciel » en raison de son altitude.' }
+        { d: 'difficile', q: 'Quel pays d’Afrique est entièrement enclavé à l’intérieur de l’Afrique du Sud ?', a: 'Le Lesotho', o: ['L’Eswatini', 'Le Botswana', 'La Namibie'], e: 'Le Lesotho est surnommé le « royaume dans le ciel » en raison de son altitude.' },
+        { d: 'difficile', q: 'Quelle mer intérieure borde l’Ouzbékistan et le Kazakhstan ?', a: 'La mer d’Aral', o: ['La mer Noire', 'La mer Morte', 'La mer d’Azov'], e: 'La mer d’Aral a perdu la majeure partie de sa superficie depuis les années 1960.' }
       ],
       histoire: [
         { d: 'facile', q: 'En quelle année a eu lieu la prise de la Bastille ?', a: '1789', o: ['1792', '1804', '1848'], e: 'Le 14 juillet 1789 marque le début de la Révolution française.' },
@@ -574,13 +579,17 @@
         { d: 'facile', q: 'Quelle civilisation a construit les pyramides de Gizeh ?', a: 'Les Égyptiens', o: ['Les Romains', 'Les Mayas', 'Les Grecs'], e: 'Les grandes pyramides ont été édifiées sous l’Ancien Empire égyptien.' },
         { d: 'facile', q: 'Quel empereur romain a donné son nom au mois de juillet ?', a: 'Jules César', o: ['Auguste', 'Néron', 'Trajan'], e: 'Le mois « Julius » a été nommé en hommage à Jules César.' },
         { d: 'facile', q: 'Quelle héroïne française a libéré Orléans en 1429 ?', a: 'Jeanne d’Arc', o: ['Aliénor d’Aquitaine', 'Blanche de Castille', 'Anne de Bretagne'], e: 'Jeanne d’Arc a permis le sacre de Charles VII à Reims.' },
+        { d: 'facile', q: 'Quel célèbre paquebot a fait naufrage en avril 1912 après avoir heurté un iceberg ?', a: 'Le Titanic', o: ['Le Lusitania', 'Le France', 'Le Queen Mary'], e: 'Le Titanic a coulé dans l’Atlantique Nord lors de son voyage inaugural.' },
         { d: 'moyen', q: 'En quelle année le mur de Berlin est-il tombé ?', a: '1989', o: ['1985', '1991', '1979'], e: 'Le mur de Berlin est tombé dans la nuit du 9 novembre 1989.' },
         { d: 'moyen', q: 'Quel roi de France était surnommé le « Roi-Soleil » ?', a: 'Louis XIV', o: ['Louis XVI', 'François Ier', 'Henri IV'], e: 'Louis XIV a régné pendant 72 ans et fait bâtir Versailles.' },
         { d: 'moyen', q: 'Qui a découvert l’Amérique en 1492 pour la couronne d’Espagne ?', a: 'Christophe Colomb', o: ['Vasco de Gama', 'Fernand de Magellan', 'Jacques Cartier'], e: 'Christophe Colomb débarque aux Bahamas le 12 octobre 1492.' },
         { d: 'moyen', q: 'Quel traité de 1919 a officiellement mis fin à la Première Guerre mondiale avec l’Allemagne ?', a: 'Le traité de Versailles', o: ['Le traité de Rome', 'Le traité de Maastricht', 'Le traité d’Utrecht'], e: 'Il a été signé le 28 juin 1919 dans la galerie des Glaces.' },
+        { d: 'moyen', q: 'Quel chef gaulois a mené la résistance contre Jules César à Alésia en 52 av. J.-C. ?', a: 'Vercingétorix', o: ['Ambiorix', 'Brennos', 'Diviciacos'], e: 'Vercingétorix a fédéré les tribus gauloises avant sa reddition à Alésia.' },
+        { d: 'moyen', q: 'Quel président américain a aboli l’esclavage aux États-Unis en 1865 ?', a: 'Abraham Lincoln', o: ['George Washington', 'Thomas Jefferson', 'Theodore Roosevelt'], e: 'Abraham Lincoln était le 16e président des États-Unis.' },
         { d: 'difficile', q: 'Quelle bataille de 1815 met définitivement fin au règne de Napoléon Ier ?', a: 'Waterloo', o: ['Austerlitz', 'Iéna', 'Trafalgar'], e: 'Napoléon est vaincu à Waterloo le 18 juin 1815.' },
         { d: 'difficile', q: 'En quelle année fut signé l’édit de Nantes par Henri IV ?', a: '1598', o: ['1515', '1610', '1685'], e: 'L’édit de Nantes accorde la liberté de culte aux protestants.' },
-        { d: 'difficile', q: 'Quel navigateur portugais a commandé la première circumnavigation du globe ?', a: 'Fernand de Magellan', o: ['Bartolomeu Dias', 'Pedro Álvares Cabral', 'Amerigo Vespucci'], e: 'L’expédition partie en 1519 est achevée en 1522 par Juan Sebastián Elcano.' }
+        { d: 'difficile', q: 'Quel navigateur portugais a commandé la première circumnavigation du globe ?', a: 'Fernand de Magellan', o: ['Bartolomeu Dias', 'Pedro Álvares Cabral', 'Amerigo Vespucci'], e: 'L’expédition partie en 1519 est achevée en 1522 par Juan Sebastián Elcano.' },
+        { d: 'difficile', q: 'En quelle année la Déclaration universelle des droits de l’homme a-t-elle été adoptée à Paris ?', a: '1948', o: ['1945', '1950', '1957'], e: 'Elle a été adoptée par l’Assemblée générale de l’ONU au palais de Chaillot le 10 décembre 1948.' }
       ],
       sport: [
         { d: 'facile', q: 'Combien de joueurs composent une équipe de football sur le terrain ?', a: '11', o: ['9', '10', '12'], e: 'Chaque équipe aligne 10 joueurs de champ et 1 gardien de but.' },
@@ -588,32 +597,41 @@
         { d: 'facile', q: 'De quelle couleur est le maillot du leader du Tour de France ?', a: 'Jaune', o: ['Vert', 'Blanc', 'Rose'], e: 'Le maillot jaune a été créé en 1919 en référence au journal L’Auto.' },
         { d: 'facile', q: 'Combien d’anneaux figurent sur le drapeau olympique ?', a: '5', o: ['4', '6', '7'], e: 'Les 5 anneaux entrelacés représentent les cinq continents.' },
         { d: 'facile', q: 'Dans quel sport utilise-t-on un volant au lieu d’une balle ?', a: 'Le badminton', o: ['Le squash', 'Le tennis de table', 'Le padel'], e: 'Un volant de badminton peut dépasser les 400 km/h en smash.' },
+        { d: 'facile', q: 'Quel sport pratique Teddy Riner, multiple champion olympique français ?', a: 'Le judo', o: ['La lutte', 'L’escrime', 'La boxe'], e: 'Teddy Riner évolue dans la catégorie des poids lourds (+100 kg).' },
         { d: 'moyen', q: 'Quel pays a remporté la Coupe du monde de football 2018 ?', a: 'La France', o: ['La Croatie', 'Le Brésil', 'L’Allemagne'], e: 'La France a battu la Croatie 4-2 en finale à Moscou.' },
         { d: 'moyen', q: 'Combien de points vaut un essai au rugby à XV ?', a: '5 points', o: ['3 points', '4 points', '7 points'], e: 'Un essai vaut 5 points, plus 2 points s’il est transformé.' },
         { d: 'moyen', q: 'Quelle est la distance officielle d’un marathon ?', a: '42,195 km', o: ['40,000 km', '45,195 km', '38,500 km'], e: 'Cette distance a été fixée lors des JO de Londres en 1908.' },
         { d: 'moyen', q: 'Quel athlète jamaïcain détient le record du monde du 100 m en 9,58 s ?', a: 'Usain Bolt', o: ['Yohan Blake', 'Asafa Powell', 'Carl Lewis'], e: 'Usain Bolt a établi ce record aux Mondiaux de Berlin en 2009.' },
+        { d: 'moyen', q: 'Quel basketteur américain a porté le numéro 23 aux Chicago Bulls ?', a: 'Michael Jordan', o: ['LeBron James', 'Kobe Bryant', 'Magic Johnson'], e: 'Michael Jordan a remporté 6 titres NBA avec les Chicago Bulls.' },
+        { d: 'moyen', q: 'Quel pays a remporté la Coupe du monde de rugby 2023 en France ?', a: 'L’Afrique du Sud', o: ['La Nouvelle-Zélande', 'L’Irlande', 'La France'], e: 'Les Springboks ont battu les All Blacks 12-11 en finale.' },
         { d: 'difficile', q: 'Quel nageur détient le record absolu de 28 médailles olympiques ?', a: 'Michael Phelps', o: ['Ian Thorpe', 'Mark Spitz', 'Léon Marchand'], e: 'Michael Phelps a remporté 23 médailles d’or olympiques.' },
         { d: 'difficile', q: 'Quel pilote de Formule 1 a remporté 7 titres mondiaux avec Ferrari et Benetton ?', a: 'Michael Schumacher', o: ['Ayrton Senna', 'Alain Prost', 'Sebastian Vettel'], e: 'Michael Schumacher a décroché 5 titres consécutifs avec Ferrari (2000-2004).' },
-        { d: 'difficile', q: 'Quel joueur de tennis a remporté 14 fois le tournoi de Roland-Garros ?', a: 'Rafael Nadal', o: ['Roger Federer', 'Novak Djokovic', 'Björn Borg'], e: 'Rafael Nadal est surnommé le « roi de la terre battue ».' }
+        { d: 'difficile', q: 'Quel joueur de tennis a remporté 14 fois le tournoi de Roland-Garros ?', a: 'Rafael Nadal', o: ['Roger Federer', 'Novak Djokovic', 'Björn Borg'], e: 'Rafael Nadal est surnommé le « roi de la terre battue ».' },
+        { d: 'difficile', q: 'Quel nageur français a remporté 4 médailles d’or individuelles aux JO de Paris 2024 ?', a: 'Léon Marchand', o: ['Florent Manaudou', 'Yannick Agnel', 'Alain Bernard'], e: 'Léon Marchand a triomphé sur 200 m papillon, 200 m brasse, 200 m 4 nages et 400 m 4 nages.' }
       ],
       musique: [
         { d: 'facile', q: 'Combien de cordes possède une guitare classique standard ?', a: '6', o: ['4', '5', '8'], e: 'Une guitare classique possède 6 cordes accordées en Mi-La-Ré-Sol-Si-Mi.' },
         { d: 'facile', q: 'Quel groupe britannique a chanté « Bohemian Rhapsody » ?', a: 'Queen', o: ['The Beatles', 'Pink Floyd', 'Led Zeppelin'], e: 'Sorti en 1975, ce morceau est écrit par Freddie Mercury.' },
         { d: 'facile', q: 'Combien de touches blanches et noires compte un piano standard ?', a: '88', o: ['76', '92', '64'], e: 'Un piano de concert comporte 52 touches blanches et 36 touches noires.' },
         { d: 'facile', q: 'Quel chanteur américain était surnommé le « King of Pop » ?', a: 'Michael Jackson', o: ['Elvis Presley', 'Prince', 'Stevie Wonder'], e: 'Son album « Thriller » (1982) est le plus vendu de l’histoire.' },
+        { d: 'facile', q: 'Quel célèbre groupe de Liverpool était composé de John, Paul, George et Ringo ?', a: 'The Beatles', o: ['The Rolling Stones', 'The Who', 'Oasis'], e: 'The Beatles est le groupe le plus vendu de l’histoire de la musique.' },
         { d: 'moyen', q: 'Quel compositeur allemand a écrit la « Symphonie n° 9 » alors qu’il était sourd ?', a: 'Ludwig van Beethoven', o: ['Wolfgang Amadeus Mozart', 'Jean-Sébastien Bach', 'Franz Schubert'], e: 'L’Ode à la joie conclut sa 9e symphonie créée en 1824.' },
         { d: 'moyen', q: 'De quel pays est originaire le groupe ABBA ?', a: 'Suède', o: ['Norvège', 'Danemark', 'Finlande'], e: 'ABBA a remporté l’Eurovision 1974 avec « Waterloo ».' },
         { d: 'moyen', q: 'Quel duo français d’électro portait des casques de robots ?', a: 'Daft Punk', o: ['Justice', 'Air', 'Kavinsky'], e: 'Thomas Bangalter et Guy-Manuel de Homem-Christo ont formé Daft Punk en 1993.' },
+        { d: 'moyen', q: 'Quel chanteur belge a interprété « Papaoutai » et « Formidable » ?', a: 'Stromae', o: ['Jacques Brel', 'Angèle', 'Damso'], e: 'Stromae (Paul Van Haver) a connu un immense succès avec l’album « Racine carrée ».' },
         { d: 'difficile', q: 'Quel compositeur italien est l’auteur des « Quatre Saisons » ?', a: 'Antonio Vivaldi', o: ['Giuseppe Verdi', 'Giacomo Puccini', 'Gioachino Rossini'], e: 'Ces quatre concertos pour violon ont été publiés en 1725.' },
-        { d: 'difficile', q: 'Quel instrument à vent utilise une anche double et donne le « la » à l’orchestre ?', a: 'Le hautbois', o: ['La clarinette', 'La flûte traversière', 'Le cor anglais'], e: 'Le hautbois possède une sonorité stable idéale pour accorder l’orchestre.' }
+        { d: 'difficile', q: 'Quel instrument à vent utilise une anche double et donne le « la » à l’orchestre ?', a: 'Le hautbois', o: ['La clarinette', 'La flûte traversière', 'Le cor anglais'], e: 'Le hautbois possède une sonorité stable idéale pour accorder l’orchestre.' },
+        { d: 'difficile', q: 'Quel compositeur autrichien a écrit l’opéra « La Flûte enchantée » en 1791 ?', a: 'Wolfgang Amadeus Mozart', o: ['Joseph Haydn', 'Franz Liszt', 'Gustav Mahler'], e: '« La Flûte enchantée » fut l’un des derniers chefs-d’œuvre de Mozart.' }
       ],
       francais: [
         { d: 'facile', q: 'Qui a écrit « Les Misérables » ?', a: 'Victor Hugo', o: ['Émile Zola', 'Gustave Flaubert', 'Alexandre Dumas'], e: 'Publié en 1862, ce roman suit le destin de Jean Valjean.' },
         { d: 'facile', q: 'Combien de lettres compte l’alphabet français ?', a: '26', o: ['24', '25', '28'], e: 'L’alphabet français compte 6 voyelles et 20 consonnes.' },
         { d: 'facile', q: 'Quel est le féminin de l’adjectif « frais » ?', a: 'Fraîche', o: ['Fraisse', 'Fraie', 'Fraicheur'], e: '« Frais » devient « fraîche » au féminin.' },
+        { d: 'facile', q: 'Quel célèbre roman de Jules Verne raconte un périple autour du globe en 80 jours ?', a: 'Le Tour du monde en quatre-vingts jours', o: ['Vingt mille lieues sous les mers', 'Voyage au centre de la Terre', 'Cinq semaines en ballon'], e: 'Phileas Fogg et Passepartout relèvent ce pari en 1872.' },
         { d: 'moyen', q: 'Quelle figure de style consiste à exagérer une idée (« mourir de rire ») ?', a: 'L’hyperbole', o: ['La litote', 'L’oxymore', 'La métaphore'], e: 'L’hyperbole amplifie fortement la réalité pour frapper l’esprit.' },
         { d: 'moyen', q: 'Qui est l’auteur du roman « Le Petit Prince » ?', a: 'Antoine de Saint-Exupéry', o: ['Albert Camus', 'Jules Verne', 'Marcel Pagnol'], e: 'Publié en 1943, c’est l’un des livres les plus traduits au monde.' },
         { d: 'moyen', q: 'Qui a écrit « Les Trois Mousquetaires » et « Le Comte de Monte-Cristo » ?', a: 'Alexandre Dumas', o: ['Honoré de Balzac', 'Stendhal', 'Jules Verne'], e: 'Alexandre Dumas est l’un des maîtres du roman d’aventures historique.' },
+        { d: 'moyen', q: 'Quel écrivain français prix Nobel de littérature a écrit « L’Étranger » en 1942 ?', a: 'Albert Camus', o: ['Jean-Paul Sartre', 'André Malraux', 'Boris Vian'], e: '« L’Étranger » débute par la célèbre phrase « Aujourd’hui, maman est morte ».' },
         { d: 'difficile', q: 'Comment appelle-t-on un mot qui se lit dans les deux sens comme « kayak » ?', a: 'Un palindrome', o: ['Un anagramme', 'Un néologisme', 'Un homonyme'], e: 'Un palindrome se lit identiquement de gauche à droite et de droite à gauche.' },
         { d: 'difficile', q: 'Quel recueil de poèmes Charles Baudelaire a-t-il publié en 1857 ?', a: 'Les Fleurs du mal', o: ['Alcools', 'Paroles', 'Les Contemplations'], e: '« Les Fleurs du mal » est une œuvre majeure de la poésie moderne.' }
       ],
@@ -622,9 +640,11 @@
         { d: 'facile', q: 'Quel raccourci clavier permet de copier une sélection sur Windows ?', a: 'Ctrl + C', o: ['Ctrl + V', 'Ctrl + X', 'Ctrl + Z'], e: 'Ctrl + C copie l’élément sélectionné dans le presse-papiers.' },
         { d: 'facile', q: 'Quel système d’exploitation mobile est développé par Google ?', a: 'Android', o: ['iOS', 'Windows Phone', 'Symbian'], e: 'Android est basé sur le noyau Linux.' },
         { d: 'facile', q: 'Que signifie l’acronyme « PDF » ?', a: 'Portable Document Format', o: ['Personal Data File', 'Public Document Folder', 'Print Digital Format'], e: 'Le format PDF a été créé par Adobe dans les années 1990.' },
+        { d: 'facile', q: 'Combien de bits composent un octet (byte) ?', a: '8 bits', o: ['4 bits', '16 bits', '32 bits'], e: 'Un octet permet de coder 256 valeurs différentes (2⁸).' },
         { d: 'moyen', q: 'Qui est considéré comme l’inventeur du World Wide Web en 1989 ?', a: 'Tim Berners-Lee', o: ['Bill Gates', 'Steve Jobs', 'Linus Torvalds'], e: 'Tim Berners-Lee a créé le Web au CERN à Genève.' },
         { d: 'moyen', q: 'Quel langage est principalement utilisé pour styliser une page web ?', a: 'CSS', o: ['Python', 'SQL', 'C++'], e: 'CSS (Cascading Style Sheets) gère la mise en page et les couleurs.' },
         { d: 'moyen', q: 'Que désigne le « phishing » (hameçonnage) en cybersécurité ?', a: 'Une fraude visant à voler des identifiants par usurpation', o: ['Un logiciel de compression vidéo', 'Une panne matérielle du disque dur', 'Un protocole de transfert de fichiers'], e: 'Le phishing utilise de faux messages officiels pour tromper la victime.' },
+        { d: 'moyen', q: 'Quel langage de requête est standardisé pour interroger une base de données relationnelle ?', a: 'SQL', o: ['HTML', 'CSS', 'JSON'], e: 'SQL signifie Structured Query Language.' },
         { d: 'difficile', q: 'Qui est reconnue comme la première programmeuse informatique de l’histoire ?', a: 'Ada Lovelace', o: ['Grace Hopper', 'Margaret Hamilton', 'Katherine Johnson'], e: 'Ada Lovelace a écrit un algorithme pour la machine analytique de Babbage au XIXe siècle.' },
         { d: 'difficile', q: 'Quel mathématicien britannique a conçu la machine décryptant Enigma ?', a: 'Alan Turing', o: ['John von Neumann', 'Claude Shannon', 'Charles Babbage'], e: 'Alan Turing est aussi le père du célèbre test d’intelligence artificielle.' }
       ],
@@ -632,53 +652,66 @@
         { d: 'facile', q: 'Comment dit-on « bibliothèque » en anglais ?', a: 'Library', o: ['Bookshop', 'Librarian', 'Magazine'], e: 'Attention au faux-ami : « bookshop » signifie librairie.' },
         { d: 'facile', q: 'Quel est le prétérit du verbe irrégulier « to go » ?', a: 'Went', o: ['Goed', 'Gone', 'Going'], e: 'Le verbe « to go » fait « went » au prétérit et « gone » au participe passé.' },
         { d: 'facile', q: 'Comment traduit-on « mercredi » en anglais ?', a: 'Wednesday', o: ['Tuesday', 'Thursday', 'Saturday'], e: '« Wednesday » tire son nom du dieu nordique Odin (Woden).' },
+        { d: 'facile', q: 'Comment dit-on « papillon » en anglais ?', a: 'Butterfly', o: ['Dragonfly', 'Ladybird', 'Grasshopper'], e: '« Butterfly » désigne un papillon.' },
         { d: 'moyen', q: 'Que signifie l’expression anglaise « Break a leg! » ?', a: 'Bonne chance !', o: ['Fais attention !', 'Dépêche-toi !', 'Casse-toi !'], e: 'C’est l’équivalent théâtral de notre « Merde ! » porte-bonheur.' },
         { d: 'moyen', q: 'Quel est le pluriel irrégulier du nom « mouse » (souris) ?', a: 'Mice', o: ['Mouses', 'Mices', 'Meese'], e: '« Mouse » devient « mice » au pluriel.' },
+        { d: 'moyen', q: 'Que signifie l’expression « It’s raining cats and dogs » ?', a: 'Il pleut des cordes', o: ['Il fait un temps radieux', 'Les animaux ont peur de l’orage', 'Il neige à gros flocons'], e: 'Cette idiome britannique décrit une pluie diluvienne.' },
         { d: 'difficile', q: 'Que signifie l’adjectif anglais « ubiquitous » ?', a: 'Omniprésent', o: ['Mystérieux', 'Temporaire', 'Fragile'], e: '« Ubiquitous » désigne ce qui est présent partout à la fois.' }
       ],
       animaux: [
         { d: 'facile', q: 'Quel est l’animal terrestre le plus rapide du monde ?', a: 'Le guépard', o: ['Le lion', 'L’antilope', 'Le lévrier'], e: 'Le guépard peut atteindre plus de 100 km/h sur de courtes distances.' },
         { d: 'facile', q: 'Quel est le plus grand mammifère vivant sur Terre ?', a: 'La baleine bleue', o: ['L’éléphant d’Afrique', 'Le cachalot', 'L’orque'], e: 'La baleine bleue peut dépasser 30 mètres de long et 150 tonnes.' },
         { d: 'facile', q: 'Combien de pattes possède une araignée ?', a: '8', o: ['6', '10', '12'], e: 'Les araignées sont des arachnides et possèdent 4 paires de pattes.' },
+        { d: 'facile', q: 'Quel ours noir et blanc d’Asie se nourrit presque exclusivement de bambou ?', a: 'Le panda géant', o: ['Le koala', 'L’ours polaire', 'Le grizzly'], e: 'Le panda géant passe jusqu’à 12 heures par jour à manger du bambou.' },
         { d: 'moyen', q: 'Combien de cœurs possède une pieuvre ?', a: '3', o: ['1', '2', '4'], e: 'La pieuvre possède deux cœurs branchiaux et un cœur systémique.' },
         { d: 'moyen', q: 'Quel reptile est célèbre pour sa capacité à changer rapidement de couleur ?', a: 'Le caméléon', o: ['L’iguane', 'Le gecko', 'Le varan'], e: 'Le caméléon change de couleur selon son humeur, la température et la lumière.' },
+        { d: 'moyen', q: 'Quel animal marin est surnommé la « licorne des mers » en raison de sa longue défense ?', a: 'Le narval', o: ['Le béluga', 'L’espadon', 'Le lamantin'], e: 'La défense du narval est en réalité une canine gauche hypertrophiée.' },
         { d: 'difficile', q: 'Quel mammifère pond des œufs en Australie ?', a: 'L’ornithorynque', o: ['Le koala', 'Le wombat', 'Le kangourou'], e: 'L’ornithorynque et l’échidné sont des monotrèmes, mammifères ovipares.' }
       ],
       jeuxvideo: [
         { d: 'facile', q: 'Quel est le métier historique de Mario créé par Nintendo ?', a: 'Plombier', o: ['Électricien', 'Cuisinier', 'Mécanicien'], e: 'Mario est devenu le plombier le plus célèbre du jeu vidéo.' },
         { d: 'facile', q: 'Dans quel jeu construit-on des mondes entièrement composés de blocs ?', a: 'Minecraft', o: ['Fortnite', 'Terraria', 'Roblox'], e: 'Minecraft a été créé par Markus Persson (Notch) en 2009.' },
         { d: 'facile', q: 'Quel hérisson bleu ultrarapide est la mascotte de Sega ?', a: 'Sonic', o: ['Tails', 'Knuckles', 'Crash Bandicoot'], e: 'Sonic the Hedgehog est apparu en 1991 sur Mega Drive.' },
+        { d: 'facile', q: 'Quel célèbre jeu de puzzle consiste à emboîter des pièces géométriques appelées tétrominos ?', a: 'Tetris', o: ['Pac-Man', 'Pong', 'Space Invaders'], e: 'Tetris a été inventé en 1984 par Alekseï Pajitnov.' },
         { d: 'moyen', q: 'Quel est le nom du héros vêtu de vert dans « The Legend of Zelda » ?', a: 'Link', o: ['Zelda', 'Ganon', 'Epona'], e: 'Zelda est le nom de la princesse d’Hyrule, tandis que le héros s’appelle Link.' },
         { d: 'moyen', q: 'Dans quel jeu de course lance-t-on des carapaces bleues sur le premier ?', a: 'Mario Kart', o: ['F-Zero', 'Gran Turismo', 'Wipeout'], e: 'La carapace à épines bleue est apparue dans Mario Kart 64.' },
+        { d: 'moyen', q: 'Quelle aventurière archéologue est l’héroïne de la saga « Tomb Raider » ?', a: 'Lara Croft', o: ['Jill Valentine', 'Samus Aran', 'Aloy'], e: 'Lara Croft est apparue pour la première fois en 1996.' },
         { d: 'difficile', q: 'En quelle année est sortie la première console PlayStation au Japon ?', a: '1994', o: ['1991', '1996', '1998'], e: 'Sony a lancé la PlayStation au Japon le 3 décembre 1994.' }
       ],
       cinema: [
         { d: 'facile', q: 'Qui a réalisé le film « Titanic » sorti en 1997 ?', a: 'James Cameron', o: ['Steven Spielberg', 'Christopher Nolan', 'Ridley Scott'], e: 'James Cameron a également réalisé « Avatar » et « Terminator ».' },
         { d: 'facile', q: 'Dans « Star Wars », qui est le père de Luke Skywalker ?', a: 'Dark Vador', o: ['Obi-Wan Kenobi', 'Han Solo', 'Yoda'], e: 'Anakin Skywalker est devenu le seigneur Sith Dark Vador.' },
         { d: 'facile', q: 'Quel sorcier porte une cicatrice en forme d’éclair sur le front ?', a: 'Harry Potter', o: ['Ron Weasley', 'Drago Malefoy', 'Frodon Sacquet'], e: 'Harry Potter a été adapté au cinéma à partir de 2001.' },
+        { d: 'facile', q: 'Quel film français sorti en 2011 réunit François Cluzet et Omar Sy ?', a: 'Intouchables', o: ['Bienvenue chez les Ch’tis', 'Le Dîner de cons', 'Amélie Poulain'], e: '« Intouchables » a attiré plus de 19 millions de spectateurs en France.' },
         { d: 'moyen', q: 'Quelle série met en scène un professeur de chimie nommé Walter White ?', a: 'Breaking Bad', o: ['Better Call Saul', 'Dexter', 'Narcos'], e: 'Walter White est incarné par Bryan Cranston.' },
-        { d: 'moyen', q: 'Dans quelle saga cinématographique suit-on les braquages de la bande du Professeur ?', a: 'La Casa de Papel', o: ['Lupin', 'Prison Break', 'Peaky Blinders'], e: 'La série espagnole « La Casa de Papel » a connu un succès mondial.' },
+        { d: 'moyen', q: 'Dans quelle série espagnole suit-on les braquages de la bande du Professeur ?', a: 'La Casa de Papel', o: ['Lupin', 'Prison Break', 'Peaky Blinders'], e: 'Les braqueurs portent des combinaisons rouges et des masques de Dalí.' },
+        { d: 'moyen', q: 'Quel réalisateur a signé la trilogie « Le Seigneur des anneaux » ?', a: 'Peter Jackson', o: ['George Lucas', 'Guillermo del Toro', 'Ridley Scott'], e: 'Les trois films ont été tournés en Nouvelle-Zélande.' },
         { d: 'difficile', q: 'Quel film sud-coréen a remporté l’Oscar du meilleur film en 2020 ?', a: 'Parasite', o: ['Oldboy', 'Dernier train pour Busan', 'Memories of Murder'], e: 'Réalisé par Bong Joon-ho, « Parasite » est le premier film non anglophone à décrocher ce prix.' }
       ],
       sciences: [
         { d: 'facile', q: 'Quelle planète est la plus proche du Soleil ?', a: 'Mercure', o: ['Vénus', 'Mars', 'Terre'], e: 'Mercure orbite à environ 58 millions de kilomètres du Soleil.' },
         { d: 'facile', q: 'Quel est le symbole chimique de l’or ?', a: 'Au', o: ['Ag', 'Or', 'Fe'], e: '« Au » vient du latin « aurum ».' },
         { d: 'facile', q: 'Quel os est le plus long du corps humain ?', a: 'Le fémur', o: ['Le tibia', 'L’humérus', 'Le radius'], e: 'Le fémur est l’os de la cuisse.' },
+        { d: 'facile', q: 'Quel gaz respirons-nous indispensable à la survie des cellules humaines ?', a: 'Le dioxygène (O2)', o: ['L’hélium', 'L’hydrogène', 'Le monoxyde de carbone'], e: 'Le dioxygène représente environ 21 % de l’air atmosphérique.' },
         { d: 'moyen', q: 'Quel organe humain produit l’insuline ?', a: 'Le pancréas', o: ['Le foie', 'La rate', 'Les reins'], e: 'Le pancréas régule la glycémie grâce à l’insuline et au glucagon.' },
         { d: 'moyen', q: 'Quelle est la plus grande planète du système solaire ?', a: 'Jupiter', o: ['Saturne', 'Uranus', 'Neptune'], e: 'Jupiter est une géante gazeuse 11 fois plus large que la Terre.' },
+        { d: 'moyen', q: 'Qui a découvert la radioactivité naturelle de l’uranium en 1896 ?', a: 'Henri Becquerel', o: ['Louis Pasteur', 'Antoine Lavoisier', 'Blaise Pascal'], e: 'Henri Becquerel a partagé le prix Nobel de physique 1903 avec Pierre et Marie Curie.' },
         { d: 'difficile', q: 'Quelle particule élémentaire porte une charge électrique négative ?', a: 'L’électron', o: ['Le proton', 'Le neutron', 'Le positron'], e: 'Les électrons gravitent autour du noyau atomique.' }
       ],
       gastronomie: [
         { d: 'facile', q: 'Quel ingrédient principal compose le guacamole ?', a: 'L’avocat', o: ['La courgette', 'Le concombre', 'Le petit pois'], e: 'Le guacamole est une spécialité mexicaine à base d’avocat écrasé.' },
         { d: 'facile', q: 'De quel pays est originaire la paella ?', a: 'Espagne', o: ['Portugal', 'Italie', 'Grèce'], e: 'La paella est originaire de la région de Valence en Espagne.' },
         { d: 'facile', q: 'Quel fromage italien râpé accompagne traditionnellement les pâtes ?', a: 'Le parmesan', o: ['La mozzarella', 'La ricotta', 'Le mascarpone'], e: 'Le Parmigiano Reggiano est affiné au minimum 12 mois.' },
+        { d: 'facile', q: 'Quel dessert italien associe biscuits imbibés de café, mascarpone et cacao ?', a: 'Le tiramisu', o: ['La panna cotta', 'Le cannolo', 'Le sabayon'], e: '« Tiramisu » signifie littéralement « remonte-moi le moral ».' },
         { d: 'moyen', q: 'Quelle épice très coûteuse est extraite des pistils d’une fleur de crocus ?', a: 'Le safran', o: ['Le curcuma', 'La cardamome', 'Le cumin'], e: 'Il faut environ 150 000 fleurs de crocus pour obtenir 1 kg de safran.' },
         { d: 'moyen', q: 'Quelle pâtisserie française est composée de pâte à choux fourrée de crème et glacée ?', a: 'L’éclair', o: ['Le mille-feuille', 'Le macaron', 'Le cannelé'], e: 'L’éclair est traditionnellement parfumé au chocolat ou au café.' },
+        { d: 'moyen', q: 'De quelle ville française la moutarde est-elle une spécialité emblématique ?', a: 'Dijon', o: ['Lyon', 'Bordeaux', 'Strasbourg'], e: 'La moutarde de Dijon est réputée depuis le Moyen Âge.' },
         { d: 'difficile', q: 'Quel fromage français bénéficie de l’appellation AOP et est affiné dans les caves de Roquefort-sur-Soulzon ?', a: 'Le Roquefort', o: ['Le Bleu d’Auvergne', 'La Fourme d’Ambert', 'Le Gorgonzola'], e: 'Le Roquefort est élaboré exclusivement à partir de lait cru de brebis.' }
       ],
       arts: [
         { d: 'facile', q: 'Qui a peint « La Joconde » ?', a: 'Léonard de Vinci', o: ['Michel-Ange', 'Raphaël', 'Botticelli'], e: 'Exposée au Louvre, elle a été peinte au début du XVIe siècle.' },
         { d: 'facile', q: 'Dans quel musée parisien peut-on admirer la pyramide de verre ?', a: 'Le Louvre', o: ['Le musée d’Orsay', 'Le Centre Pompidou', 'Le musée Rodin'], e: 'La pyramide du Louvre a été conçue par l’architecte Ieoh Ming Pei.' },
+        { d: 'facile', q: 'Quel célèbre monument indien de marbre blanc a été bâti à Agra ?', a: 'Le Taj Mahal', o: ['Le Fort Rouge', 'Le temple d’Or', 'Le Hawa Mahal'], e: 'Il a été édifié par l’empereur Shah Jahan au XVIIe siècle.' },
         { d: 'moyen', q: 'Quel peintre néerlandais a peint « La Nuit étoilée » en 1889 ?', a: 'Vincent van Gogh', o: ['Johannes Vermeer', 'Rembrandt', 'Piet Mondrian'], e: 'Van Gogh l’a peinte lors de son séjour à Saint-Rémy-de-Provence.' },
         { d: 'moyen', q: 'Quel peintre surréaliste espagnol est célèbre pour ses montres molles ?', a: 'Salvador Dalí', o: ['Joan Miró', 'Pablo Picasso', 'René Magritte'], e: 'Le tableau s’intitule « La Persistance de la mémoire » (1931).' },
         { d: 'difficile', q: 'Quel architecte catalan a conçu la Sagrada Família à Barcelone ?', a: 'Antoni Gaudí', o: ['Salvador Dalí', 'Santiago Calatrava', 'Joan Miró'], e: 'Antoni Gaudí a consacré plus de 40 ans de sa vie à cette basilique.' }
@@ -687,6 +720,7 @@
         { d: 'facile', q: 'Quel jeune pirate porte un chapeau de paille dans « One Piece » ?', a: 'Monkey D. Luffy', o: ['Roronoa Zoro', 'Naruto Uzumaki', 'Son Goku'], e: 'Créé par Eiichirō Oda, Luffy rêve de devenir le Roi des Pirates.' },
         { d: 'facile', q: 'Quel petit robot-chat bleu venu du futur est très populaire au Japon ?', a: 'Doraemon', o: ['Pikachu', 'Astro Boy', 'Totoro'], e: 'Doraemon possède une poche magique remplie de gadgets.' },
         { d: 'facile', q: 'Quel Gaulois moustachu boit de la potion magique préparée par Panoramix ?', a: 'Astérix', o: ['Obélix', 'Abraracourcix', 'Assurancetourix'], e: 'Astérix a été créé en 1959 par René Goscinny et Albert Uderzo.' },
+        { d: 'facile', q: 'Quel personnage de bande dessinée belge est un groom roux accompagné de l’écureuil Spip ?', a: 'Spirou', o: ['Tintin', 'Gaston Lagaffe', 'Boule'], e: 'Spirou a été créé en 1938 par Rob-Vel puis repris notamment par Franquin.' },
         { d: 'moyen', q: 'Quel auteur belge a créé « Les Aventures de Tintin » ?', a: 'Hergé', o: ['Franquin', 'Peyo', 'Morris'], e: 'Hergé (Georges Remi) a publié le premier album de Tintin en 1929.' },
         { d: 'moyen', q: 'Dans « Dragon Ball », comment s’appellent les sept boules de cristal réunies pour invoquer Shenron ?', a: 'Les Dragon Balls', o: ['Les Poké Balls', 'Les Fruits du Démon', 'Les Pierres d’Infinité'], e: 'Réunir les sept boules permet d’exaucer un vœu.' },
         { d: 'difficile', q: 'Dans « Death Note », quel est le nom du dieu de la mort qui accompagne Light Yagami ?', a: 'Ryuk', o: ['Rem', 'L', 'Near'], e: 'Ryuk laisse tomber son cahier dans le monde des humains par ennui.' }
@@ -695,6 +729,7 @@
         { d: 'facile', q: 'Quel gaz les plantes absorbent-elles principalement lors de la photosynthèse ?', a: 'Le dioxyde de carbone (CO2)', o: ['L’azote', 'L’hélium', 'Le méthane'], e: 'Les plantes captent le CO2 et rejettent du dioxygène.' },
         { d: 'facile', q: 'Quelle fleur jaune suit la course du Soleil durant sa croissance ?', a: 'Le tournesol', o: ['Le pissenlit', 'La jonquille', 'Le mimosa'], e: 'Ce phénomène s’appelle l’héliotropisme.' },
         { d: 'facile', q: 'Quel insecte pollinisateur produit du miel à partir du nectar des fleurs ?', a: 'L’abeille', o: ['La guêpe', 'Le frelon', 'Le bourdon'], e: 'Les abeilles jouent un rôle vital dans la pollinisation.' },
+        { d: 'facile', q: 'Quelle fleur blanche à clochettes offre-t-on traditionnellement le 1er mai ?', a: 'Le muguet', o: ['Le perce-neige', 'Le jasmin', 'Le lys'], e: 'Cette tradition remonte à la Renaissance en France.' },
         { d: 'moyen', q: 'Quel arbre produit des glands ?', a: 'Le chêne', o: ['Le hêtre', 'Le châtaignier', 'Le bouleau'], e: 'Le gland est le fruit caractéristique du chêne.' },
         { d: 'moyen', q: 'Quelle plante piquante provoque des démangeaisons au toucher mais est comestible cuite ?', a: 'L’ortie', o: ['Le houx', 'Le chardon', 'La ronce'], e: 'Ses poils urticants libèrent de l’acide formique et de l’histamine.' },
         { d: 'difficile', q: 'Comment appelle-t-on l’étude scientifique des champignons ?', a: 'La mycologie', o: ['La bryologie', 'La dendrologie', 'La pédologie'], e: 'La mycologie étudie les champignons, levures et moisissures.' }
@@ -710,48 +745,77 @@
         { d: 'facile', item: 'la capitale de l’Allemagne', ans: 'Berlin', decoys: ['Munich', 'Francfort', 'Hambourg'], exp: 'Berlin est redevenue la capitale de l’Allemagne réunifiée en 1990.' },
         { d: 'facile', item: 'la capitale du Portugal', ans: 'Lisbonne', decoys: ['Porto', 'Faro', 'Coimbra'], exp: 'Lisbonne est située à l’embouchure du Tage.' },
         { d: 'facile', item: 'la capitale de la Grèce', ans: 'Athènes', decoys: ['Thessalonique', 'Patras', 'Héraklion'], exp: 'Athènes est dominée par l’Acropole.' },
+        { d: 'facile', item: 'la capitale de la Belgique', ans: 'Bruxelles', decoys: ['Anvers', 'Bruges', 'Liège'], exp: 'Bruxelles abrite également les principales institutions de l’Union européenne.' },
+        { d: 'facile', item: 'la capitale des Pays-Bas', ans: 'Amsterdam', decoys: ['Rotterdam', 'La Haye', 'Utrecht'], exp: 'Amsterdam est célèbre pour ses canaux.' },
+        { d: 'facile', item: 'la capitale de la Pologne', ans: 'Varsovie', decoys: ['Cracovie', 'Gdańsk', 'Wrocław'], exp: 'Varsovie est traversée par la Vistule.' },
+        { d: 'facile', item: 'la capitale de l’Irlande', ans: 'Dublin', decoys: ['Cork', 'Galway', 'Belfast'], exp: 'Dublin est située sur la côte est de l’Irlande.' },
         { d: 'moyen', item: 'la capitale de la Suisse', ans: 'Berne', decoys: ['Genève', 'Zurich', 'Lausanne'], exp: 'Berne est la ville fédérale de la Suisse.' },
         { d: 'moyen', item: 'la capitale du Brésil', ans: 'Brasilia', decoys: ['Rio de Janeiro', 'São Paulo', 'Salvador'], exp: 'Brasilia a été inaugurée en 1960.' },
         { d: 'moyen', item: 'la capitale de l’Argentine', ans: 'Buenos Aires', decoys: ['Córdoba', 'Rosario', 'Mendoza'], exp: 'Buenos Aires borde l’estuaire du Río de la Plata.' },
         { d: 'moyen', item: 'la capitale de l’Égypte', ans: 'Le Caire', decoys: ['Alexandrie', 'Louxor', 'Assouan'], exp: 'Le Caire est la plus grande métropole du monde arabe.' },
         { d: 'moyen', item: 'la capitale de la Norvège', ans: 'Oslo', decoys: ['Bergen', 'Trondheim', 'Stavanger'], exp: 'Oslo se situe au fond d’un fjord au sud du pays.' },
+        { d: 'moyen', item: 'la capitale de la Finlande', ans: 'Helsinki', decoys: ['Tampere', 'Turku', 'Oulu'], exp: 'Helsinki borde le golfe de Finlande.' },
+        { d: 'moyen', item: 'la capitale de l’Autriche', ans: 'Vienne', decoys: ['Salzbourg', 'Graz', 'Innsbruck'], exp: 'Vienne est traversée par le Danube.' },
+        { d: 'moyen', item: 'la capitale de la Hongrie', ans: 'Budapest', decoys: ['Debrecen', 'Szeged', 'Pécs'], exp: 'Budapest est née de la réunion de Buda et Pest.' },
+        { d: 'moyen', item: 'la capitale du Maroc', ans: 'Rabat', decoys: ['Casablanca', 'Marrakech', 'Fès'], exp: 'Rabat est la capitale administrative du Maroc.' },
+        { d: 'moyen', item: 'la capitale de la Corée du Sud', ans: 'Séoul', decoys: ['Busan', 'Incheon', 'Daegu'], exp: 'Séoul est traversée par le fleuve Han.' },
+        { d: 'moyen', item: 'la capitale de la Thaïlande', ans: 'Bangkok', decoys: ['Chiang Mai', 'Phuket', 'Pattaya'], exp: 'Bangkok est située dans le delta de la Chao Phraya.' },
         { d: 'difficile', item: 'la capitale de la Nouvelle-Zélande', ans: 'Wellington', decoys: ['Auckland', 'Christchurch', 'Queenstown'], exp: 'Wellington est la capitale la plus méridionale du monde.' },
         { d: 'difficile', item: 'la capitale de la Turquie', ans: 'Ankara', decoys: ['Istanbul', 'Izmir', 'Antalya'], exp: 'Ankara est la capitale de la Turquie depuis 1923.' },
-        { d: 'difficile', item: 'la capitale de la Bolivie (siège du gouvernement)', ans: 'La Paz', decoys: ['Santa Cruz', 'Cochabamba', 'Potosí'], exp: 'La Paz culmine à plus de 3 600 mètres d’altitude.' }
+        { d: 'difficile', item: 'la capitale de la Bolivie (siège du gouvernement)', ans: 'La Paz', decoys: ['Santa Cruz', 'Cochabamba', 'Potosí'], exp: 'La Paz culmine à plus de 3 600 mètres d’altitude.' },
+        { d: 'difficile', item: 'la capitale du Sri Lanka (capitale administrative)', ans: 'Sri Jayawardenapura Kotte', decoys: ['Colombo', 'Kandy', 'Galle'], exp: 'Elle jouxte Colombo, la capitale économique.' },
+        { d: 'difficile', item: 'la capitale de la Birmanie (Myanmar)', ans: 'Naypyidaw', decoys: ['Rangoun', 'Mandalay', 'Bagan'], exp: 'Naypyidaw a remplacé Rangoun comme capitale en 2005.' },
+        { d: 'difficile', item: 'la capitale de la Côte d’Ivoire (capitale politique)', ans: 'Yamoussoukro', decoys: ['Abidjan', 'Bouaké', 'Korhogo'], exp: 'Yamoussoukro est la capitale officielle depuis 1983.' },
+        { d: 'difficile', item: 'la capitale du Nigeria', ans: 'Abuja', decoys: ['Lagos', 'Kano', 'Ibadan'], exp: 'Abuja est devenue capitale en 1991 à la place de Lagos.' }
       ],
       histoire: [
         { d: 'facile', item: 'le siècle de la Révolution française', ans: 'XVIIIe siècle', decoys: ['XVIIe siècle', 'XIXe siècle', 'XVIe siècle'], exp: 'La Révolution française débute en 1789 (XVIIIe siècle).' },
         { d: 'facile', item: 'l’année de l’armistice de la Première Guerre mondiale', ans: '1918', decoys: ['1914', '1939', '1945'], exp: 'L’armistice est signé le 11 novembre 1918.' },
         { d: 'facile', item: 'l’année de la fin de la Seconde Guerre mondiale en Europe', ans: '1945', decoys: ['1942', '1944', '1948'], exp: 'La capitulation allemande est signée le 8 mai 1945.' },
+        { d: 'facile', item: 'l’année du débarquement allié en Normandie', ans: '1944', decoys: ['1940', '1942', '1945'], exp: 'Le D-Day a eu lieu le 6 juin 1944.' },
+        { d: 'facile', item: 'le célèbre pharaon dont le tombeau intact fut découvert en 1922', ans: 'Toutânkhamon', decoys: ['Ramsès II', 'Khéops', 'Akhenaton'], exp: 'Howard Carter a découvert sa tombe dans la vallée des Rois.' },
         { d: 'moyen', item: 'l’année du premier pas de l’Homme sur la Lune', ans: '1969', decoys: ['1965', '1971', '1959'], exp: 'Neil Armstrong marche sur la Lune le 21 juillet 1969.' },
         { d: 'moyen', item: 'l’année du sacre de Napoléon Ier à Notre-Dame de Paris', ans: '1804', decoys: ['1799', '1812', '1815'], exp: 'Napoléon Bonaparte est sacré empereur le 2 décembre 1804.' },
         { d: 'moyen', item: 'l’année de la bataille de Marignan remportée par François Ier', ans: '1515', decoys: ['1492', '1598', '1610'], exp: 'François Ier remporte la bataille de Marignan en septembre 1515.' },
+        { d: 'moyen', item: 'l’année de l’abolition définitive de l’esclavage en France', ans: '1848', decoys: ['1789', '1815', '1870'], exp: 'Le décret a été impulsé par Victor Schœlcher en avril 1848.' },
+        { d: 'moyen', item: 'l’année de signature du traité de Rome fondateur de la CEE', ans: '1957', decoys: ['1945', '1968', '1992'], exp: 'Six pays fondateurs signent le traité de Rome le 25 mars 1957.' },
         { d: 'difficile', item: 'l’année du sacre de Charlemagne', ans: '800', decoys: ['751', '843', '987'], exp: 'Charlemagne est couronné empereur à Rome le 25 décembre 800.' },
-        { d: 'difficile', item: 'l’année de la chute de Constantinople face aux Ottomans', ans: '1453', decoys: ['1415', '1492', '1520'], exp: 'Mehmed II prend Constantinople en mai 1453.' }
+        { d: 'difficile', item: 'l’année de la chute de Constantinople face aux Ottomans', ans: '1453', decoys: ['1415', '1492', '1520'], exp: 'Mehmed II prend Constantinople en mai 1453.' },
+        { d: 'difficile', item: 'l’année de la bataille d’Azincourt durant la guerre de Cent Ans', ans: '1415', decoys: ['1346', '1429', '1453'], exp: 'Les archers anglais d’Henri V y défont la chevalerie française.' },
+        { d: 'difficile', item: 'l’année de la fondation légendaire de Rome', ans: '753 av. J.-C.', decoys: ['509 av. J.-C.', '27 av. J.-C.', '476 apr. J.-C.'], exp: 'Selon la tradition romaine, Romulus fonde Rome en 753 av. J.-C.' }
       ],
       sport: [
         { d: 'facile', item: 'le nombre de sets gagnants en finale messieurs de Wimbledon', ans: '3 sets', decoys: ['2 sets', '4 sets', '5 sets'], exp: 'Les tournois du Grand Chelem messieurs se jouent au meilleur des 5 manches.' },
         { d: 'facile', item: 'le sport dans lequel on marque un « panier à trois points »', ans: 'Le basketball', decoys: ['Le handball', 'Le volley-ball', 'Le rugby'], exp: 'Un tir réussi derrière la ligne des 6,75 m (ou 7,24 m en NBA) vaut 3 points.' },
         { d: 'facile', item: 'le nombre de joueurs d’une équipe de volley-ball sur le terrain', ans: '6 joueurs', decoys: ['5 joueurs', '7 joueurs', '9 joueurs'], exp: 'Chaque équipe aligne 6 joueurs répartis en deux lignes de 3.' },
+        { d: 'facile', item: 'le sport nautique pratiqué avec une pagaie double dans une embarcation pontée', ans: 'Le kayak', decoys: ['L’aviron', 'La voile', 'Le paddle'], exp: 'Le kayak se distingue du canoë par l’usage d’une pagaie double.' },
+        { d: 'facile', item: 'le sport de combat utilisant un fleuret, une épée ou un sabre', ans: 'L’escrime', decoys: ['Le kendo', 'La boxe française', 'Le taekwondo'], exp: 'L’escrime est l’un des sports historiques des Jeux olympiques modernes.' },
         { d: 'moyen', item: 'la ville hôte des Jeux olympiques d’été 2024', ans: 'Paris', decoys: ['Londres', 'Los Angeles', 'Tokyo'], exp: 'Paris a accueilli les JO d’été 2024.' },
         { d: 'moyen', item: 'le tournoi de tennis du Grand Chelem joué sur gazon à Londres', ans: 'Wimbledon', decoys: ['US Open', 'Open d’Australie', 'Roland-Garros'], exp: 'Wimbledon est le plus ancien tournoi de tennis au monde (1877).' },
         { d: 'moyen', item: 'le trophée décerné chaque année au meilleur footballeur mondial par France Football', ans: 'Le Ballon d’Or', decoys: ['Le Soulier d’Or', 'La Coupe Jules-Rimet', 'Le Trophée Kopa'], exp: 'Le Ballon d’Or a été créé en 1956.' },
+        { d: 'moyen', item: 'le tournoi annuel opposant six nations européennes de rugby à XV', ans: 'Le Tournoi des Six Nations', decoys: ['Le Rugby Championship', 'La Champions Cup', 'Le Top 14'], exp: 'Il réunit France, Angleterre, Irlande, Écosse, pays de Galles et Italie.' },
+        { d: 'moyen', item: 'la discipline combinant ski de fond et tir à la carabine', ans: 'Le biathlon', decoys: ['Le combiné nordique', 'Le triathlon', 'Le pentathlon moderne'], exp: 'Le biathlon demande endurance et précision sous effort.' },
         { d: 'difficile', item: 'le pays d’origine du judo', ans: 'Le Japon', decoys: ['La Chine', 'La Corée du Sud', 'La Thaïlande'], exp: 'Le judo a été fondé au Japon par Jigorō Kanō en 1882.' },
-        { d: 'difficile', item: 'le navigateur français vainqueur de deux Vendée Globe (2001 et 2009)', ans: 'Michel Desjoyeaux', decoys: ['François Gabart', 'Armel Le Cléac’h', 'Éric Tabarly'], exp: 'Michel Desjoyeaux est surnommé « le Professeur ».' }
+        { d: 'difficile', item: 'le navigateur français vainqueur de deux Vendée Globe (2001 et 2009)', ans: 'Michel Desjoyeaux', decoys: ['François Gabart', 'Armel Le Cléac’h', 'Éric Tabarly'], exp: 'Michel Desjoyeaux est surnommé « le Professeur ».' },
+        { d: 'difficile', item: 'le cycliste belge surnommé « le Cannibale » quintuple vainqueur du Tour de France', ans: 'Eddy Merckx', decoys: ['Jacques Anquetil', 'Bernard Hinault', 'Miguel Indurain'], exp: 'Eddy Merckx a remporté 34 étapes du Tour de France.' }
       ],
       musique: [
         { d: 'facile', item: 'le nombre de notes de la gamme diatonique majeure', ans: '7 notes', decoys: ['5 notes', '8 notes', '12 notes'], exp: 'Do, Ré, Mi, Fa, Sol, La, Si.' },
         { d: 'facile', item: 'la chanteuse française interprète de « La Vie en rose »', ans: 'Édith Piaf', decoys: ['Dalida', 'Barbara', 'France Gall'], exp: 'Édith Piaf a écrit les paroles de « La Vie en rose » en 1945.' },
+        { d: 'facile', item: 'l’instrument à quatre cordes frottées le plus aigu du quatuor à cordes', ans: 'Le violon', decoys: ['L’alto', 'Le violoncelle', 'La contrebasse'], exp: 'Le violon est l’instrument soliste par excellence de l’orchestre symphonique.' },
         { d: 'moyen', item: 'l’instrument principal de Frédéric Chopin', ans: 'Le piano', decoys: ['Le violon', 'Le violoncelle', 'La flûte'], exp: 'Chopin a composé presque exclusivement pour le piano.' },
         { d: 'moyen', item: 'la ville natale de Wolfgang Amadeus Mozart en Autriche', ans: 'Salzbourg', decoys: ['Vienne', 'Innsbruck', 'Graz'], exp: 'Mozart est né à Salzbourg en 1756.' },
+        { d: 'moyen', item: 'le chanteur jamaïcain légende mondiale du reggae', ans: 'Bob Marley', decoys: ['Peter Tosh', 'Jimmy Cliff', 'Sean Paul'], exp: 'Bob Marley a popularisé le reggae à travers le monde.' },
         { d: 'difficile', item: 'le compositeur de l’opéra « Carmen »', ans: 'Georges Bizet', decoys: ['Giuseppe Verdi', 'Camille Saint-Saëns', 'Jacques Offenbach'], exp: '« Carmen » a été créé à Paris en 1875.' },
         { d: 'difficile', item: 'le compositeur russe du ballet « Le Lac des cygnes »', ans: 'Piotr Ilitch Tchaïkovski', decoys: ['Igor Stravinsky', 'Sergueï Prokofiev', 'Nikolaï Rimski-Korsakov'], exp: 'Tchaïkovski a composé ce ballet en 1875-1876.' }
       ],
       francais: [
         { d: 'facile', item: 'l’auteur des « Fables » mettant en scène Le Corbeau et le Renard', ans: 'Jean de La Fontaine', decoys: ['Molière', 'Charles Perrault', 'Boileau'], exp: 'Jean de La Fontaine a publié ses Fables au XVIIe siècle.' },
-        { d: 'facile', item: 'le temps verbal utilisé dans la phrase « Demain, je partirai »', ans: 'Le futur simple', decoys: ['Le passé composé', 'L’imparfait', 'Le conditionnel présent'], e: '« Partirai » est conjugué au futur simple de l’indicatif.' },
+        { d: 'facile', item: 'le temps verbal utilisé dans la phrase « Demain, je partirai »', ans: 'Le futur simple', decoys: ['Le passé composé', 'L’imparfait', 'Le conditionnel présent'], exp: '« Partirai » est conjugué au futur simple de l’indicatif.' },
+        { d: 'facile', item: 'la nature grammaticale d’un mot qui qualifie un nom (ex. « grand », « bleu »)', ans: 'Un adjectif qualificatif', decoys: ['Un adverbe', 'Une préposition', 'Une conjonction'], exp: 'L’adjectif s’accorde en genre et en nombre avec le nom qu’il qualifie.' },
         { d: 'moyen', item: 'le dramaturge auteur de « L’Avare » et du « Malade imaginaire »', ans: 'Molière', decoys: ['Pierre Corneille', 'Jean Racine', 'Beaumarchais'], exp: 'Molière est le maître de la comédie française.' },
         { d: 'moyen', item: 'l’auteur de « Germinal » et de la fresque des Rougon-Macquart', ans: 'Émile Zola', decoys: ['Victor Hugo', 'Guy de Maupassant', 'Alphonse Daudet'], exp: 'Émile Zola est le chef de file du naturalisme.' },
+        { d: 'moyen', item: 'le poème fixe composé de deux quatrains et de deux tercets (14 vers)', ans: 'Le sonnet', decoys: ['La ballade', 'L’ode', 'L’élégie'], exp: 'Le sonnet est très utilisé par Ronsard, Du Bellay et Baudelaire.' },
         { d: 'difficile', item: 'l’auteur de « Madame Bovary »', ans: 'Gustave Flaubert', decoys: ['Honoré de Balzac', 'Stendhal', 'Guy de Maupassant'], exp: 'Publié en 1857, « Madame Bovary » est un chef-d’œuvre du réalisme.' },
         { d: 'difficile', item: 'l’auteur de « À la recherche du temps perdu »', ans: 'Marcel Proust', decoys: ['André Gide', 'Albert Camus', 'Jean-Paul Sartre'], exp: 'Cette œuvre monumentale en sept tomes a été publiée entre 1913 et 1927.' }
       ],
@@ -759,15 +823,18 @@
         { d: 'facile', item: 'le sigle désignant l’adresse unique d’une page sur le Web', ans: 'URL', decoys: ['USB', 'CPU', 'RAM'], exp: 'URL signifie Uniform Resource Locator.' },
         { d: 'facile', item: 'la mémoire vive temporaire d’un ordinateur qui s’efface à l’extinction', ans: 'La RAM', decoys: ['Le SSD', 'Le BIOS', 'La carte mère'], exp: 'RAM signifie Random Access Memory.' },
         { d: 'facile', item: 'le langage de balisage servant à structurer le contenu des pages web', ans: 'HTML', decoys: ['SQL', 'Bash', 'Swift'], exp: 'HTML signifie HyperText Markup Language.' },
+        { d: 'facile', item: 'le logiciel malveillant conçu pour infecter et endommager un système', ans: 'Un virus / malware', decoys: ['Un pare-feu', 'Un pilote (driver)', 'Un navigateur'], exp: 'Un antivirus permet de détecter et neutraliser ces menaces.' },
         { d: 'moyen', item: 'le protocole sécurisé qui chiffre les échanges entre navigateur et site web', ans: 'HTTPS', decoys: ['FTP', 'SMTP', 'HTTP'], exp: 'HTTPS utilise le chiffrement TLS/SSL.' },
         { d: 'moyen', item: 'le système qui traduit un nom de domaine (ex. google.fr) en adresse IP', ans: 'Le DNS', decoys: ['Le DHCP', 'Le VPN', 'Le NAT'], exp: 'DNS signifie Domain Name System.' },
         { d: 'moyen', item: 'le logiciel de gestion de versions décentralisé créé par Linus Torvalds', ans: 'Git', decoys: ['Docker', 'Apache', 'Redis'], exp: 'Git permet de suivre l’historique du code source.' },
+        { d: 'moyen', item: 'le format léger d’échange de données structurées utilisant accolades et paires clé-valeur', ans: 'JSON', decoys: ['JPEG', 'PNG', 'MP4'], exp: 'JSON signifie JavaScript Object Notation.' },
         { d: 'difficile', item: 'le créateur du noyau Linux en 1991', ans: 'Linus Torvalds', decoys: ['Richard Stallman', 'Ken Thompson', 'Dennis Ritchie'], exp: 'Linus Torvalds a développé la première version de Linux en Finlande.' },
         { d: 'difficile', item: 'le numéro de port réseau standard utilisé par le protocole HTTPS', ans: '443', decoys: ['80', '22', '21'], exp: 'Le port 80 est utilisé par HTTP, le port 22 par SSH et le port 443 par HTTPS.' }
       ],
       anglais: [
         { d: 'facile', item: 'la traduction anglaise du mot « parapluie »', ans: 'Umbrella', decoys: ['Raincoat', 'Cloud', 'Shadow'], exp: '« Umbrella » signifie parapluie.' },
         { d: 'facile', item: 'la traduction anglaise de « petit-déjeuner »', ans: 'Breakfast', decoys: ['Lunch', 'Dinner', 'Supper'], exp: '« Breakfast » signifie littéralement « rompre le jeûne ».' },
+        { d: 'facile', item: 'la traduction anglaise de « fraise »', ans: 'Strawberry', decoys: ['Raspberry', 'Blueberry', 'Blackberry'], exp: '« Strawberry » désigne la fraise.' },
         { d: 'moyen', item: 'le participe passé du verbe « to write »', ans: 'Written', decoys: ['Wrote', 'Writed', 'Writing'], exp: 'Write / Wrote / Written.' },
         { d: 'moyen', item: 'la traduction du faux-ami anglais « actually »', ans: 'En réalité / En fait', decoys: ['Actuellement', 'Rapidement', 'Rarement'], exp: '« Actuellement » se traduit par « currently ».' },
         { d: 'difficile', item: 'la signification de l’idiome « Once in a blue moon »', ans: 'Très rarement', decoys: ['Tous les soirs', 'À la pleine lune', 'Immédiatement'], exp: 'Cette expression désigne un événement exceptionnel.' }
@@ -775,6 +842,7 @@
       animaux: [
         { d: 'facile', item: 'le cri du cheval', ans: 'Le hennissement', decoys: ['Le mugissement', 'Le braiment', 'Le bêlement'], exp: 'Le cheval hennit.' },
         { d: 'facile', item: 'la femelle du sanglier', ans: 'La laie', decoys: ['La biche', 'La hase', 'La louve'], exp: 'Les petits du sanglier s’appellent les marcassins.' },
+        { d: 'facile', item: 'le petit de la grenouille avant sa métamorphose', ans: 'Le têtard', decoys: ['L’alevin', 'La larve', 'Le triton'], exp: 'Le têtard respire par des branchies avant de développer des poumons.' },
         { d: 'moyen', item: 'le seul continent où vivent les manchots à l’état sauvage', ans: 'L’hémisphère Sud', decoys: ['L’Arctique', 'L’Europe', 'L’Amérique du Nord'], exp: 'Les manchots vivent exclusivement dans l’hémisphère Sud.' },
         { d: 'moyen', item: 'le seul mammifère capable de voler activement', ans: 'La chauve-souris', decoys: ['L’écureuil volant', 'Le polatouche', 'Le colugo'], exp: 'Les chauves-souris appartiennent à l’ordre des chiroptères.' },
         { d: 'difficile', item: 'l’oiseau capable de voler à reculons', ans: 'Le colibri', decoys: ['L’hirondelle', 'Le martinet', 'Le martin-pêcheur'], exp: 'Le battement rapide de ses ailes permet au colibri le vol stationnaire et arrière.' }
@@ -782,6 +850,7 @@
       jeuxvideo: [
         { d: 'facile', item: 'la couleur du fantôme Blinky dans Pac-Man', ans: 'Rouge', decoys: ['Bleu', 'Rose', 'Orange'], exp: 'Blinky est le fantôme rouge qui poursuit Pac-Man.' },
         { d: 'facile', item: 'la créature jaune emblématique de la franchise Pokémon', ans: 'Pikachu', decoys: ['Salamèche', 'Bulbizarre', 'Évoli'], exp: 'Pikachu est un Pokémon de type Électrik.' },
+        { d: 'facile', item: 'le nom du frère plus grand et vêtu de vert de Mario', ans: 'Luigi', decoys: ['Wario', 'Waluigi', 'Toad'], exp: 'Luigi est apparu dès 1983 dans « Mario Bros. ».' },
         { d: 'moyen', item: 'l’éditeur français de la saga « Assassin’s Creed »', ans: 'Ubisoft', decoys: ['Electronic Arts', 'Activision', 'Square Enix'], exp: 'Ubisoft a lancé le premier Assassin’s Creed en 2007.' },
         { d: 'moyen', item: 'le créateur japonais de Mario, Zelda et Donkey Kong', ans: 'Shigeru Miyamoto', decoys: ['Hideo Kojima', 'Satoshi Tajiri', 'Masahiro Sakurai'], exp: 'Shigeru Miyamoto est l’un des créateurs majeurs de Nintendo.' },
         { d: 'difficile', item: 'le nom de la planète d’origine de Samus Aran dans Metroid', ans: 'K-2L', decoys: ['Zebes', 'Tallon IV', 'SR388'], exp: 'Samus est née sur la colonie K-2L avant d’être élevée sur Zebes.' }
@@ -789,6 +858,7 @@
       cinema: [
         { d: 'facile', item: 'le réalisateur de « Jurassic Park » et « E.T. »', ans: 'Steven Spielberg', decoys: ['George Lucas', 'Robert Zemeckis', 'Tim Burton'], exp: 'Steven Spielberg est l’un des cinéastes les plus célèbres d’Hollywood.' },
         { d: 'facile', item: 'le lionceau héros du dessin animé Disney « Le Roi Lion »', ans: 'Simba', decoys: ['Mufasa', 'Scar', 'Timon'], exp: '« Le Roi Lion » est sorti en 1994.' },
+        { d: 'facile', item: 'le bonhomme de neige magique du film Disney « La Reine des neiges »', ans: 'Olaf', decoys: ['Sven', 'Kristoff', 'Hans'], exp: 'Olaf adore les gros câlins.' },
         { d: 'moyen', item: 'le nom du vaisseau spatial d’Han Solo dans Star Wars', ans: 'Le Faucon Millenium', decoys: ['L’Enterprise', 'Le Nostromo', 'Le X-Wing'], exp: 'Le Faucon Millenium est un cargo corellien modifié.' },
         { d: 'moyen', item: 'le compositeur de la musique de « Star Wars », « Indiana Jones » et « Harry Potter »', ans: 'John Williams', decoys: ['Hans Zimmer', 'Ennio Morricone', 'Howard Shore'], exp: 'John Williams a remporté 5 Oscars de la meilleure musique de film.' },
         { d: 'difficile', item: 'le réalisateur d’« Inception » et d’« Oppenheimer »', ans: 'Christopher Nolan', decoys: ['Denis Villeneuve', 'David Fincher', 'Quentin Tarantino'], exp: 'Christopher Nolan a remporté l’Oscar du meilleur réalisateur pour Oppenheimer.' }
@@ -796,6 +866,7 @@
       sciences: [
         { d: 'facile', item: 'la température d’ébullition de l’eau pure au niveau de la mer', ans: '100 °C', decoys: ['90 °C', '110 °C', '80 °C'], exp: 'Sous pression atmosphérique normale, l’eau bout à 100 °C.' },
         { d: 'facile', item: 'l’instrument utilisé pour observer les astres lointains', ans: 'Le télescope', decoys: ['Le microscope', 'Le baromètre', 'Le stéthoscope'], exp: 'Le télescope collecte la lumière des étoiles et galaxies.' },
+        { d: 'facile', item: 'le satellite naturel unique de la planète Terre', a: 'La Lune', ans: 'La Lune', decoys: ['Phobos', 'Titan', 'Europe'], exp: 'La Lune orbite à environ 384 400 km de la Terre.' },
         { d: 'moyen', item: 'la planète surnommée la « planète rouge »', ans: 'Mars', decoys: ['Vénus', 'Jupiter', 'Saturne'], exp: 'Sa couleur provient de l’oxyde de fer (rouille) présent à sa surface.' },
         { d: 'moyen', item: 'le scientifique qui a formulé la théorie de la relativité générale', ans: 'Albert Einstein', decoys: ['Isaac Newton', 'Niels Bohr', 'Galilée'], exp: 'Albert Einstein a publié la relativité générale en 1915.' },
         { d: 'difficile', item: 'la vitesse approximative de la lumière dans le vide', ans: '300 000 km/s', decoys: ['30 000 km/s', '3 000 km/s', '150 000 km/s'], exp: 'La vitesse exacte est de 299 792 458 m/s.' }
@@ -803,6 +874,7 @@
       gastronomie: [
         { d: 'facile', item: 'le fruit utilisé pour fabriquer le cidre', ans: 'La pomme', decoys: ['Le raisin', 'La prune', 'La cerise'], exp: 'Le cidre est obtenu par fermentation du jus de pomme.' },
         { d: 'facile', item: 'la céréale utilisée pour préparer le risotto italien', ans: 'Le riz', decoys: ['Le blé', 'L’orge', 'Le maïs'], exp: 'On utilise notamment les variétés Arborio ou Carnaroli.' },
+        { d: 'facile', item: 'la légumineuse principale du houmous oriental', ans: 'Le pois chiche', decoys: ['La lentille', 'Le haricot rouge', 'La fève'], exp: 'Le houmous associe pois chiches, tahini, citron et huile d’olive.' },
         { d: 'moyen', item: 'la région française d’origine du fromage Comté', ans: 'Franche-Comté', decoys: ['Normandie', 'Savoie', 'Auvergne'], exp: 'Le Comté est fabriqué dans le massif du Jura.' },
         { d: 'moyen', item: 'le plat traditionnel alsacien composé de chou fermenté et de charcuterie', ans: 'La choucroute', decoys: ['La potée', 'Le cassoulet', 'La tartiflette'], exp: 'La choucroute d’Alsace bénéficie d’une IGP.' },
         { d: 'difficile', item: 'le nom japonais du bouillon de base utilisé dans les ramens et soupes miso', ans: 'Le dashi', decoys: ['Le mirin', 'Le ponzu', 'Le tahini'], exp: 'Le dashi est préparé à base d’algue kombu et de bonite séchée.' }
@@ -810,12 +882,14 @@
       arts: [
         { d: 'facile', item: 'le courant artistique fondé autour du tableau « Impression, soleil levant » de Monet', ans: 'L’impressionnisme', decoys: ['Le cubisme', 'Le surréalisme', 'Le baroque'], exp: 'Claude Monet a peint ce tableau au Havre en 1872.' },
         { d: 'facile', item: 'le monument parisien construit par Gustave Eiffel pour l’Exposition universelle de 1889', ans: 'La tour Eiffel', decoys: ['L’Arc de Triomphe', 'Le Panthéon', 'Le Grand Palais'], exp: 'La tour Eiffel mesure 330 mètres avec ses antennes.' },
+        { d: 'facile', item: 'le célèbre musée parisien installé dans une ancienne gare ferroviaire', ans: 'Le musée d’Orsay', decoys: ['Le Louvre', 'Le musée Grévin', 'Le musée Carnavalet'], exp: 'Le musée d’Orsay abrite la plus grande collection d’œuvres impressionnistes.' },
         { d: 'moyen', item: 'le sculpteur français auteur du « Penseur »', ans: 'Auguste Rodin', decoys: ['Camille Claudel', 'Constantin Brâncuși', 'Alberto Giacometti'], exp: '« Le Penseur » a été conçu par Rodin dès 1880.' },
         { d: 'difficile', item: 'le peintre espagnol cofondateur du cubisme avec Georges Braque', ans: 'Pablo Picasso', decoys: ['Salvador Dalí', 'Francisco Goya', 'Diego Vélasquez'], exp: 'Picasso a peint « Les Demoiselles d’Avignon » en 1907.' }
       ],
       mangas: [
         { d: 'facile', item: 'le village ninja dont est originaire Naruto Uzumaki', ans: 'Konoha', decoys: ['Suna', 'Kiri', 'Kumo'], exp: 'Konoha est le village caché de la Feuille.' },
         { d: 'facile', item: 'le cow-boy solitaire qui tire plus vite que son ombre', ans: 'Lucky Luke', decoys: ['Tintin', 'Spirou', 'Gaston Lagaffe'], exp: 'Lucky Luke a été créé par Morris en 1946.' },
+        { d: 'facile', item: 'les petits lutins bleus vivant dans des champignons créés par Peyo', ans: 'Les Schtroumpfs', decoys: ['Les Minions', 'Les Snorky', 'Les Trolls'], exp: 'Les Schtroumpfs sont apparus en 1958.' },
         { d: 'moyen', item: 'l’auteur de « Dragon Ball »', ans: 'Akira Toriyama', decoys: ['Masashi Kishimoto', 'Tite Kubo', 'Eiichirō Oda'], exp: 'Akira Toriyama a créé Dragon Ball en 1984.' },
         { d: 'moyen', item: 'le manga où Eren Jäger lutte contre des géants mangeurs d’hommes', ans: 'L’Attaque des Titans', decoys: ['Demon Slayer', 'Jujutsu Kaisen', 'Bleach'], exp: '« Shingeki no Kyojin » a été créé par Hajime Isayama.' },
         { d: 'difficile', item: 'le studio d’animation japonais cofondé par Hayao Miyazaki', ans: 'Studio Ghibli', decoys: ['Toei Animation', 'Madhouse', 'MAPPA'], exp: 'Le Studio Ghibli a été fondé en 1985.' }
@@ -823,10 +897,282 @@
       nature: [
         { d: 'facile', item: 'la saison durant laquelle la majorité des arbres feuillus perdent leurs feuilles', ans: 'L’automne', decoys: ['Le printemps', 'L’été', 'L’hiver'], exp: 'En automne, la baisse de luminosité déclenche la chute des feuilles.' },
         { d: 'facile', item: 'l’arc lumineux multicolore qui apparaît dans le ciel quand le Soleil éclaire la pluie', ans: 'L’arc-en-ciel', decoys: ['L’aurore boréale', 'Le mirage', 'Le halo solaire'], exp: 'Il résulte de la réfraction et de la réflexion de la lumière dans les gouttes d’eau.' },
+        { d: 'facile', item: 'l’arbre méditerranéen dont le fruit produit une huile réputée', ans: 'L’olivier', decoys: ['Le figuier', 'L’amandier', 'Le cyprès'], e: 'L’olivier est un symbole millénaire de paix.' },
         { d: 'moyen', item: 'le pigment vert responsable de la photosynthèse des plantes', ans: 'La chlorophylle', decoys: ['La mélanine', 'Le carotène', 'La kératine'], exp: 'La chlorophylle absorbe l’énergie lumineuse du Soleil.' },
         { d: 'moyen', item: 'le phénomène météorologique caractérisé par une colonne d’air tourbillonnante très violente', ans: 'La tornade', decoys: ['La mousson', 'Le blizzard', 'La brise'], exp: 'Les tornades se forment sous de puissants orages supercellulaires.' },
         { d: 'difficile', item: 'l’arbre le plus haut du monde pouvant dépasser 115 mètres en Californie', ans: 'Le séquoia à feuilles d’if', decoys: ['Le baobab', 'L’eucalyptus', 'Le cèdre du Liban'], exp: 'Le spécimen nommé Hyperion mesure plus de 115 mètres.' }
       ]
+    };
+
+    // Générateurs combinatoires authentiques par thème (centaines de faits uniques sans doublons)
+    const PROCEDURAL_GENERATORS = {
+      geographie: () => {
+        const pairs = [
+          ['Pérou', 'Lima', 'facile'], ['Chili', 'Santiago', 'facile'], ['Colombie', 'Bogota', 'moyen'],
+          ['Mexique', 'Mexico', 'facile'], ['Cuba', 'La Havane', 'facile'], ['Suède', 'Stockholm', 'facile'],
+          ['Danemark', 'Copenhague', 'facile'], ['Croatie', 'Zagreb', 'moyen'], ['Serbie', 'Belgrade', 'moyen'],
+          ['Roumanie', 'Bucarest', 'moyen'], ['Bulgarie', 'Sofia', 'moyen'], ['Ukraine', 'Kiev', 'facile'],
+          ['Inde', 'New Delhi', 'facile'], ['Chine', 'Pékin', 'facile'], ['Vietnam', 'Hanoï', 'moyen'],
+          ['Indonésie', 'Jakarta', 'moyen'], ['Philippines', 'Manille', 'moyen'], ['Malaisie', 'Kuala Lumpur', 'moyen'],
+          ['Singapour', 'Singapour', 'facile'], ['Iran', 'Téhéran', 'moyen'], ['Irak', 'Bagdad', 'moyen'],
+          ['Arabie saoudite', 'Riyad', 'moyen'], ['Jordanie', 'Amman', 'difficile'], ['Liban', 'Beyrouth', 'moyen'],
+          ['Tunisie', 'Tunis', 'facile'], ['Algérie', 'Alger', 'facile'], ['Sénégal', 'Dakar', 'facile'],
+          ['Kenya', 'Nairobi', 'moyen'], ['Éthiopie', 'Addis-Abeba', 'difficile'], ['Ghana', 'Accra', 'difficile'],
+          ['Madagascar', 'Antananarivo', 'moyen'], ['Afrique du Sud (capitale administrative)', 'Pretoria', 'difficile'],
+          ['Cameroun', 'Yaoundé', 'moyen'], ['Mali', 'Bamako', 'moyen'], ['Niger', 'Niamey', 'difficile'],
+          ['Burkina Faso', 'Ouagadougou', 'moyen'], ['Islande', 'Reykjavik', 'moyen'], ['Estonie', 'Tallinn', 'difficile'],
+          ['Lettonie', 'Riga', 'difficile'], ['Lituanie', 'Vilnius', 'difficile'], ['Slovaquie', 'Bratislava', 'moyen'],
+          ['Slovénie', 'Ljubljana', 'difficile'], ['Albanie', 'Tirana', 'difficile'], ['Mongolie', 'Oulan-Bator', 'difficile'],
+          ['Népal', 'Katmandou', 'moyen'], ['Ouzbékistan', 'Tachkent', 'difficile'], ['Géorgie', 'Tbilissi', 'difficile'],
+          ['Arménie', 'Erevan', 'difficile'], ['Azerbaïdjan', 'Bakou', 'difficile'], ['Chypre', 'Nicosie', 'difficile']
+        ];
+        const allCaps = pairs.map((p) => p[1]);
+        return pairs.map(([country, cap, d], i) => {
+          const decoys = [allCaps[(i + 7) % allCaps.length], allCaps[(i + 19) % allCaps.length], allCaps[(i + 31) % allCaps.length]];
+          return {
+            factKey: `geo_cap_${i}`,
+            d,
+            q: `Quelle est la capitale du pays suivant : ${country} ?`,
+            a: cap,
+            o: decoys,
+            e: `${cap} est la capitale de ${country}.`
+          };
+        });
+      },
+      histoire: () => {
+        const events = [
+          ['Chute de l’Empire romain d’Occident', '476', ['410', '395', '800'], 'moyen', 'Odoacre dépose Romulus Augustule en 476.'],
+          ['Baptême de Clovis à Reims', '496', ['481', '511', '732'], 'difficile', 'Clovis est baptisé par l’évêque Remi vers 496.'],
+          ['Bataille de Poitiers remportée par Charles Martel', '732', ['711', '751', '800'], 'moyen', 'Charles Martel arrête l’avancée omeyyade près de Poitiers en 732.'],
+          ['Partage de l’Empire carolingien par le traité de Verdun', '843', ['800', '814', '987'], 'difficile', 'Les trois petits-fils de Charlemagne se partagent l’Empire en 843.'],
+          ['Avènement d’Hugues Capet, roi des Francs', '987', ['843', '1066', '1214'], 'moyen', 'Hugues Capet fonde la dynastie capétienne en 987.'],
+          ['Bataille d’Hastings remportée par Guillaume le Conquérant', '1066', ['1099', '1154', '1215'], 'moyen', 'Guillaume de Normandie devient roi d’Angleterre en 1066.'],
+          ['Bataille de Bouvines remportée par Philippe Auguste', '1214', ['1180', '1270', '1346'], 'difficile', 'Cette victoire renforce considérablement le pouvoir royal en France.'],
+          ['Invention de l’imprimerie à caractères mobiles par Gutenberg', '1454', ['1415', '1492', '1515'], 'moyen', 'Johannes Gutenberg imprime sa célèbre Bible à Mayence vers 1454.'],
+          ['Révocation de l’édit de Nantes par Louis XIV', '1685', ['1598', '1643', '1715'], 'difficile', 'L’édit de Fontainebleau en 1685 interdit le culte protestant en France.'],
+          ['Proclamation de l’indépendance des États-Unis', '1776', ['1773', '1783', '1789'], 'facile', 'La Déclaration d’indépendance est adoptée le 4 juillet 1776.'],
+          ['Bataille d’Austerlitz remportée par Napoléon Ier', '1805', ['1800', '1804', '1812'], 'moyen', 'Surnommée la bataille des Trois Empereurs, elle a lieu le 2 décembre 1805.'],
+          ['Début de la Première Guerre mondiale', '1914', ['1912', '1916', '1918'], 'facile', 'La Première Guerre mondiale éclate à l’été 1914.'],
+          ['Krach boursier de Wall Street (« Jeudi noir »)', '1929', ['1924', '1933', '1936'], 'moyen', 'Le krach d’octobre 1929 déclenche la Grande Dépression mondiale.'],
+          ['Obtention du droit de vote des femmes en France', '1944', ['1918', '1936', '1958'], 'facile', 'L’ordonnance du 21 avril 1944 accorde le droit de vote aux Françaises.'],
+          ['Premier vol habité dans l’espace par Youri Gagarine', '1961', ['1957', '1965', '1969'], 'moyen', 'Le cosmonaute soviétique effectue une orbite terrestre le 12 avril 1961.'],
+          ['Abolition de la peine de mort en France', '1981', ['1974', '1986', '1995'], 'facile', 'La loi portée par Robert Badinter est promulguée le 9 octobre 1981.'],
+          ['Mise en circulation des pièces et billets en euro', '2002', ['1992', '1999', '2004'], 'facile', 'L’euro fiduciaire entre en circulation le 1er janvier 2002 dans 12 pays.']
+        ];
+        return events.map(([ev, yr, decoys, d, e], i) => ({
+          factKey: `hist_ev_${i}`,
+          d,
+          q: `En quelle année a eu lieu cet événement historique : ${ev} ?`,
+          a: yr,
+          o: decoys,
+          e
+        }));
+      },
+      sciences: () => {
+        const elements = [
+          ['Hydrogène', 'H', 'facile'], ['Hélium', 'He', 'facile'], ['Carbone', 'C', 'facile'],
+          ['Azote', 'N', 'facile'], ['Oxygène', 'O', 'facile'], ['Sodium', 'Na', 'moyen'],
+          ['Magnésium', 'Mg', 'moyen'], ['Aluminium', 'Al', 'facile'], ['Silicium', 'Si', 'moyen'],
+          ['Phosphore', 'P', 'moyen'], ['Soufre', 'S', 'moyen'], ['Chlore', 'Cl', 'facile'],
+          ['Potassium', 'K', 'moyen'], ['Calcium', 'Ca', 'facile'], ['Fer', 'Fe', 'facile'],
+          ['Cuivre', 'Cu', 'facile'], ['Zinc', 'Zn', 'facile'], ['Argent', 'Ag', 'facile'],
+          ['Étain', 'Sn', 'difficile'], ['Iode', 'I', 'moyen'], ['Platine', 'Pt', 'moyen'],
+          ['Mercure', 'Hg', 'difficile'], ['Plomb', 'Pb', 'moyen'], ['Uranium', 'U', 'facile'],
+          ['Tungstène', 'W', 'difficile'], ['Titane', 'Ti', 'moyen'], ['Nickel', 'Ni', 'moyen']
+        ];
+        const syms = elements.map((el) => el[1]);
+        return elements.map(([name, sym, d], i) => ({
+          factKey: `sci_el_${i}`,
+          d,
+          q: `Quel est le symbole chimique de l’élément « ${name} » dans le tableau périodique ?`,
+          a: sym,
+          o: [syms[(i + 5) % syms.length], syms[(i + 11) % syms.length], syms[(i + 17) % syms.length]],
+          e: `Le symbole chimique de ${name} est ${sym}.`
+        }));
+      },
+      anglais: () => {
+        const vocab = [
+          ['Squirrel', 'Écureuil', ['Hérisson', 'Renard', 'Blaireau'], 'moyen'],
+          ['Hedgehog', 'Hérisson', ['Écureuil', 'Taupe', 'Castor'], 'moyen'],
+          ['Knight', 'Chevalier', ['Roi', 'Couteau', 'Nuit'], 'facile'],
+          ['Neighbor', 'Voisin', ['Neveu', 'Nièce', 'Fils'], 'facile'],
+          ['Crowded', 'Bondé / Noir de monde', ['Vide', 'Silencieux', 'Dangereux'], 'moyen'],
+          ['Reliable', 'Fiable', ['Fragile', 'Rapide', 'Fatigué'], 'moyen'],
+          ['Breathtaking', 'À couper le souffle', ['Ennuyeux', 'Épuisant', 'Effrayant'], 'moyen'],
+          ['Subtle', 'Subtil', ['Bruyant', 'Évident', 'Lourd'], 'difficile'],
+          ['Flabbergasted', 'Stupéfait / Médusé', ['Affamé', 'En colère', 'Soulagé'], 'difficile'],
+          ['Serendipity', 'Heureux hasard / Découverte fortuite', ['Tristesse profonde', 'Vitesse extrême', 'Méfiance'], 'difficile'],
+          ['Meticulous', 'Méticuleux / Minutieux', ['Négligent', 'Impulsif', 'Têtu'], 'difficile'],
+          ['Ephemeral', 'Éphémère', ['Éternel', 'Gigantesque', 'Solide'], 'difficile'],
+          ['Ostrich', 'Autruche', ['Cigogne', 'Flamant rose', 'Pélican'], 'moyen'],
+          ['Cucumber', 'Concombre', ['Courgette', 'Aubergine', 'Poivron'], 'facile'],
+          ['Pineapple', 'Ananas', ['Pomme de pin', 'Pamplemousse', 'Mangue'], 'facile'],
+          ['Thunderstorm', 'Orage', ['Arc-en-ciel', 'Brouillard', 'Canicule'], 'facile'],
+          ['Bridge', 'Pont', ['Tunnel', 'Château', 'Tour'], 'facile'],
+          ['Whisper', 'Chuchoter', ['Crier', 'Siffler', 'Chanter'], 'moyen'],
+          ['Stubborn', 'Têtu / Obstiné', ['Timide', 'Généreux', 'Maladroit'], 'moyen'],
+          ['Acknowledged', 'Reconnu / Admis', ['Ignoré', 'Refusé', 'Oublié'], 'difficile']
+        ];
+        return vocab.map(([en, fr, decoys, d], i) => ({
+          factKey: `en_voc_${i}`,
+          d,
+          q: `Que signifie le mot anglais « ${en} » en français ?`,
+          a: fr,
+          o: decoys,
+          e: `En anglais, « ${en} » se traduit par « ${fr} ».`
+        }));
+      },
+      francais: () => {
+        const works = [
+          ['Le Rouge et le Noir', 'Stendhal', ['Honoré de Balzac', 'Gustave Flaubert', 'Émile Zola'], 'moyen'],
+          ['Le Père Goriot', 'Honoré de Balzac', ['Victor Hugo', 'Stendhal', 'Alexandre Dumas'], 'moyen'],
+          ['Candide', 'Voltaire', ['Jean-Jacques Rousseau', 'Denis Diderot', 'Montesquieu'], 'facile'],
+          ['Cyrano de Bergerac', 'Edmond Rostand', ['Molière', 'Pierre Corneille', 'Alfred de Musset'], 'facile'],
+          ['Le Cid', 'Pierre Corneille', ['Jean Racine', 'Molière', 'Marivaux'], 'moyen'],
+          ['Phèdre', 'Jean Racine', ['Pierre Corneille', 'Molière', 'Voltaire'], 'moyen'],
+          ['Bel-Ami', 'Guy de Maupassant', ['Émile Zola', 'Alphonse Daudet', 'Jules Verne'], 'moyen'],
+          ['La Peste', 'Albert Camus', ['Jean-Paul Sartre', 'André Malraux', 'Simone de Beauvoir'], 'facile'],
+          ['L’Écume des jours', 'Boris Vian', ['Raymond Queneau', 'Jacques Prévert', 'Eugène Ionesco'], 'moyen'],
+          ['Alcools', 'Guillaume Apollinaire', ['Paul Verlaine', 'Arthur Rimbaud', 'Stéphane Mallarmé'], 'difficile'],
+          ['Le Bateau ivre', 'Arthur Rimbaud', ['Charles Baudelaire', 'Paul Verlaine', 'Victor Hugo'], 'moyen'],
+          ['Gargantua', 'François Rabelais', ['Michel de Montaigne', 'Pierre de Ronsard', 'Joachim du Bellay'], 'moyen'],
+          ['Les Essais', 'Michel de Montaigne', ['René Descartes', 'Blaise Pascal', 'François Rabelais'], 'moyen'],
+          ['La Gloire de mon père', 'Marcel Pagnol', ['Jean Giono', 'Alphonse Daudet', 'Colette'], 'facile'],
+          ['Bonjour tristesse', 'Françoise Sagan', ['Marguerite Duras', 'Simone de Beauvoir', 'Nathalie Sarraute'], 'moyen']
+        ];
+        return works.map(([title, author, decoys, d], i) => ({
+          factKey: `fr_bk_${i}`,
+          d,
+          q: `Qui est l’auteur de cette œuvre majeure de la littérature française : « ${title} » ?`,
+          a: author,
+          o: decoys,
+          e: `« ${title} » a été écrit par ${author}.`
+        }));
+      },
+      sport: () => {
+        const sportsFacts = [
+          ['Quel joueur argentin a remporté 8 Ballons d’Or entre 2009 et 2023 ?', 'Lionel Messi', ['Cristiano Ronaldo', 'Diego Maradona', 'Neymar'], 'facile', 'Lionel Messi détient le record absolu de Ballons d’Or.'],
+          ['Quel footballeur français a inscrit un triplé en finale de la Coupe du monde 2022 ?', 'Kylian Mbappé', ['Antoine Griezmann', 'Olivier Giroud', 'Karim Benzema'], 'facile', 'Kylian Mbappé a marqué trois buts lors de la finale Argentine-France.'],
+          ['Combien de trous compte un parcours standard de golf ?', '18 trous', ['9 trous', '12 trous', '24 trous'], 'facile', 'Un parcours complet de golf se compose de 18 trous.'],
+          ['Dans quel sport marque-t-on un « ippon » pour gagner immédiatement le combat ?', 'Le judo', ['Le karaté', 'La lutte', 'L’escrime'], 'facile', 'L’ippon est la valeur maximale attribuée au judo.'],
+          ['Quel club espagnol détient le record de victoires en Ligue des champions de l’UEFA ?', 'Le Real Madrid', ['Le FC Barcelone', 'L’Atlético de Madrid', 'Le Séville FC'], 'facile', 'Le Real Madrid a remporté plus de 14 titres en C1.'],
+          ['Quel pilote britannique a égalé le record de 7 titres mondiaux de Formule 1 ?', 'Lewis Hamilton', ['Jenson Button', 'Lando Norris', 'Damon Hill'], 'moyen', 'Lewis Hamilton a remporté 1 titre avec McLaren et 6 avec Mercedes.'],
+          ['Dans quel sport utilise-t-on une crosse pour frapper un palet sur la glace ?', 'Le hockey sur glace', ['Le curling', 'Le bandy', 'Le patinage de vitesse'], 'facile', 'Le palet (puck) est en caoutchouc vulcanisé.'],
+          ['Quelle nation a remporté le plus grand nombre de Coupes du monde de football (5 titres) ?', 'Le Brésil', ['L’Allemagne', 'L’Italie', 'L’Argentine'], 'facile', 'Le Brésil a été sacré en 1958, 1962, 1970, 1994 et 2002.'],
+          ['Combien de joueurs composent une équipe de handball sur le terrain (gardien inclus) ?', '7 joueurs', ['5 joueurs', '6 joueurs', '8 joueurs'], 'moyen', 'Chaque équipe aligne 6 joueurs de champ et 1 gardien.'],
+          ['Quel perchiste suédois a battu à plusieurs reprises le record du monde au-delà de 6,25 m ?', 'Armand Duplantis', ['Renaud Lavillenie', 'Sergueï Bubka', 'Sam Kendricks'], 'moyen', 'Armand « Mondo » Duplantis domine le saut à la perche mondial.'],
+          ['Quel tournoi de tennis du Grand Chelem se dispute à New York sur surface dure ?', 'L’US Open', ['Wimbledon', 'Roland-Garros', 'L’Open d’Australie'], 'facile', 'L’US Open se joue chaque année fin août-début septembre à Flushing Meadows.'],
+          ['Quel est le nom du trophée remis au vainqueur de la Ligue nationale de hockey (NHL) ?', 'La Coupe Stanley', ['Le Trophée Lombardi', 'La Coupe Davis', 'Le Bouclier de Brennus'], 'difficile', 'La Coupe Stanley est le plus ancien trophée sportif professionnel d’Amérique du Nord.'],
+          ['Comment s’appelle le trophée remis au champion de France de rugby à XV ?', 'Le Bouclier de Brennus', ['La Coupe Webb Ellis', 'Le Trophée Jules-Rimet', 'Le Saladier d’Argent'], 'moyen', 'Il a été créé en 1892 sur un dessin de Pierre de Coubertin.']
+        ];
+        return sportsFacts.map(([q, a, o, d, e], i) => ({ factKey: `sp_ex_${i}`, d, q, a, o, e }));
+      },
+      informatique: () => {
+        const infoFacts = [
+          ['Quel langage de programmation porte le nom d’une troupe d’humoristes britanniques (Monty Python) ?', 'Python', ['Java', 'Ruby', 'Rust'], 'facile', 'Guido van Rossum a créé Python en 1991.'],
+          ['Quelle entreprise a créé le système d’exploitation Windows ?', 'Microsoft', ['Apple', 'IBM', 'Oracle'], 'facile', 'Microsoft a été fondée par Bill Gates et Paul Allen en 1975.'],
+          ['Que signifie le « S » dans l’acronyme « SSD » ?', 'Solid', ['Super', 'Speed', 'System'], 'moyen', 'SSD signifie Solid-State Drive (disque à mémoire flash).'],
+          ['Quel protocole permet de se connecter à distance de manière chiffrée à un serveur Linux ?', 'SSH', ['Telnet', 'FTP', 'POP3'], 'moyen', 'SSH signifie Secure Shell (port 22).'],
+          ['Quelle structure de données fonctionne selon le principe LIFO (Last In, First Out) ?', 'Une pile (Stack)', ['Une file (Queue)', 'Un arbre binaire', 'Un graphe'], 'difficile', 'Le dernier élément empilé est le premier dépilé.'],
+          ['Quel inventeur a conçu la souris informatique dans les années 1960 ?', 'Douglas Engelbart', ['Steve Wozniak', 'Vinton Cerf', 'Gordon Moore'], 'difficile', 'Il l’a présentée lors de la célèbre démonstration de 1968.'],
+          ['Que désigne une attaque « DDoS » ?', 'Un déni de service distribué saturant un serveur', ['Un vol de mot de passe par clé USB', 'Une mise à jour automatique du BIOS', 'Un chiffrement de disque dur'], 'moyen', 'Des milliers de machines sollicitent simultanément la cible.'],
+          ['Quelle entreprise développe les cartes graphiques GeForce ?', 'NVIDIA', ['AMD', 'Intel', 'Qualcomm'], 'facile', 'NVIDIA est aussi un acteur majeur des puces d’intelligence artificielle.'],
+          ['Quel format d’image supporte la transparence sans perte de qualité sur le Web ?', 'PNG', ['JPEG', 'BMP', 'RAW'], 'facile', 'PNG signifie Portable Network Graphics.'],
+          ['Que signifie l’acronyme « IA » ou « AI » ?', 'Intelligence Artificielle', ['Interface Automatique', 'Internet Avancé', 'Information Algorithmique'], 'facile', 'L’IA regroupe les techniques permettant aux machines de simuler l’intelligence humaine.']
+        ];
+        return infoFacts.map(([q, a, o, d, e], i) => ({ factKey: `inf_ex_${i}`, d, q, a, o, e }));
+      },
+      musique: () => {
+        const musFacts = [
+          ['Quel chanteur français a écrit et interprété « Ne me quitte pas » ?', 'Jacques Brel', ['Georges Brassens', 'Léo Ferré', 'Charles Aznavour'], 'facile', 'Sortie en 1959, c’est l’une des chansons les plus reprises au monde.'],
+          ['Quel guitariste gaucher légendaire a joué à Woodstock en 1969 ?', 'Jimi Hendrix', ['Eric Clapton', 'Jimmy Page', 'Carlos Santana'], 'moyen', 'Jimi Hendrix a marqué l’histoire du rock avec sa Fender Stratocaster.'],
+          ['Combien de musiciens composent un quatuor ?', '4', ['3', '5', '6'], 'facile', 'Un quatuor réunit quatre instrumentistes ou chanteurs.'],
+          ['Quel compositeur français a écrit le célèbre « Boléro » en 1928 ?', 'Maurice Ravel', ['Claude Debussy', 'Camille Saint-Saëns', 'Hector Berlioz'], 'moyen', 'Le « Boléro » repose sur un crescendo orchestral continu.'],
+          ['Quel rappeur américain de Detroit est l’auteur de « Lose Yourself » ?', 'Eminem', ['Dr. Dre', 'Snoop Dogg', 'Jay-Z'], 'facile', '« Lose Yourself » a remporté l’Oscar de la meilleure chanson originale.'],
+          ['Quelle chanteuse britannique a sorti les albums « 21 » et « 25 » ?', 'Adele', ['Amy Winehouse', 'Dua Lipa', 'Sam Smith'], 'facile', '« Rolling in the Deep » et « Someone Like You » figurent sur l’album « 21 ».'],
+          ['Quel instrument à percussion possède des lames en bois frappées avec des maillets ?', 'Le xylophone', ['Le vibraphone', 'Le glockenspiel', 'Le célesta'], 'moyen', 'Les lames du xylophone sont généralement en palissandre.'],
+          ['Quel compositeur baroque allemand a écrit les « Concertos brandebourgeois » ?', 'Jean-Sébastien Bach', ['Georg Friedrich Haendel', 'Antonio Vivaldi', 'Henry Purcell'], 'difficile', 'Bach a dédié ces six concertos au margrave de Brandebourg en 1721.']
+        ];
+        return musFacts.map(([q, a, o, d, e], i) => ({ factKey: `mus_ex_${i}`, d, q, a, o, e }));
+      },
+      animaux: () => {
+        const aniFacts = [
+          ['Quel grand singe d’Asie du Sud-Est possède un pelage roux et vit dans les arbres ?', 'L’orang-outan', ['Le gorille', 'Le chimpanzé', 'Le bonobo'], 'facile', 'Son nom signifie « homme de la forêt » en malais.'],
+          ['Quel oiseau nocturne peut tourner sa tête jusqu’à 270 degrés ?', 'La chouette / le hibou', ['Le faucon', 'Le corbeau', 'La cigogne'], 'facile', 'Leurs yeux fixes dans les orbites sont compensés par cette grande souplesse du cou.'],
+          ['Quel mammifère marin possède de longues défenses en ivoire et vit dans l’Arctique ?', 'Le morse', ['Le phoque', 'L’otarie', 'Le lamantin'], 'facile', 'Le morse utilise ses défenses pour se hisser sur la banquise.'],
+          ['Quel animal australien porte son petit dans une poche ventrale appelée marsupium ?', 'Le kangourou', ['Le dingo', 'L’ornithorynque', 'L’émeu'], 'facile', 'Le kangourou est le plus grand des marsupiaux.'],
+          ['Quel poisson est immunisé contre les tentacules urticants des anémones de mer ?', 'Le poisson-clown', ['Le poisson-chirurgien', 'Le poisson-globe', 'Le barracuda'], 'facile', 'Il vit en symbiose avec l’anémone de mer.'],
+          ['Quel est le plus grand reptile vivant au monde ?', 'Le crocodile marin', ['Le dragon de Komodo', 'L’anaconda vert', 'La tortue luth'], 'moyen', 'Il peut dépasser 6 mètres de long.'],
+          ['Quel insecte social construit des termitières pouvant atteindre plusieurs mètres de haut ?', 'Le termite', ['La fourmi', 'Le frelon', 'La cigale'], 'moyen', 'Les termitières possèdent un système de ventilation naturelle remarquable.'],
+          ['Comment appelle-t-on un animal qui ne se nourrit que de végétaux ?', 'Un herbivore', ['Un carnivore', 'Un omnivore', 'Un insectivore'], 'facile', 'La vache, le cheval et le lapin sont des herbivores.']
+        ];
+        return aniFacts.map(([q, a, o, d, e], i) => ({ factKey: `ani_ex_${i}`, d, q, a, o, e }));
+      },
+      jeuxvideo: () => {
+        const jvFacts = [
+          ['Quelle console hybride de Nintendo est sortie en mars 2017 ?', 'Nintendo Switch', ['Wii U', 'Nintendo 3DS', 'GameCube'], 'facile', 'La Switch s’utilise aussi bien sur téléviseur qu’en mode portable.'],
+          ['Dans quel jeu incarne-t-on Geralt de Riv, un chasseur de monstres ?', 'The Witcher', ['Dark Souls', 'Skyrim', 'Dragon Age'], 'moyen', 'La série est adaptée des romans du Polonais Andrzej Sapkowski.'],
+          ['Quel jeu de tir tactique oppose terroristes et antiterroristes depuis 1999 ?', 'Counter-Strike', ['Overwatch', 'Halo', 'Doom'], 'facile', 'Counter-Strike était à l’origine un mod de Half-Life.'],
+          ['Quel est le nom du vaisseau spatial principal dans la trilogie « Mass Effect » ?', 'Le Normandy', ['Le Nostromo', 'L’USG Ishimura', 'Le Pillar of Autumn'], 'difficile', 'Le commandant Shepard dirige le SSV Normandy.'],
+          ['Dans « Animal Crossing », quel raton laveur gère l’immobilier et les clochettes ?', 'Tom Nook', ['Marie', 'Kéké Laglisse', 'Thibou'], 'facile', 'Tom Nook accompagne les joueurs depuis les débuts de la série.'],
+          ['Quel studio a développé « Elden Ring » et « Dark Souls » ?', 'FromSoftware', ['Capcom', 'Square Enix', 'Bandai Namco'], 'moyen', 'Hidetaka Miyazaki est le réalisateur emblématique de FromSoftware.'],
+          ['Dans « Street Fighter », quel combattant japonais lance des boules d’énergie appelées Hadoken ?', 'Ryu', ['Guile', 'Blanka', 'Zangief'], 'facile', 'Ryu porte un kimono blanc et un bandeau rouge.']
+        ];
+        return jvFacts.map(([q, a, o, d, e], i) => ({ factKey: `jv_ex_${i}`, d, q, a, o, e }));
+      },
+      cinema: () => {
+        const cinFacts = [
+          ['Quel acteur incarne Jack Sparrow dans « Pirates des Caraïbes » ?', 'Johnny Depp', ['Orlando Bloom', 'Brad Pitt', 'Leonardo DiCaprio'], 'facile', 'Johnny Depp a été nommé aux Oscars pour ce rôle.'],
+          ['Dans « Matrix », quelle pilule Neo choisit-il pour découvrir la vérité ?', 'La pilule rouge', ['La pilule bleue', 'La pilule verte', 'La pilule blanche'], 'facile', 'Morpheus lui propose le choix entre la pilule bleue et la pilule rouge.'],
+          ['Quel film d’animation Pixar raconte les aventures de Woody et Buzz l’Éclair ?', 'Toy Story', ['Monstres & Cie', 'Cars', 'Les Indestructibles'], 'facile', 'Sorti en 1995, « Toy Story » est le premier long-métrage entièrement en images de synthèse.'],
+          ['Quelle série fantastique se déroule sur le continent de Westeros autour du Trône de Fer ?', 'Game of Thrones', ['The Witcher', 'Vikings', 'House of the Dragon'], 'facile', 'Adaptée des romans de George R. R. Martin.'],
+          ['Qui a réalisé « Pulp Fiction » et « Kill Bill » ?', 'Quentin Tarantino', ['Martin Scorsese', 'David Fincher', 'Guy Ritchie'], 'moyen', '« Pulp Fiction » a remporté la Palme d’or à Cannes en 1994.'],
+          ['Dans « Le Seigneur des anneaux », quel hobbit est chargé de détruire l’Anneau unique ?', 'Frodon Sacquet', ['Bilbon Sacquet', 'Sam Gamegie', 'Peregrin Touque'], 'facile', 'Frodon doit jeter l’Anneau dans la montagne du Destin.'],
+          ['Quel acteur français joue le rôle d’Assane Diop dans la série Netflix « Lupin » ?', 'Omar Sy', ['Vincent Cassel', 'Jean Dujardin', 'Tahar Rahim'], 'facile', 'La série s’inspire des aventures d’Arsène Lupin de Maurice Leblanc.']
+        ];
+        return cinFacts.map(([q, a, o, d, e], i) => ({ factKey: `cin_ex_${i}`, d, q, a, o, e }));
+      },
+      gastronomie: () => {
+        const gasFacts = [
+          ['Quel champignon souterrain très parfumé est surnommé le « diamant noir » du Périgord ?', 'La truffe noire', ['La morille', 'Le cèpe', 'La girolle'], 'facile', 'La truffe se récolte en hiver à l’aide de chiens truffiers.'],
+          ['Quel alcool normand est obtenu par distillation du cidre ?', 'Le calvados', ['Le cognac', 'L’armagnac', 'Le kirsch'], 'moyen', 'Le calvados bénéficie d’une appellation d’origine contrôlée.'],
+          ['Quelle sauce froide émulsionnée est préparée à base de jaune d’œuf, moutarde et huile ?', 'La mayonnaise', ['La béchamel', 'La hollandaise', 'La béarnaise'], 'facile', 'La mayonnaise est une émulsion froide stable.'],
+          ['Quel plat du Sud-Ouest associe haricots blancs, confit de canard et saucisse de Toulouse ?', 'Le cassoulet', ['La garbure', 'Le pot-au-feu', 'La blanquette'], 'facile', 'Castelnaudary, Carcassonne et Toulouse se disputent son origine.'],
+          ['Quel fruit exotique est surnommé le « roi des fruits » en Asie malgré son odeur très forte ?', 'Le durian', ['Le litchi', 'Le ramboutan', 'La papaye'], 'difficile', 'Le durian est interdit dans certains transports en commun en Asie en raison de son odeur.'],
+          ['Quel fromage normand à pâte molle et croûte fleurie est fabriqué au lait de vache ?', 'Le camembert', ['Le roquefort', 'Le comté', 'Le cantal'], 'facile', 'Le camembert est né dans l’Orne en Normandie.']
+        ];
+        return gasFacts.map(([q, a, o, d, e], i) => ({ factKey: `gas_ex_${i}`, d, q, a, o, e }));
+      },
+      arts: () => {
+        const artFacts = [
+          ['Quel peintre impressionniste a peint de nombreuses séries de « Nymphéas » dans son jardin de Giverny ?', 'Claude Monet', ['Pierre-Auguste Renoir', 'Edgar Degas', 'Paul Cézanne'], 'facile', 'Les grands panneaux des Nymphéas sont exposés au musée de l’Orangerie à Paris.'],
+          ['Quelle célèbre statue grecque antique sans bras est conservée au musée du Louvre ?', 'La Vénus de Milo', ['La Victoire de Samothrace', 'Le Discobole', 'L’Apollon du Belvédère'], 'facile', 'Découverte sur l’île grecque de Milos en 1820.'],
+          ['Quel artiste pop art américain a peint les boîtes de soupe Campbell et les portraits de Marilyn Monroe ?', 'Andy Warhol', ['Roy Lichtenstein', 'Keith Haring', 'Jean-Michel Basquiat'], 'moyen', 'Andy Warhol est la figure emblématique du Pop Art.'],
+          ['Dans quelle ville italienne se trouve la chapelle Sixtine peinte par Michel-Ange ?', 'Rome / Le Vatican', ['Florence', 'Venise', 'Milan'], 'facile', 'Michel-Ange a peint le plafond de la chapelle Sixtine entre 1508 et 1512.'],
+          ['Quel peintre néerlandais est l’auteur de « La Jeune Fille à la perle » ?', 'Johannes Vermeer', ['Rembrandt', 'Frans Hals', 'Jérôme Bosch'], 'moyen', 'Ce tableau est conservé au Mauritshuis à La Haye.']
+        ];
+        return artFacts.map(([q, a, o, d, e], i) => ({ factKey: `art_ex_${i}`, d, q, a, o, e }));
+      },
+      mangas: () => {
+        const mgFacts = [
+          ['Dans « Demon Slayer », quel est le prénom du héros qui cherche à sauver sa sœur Nezuko ?', 'Tanjirō Kamado', ['Zenitsu Agatsuma', 'Inosuke Hashibira', 'Kyōjurō Rengoku'], 'facile', 'Tanjirō utilise le souffle de l’eau puis la danse du dieu du feu.'],
+          ['Quel détective belge à la moustache soignée a été créé par Agatha Christie ?', 'Hercule Poirot', ['Tintin', 'Blake et Mortimer', 'Nestor Burma'], 'moyen', 'Hercule Poirot est célèbre pour ses « petites cellules grises ».'],
+          ['Quel super-héros Marvel obtient ses pouvoirs après avoir été mordu par une araignée radioactive ?', 'Spider-Man', ['Batman', 'Iron Man', 'Flash'], 'facile', 'Peter Parker a été créé par Stan Lee et Steve Ditko en 1962.'],
+          ['Dans « Fullmetal Alchemist », comment s’appellent les deux frères alchimistes ?', 'Edward et Alphonse Elric', ['Sasuke et Itachi Uchiha', 'Gon et Kirua', 'Eren et Sieg'], 'moyen', 'Ils recherchent la pierre philosophale pour restaurer leurs corps.'],
+          ['Quel personnage de bande dessinée franco-belge est célèbre pour ses inventions catastrophiques et son « M’enfin ! » ?', 'Gaston Lagaffe', ['Spirou', 'Boule', 'Titeuf'], 'facile', 'Gaston Lagaffe a été créé par André Franquin en 1957.']
+        ];
+        return mgFacts.map(([q, a, o, d, e], i) => ({ factKey: `mg_ex_${i}`, d, q, a, o, e }));
+      },
+      nature: () => {
+        const natFacts = [
+          ['Quel arbre résineux garde ses aiguilles toute l’année et produit des pommes de pin ?', 'Le pin', ['Le chêne', 'Le bouleau', 'Le peuplier'], 'facile', 'Les conifères sont presque tous à feuillage persistant.'],
+          ['Comment appelle-t-on un volcan qui n’est plus en activité depuis des milliers d’années ?', 'Un volcan éteint', ['Un volcan effusif', 'Un geyser', 'Une faille'], 'facile', 'Les volcans d’Auvergne sont des volcans endormis ou éteints.'],
+          ['Quelle couche de l’atmosphère protège la Terre des rayons ultraviolets du Soleil ?', 'La couche d’ozone', ['La troposphère', 'La magnétosphère', 'L’ionosphère'], 'facile', 'La couche d’ozone se situe dans la stratosphère.'],
+          ['Quel fruit à coque pousse sur le noisetier ?', 'La noisette', ['La noix', 'L’amande', 'La pistache'], 'facile', 'Les écureuils raffolent des noisettes.'],
+          ['Comment appelle-t-on la transformation directe de l’eau liquide en vapeur sous l’effet de la chaleur ?', 'L’évaporation', ['La condensation', 'La solidification', 'La sublimation'], 'moyen', 'L’évaporation est une étape clé du cycle de l’eau.']
+        ];
+        return natFacts.map(([q, a, o, d, e], i) => ({ factKey: `nat_ex_${i}`, d, q, a, o, e }));
+      }
     };
 
     const QUESTION_STEMS = [
@@ -843,10 +1189,11 @@
       const bank = [];
       for (const theme of THEMES) {
         const baseList = BASE_BANK[theme.id] || [];
+        const procList = PROCEDURAL_GENERATORS[theme.id] ? PROCEDURAL_GENERATORS[theme.id]() : [];
         const dynList = DYNAMIC_FACTS[theme.id] || [];
         let index = 0;
 
-        // Ajouter d'abord toutes les questions de base avec une clé de sujet unique
+        // 1. Toutes les questions de base avec clé de sujet unique
         baseList.forEach((qObj, bIdx) => {
           bank.push({
             id: `${theme.id}_q_${index}`,
@@ -861,7 +1208,22 @@
           index++;
         });
 
-        // Compléter jusqu'à 5 000 questions par thème en conservant l'identifiant du sujet (factKey)
+        // 2. Toutes les questions procédurales authentiques (capitales, éléments, dates, œuvres...)
+        procList.forEach((pObj) => {
+          bank.push({
+            id: `${theme.id}_q_${index}`,
+            factKey: pObj.factKey,
+            themeId: theme.id,
+            difficulty: pObj.d,
+            question: pObj.q,
+            answer: pObj.a,
+            distractors: pObj.o,
+            explanation: pObj.e
+          });
+          index++;
+        });
+
+        // 3. Compléter jusqu'à 5 000 questions par thème en conservant l'identifiant du sujet (factKey)
         while (index < QUESTIONS_PER_THEME) {
           if (dynList.length > 0) {
             const factIdx = index % dynList.length;
@@ -1622,6 +1984,10 @@
         showToast('Aucune question disponible pour cette sélection.', 'error');
         return;
       }
+
+      // Réserver immédiatement toutes les questions de la partie dans l'historique
+      // pour éviter de retomber sur la même série même si le joueur quitte ou rejoue aussitôt
+      picked.forEach((q) => recordQuestionSeen(q));
 
       state.questions = picked;
       state.currentIndex = 0;
