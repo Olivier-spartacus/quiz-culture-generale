@@ -269,14 +269,17 @@
         </div>
 
         <!-- Modes rapides -->
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4 pt-4 border-t border-slate-800/80">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4 pt-4 border-t border-slate-800/80">
           <button id="btn-start-mix" type="button"
             class="flex items-center justify-between p-3.5 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white shadow-lg shadow-indigo-600/20 transition-all active:scale-[0.99]">
             <div class="flex items-center gap-3 text-left">
               <span class="text-2xl">🎲</span>
               <div>
-                <div class="font-black text-sm">Mode Mixte</div>
-                <div class="text-[11px] text-indigo-100/85">15 rubriques surprise</div>
+                <div class="flex items-center gap-2">
+                  <span class="font-black text-sm sm:text-base">Mode Mixte</span>
+                  <span class="px-2 py-0.5 rounded-md bg-white/15 text-[10px] font-black uppercase tracking-wider text-indigo-100">Solo</span>
+                </div>
+                <div class="text-xs text-indigo-100/85">15 rubriques surprise en solo</div>
               </div>
             </div>
             <span class="font-black text-lg">→</span>
@@ -287,7 +290,10 @@
             <div class="flex items-center gap-3 text-left">
               <span class="text-2xl">🧭</span>
               <div>
-                <div class="font-black text-sm sm:text-base">Parcours 15 Thèmes</div>
+                <div class="flex items-center gap-2">
+                  <span class="font-black text-sm sm:text-base">Parcours 15 Thèmes</span>
+                  <span class="px-2 py-0.5 rounded-md bg-white/15 text-[10px] font-black uppercase tracking-wider text-emerald-100">Solo</span>
+                </div>
                 <div class="text-xs text-emerald-100/85">1 question sur chaque rubrique (15 Q)</div>
               </div>
             </div>
@@ -299,7 +305,10 @@
             <div class="flex items-center gap-3 text-left">
               <span class="text-2xl">📱🎭</span>
               <div>
-                <div class="font-black text-sm sm:text-base">Soirée Pièges Multijoueur — Chacun son téléphone (ou 1 écran)</div>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="font-black text-sm sm:text-base">Soirée Pièges Multijoueur — Chacun son téléphone (ou 1 écran)</span>
+                  <span class="px-2 py-0.5 rounded-md bg-black/25 text-[10px] font-black uppercase tracking-wider text-amber-100">Multijoueur</span>
+                </div>
                 <div class="text-xs text-amber-50/90">Crée un salon avec QR Code / Code à 4 lettres : choisis 1 piège parmi 3 questions et valide ta réponse pour piéger ton ami !</div>
               </div>
             </div>
@@ -310,11 +319,14 @@
 
       <!-- Grille des 15 thématiques -->
       <div class="space-y-3">
-        <div class="flex items-center justify-between">
-          <h2 id="themes-section-title" class="text-xs sm:text-sm font-black uppercase tracking-wider text-slate-300">
-            Choisir une rubrique (4 500 questions 100 % uniques)
-          </h2>
-          <span class="text-xs font-semibold text-slate-400">15 thèmes</span>
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h2 id="themes-section-title" class="text-xs sm:text-sm font-black uppercase tracking-wider text-slate-300">
+              Choisir une rubrique (4 500 questions 100 % uniques)
+            </h2>
+            <span class="px-2 py-0.5 rounded-md bg-indigo-500/20 border border-indigo-400/30 text-[10px] font-black uppercase tracking-wider text-indigo-300">Mode Solo</span>
+          </div>
+          <span class="text-xs font-semibold text-slate-400 shrink-0">15 thèmes</span>
         </div>
         <div id="themes-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3"></div>
       </div>
@@ -469,31 +481,42 @@
           <div class="rounded-2xl bg-slate-950/80 border border-indigo-500/35 p-4 sm:p-5 space-y-4">
             <div class="flex items-center justify-between">
               <span class="text-xs font-black uppercase tracking-wider text-indigo-300">1. Créer un salon (Hôte)</span>
-              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-500/20 text-indigo-200">Gratuit • Temps réel</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-500/20 text-indigo-200">2 à 8 joueurs</span>
             </div>
 
-            <div class="grid grid-cols-2 gap-2">
+            <div class="grid grid-cols-3 gap-2">
               <div>
-                <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Manches / joueur</label>
-                <select id="party-rounds-select" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs font-bold text-white">
-                  <option value="2">2 manches / joueur</option>
-                  <option value="3" selected>3 manches / joueur</option>
-                  <option value="5">5 manches / joueur</option>
+                <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Nb joueurs</label>
+                <select id="party-max-players-select" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-2 text-xs font-bold text-white">
+                  <option value="2">2 joueurs</option>
+                  <option value="3">3 joueurs</option>
+                  <option value="4" selected>4 joueurs</option>
+                  <option value="5">5 joueurs</option>
+                  <option value="6">6 joueurs</option>
+                  <option value="8">8 joueurs</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Tours / joueur</label>
+                <select id="party-rounds-select" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-2 text-xs font-bold text-white">
+                  <option value="2">2 tours</option>
+                  <option value="3" selected>3 tours</option>
+                  <option value="5">5 tours</option>
                 </select>
               </div>
               <div>
                 <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Chrono cible</label>
-                <select id="party-timer-select" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs font-bold text-white">
-                  <option value="0">Sans chrono</option>
-                  <option value="30" selected>30 secondes</option>
-                  <option value="60">60 secondes</option>
+                <select id="party-timer-select" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-2 text-xs font-bold text-white">
+                  <option value="0">Off</option>
+                  <option value="30" selected>30s</option>
+                  <option value="60">60s</option>
                 </select>
               </div>
             </div>
 
             <button id="btn-create-online-room" type="button"
               class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs sm:text-sm font-black text-white shadow-lg shadow-indigo-600/20">
-              📡 Ouvrir un salon (Code &amp; QR Code)
+              📡 Ouvrir un salon en ligne (Code &amp; QR Code)
             </button>
 
             <!-- Zone Salon Ouvert (Code + QR Code + Liste des connectés) -->
@@ -512,7 +535,7 @@
               </div>
 
               <div class="space-y-1.5">
-                <div class="text-[11px] font-bold uppercase text-slate-400">Joueurs connectés dans le salon :</div>
+                <div id="online-lobby-count-label" class="text-[11px] font-bold uppercase text-slate-400">Joueurs connectés (1 / 4) :</div>
                 <div id="online-lobby-players" class="flex flex-wrap gap-2"></div>
               </div>
 
@@ -523,7 +546,7 @@
             </div>
           </div>
 
-          <!-- Colonne 2 : Rejoindre un salon existant (Invité sur son téléphone) -->
+          <!-- Colonne 2 : Rejoindre un salon existant OU Jouer sur 1 seul téléphone -->
           <div class="rounded-2xl bg-slate-950/80 border border-emerald-500/35 p-4 sm:p-5 flex flex-col justify-between space-y-4">
             <div class="space-y-3">
               <div class="flex items-center justify-between">
@@ -547,12 +570,16 @@
               </div>
             </div>
 
-            <!-- Option secondaire : même téléphone (passe-passe) -->
-            <div class="pt-3 border-t border-slate-800/90 flex items-center justify-between gap-2">
-              <span class="text-[11px] text-slate-400">Un seul téléphone disponible ?</span>
+            <!-- Option secondaire : même téléphone (passe-passe de 2 à 8 joueurs configurables) -->
+            <div class="pt-3 border-t border-slate-800/90 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-black uppercase tracking-wider text-amber-300">3. Mode 1 seul téléphone (Passe-passe)</span>
+                <span class="text-[11px] text-slate-400">2 à 8 joueurs</span>
+              </div>
+              <div id="local-party-names-grid" class="grid grid-cols-2 gap-2"></div>
               <button id="btn-start-local-party" type="button"
-                class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-slate-200">
-                🔄 Mode 1 seul écran
+                class="w-full py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-xs sm:text-sm font-black text-white shadow-md">
+                🔄 Lancer sur cet écran
               </button>
             </div>
           </div>
@@ -4351,6 +4378,7 @@
       hostConn: null,
       guestConns: new Map(), // peerId -> DataConnection
       myPeerId: '',
+      maxPlayers: 4,
       players: [], // { id, name, score, trapsSuccess, trapsDodged, isHost }
       roundsPerPlayer: 3,
       timerSeconds: 30,
@@ -4359,7 +4387,9 @@
       step: 'pick_trap', // 'pick_trap' | 'verify_sender' | 'pass_device' | 'answer_target' | 'turn_result' | 'finished'
       candidates: [],
       selectedCandidateIdx: null,
-      targetPlayerId: null,
+      targetPlayerId: null, // 'ALL' pour le piège collectif (Tous contre moi) ou playerId précis
+      groupQueue: [], // File des cibles restantes en mode piège collectif
+      groupAnswers: [], // Résultats collectés en mode piège collectif
       doubleOrNothing: false,
       lastTurnSummary: null,
       timerInterval: null,
@@ -4404,6 +4434,7 @@
       const payload = {
         type: 'PARTY_STATE',
         state: {
+          maxPlayers: party.maxPlayers,
           players: party.players,
           turnIndex: party.turnIndex,
           totalTurns: party.totalTurns,
@@ -4411,6 +4442,8 @@
           candidates: party.candidates,
           selectedCandidateIdx: party.selectedCandidateIdx,
           targetPlayerId: party.targetPlayerId,
+          groupQueue: party.groupQueue,
+          groupAnswers: party.groupAnswers,
           doubleOrNothing: party.doubleOrNothing,
           lastTurnSummary: party.lastTurnSummary,
           timerSeconds: party.timerSeconds
@@ -4433,9 +4466,13 @@
 
     function renderLobbyPlayersUI() {
       const hostList = document.getElementById('online-lobby-players');
+      const countLabel = document.getElementById('online-lobby-count-label');
       const guestList = document.getElementById('guest-players-list');
       const startBtn = document.getElementById('btn-start-online-party');
 
+      if (countLabel) {
+        countLabel.textContent = `Joueurs connectés (${party.players.length} / ${party.maxPlayers}) :`;
+      }
       if (hostList) {
         hostList.innerHTML = party.players.map((p) => `
           <span class="px-3 py-1 rounded-xl bg-slate-900 border border-slate-700 text-xs font-extrabold text-white flex items-center gap-1.5">
@@ -4444,7 +4481,7 @@
         `).join('');
       }
       if (guestList) {
-        guestList.textContent = `Joueurs présents (${party.players.length}) : ${party.players.map((p) => p.name).join(', ')} — En attente du lancement...`;
+        guestList.textContent = `Joueurs présents (${party.players.length}/${party.maxPlayers}) : ${party.players.map((p) => p.name).join(', ')} — En attente du lancement...`;
       }
       if (startBtn) {
         startBtn.disabled = party.players.length < 2;
@@ -4465,6 +4502,7 @@
       party.isOnline = true;
       party.isHost = true;
       party.roomCode = code;
+      party.maxPlayers = Number(document.getElementById('party-max-players-select').value) || 4;
       party.roundsPerPlayer = Number(document.getElementById('party-rounds-select').value) || 3;
       party.timerSeconds = Number(document.getElementById('party-timer-select').value) || 0;
 
@@ -4486,15 +4524,20 @@
         document.getElementById('room-code-display').textContent = code;
         document.getElementById('room-qr-container').innerHTML = renderSimpleQrSvg(getPartyInviteUrl(code));
         renderLobbyPlayersUI();
-        showToast(`Salon ${code} ouvert ! Tes amis peuvent rejoindre.`, 'success');
+        showToast(`Salon ${code} ouvert (${party.maxPlayers} places) !`, 'success');
       });
 
       peer.on('connection', (conn) => {
         conn.on('data', (msg) => {
           if (!msg || typeof msg !== 'object') return;
           if (msg.type === 'JOIN_REQUEST') {
-            const cleanName = String(msg.name || 'Invité').trim().slice(0, 18);
             const existing = party.players.find((p) => p.id === conn.peer);
+            if (!existing && party.players.length >= party.maxPlayers) {
+              conn.send({ type: 'ROOM_FULL', maxPlayers: party.maxPlayers });
+              setTimeout(() => { try { conn.close(); } catch (e) {} }, 250);
+              return;
+            }
+            const cleanName = String(msg.name || 'Invité').trim().slice(0, 18);
             if (!existing) {
               party.players.push({
                 id: conn.peer,
@@ -4508,7 +4551,7 @@
             party.guestConns.set(conn.peer, conn);
             renderLobbyPlayersUI();
             broadcastPartyState();
-            showToast(`📱 ${cleanName} a rejoint le salon !`, 'info');
+            showToast(`📱 ${cleanName} a rejoint (${party.players.length}/${party.maxPlayers}) !`, 'info');
           } else if (msg.type === 'PARTY_ACTION') {
             processPartyAction(conn.peer, msg.action);
           }
@@ -4560,7 +4603,11 @@
 
         conn.on('data', (msg) => {
           if (!msg || typeof msg !== 'object') return;
-          if (msg.type === 'PARTY_STATE') {
+          if (msg.type === 'ROOM_FULL') {
+            document.getElementById('guest-waiting-box').classList.add('hidden');
+            showToast(`Ce salon est complet (${msg.maxPlayers} joueurs maximum).`, 'error');
+            cleanupPartyNetwork();
+          } else if (msg.type === 'PARTY_STATE') {
             Object.assign(party, msg.state);
             if (party.step === 'lobby') {
               renderLobbyPlayersUI();
@@ -4581,6 +4628,27 @@
       });
     }
 
+    function renderLocalPartyInputs() {
+      const grid = document.getElementById('local-party-names-grid');
+      if (!grid) return;
+      const desiredCount = Math.min(8, Math.max(2, Number(document.getElementById('party-max-players-select')?.value) || 4));
+      const existingInputs = Array.from(grid.querySelectorAll('input')).map((inp) => inp.value.trim());
+
+      grid.innerHTML = '';
+      for (let i = 0; i < desiredCount; i++) {
+        const defaultName = existingInputs[i]
+          || profilesStore.profiles[i]?.name
+          || `Joueur ${i + 1}`;
+        const input = document.createElement('input');
+        input.type = 'text';
+        input.maxLength = 18;
+        input.value = defaultName;
+        input.placeholder = `Joueur ${i + 1}`;
+        input.className = 'rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs font-bold text-white placeholder-slate-500 focus:outline-none focus:border-amber-400';
+        grid.appendChild(input);
+      }
+    }
+
     function pickThreeTrapCandidates() {
       const pool = pickQuestionsForSession('mix', null, 'all', 3);
       return pool.map((q) => ({
@@ -4593,18 +4661,18 @@
       if (onlineMode) {
         if (!party.isHost || party.players.length < 2) return;
       } else {
-        // Mode local 1 seul écran avec les profils enregistrés (ou 2 joueurs par défaut)
+        // Mode local 1 seul écran avec les prénoms saisis (2 à 8 joueurs)
         cleanupPartyNetwork();
         party.isOnline = false;
         party.isHost = true;
         party.roundsPerPlayer = Number(document.getElementById('party-rounds-select').value) || 3;
         party.timerSeconds = Number(document.getElementById('party-timer-select').value) || 0;
-        const profs = profilesStore.profiles.length >= 2
-          ? profilesStore.profiles
-          : [getActiveProfile(), { id: 'local_guest_2', name: 'Ami(e) 2' }];
-        party.players = profs.map((p, idx) => ({
-          id: p.id,
-          name: p.name,
+
+        const nameInputs = Array.from(document.querySelectorAll('#local-party-names-grid input'));
+        const names = nameInputs.map((inp, i) => inp.value.trim() || `Joueur ${i + 1}`);
+        party.players = names.map((nm, idx) => ({
+          id: `local_p_${idx + 1}`,
+          name: nm,
           score: 0,
           trapsSuccess: 0,
           trapsDodged: 0,
@@ -4619,6 +4687,8 @@
       party.selectedCandidateIdx = null;
       const others = party.players.filter((p) => p.id !== party.players[0].id);
       party.targetPlayerId = others[0] ? others[0].id : party.players[0].id;
+      party.groupQueue = [];
+      party.groupAnswers = [];
       party.doubleOrNothing = false;
       party.lastTurnSummary = null;
 
@@ -4627,77 +4697,154 @@
       if (party.isOnline) broadcastPartyState();
     }
 
+    function getCurrentTargetPlayer() {
+      if (party.targetPlayerId === 'ALL') {
+        const nextId = party.groupQueue[0];
+        return party.players.find((p) => p.id === nextId) || party.players[0];
+      }
+      return party.players.find((p) => p.id === party.targetPlayerId) || party.players[0];
+    }
+
     function processPartyAction(actorId, action) {
       if (!party.isHost || !action) return;
       const sender = party.players[party.turnIndex % party.players.length];
-      const target = party.players.find((p) => p.id === party.targetPlayerId) || party.players[0];
+      const isCollective = party.targetPlayerId === 'ALL';
+      const target = getCurrentTargetPlayer();
 
       if (action.type === 'SELECT_TRAP' && actorId === sender.id && party.step === 'pick_trap') {
         party.targetPlayerId = action.targetId;
         party.selectedCandidateIdx = action.candidateIdx;
         party.doubleOrNothing = Boolean(action.doubleOrNothing);
+        party.groupQueue = action.targetId === 'ALL'
+          ? party.players.filter((p) => p.id !== sender.id).map((p) => p.id)
+          : [];
+        party.groupAnswers = [];
         party.step = 'verify_sender';
       } else if (action.type === 'SENDER_VERIFY_ANSWER' && actorId === sender.id && party.step === 'verify_sender') {
         const qObj = party.candidates[party.selectedCandidateIdx];
         const senderRight = action.choice === qObj.answer;
         if (senderRight) {
-          // Le lanceur connaît la réponse : on envoie le piège à la cible !
           party.step = party.isOnline ? 'answer_target' : 'pass_device';
         } else {
-          // Le lanceur s'est trompé sur son propre piège : retour de bâton !
-          target.score += 100;
-          target.trapsDodged += 1;
-          party.lastTurnSummary = {
-            outcome: 'backfire',
-            senderName: sender.name,
-            targetName: target.name,
-            question: qObj.question,
-            correctAnswer: qObj.answer,
-            explanation: qObj.explanation,
-            deltaText: `${sender.name} ne connaissait pas la réponse ! +100 pts offerts à ${target.name}.`
-          };
+          if (isCollective) {
+            const others = party.players.filter((p) => p.id !== sender.id);
+            others.forEach((op) => {
+              op.score += 75;
+              op.trapsDodged += 1;
+            });
+            party.lastTurnSummary = {
+              outcome: 'backfire',
+              senderName: sender.name,
+              targetName: 'Tous les adversaires',
+              question: qObj.question,
+              correctAnswer: qObj.answer,
+              explanation: qObj.explanation,
+              deltaText: `${sender.name} s’est trompé sur son piège collectif ! +75 pts offerts à chacun des ${others.length} adversaires.`
+            };
+          } else {
+            target.score += 100;
+            target.trapsDodged += 1;
+            party.lastTurnSummary = {
+              outcome: 'backfire',
+              senderName: sender.name,
+              targetName: target.name,
+              question: qObj.question,
+              correctAnswer: qObj.answer,
+              explanation: qObj.explanation,
+              deltaText: `${sender.name} ne connaissait pas la réponse ! +100 pts offerts à ${target.name}.`
+            };
+          }
           party.step = 'turn_result';
         }
       } else if (action.type === 'CONFIRM_PASS' && !party.isOnline && party.step === 'pass_device') {
         party.step = 'answer_target';
-      } else if (action.type === 'TARGET_ANSWER' && (actorId === target.id || !party.isOnline) && party.step === 'answer_target') {
+      } else if (action.type === 'TARGET_ANSWER' && party.step === 'answer_target') {
         const qObj = party.candidates[party.selectedCandidateIdx];
-        const targetRight = !action.isTimeout && action.choice === qObj.answer;
         const mult = party.doubleOrNothing ? 2 : 1;
 
-        if (targetRight) {
-          // La cible déjoue le piège et vole les points !
-          const stolen = 150 * mult;
-          target.score += stolen;
-          target.trapsDodged += 1;
-          if (party.doubleOrNothing) {
-            sender.score = Math.max(0, sender.score - 100);
+        if (isCollective) {
+          // En ligne, chaque adversaire répond simultanément ; en local 1 écran, un après l'autre
+          const responderId = party.isOnline ? actorId : target.id;
+          const responder = party.players.find((p) => p.id === responderId);
+          if (!responder || responder.id === sender.id) return;
+          if (!party.groupQueue.includes(responder.id)) return;
+
+          const right = !action.isTimeout && action.choice === qObj.answer;
+          party.groupQueue = party.groupQueue.filter((id) => id !== responder.id);
+          party.groupAnswers.push({ playerId: responder.id, name: responder.name, right });
+
+          if (party.groupQueue.length > 0) {
+            if (!party.isOnline) {
+              party.step = 'pass_device';
+            }
+          } else {
+            // Tous les adversaires ont répondu au piège collectif !
+            let trappedCount = 0;
+            let dodgedCount = 0;
+            party.groupAnswers.forEach((res) => {
+              const pl = party.players.find((p) => p.id === res.playerId);
+              if (!pl) return;
+              if (res.right) {
+                pl.score += 100 * mult;
+                pl.trapsDodged += 1;
+                dodgedCount++;
+              } else {
+                trappedCount++;
+              }
+            });
+            const senderGain = trappedCount * 100 * mult;
+            sender.score += senderGain;
+            sender.trapsSuccess += trappedCount;
+            if (party.doubleOrNothing && trappedCount === 0) {
+              sender.score = Math.max(0, sender.score - 100);
+            }
+            party.lastTurnSummary = {
+              outcome: trappedCount > 0 ? 'trapped' : 'dodged',
+              senderName: sender.name,
+              targetName: 'Tous les joueurs',
+              question: qObj.question,
+              correctAnswer: qObj.answer,
+              explanation: qObj.explanation,
+              deltaText: `Piège collectif : ${trappedCount} joueur(s) piégé(s) (+${senderGain} pts pour ${sender.name}) • ${dodgedCount} joueur(s) ont déjoué le piège (+${100 * mult} pts chacun) !`
+            };
+            party.step = 'turn_result';
           }
-          party.lastTurnSummary = {
-            outcome: 'dodged',
-            senderName: sender.name,
-            targetName: target.name,
-            question: qObj.question,
-            correctAnswer: qObj.answer,
-            explanation: qObj.explanation,
-            deltaText: `Piège déjoué ! ${target.name} empoche +${stolen} pts${party.doubleOrNothing ? ` (et ${sender.name} perd 100 pts sur son pari ×2)` : ''}.`
-          };
         } else {
-          // Piège réussi !
-          const won = 150 * mult;
-          sender.score += won;
-          sender.trapsSuccess += 1;
-          party.lastTurnSummary = {
-            outcome: 'trapped',
-            senderName: sender.name,
-            targetName: target.name,
-            question: qObj.question,
-            correctAnswer: qObj.answer,
-            explanation: qObj.explanation,
-            deltaText: `Piège réussi ! ${sender.name} marque +${won} pts${party.doubleOrNothing ? ' (Pari Double ou Quitte réussi !)' : ''}.`
-          };
+          if (party.isOnline && actorId !== target.id) return;
+          const targetRight = !action.isTimeout && action.choice === qObj.answer;
+
+          if (targetRight) {
+            const stolen = 150 * mult;
+            target.score += stolen;
+            target.trapsDodged += 1;
+            if (party.doubleOrNothing) {
+              sender.score = Math.max(0, sender.score - 100);
+            }
+            party.lastTurnSummary = {
+              outcome: 'dodged',
+              senderName: sender.name,
+              targetName: target.name,
+              question: qObj.question,
+              correctAnswer: qObj.answer,
+              explanation: qObj.explanation,
+              deltaText: `Piège déjoué ! ${target.name} empoche +${stolen} pts${party.doubleOrNothing ? ` (et ${sender.name} perd 100 pts sur son pari ×2)` : ''}.`
+            };
+          } else {
+            const won = 150 * mult;
+            sender.score += won;
+            sender.trapsSuccess += 1;
+            party.lastTurnSummary = {
+              outcome: 'trapped',
+              senderName: sender.name,
+              targetName: target.name,
+              question: qObj.question,
+              correctAnswer: qObj.answer,
+              explanation: qObj.explanation,
+              deltaText: `Piège réussi ! ${sender.name} marque +${won} pts${party.doubleOrNothing ? ' (Pari Double ou Quitte réussi !)' : ''}.`
+            };
+          }
+          party.step = 'turn_result';
         }
-        party.step = 'turn_result';
       } else if (action.type === 'NEXT_TURN' && party.step === 'turn_result') {
         party.turnIndex += 1;
         if (party.turnIndex >= party.totalTurns) {
@@ -4706,6 +4853,8 @@
           const nextSender = party.players[party.turnIndex % party.players.length];
           const others = party.players.filter((p) => p.id !== nextSender.id);
           party.targetPlayerId = others[0] ? others[0].id : nextSender.id;
+          party.groupQueue = [];
+          party.groupAnswers = [];
           party.candidates = pickThreeTrapCandidates();
           party.selectedCandidateIdx = null;
           party.doubleOrNothing = false;
@@ -4726,14 +4875,19 @@
       const modeBadge = document.getElementById('party-mode-badge');
 
       const sender = party.players[party.turnIndex % party.players.length];
-      const target = party.players.find((p) => p.id === party.targetPlayerId) || party.players[0];
+      const isCollective = party.targetPlayerId === 'ALL';
+      const target = getCurrentTargetPlayer();
       const amISender = !party.isOnline || party.myPeerId === sender.id;
-      const amITarget = !party.isOnline || party.myPeerId === target.id;
+      const amITarget = !party.isOnline
+        ? true
+        : isCollective
+          ? party.groupQueue.includes(party.myPeerId)
+          : party.myPeerId === target.id;
 
       roundBadge.textContent = party.step === 'finished'
         ? 'Classement final 🏆'
         : `Tour ${party.turnIndex + 1} / ${party.totalTurns}`;
-      modeBadge.textContent = party.isOnline ? `📡 Salon ${party.roomCode}` : '🔄 1 écran';
+      modeBadge.textContent = party.isOnline ? `📡 Salon ${party.roomCode}` : `🔄 ${party.players.length} joueurs`;
 
       // Rendu du classement en direct
       const sortedForBoard = [...party.players].sort((a, b) => b.score - a.score);
@@ -4745,14 +4899,14 @@
         </div>
       `).join('');
 
-      // ÉTAPE 1 : Choix de la cible + 1 question piège parmi 3
+      // ÉTAPE 1 : Choix de la cible (1 joueur ou Tous contre moi) + 1 question piège parmi 3
       if (party.step === 'pick_trap') {
         if (!amISender) {
           card.innerHTML = `
             <div class="text-center py-8 space-y-3">
               <div class="text-4xl animate-bounce">🕵️</div>
               <h3 class="text-xl font-black text-white">${sender.name} prépare un piège...</h3>
-              <p class="text-sm text-slate-400 max-w-md mx-auto">Sur son téléphone, ${sender.name} choisit sa cible et sélectionne 1 question piège parmi 3 propositions !</p>
+              <p class="text-sm text-slate-400 max-w-md mx-auto">Sur son téléphone, ${sender.name} choisit sa cible (ou un piège collectif !) et sélectionne 1 question piège parmi 3 propositions.</p>
             </div>
           `;
           return;
@@ -4770,7 +4924,7 @@
             </div>
 
             <div>
-              <div class="text-xs font-bold uppercase text-slate-400 mb-2">1. Choisis l’ami(e) à piéger :</div>
+              <div class="text-xs font-bold uppercase text-slate-400 mb-2">1. Choisis ta cible :</div>
               <div class="flex flex-wrap gap-2">
                 ${otherPlayers.map((op) => `
                   <button type="button" data-target-id="${op.id}"
@@ -4782,6 +4936,16 @@
                     🎯 ${op.name}
                   </button>
                 `).join('')}
+                ${otherPlayers.length >= 2 ? `
+                  <button type="button" data-target-id="ALL"
+                    class="party-target-btn px-3.5 py-2 rounded-xl border text-xs sm:text-sm font-extrabold transition-all ${
+                      party.targetPlayerId === 'ALL'
+                        ? 'bg-amber-600 border-amber-300 text-white'
+                        : 'bg-slate-900 border-amber-500/40 text-amber-300 hover:border-amber-400'
+                    }">
+                    🔥 Tous contre moi (${otherPlayers.length} joueurs)
+                  </button>
+                ` : ''}
               </div>
             </div>
 
@@ -4830,11 +4994,12 @@
       // ÉTAPE 2 : Le lanceur doit prouver qu'il connaît la réponse avant d'envoyer le piège
       if (party.step === 'verify_sender') {
         const qObj = party.candidates[party.selectedCandidateIdx];
+        const targetDisplay = isCollective ? 'tous les autres joueurs' : target.name;
         if (!amISender) {
           card.innerHTML = `
             <div class="text-center py-8 space-y-3">
               <div class="text-4xl">🔐</div>
-              <h3 class="text-xl font-black text-white">${sender.name} tente de valider son piège pour ${target.name}...</h3>
+              <h3 class="text-xl font-black text-white">${sender.name} tente de valider son piège pour ${targetDisplay}...</h3>
               <p class="text-sm text-slate-400">Pour envoyer la question, ${sender.name} doit d’abord prouver qu’il connaît la bonne réponse !</p>
             </div>
           `;
@@ -4844,7 +5009,7 @@
         card.innerHTML = `
           <div class="space-y-4">
             <div class="p-3 rounded-xl bg-amber-500/15 border border-amber-400/35 text-xs sm:text-sm font-bold text-amber-200">
-              🔐 Validation obligatoire (${sender.name}) : trouve la bonne réponse pour envoyer ce piège à <strong>${target.name}</strong> !
+              🔐 Validation obligatoire (${sender.name}) : trouve la bonne réponse pour envoyer ce piège à <strong>${targetDisplay}</strong> !
             </div>
             <h3 class="text-lg sm:text-xl font-extrabold text-white">${qObj.question}</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -4894,24 +5059,31 @@
         const th = THEMES.find((t) => t.id === qObj.themeId) || THEMES[0];
 
         if (!amITarget) {
+          const waitingLabel = isCollective
+            ? `En attente des réponses de : ${party.players.filter((p) => party.groupQueue.includes(p.id)).map((p) => p.name).join(', ')}...`
+            : `${target.name} est en train de répondre sur son téléphone...`;
           card.innerHTML = `
             <div class="text-center py-8 space-y-3">
               <div class="text-4xl animate-pulse">🎯</div>
-              <h3 class="text-xl font-black text-white">Piège envoyé à ${target.name} !</h3>
+              <h3 class="text-xl font-black text-white">Piège envoyé !</h3>
               <p class="text-sm text-slate-300 max-w-md mx-auto">
                 Question posée (${th.icon} ${th.name}) : « <em>${qObj.question}</em> »
               </p>
-              <p class="text-xs text-slate-400">${target.name} est en train de répondre sur son téléphone...</p>
+              <p class="text-xs text-slate-400">${waitingLabel}</p>
             </div>
           `;
           return;
         }
 
+        const activeResponderName = party.isOnline
+          ? (party.players.find((p) => p.id === party.myPeerId)?.name || target.name)
+          : target.name;
+
         card.innerHTML = `
           <div class="space-y-4">
             <div class="flex items-center justify-between gap-2">
               <span class="px-3 py-1 rounded-full bg-rose-500/20 border border-rose-400/40 text-xs font-black text-rose-200">
-                🎯 Piège de ${sender.name} pour ${target.name} ${party.doubleOrNothing ? '• PARI ×2 !' : ''}
+                🎯 ${isCollective ? `Piège collectif de ${sender.name} (${activeResponderName})` : `Piège de ${sender.name} pour ${activeResponderName}`} ${party.doubleOrNothing ? '• PARI ×2 !' : ''}
               </span>
               <span id="party-target-timer" class="px-3 py-1 rounded-xl bg-slate-800 text-xs font-black text-emerald-400">
                 ${party.timerSeconds > 0 ? `${party.timerSeconds}s` : '∞'}
@@ -5014,9 +5186,12 @@
     function initPartyMultiplayer() {
       document.getElementById('btn-open-party-setup')?.addEventListener('click', () => {
         document.getElementById('join-profile-name').textContent = getActiveProfile().name;
+        renderLocalPartyInputs();
         document.getElementById('view-home').classList.add('hidden');
         document.getElementById('view-party-setup').classList.remove('hidden');
       });
+
+      document.getElementById('party-max-players-select')?.addEventListener('change', renderLocalPartyInputs);
 
       document.getElementById('btn-party-back-home')?.addEventListener('click', () => {
         cleanupPartyNetwork();
