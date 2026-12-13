@@ -2,432 +2,249 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quiz Culture Générale — 7 000 Questions & Agent IA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Quiz Culture Générale</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
     body {
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #090d16;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .game-card {
+      background: linear-gradient(145deg, rgba(30, 41, 59, 0.7), rgba(15, 23, 42, 0.9));
+      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6), inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+    }
+    .btn-3d {
+      transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
+      box-shadow: 0 4px 0 0 rgba(0, 0, 0, 0.35);
+    }
+    .btn-3d:active:not(:disabled) {
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 0 rgba(0, 0, 0, 0.35);
     }
     .option-card {
-      transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+      transition: transform 0.12s ease, border-color 0.15s ease, background-color 0.15s ease;
+      box-shadow: 0 4px 0 0 rgba(15, 23, 42, 0.8);
     }
-    .option-card:hover:not(:disabled) {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 20px -10px rgba(79, 70, 229, 0.35);
-    }
-    @keyframes pulseSoft {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.55; }
-    }
-    .animate-pulse-soft {
-      animation: pulseSoft 1.5s infinite;
+    .option-card:active:not(:disabled) {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 0 rgba(15, 23, 42, 0.8);
     }
   </style>
 </head>
-<body class="min-h-screen bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
-  <!-- Barre supérieure -->
-  <header class="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
-    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
-      <div class="flex items-center gap-3">
-        <button id="home-logo-btn" class="flex items-center gap-2.5 text-left group">
-          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 text-lg font-extrabold text-white shadow-lg shadow-indigo-500/25">
-            Q
-          </div>
-          <div>
-            <div class="flex items-center gap-2">
-              <span class="text-base font-extrabold tracking-tight text-white group-hover:text-indigo-300 transition">Quiz Culture Générale</span>
-              <span class="hidden sm:inline-flex items-center rounded-full bg-indigo-500/15 px-2.5 py-0.5 text-xs font-semibold text-indigo-300 border border-indigo-500/30">
-                7 000 questions
-              </span>
-            </div>
-            <p id="bank-status-text" class="text-xs text-slate-400">Chargement de la banque...</p>
-          </div>
-        </button>
-      </div>
+<body class="min-h-screen text-slate-100 antialiased selection:bg-indigo-500 selection:text-white flex flex-col">
+  <!-- Barre d'application minimaliste -->
+  <header class="sticky top-0 z-30 border-b border-slate-800/60 bg-slate-950/85 backdrop-blur-lg">
+    <div class="mx-auto flex max-w-2xl items-center justify-between px-4 py-3">
+      <button id="home-logo-btn" class="flex items-center gap-2.5 text-left active:scale-95 transition">
+        <div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-tr from-indigo-600 via-violet-500 to-fuchsia-500 text-xl font-black text-white shadow-lg shadow-indigo-500/30">
+          ?
+        </div>
+        <div>
+          <span class="block text-base font-black tracking-tight text-white leading-none">Culture Quiz</span>
+          <span id="anti-repeat-counter" class="mt-1 block text-[11px] font-semibold text-emerald-400">7 000 Q • Protégées : 0/300</span>
+        </div>
+      </button>
 
-      <div class="flex flex-wrap items-center gap-2">
-        <span id="ia-buffer-badge" class="hidden items-center gap-1.5 rounded-full bg-purple-500/15 px-3 py-1 text-xs font-semibold text-purple-300 border border-purple-500/30">
-          <span class="h-2 w-2 rounded-full bg-purple-400 animate-pulse-soft"></span>
-          <span>IA : +0 prêtes</span>
-        </span>
-        <button id="open-ai-studio-btn" class="rounded-xl border border-purple-500/30 bg-purple-500/10 px-3 py-2 text-xs font-semibold text-purple-200 hover:bg-purple-500/20 transition">
-          Atelier IA
+      <div class="flex items-center gap-2">
+        <button id="reset-history-btn" title="Réinitialiser l'historique anti-doublon" class="rounded-xl border border-slate-800 bg-slate-900/90 px-3 py-2 text-xs font-bold text-slate-300 hover:text-white active:scale-95 transition">
+          ↻ 300
         </button>
-        <button id="open-config-btn" class="rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-semibold text-slate-200 hover:bg-slate-800 transition">
-          Config API
-        </button>
-        <button id="toggle-sound-btn" aria-label="Son" class="rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-xs font-semibold text-slate-200 hover:bg-slate-800 transition">
-          Son : ON
+        <button id="toggle-sound-btn" aria-label="Activer ou couper le son" class="rounded-xl border border-slate-800 bg-slate-900/90 px-3 py-2 text-xs font-bold text-slate-200 hover:bg-slate-800 active:scale-95 transition">
+          🔊
         </button>
       </div>
     </div>
   </header>
 
-  <main class="mx-auto max-w-6xl px-4 py-6">
-    <!-- Bandeau d'information / notification -->
-    <div id="toast-banner" class="hidden mb-5 rounded-2xl border border-indigo-500/30 bg-indigo-950/60 px-4 py-3 text-sm text-indigo-200 flex items-center justify-between gap-3">
+  <main class="mx-auto w-full max-w-2xl flex-1 px-4 py-5 flex flex-col justify-between">
+    <!-- Notification compacte -->
+    <div id="toast-banner" class="hidden mb-4 rounded-2xl border border-indigo-500/40 bg-indigo-950/80 px-4 py-2.5 text-xs font-semibold text-indigo-200 flex items-center justify-between gap-2 shadow-lg">
       <span id="toast-message"></span>
-      <button id="toast-close" class="text-xs font-bold text-indigo-300 hover:text-white">Fermer</button>
+      <button id="toast-close" class="font-black text-indigo-300 hover:text-white px-1">✕</button>
     </div>
 
-    <!-- VUE 1 : ACCUEIL & CONFIGURATION -->
-    <section id="setup-view" class="space-y-6">
-      <!-- Onglets de mode -->
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-2">
-        <button data-mode-tab="solo" class="mode-tab rounded-xl bg-indigo-600 px-4 py-3 text-sm font-bold text-white shadow-md transition">
-          Mode Solo
-        </button>
-        <button data-mode-tab="local" class="mode-tab rounded-xl px-4 py-3 text-sm font-bold text-slate-300 hover:bg-slate-800/80 transition">
-          Multijoueur Local (Pass & Play)
-        </button>
-        <button data-mode-tab="online" class="mode-tab rounded-xl px-4 py-3 text-sm font-bold text-slate-300 hover:bg-slate-800/80 transition">
-          Salon Multijoueur (Structure)
-        </button>
-      </div>
-
-      <!-- CONFIGURATION SOLO -->
-      <div id="solo-panel" class="space-y-6">
-        <div class="rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950/40 p-6 shadow-xl">
-          <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-5 border-b border-slate-800">
-            <div>
-              <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">Entraînement Solo — 7 000 Questions</h1>
-              <p class="mt-1 text-sm text-slate-300">
-                1 000 questions uniques par thématique réparties équitablement entre Facile, Intermédiaire et Difficile, protégées contre la répétition sur 300 questions.
-              </p>
-            </div>
-            <div class="flex flex-wrap items-center gap-2">
-              <span id="anti-repeat-counter" class="rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs font-semibold text-emerald-300">
-                Anti-doublon actif : 300 questions protégées • Historique : 0/300
-              </span>
-              <button id="reset-history-btn" class="rounded-xl border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs font-semibold text-rose-200 hover:bg-rose-500/20 transition">
-                Réinitialiser l'historique (300)
-              </button>
-            </div>
-          </div>
-
-          <!-- Sélecteur de difficulté à 3 niveaux + Toutes -->
-          <div class="mt-5">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-              <label class="text-xs font-bold uppercase tracking-wider text-indigo-300">1. Niveau de difficulté</label>
-              <span class="text-xs text-slate-400">Multiplicateur de score : Facile (1x) • Intermédiaire (1.5x) • Difficile (2x)</span>
-            </div>
-            <div id="difficulty-selector" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-              <button type="button" data-difficulty="facile" class="diff-btn rounded-2xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-3 text-left transition">
-                <div class="text-sm font-extrabold text-emerald-300">Facile</div>
-                <div class="text-xs text-emerald-200/80">100 pts • ~333 / thème</div>
-              </button>
-              <button type="button" data-difficulty="intermediaire" class="diff-btn rounded-2xl border-2 border-indigo-400 bg-indigo-600/25 px-4 py-3 text-left ring-2 ring-indigo-500/30 transition">
-                <div class="text-sm font-extrabold text-white">Intermédiaire</div>
-                <div class="text-xs text-indigo-200">150 pts • ~333 / thème</div>
-              </button>
-              <button type="button" data-difficulty="difficile" class="diff-btn rounded-2xl border border-amber-500/40 bg-amber-500/15 px-4 py-3 text-left transition">
-                <div class="text-sm font-extrabold text-amber-300">Difficile</div>
-                <div class="text-xs text-amber-200/80">200 pts • ~334 / thème</div>
-              </button>
-              <button type="button" data-difficulty="all" class="diff-btn rounded-2xl border border-slate-700 bg-slate-800/70 px-4 py-3 text-left transition">
-                <div class="text-sm font-extrabold text-slate-200">Toutes difficultés</div>
-                <div class="text-xs text-slate-400">Mix 3 niveaux • 1 000 / thème</div>
-              </button>
-            </div>
-          </div>
-
-          <!-- Options de session -->
-          <div class="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-4">
-            <div>
-              <label for="session-length-select" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">2. Longueur de partie</label>
-              <select id="session-length-select" class="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm font-semibold text-white focus:border-indigo-500 focus:outline-none">
-                <option value="10">10 questions</option>
-                <option value="20" selected>20 questions</option>
-                <option value="30">30 questions</option>
-                <option value="50">50 questions</option>
-                <option value="infinite">Mode Infini (∞)</option>
-              </select>
-            </div>
-
-            <div>
-              <label for="timer-select" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">3. Chronomètre</label>
-              <select id="timer-select" class="w-full rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm font-semibold text-white focus:border-indigo-500 focus:outline-none">
-                <option value="0">Sans chrono</option>
-                <option value="15">15 secondes</option>
-                <option value="25" selected>25 secondes</option>
-                <option value="40">40 secondes</option>
-              </select>
-            </div>
-
-            <div class="flex flex-col justify-end">
-              <label class="flex items-center gap-2.5 rounded-xl border border-purple-500/30 bg-purple-950/30 px-3.5 py-2.5 text-xs font-semibold text-purple-200 cursor-pointer">
-                <input id="ia-unlimited-checkbox" type="checkbox" class="h-4 w-4 rounded accent-purple-500" />
-                <span>Activer le renfort Agent IA illimité</span>
-              </label>
-            </div>
-          </div>
-
-          <!-- Boutons de lancement rapide -->
-          <div class="mt-6 flex flex-wrap items-center gap-3">
-            <button id="start-mixed-btn" class="rounded-2xl bg-gradient-to-r from-indigo-600 to-purple-600 px-6 py-3.5 text-sm font-extrabold text-white shadow-lg shadow-indigo-600/30 hover:from-indigo-500 hover:to-purple-500 transition">
-              Lancer le Mode Mixte (7 thèmes)
-            </button>
-            <button id="start-marathon-btn" class="rounded-2xl border border-indigo-500/40 bg-indigo-500/15 px-5 py-3.5 text-sm font-bold text-indigo-200 hover:bg-indigo-500/25 transition">
-              Parcours Complet (7 thèmes enchaînés)
-            </button>
-          </div>
-        </div>
-
-        <!-- Grille des 7 thématiques -->
+    <!-- VUE 1 : ÉCRAN D'ACCUEIL DU JEU -->
+    <section id="setup-view" class="space-y-5">
+      <!-- Carte Réglages Rapides -->
+      <div class="game-card rounded-3xl border border-slate-800/80 p-5 space-y-5">
+        <!-- Difficulté en pilules -->
         <div>
-          <h2 class="text-base font-bold text-white mb-3">Choisir une thématique (1 000 questions par thème)</h2>
-          <div id="themes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"></div>
+          <span class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">Difficulté</span>
+          <div id="difficulty-selector" class="grid grid-cols-4 gap-2">
+            <button type="button" data-difficulty="facile" class="diff-btn rounded-2xl border border-slate-700/80 bg-slate-900/80 py-2.5 px-2 text-center transition">
+              <div class="text-xs font-extrabold text-emerald-400">Facile</div>
+              <div class="text-[10px] font-semibold text-slate-400">100 pts</div>
+            </button>
+            <button type="button" data-difficulty="intermediaire" class="diff-btn rounded-2xl border-2 border-indigo-400 bg-indigo-600/25 py-2.5 px-2 text-center transition">
+              <div class="text-xs font-extrabold text-white">Moyen</div>
+              <div class="text-[10px] font-semibold text-indigo-200">150 pts</div>
+            </button>
+            <button type="button" data-difficulty="difficile" class="diff-btn rounded-2xl border border-slate-700/80 bg-slate-900/80 py-2.5 px-2 text-center transition">
+              <div class="text-xs font-extrabold text-amber-400">Difficile</div>
+              <div class="text-[10px] font-semibold text-slate-400">200 pts</div>
+            </button>
+            <button type="button" data-difficulty="all" class="diff-btn rounded-2xl border border-slate-700/80 bg-slate-900/80 py-2.5 px-2 text-center transition">
+              <div class="text-xs font-extrabold text-slate-200">Mix</div>
+              <div class="text-[10px] font-semibold text-slate-400">100-200</div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Nombre de questions & Chrono côte à côte -->
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="session-length-select" class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-1.5">Questions</label>
+            <select id="session-length-select" class="w-full rounded-2xl border border-slate-700/80 bg-slate-950 px-3.5 py-2.5 text-xs font-bold text-white focus:border-indigo-500 focus:outline-none">
+              <option value="10">10 questions</option>
+              <option value="20" selected>20 questions</option>
+              <option value="30">30 questions</option>
+              <option value="infinite">Infini (∞)</option>
+            </select>
+          </div>
+          <div>
+            <label for="timer-select" class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-1.5">Chrono</label>
+            <select id="timer-select" class="w-full rounded-2xl border border-slate-700/80 bg-slate-950 px-3.5 py-2.5 text-xs font-bold text-white focus:border-indigo-500 focus:outline-none">
+              <option value="0">Sans chrono</option>
+              <option value="15">15 sec</option>
+              <option value="25" selected>25 sec</option>
+              <option value="40">40 sec</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Boutons d'action principaux -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+          <button id="start-mixed-btn" class="btn-3d rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 py-3.5 px-4 text-sm font-black text-white tracking-wide hover:brightness-110">
+            ▶ JOUER (MODE MIXTE)
+          </button>
+          <button id="start-marathon-btn" class="btn-3d rounded-2xl border border-indigo-500/40 bg-indigo-950/60 py-3.5 px-4 text-sm font-extrabold text-indigo-200 hover:bg-indigo-900/60">
+            🏆 PARCOURS 7 THÈMES
+          </button>
         </div>
       </div>
 
-      <!-- MULTIJOUEUR LOCAL (PASS & PLAY) -->
-      <div id="local-panel" class="hidden rounded-3xl border border-slate-800 bg-slate-900/80 p-6 space-y-5">
-        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
-          <div>
-            <h2 class="text-xl font-extrabold text-white">Multijoueur Local (Pass & Play)</h2>
-            <p class="text-sm text-slate-400">Jouez à 2 à 8 joueurs sur le même écran, chacun à son tour, avec la même banque de 7 000 questions et l'anti-doublon 300.</p>
-          </div>
+      <!-- Grille compacte des 7 thématiques -->
+      <div>
+        <span class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5 px-1">Ou choisir un thème</span>
+        <div id="themes-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+      </div>
+    </section>
+
+    <!-- VUE 2 : ÉCRAN DE JEU -->
+    <section id="game-view" class="hidden flex-1 flex flex-col justify-between space-y-4">
+      <!-- Barre HUD du jeu -->
+      <div class="space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
           <div class="flex items-center gap-2">
-            <label for="local-difficulty-select" class="text-xs font-semibold text-slate-300">Difficulté :</label>
-            <select id="local-difficulty-select" class="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-xs font-bold text-white">
-              <option value="facile">Facile</option>
-              <option value="intermediaire" selected>Intermédiaire</option>
-              <option value="difficile">Difficile</option>
-              <option value="all">Toutes difficultés</option>
-            </select>
+            <span id="game-theme-badge" class="rounded-xl bg-indigo-500/20 border border-indigo-500/30 px-2.5 py-1 text-xs font-extrabold text-indigo-200"></span>
+            <span id="game-difficulty-badge" class="rounded-xl bg-slate-800/90 px-2.5 py-1 text-xs font-bold text-slate-300"></span>
           </div>
-        </div>
 
-        <div class="flex flex-wrap gap-2">
-          <input id="local-player-input" type="text" maxlength="20" placeholder="Prénom ou pseudo du joueur..." class="flex-1 min-w-[200px] rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none" />
-          <button id="add-local-player-btn" class="rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-indigo-500 transition">
-            Ajouter joueur
-          </button>
-        </div>
-
-        <div id="local-players-list" class="flex flex-wrap gap-2"></div>
-
-        <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
-          <div class="flex items-center gap-3">
-            <label for="local-theme-select" class="text-xs font-semibold text-slate-300">Thème :</label>
-            <select id="local-theme-select" class="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-xs font-bold text-white"></select>
-            <label for="local-questions-select" class="text-xs font-semibold text-slate-300">Questions :</label>
-            <select id="local-questions-select" class="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-xs font-bold text-white">
-              <option value="10">10</option>
-              <option value="15" selected>15</option>
-              <option value="20">20</option>
-            </select>
-          </div>
-          <button id="start-local-game-btn" class="rounded-2xl bg-emerald-600 px-6 py-3 text-sm font-extrabold text-white hover:bg-emerald-500 transition">
-            Démarrer la partie locale
-          </button>
-        </div>
-      </div>
-
-      <!-- STRUCTURE SALON MULTIJOUEUR -->
-      <div id="online-panel" class="hidden rounded-3xl border border-slate-800 bg-slate-900/80 p-6 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <h2 class="text-xl font-extrabold text-white">Salon Multijoueur (Structure)</h2>
-          <span id="online-status-pill" class="rounded-full bg-slate-800 px-3 py-1 text-xs font-semibold text-slate-300">Mode hors-ligne / Config requise</span>
-        </div>
-        <p class="text-sm text-slate-300 leading-relaxed">
-          La structure de salon multijoueur est conservée dans l'application. Pour synchroniser plusieurs appareils à distance en temps réel, renseignez votre configuration Firebase dans <strong>Config API</strong> (ou utilisez le mode <strong>Multijoueur Local</strong> immédiatement sur le même appareil).
-        </p>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div>
-            <label for="online-pseudo-input" class="block text-xs font-semibold text-slate-400 mb-1">Votre pseudo</label>
-            <input id="online-pseudo-input" type="text" maxlength="20" placeholder="Ex. Alex" class="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white" />
-          </div>
-          <div>
-            <label for="online-room-input" class="block text-xs font-semibold text-slate-400 mb-1">Code salon (5 lettres)</label>
-            <input id="online-room-input" type="text" maxlength="5" placeholder="EX. ABCD1" class="w-full uppercase rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white" />
-          </div>
-          <div class="flex items-end gap-2">
-            <button id="create-online-room-btn" class="flex-1 rounded-xl bg-indigo-600 px-3 py-2 text-xs font-bold text-white hover:bg-indigo-500 transition">Créer salon</button>
-            <button id="join-online-room-btn" class="flex-1 rounded-xl border border-slate-700 bg-slate-800 px-3 py-2 text-xs font-bold text-white hover:bg-slate-700 transition">Rejoindre</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- VUE 2 : JEU EN COURS -->
-    <section id="game-view" class="hidden space-y-5">
-      <!-- En-tête de partie -->
-      <div class="rounded-2xl border border-slate-800 bg-slate-900/90 p-4 flex flex-wrap items-center justify-between gap-3">
-        <div class="flex flex-wrap items-center gap-2.5">
-          <span id="game-theme-badge" class="rounded-xl bg-indigo-500/20 border border-indigo-500/40 px-3 py-1 text-xs font-extrabold text-indigo-200"></span>
-          <span id="game-difficulty-badge" class="rounded-xl bg-slate-800 border border-slate-700 px-3 py-1 text-xs font-bold text-slate-200"></span>
-          <span id="game-progress-text" class="text-xs font-bold text-slate-400"></span>
-        </div>
-
-        <div class="flex flex-wrap items-center gap-3">
-          <span id="game-streak-badge" class="rounded-xl bg-amber-500/15 border border-amber-500/30 px-3 py-1 text-xs font-bold text-amber-300">Série : 0</span>
-          <span id="game-score-badge" class="rounded-xl bg-emerald-500/15 border border-emerald-500/30 px-3 py-1 text-xs font-extrabold text-emerald-300">Score : 0</span>
-          <span id="game-timer-badge" class="hidden rounded-xl bg-rose-500/15 border border-rose-500/30 px-3 py-1 text-xs font-extrabold text-rose-300">25s</span>
-          <button id="quit-game-btn" class="rounded-xl border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-700 transition">
-            Quitter
-          </button>
-        </div>
-      </div>
-
-      <!-- Indicateur anti-doublon actif -->
-      <div class="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-800/90 bg-slate-900/50 px-4 py-2 text-xs text-slate-400">
-        <span id="live-antidup-indicator" class="font-medium text-emerald-300/90">Anti-doublon actif : 300 questions protégées • Historique : 0/300</span>
-        <span>Raccourcis : <strong class="text-slate-200">1–4</strong> répondre • <strong class="text-slate-200">Entrée / Espace</strong> suivante</span>
-      </div>
-
-      <!-- Bandeau joueur actif en Pass & Play -->
-      <div id="turn-banner" class="hidden rounded-2xl border border-indigo-500/40 bg-indigo-950/50 px-4 py-3 flex items-center justify-between">
-        <span id="turn-player-text" class="text-sm font-bold text-indigo-200"></span>
-        <span id="local-scoreboard-mini" class="text-xs text-indigo-300"></span>
-      </div>
-
-      <!-- Carte Question -->
-      <div class="rounded-3xl border border-slate-800 bg-slate-900 p-6 sm:p-8 shadow-2xl space-y-6">
-        <div class="space-y-2">
-          <div class="flex items-center justify-between text-xs text-slate-400">
-            <span id="question-id-label">Question #1</span>
-            <span id="question-source-label">Banque 7 000</span>
-          </div>
-          <h2 id="question-text" class="text-xl sm:text-2xl font-bold text-white leading-snug"></h2>
-        </div>
-
-        <div id="options-container" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
-
-        <!-- Explication & bouton suivante -->
-        <div id="feedback-box" class="hidden rounded-2xl border border-slate-700/80 bg-slate-950/80 p-4 sm:p-5 space-y-3">
-          <div class="flex items-center justify-between gap-2">
-            <span id="feedback-title" class="text-sm font-extrabold"></span>
-            <span id="feedback-points" class="text-xs font-bold text-emerald-300"></span>
-          </div>
-          <p id="feedback-explanation" class="text-sm text-slate-300 leading-relaxed"></p>
-          <div class="pt-1 flex justify-end">
-            <button id="next-question-btn" class="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-indigo-500 transition">
-              Question suivante →
+          <div class="flex items-center gap-2">
+            <span id="game-streak-badge" class="rounded-xl bg-amber-500/15 border border-amber-500/30 px-2.5 py-1 text-xs font-black text-amber-300">🔥 0</span>
+            <span id="game-score-badge" class="rounded-xl bg-emerald-500/15 border border-emerald-500/30 px-2.5 py-1 text-xs font-black text-emerald-300">0 pts</span>
+            <button id="quit-game-btn" aria-label="Quitter la partie" class="rounded-xl border border-slate-800 bg-slate-900 px-2.5 py-1 text-xs font-bold text-slate-400 hover:text-white">
+              ✕
             </button>
           </div>
         </div>
+
+        <!-- Barre de progression + Chrono -->
+        <div class="flex items-center gap-3">
+          <div class="flex-1 h-2 rounded-full bg-slate-800 overflow-hidden">
+            <div id="game-progress-bar" class="h-full bg-gradient-to-r from-indigo-500 to-fuchsia-500 transition-all duration-300" style="width: 5%"></div>
+          </div>
+          <span id="game-progress-text" class="text-xs font-extrabold text-slate-400 tabular-nums">1/20</span>
+          <span id="game-timer-badge" class="hidden rounded-lg bg-rose-500/20 border border-rose-500/40 px-2 py-0.5 text-xs font-black text-rose-300 tabular-nums">25s</span>
+        </div>
+      </div>
+
+      <!-- Carte Question & Réponses -->
+      <div class="game-card rounded-3xl border border-slate-800/90 p-5 sm:p-7 space-y-5 my-auto">
+        <h2 id="question-text" class="text-lg sm:text-xl font-extrabold text-white leading-snug"></h2>
+
+        <div id="options-container" class="grid grid-cols-1 gap-3"></div>
+
+        <!-- Explication & Bouton Suivant -->
+        <div id="feedback-box" class="hidden rounded-2xl border border-slate-700/80 bg-slate-950/90 p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <span id="feedback-title" class="text-sm font-black"></span>
+            <span id="feedback-points" class="text-xs font-black text-emerald-400"></span>
+          </div>
+          <p id="feedback-explanation" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+          <button id="next-question-btn" class="btn-3d w-full rounded-2xl bg-indigo-600 py-3 text-sm font-black text-white hover:bg-indigo-500">
+            CONTINUER →
+          </button>
+        </div>
+      </div>
+
+      <div class="text-center text-[11px] font-medium text-slate-500">
+        Touches <span class="text-slate-300 font-bold">1–4</span> pour répondre • <span class="text-slate-300 font-bold">Entrée</span> pour continuer
       </div>
     </section>
 
-    <!-- VUE 3 : BILAN DE FIN DE PARTIE -->
-    <section id="summary-view" class="hidden space-y-6">
-      <div class="rounded-3xl border border-slate-800 bg-slate-900 p-6 sm:p-8 shadow-xl space-y-6">
-        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-5">
-          <div>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Bilan de la partie</h2>
-            <p id="summary-subtitle" class="text-sm text-slate-400 mt-1"></p>
-          </div>
-          <div class="text-right">
-            <div id="summary-score" class="text-3xl font-extrabold text-emerald-400">0 pts</div>
-            <div id="summary-accuracy" class="text-xs font-semibold text-slate-400">0 / 0 bonnes réponses</div>
-          </div>
+    <!-- VUE 3 : ÉCRAN DE RÉSULTATS -->
+    <section id="summary-view" class="hidden space-y-5">
+      <div class="game-card rounded-3xl border border-slate-800 p-6 text-center space-y-4">
+        <div class="inline-flex h-16 w-16 items-center justify-center rounded-3xl bg-gradient-to-tr from-amber-500 to-yellow-300 text-3xl shadow-lg shadow-amber-500/20">
+          🏆
         </div>
-
-        <div id="summary-leaderboard" class="hidden space-y-2"></div>
-
         <div>
-          <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-3">Performance par thématique</h3>
-          <div id="summary-themes-breakdown" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+          <h2 class="text-2xl font-black text-white">Partie terminée !</h2>
+          <p id="summary-subtitle" class="text-xs font-semibold text-slate-400 mt-1"></p>
         </div>
 
-        <div class="flex flex-wrap gap-3 pt-2">
-          <button id="replay-same-btn" class="rounded-2xl bg-indigo-600 px-6 py-3.5 text-sm font-extrabold text-white hover:bg-indigo-500 transition">
-            Rejouer une partie
+        <div class="rounded-2xl border border-slate-800 bg-slate-950/80 py-4 px-6">
+          <div id="summary-score" class="text-4xl font-black text-emerald-400">0 pts</div>
+          <div id="summary-accuracy" class="mt-1 text-xs font-bold text-slate-300">0 / 0 bonnes réponses</div>
+        </div>
+
+        <div id="summary-themes-breakdown" class="grid grid-cols-2 gap-2 text-left"></div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
+          <button id="replay-same-btn" class="btn-3d rounded-2xl bg-indigo-600 py-3.5 text-sm font-black text-white hover:bg-indigo-500">
+            ↻ REJOUER
           </button>
-          <button id="back-to-menu-btn" class="rounded-2xl border border-slate-700 bg-slate-800 px-6 py-3.5 text-sm font-bold text-white hover:bg-slate-700 transition">
-            Retour au menu principal
+          <button id="back-to-menu-btn" class="btn-3d rounded-2xl border border-slate-700 bg-slate-900 py-3.5 text-sm font-extrabold text-slate-200 hover:bg-slate-800">
+            ACCUEIL
           </button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- MODAL ATELIER AGENT IA -->
-  <div id="ai-studio-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
-    <div class="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-slate-700 bg-slate-900 p-6 space-y-4 shadow-2xl">
-      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-        <h3 class="text-lg font-extrabold text-white">Atelier Agent IA</h3>
-        <button id="close-ai-studio-btn" class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs font-bold text-slate-300 hover:bg-slate-700">Fermer</button>
-      </div>
-      <p class="text-xs text-slate-300 leading-relaxed">
-        Lorsque le renfort IA est activé (avec une clé Google AI Studio configurée dans <strong>Config API</strong>), l'agent génère de nouvelles questions structurées en évitant l'historique récent. En l'absence de clé API, l'application bascule automatiquement sur la banque locale de 7 000 questions.
-      </p>
-      <div>
-        <label for="ai-system-prompt" class="block text-xs font-bold text-purple-300 mb-1">Prompt Système de l'Agent</label>
-        <textarea id="ai-system-prompt" rows="3" class="w-full rounded-xl border border-slate-700 bg-slate-950 p-3 text-xs text-slate-200"></textarea>
-      </div>
-      <div>
-        <div class="text-xs font-bold text-slate-400 mb-1">Journal d'exécution</div>
-        <div id="ai-logs" class="max-h-40 overflow-y-auto rounded-xl border border-slate-800 bg-slate-950 p-3 font-mono text-xs text-slate-300 space-y-1">
-          <div>Prêt • Banque locale : 7 000 questions actives.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL CONFIGURATION API (GITHUB PAGES / EXTERNE) -->
-  <div id="config-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
-    <div class="max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-3xl border border-slate-700 bg-slate-900 p-6 space-y-4 shadow-2xl">
-      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-        <h3 class="text-lg font-extrabold text-white">Configuration API (Hébergement Externe)</h3>
-        <button id="close-config-btn" class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs font-bold text-slate-300 hover:bg-slate-700">Fermer</button>
-      </div>
-      <p class="text-xs text-slate-400">
-        Ces paramètres sont enregistrés localement dans votre navigateur (`localStorage`) pour activer l'Agent IA Gemini ou la synchronisation Firebase depuis GitHub Pages.
-      </p>
-      <div class="space-y-3">
-        <div>
-          <label for="gemini-api-key-input" class="block text-xs font-bold text-slate-300 mb-1">Clé API Google AI Studio (Gemini)</label>
-          <input id="gemini-api-key-input" type="password" placeholder="AIza..." class="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-white" />
-        </div>
-        <div>
-          <label for="firebase-config-input" class="block text-xs font-bold text-slate-300 mb-1">Configuration Firebase (JSON)</label>
-          <textarea id="firebase-config-input" rows="4" placeholder='{"apiKey":"...","authDomain":"...","projectId":"..."}' class="w-full rounded-xl border border-slate-700 bg-slate-950 p-3 font-mono text-xs text-white"></textarea>
-        </div>
-      </div>
-      <div class="flex justify-end gap-2 pt-2">
-        <button id="save-config-btn" class="rounded-xl bg-indigo-600 px-4 py-2 text-xs font-bold text-white hover:bg-indigo-500">Enregistrer</button>
-      </div>
-    </div>
-  </div>
-
   <script>
     // =========================================================================
-    // 1. CONSTANTES, THÉMATIQUES & DIFFICULTÉS
+    // 1. THÉMATIQUES & DIFFICULTÉS
     // =========================================================================
     const THEMES = [
-      { id: 'histoire', name: 'Histoire', icon: '🏛️', desc: 'Époques, traités, figures et révolutions' },
-      { id: 'geographie', name: 'Géographie', icon: '🌍', desc: 'Capitales, reliefs, fleuves, climats et cartes' },
-      { id: 'sport', name: 'Sport', icon: '🏅', desc: 'Jeux olympiques, règles, records et disciplines' },
-      { id: 'musique', name: 'Musique', icon: '🎵', desc: 'Théorie, compositeurs, instruments et courants' },
-      { id: 'francais', name: 'Français', icon: '✍️', desc: 'Grammaire, orthographe, littérature et styles' },
-      { id: 'informatique', name: 'Informatique', icon: '💻', desc: 'Réseaux, algorithmes, matériel et sécurité' },
-      { id: 'anglais', name: 'Anglais', icon: '🇬🇧', desc: 'Vocabulaire, temps, idiomes et grammaire' }
+      { id: 'histoire', name: 'Histoire', icon: '🏛️' },
+      { id: 'geographie', name: 'Géographie', icon: '🌍' },
+      { id: 'sport', name: 'Sport', icon: '🏅' },
+      { id: 'musique', name: 'Musique', icon: '🎵' },
+      { id: 'francais', name: 'Français', icon: '✍️' },
+      { id: 'informatique', name: 'Informatique', icon: '💻' },
+      { id: 'anglais', name: 'Anglais', icon: '🇬🇧' }
     ];
 
     const DIFFICULTIES = [
-      { id: 'facile', label: 'Facile', multiplier: 1.0, basePoints: 100 },
-      { id: 'intermediaire', label: 'Intermédiaire', multiplier: 1.5, basePoints: 150 },
-      { id: 'difficile', label: 'Difficile', multiplier: 2.0, basePoints: 200 }
+      { id: 'facile', label: 'Facile', basePoints: 100 },
+      { id: 'intermediaire', label: 'Moyen', basePoints: 150 },
+      { id: 'difficile', label: 'Difficile', basePoints: 200 }
     ];
 
     const QUESTIONS_PER_THEME = 1000;
     const ANTI_REPEAT_WINDOW = 300;
-    const HISTORY_STORAGE_KEY = 'quiz_cg_recent_history_300_v1';
-    const CONFIG_STORAGE_KEY = 'quiz_cg_external_config_v1';
+    const HISTORY_STORAGE_KEY = 'quiz_cg_recent_history_300_v2';
 
     // =========================================================================
-    // 2. GÉNÉRATEUR DÉTERMINISTE PROCÉDURAL DE 7 000 QUESTIONS (1 000 / THÈME)
+    // 2. GÉNÉRATEUR DE 7 000 QUESTIONS SANS RÉPÉTITION TEXTUELLE
     // =========================================================================
-    /**
-     * Générateur pseudo-aléatoire déterministe (Mulberry32) pour garantir
-     * un jeu de 7 000 questions reproductible, varié et sans doublon interne.
-     */
     function createSeededRng(seed) {
       let a = seed >>> 0;
       return function () {
@@ -439,9 +256,6 @@
       };
     }
 
-    /**
-     * Mélange déterministe d'un tableau en conservant l'index de la bonne réponse.
-     */
     function shuffleOptionsDeterministic(options, correctIndex, rng) {
       const indexed = options.map((text, idx) => ({
         text,
@@ -459,234 +273,234 @@
       };
     }
 
-    /**
-     * Bases factuelles riches par thème et par niveau ('facile' | 'intermediaire' | 'difficile')
-     * combinées à plusieurs familles de templates pour produire 1 000 entrées distinctes par thème.
-     */
+    function normalizeFingerprint(str) {
+      return str.toLowerCase().replace(/[^a-z0-9àâäéèêëîïôöùûüç]/g, '');
+    }
+
     function getThemeKnowledgeBase(themeId) {
       const bases = {
         histoire: {
           facile: [
             { q: 'En quelle année a eu lieu la chute du mur de Berlin ?', a: '1989', d: ['1979', '1991', '1968'], exp: 'Le mur de Berlin est tombé le 9 novembre 1989.' },
-            { q: 'Qui fut le premier président de la Ve République française ?', a: 'Charles de Gaulle', d: ['François Mitterrand', 'Georges Pompidou', 'René Coty'], exp: 'Charles de Gaulle a été élu en décembre 1958 et est entré en fonction en janvier 1959.' },
-            { q: 'Dans quelle civilisation antique construisait-on des pyramides à Gizeh ?', a: 'L’Égypte antique', d: ['La Grèce antique', 'L’Empire romain', 'La Perse'], exp: 'Les grandes pyramides de Gizeh ont été édifiées sous l’Ancien Empire égyptien.' },
+            { q: 'Qui fut le premier président de la Ve République française ?', a: 'Charles de Gaulle', d: ['François Mitterrand', 'Georges Pompidou', 'René Coty'], exp: 'Charles de Gaulle a été élu en décembre 1958.' },
+            { q: 'Dans quelle civilisation antique construisait-on des pyramides à Gizeh ?', a: 'L’Égypte antique', d: ['La Grèce antique', 'L’Empire romain', 'La Perse'], exp: 'Les pyramides de Gizeh ont été édifiées sous l’Ancien Empire égyptien.' },
             { q: 'Quel événement a marqué le début de la Révolution française en 1789 ?', a: 'La prise de la Bastille', d: ['L’appel du 18 Juin', 'La bataille d’Austerlitz', 'Le traité de Versailles'], exp: 'Le 14 juillet 1789, la prise de la Bastille est devenue un symbole révolutionnaire.' },
             { q: 'Qui a découvert l’Amérique pour les Européens en 1492 ?', a: 'Christophe Colomb', d: ['Vasco de Gama', 'Fernand de Magellan', 'Jacques Cartier'], exp: 'Christophe Colomb a accosté aux Caraïbes en octobre 1492.' },
-            { q: 'Quelle guerre mondiale s’est achevée en 1945 ?', a: 'La Seconde Guerre mondiale', d: ['La Première Guerre mondiale', 'La guerre de Cent Ans', 'La guerre froide'], exp: 'La Seconde Guerre mondiale a pris fin en 1945 en Europe en mai et dans le Pacifique en septembre.' },
+            { q: 'Quelle guerre mondiale s’est achevée en 1945 ?', a: 'La Seconde Guerre mondiale', d: ['La Première Guerre mondiale', 'La guerre de Cent Ans', 'La guerre froide'], exp: 'La Seconde Guerre mondiale a pris fin en 1945.' },
             { q: 'Quel monument célèbre de Rome accueillait des combats de gladiateurs ?', a: 'Le Colisée', d: ['Le Parthénon', 'L’Acropole', 'Le Panthéon d’Athènes'], exp: 'Le Colisée de Rome a été inauguré en 80 apr. J.-C.' },
             { q: 'Qui était le roi de France surnommé le Roi-Soleil ?', a: 'Louis XIV', d: ['Louis XVI', 'Henri IV', 'François Ier'], exp: 'Louis XIV a régné pendant 72 ans, de 1643 à 1715.' }
           ],
           intermediaire: [
             { q: 'Quel traité a mis fin à la Première Guerre mondiale en juin 1919 ?', a: 'Le traité de Versailles', d: ['Le traité de Westphalie', 'Le traité d’Utrecht', 'Le traité de Rome'], exp: 'Signé le 28 juin 1919, le traité de Versailles a fixé les conditions de paix avec l’Allemagne.' },
-            { q: 'En quelle année fut promulguée la Déclaration des droits de l’homme et du citoyen ?', a: '1789', d: ['1799', '1804', '1848'], exp: 'Elle a été adoptée le 26 août 1789 par l’Assemblée nationale constituante.' },
-            { q: 'Quel explorateur a mené la première circumnavigation achevée autour du globe ?', a: 'Juan Sebastián Elcano', d: ['Amerigo Vespucci', 'Bartolomeu Dias', 'Hernán Cortés'], exp: 'Après la mort de Magellan aux Philippines, Elcano a ramené la Victoria en Espagne en 1522.' },
+            { q: 'En quelle année fut promulguée la Déclaration des droits de l’homme et du citoyen ?', a: '1789', d: ['1799', '1804', '1848'], exp: 'Adoptée le 26 août 1789 par l’Assemblée nationale constituante.' },
+            { q: 'Quel explorateur a achevé la première circumnavigation autour du globe en 1522 ?', a: 'Juan Sebastián Elcano', d: ['Amerigo Vespucci', 'Bartolomeu Dias', 'Hernán Cortés'], exp: 'Après la mort de Magellan, Elcano a ramené la Victoria en Espagne.' },
             { q: 'Quelle bataille de 1815 marque la défaite définitive de Napoléon Ier ?', a: 'La bataille de Waterloo', d: ['La bataille d’Austerlitz', 'La bataille de Valmy', 'La bataille de Marignan'], exp: 'Napoléon a été vaincu à Waterloo le 18 juin 1815.' },
-            { q: 'Quel pharaon est célèbre pour la découverte de sa tombe quasi intacte en 1922 ?', a: 'Toutânkhamon', d: ['Ramsès II', 'Khéops', 'Akhenaton'], exp: 'Howard Carter a découvert le tombeau de Toutânkhamon dans la vallée des Rois en 1922.' },
-            { q: 'Quel empire avait pour capitale Constantinople avant 1453 ?', a: 'L’Empire byzantin', d: ['L’Empire ottoman', 'L’Empire carolingien', 'L’Empire sassanide'], exp: 'Constantinople était la capitale de l’Empire romain d’Orient (Empire byzantin).' },
-            { q: 'En quelle année l’esclavage a-t-il été définitivement aboli en France par la IIe République ?', a: '1848', d: ['1794', '1815', '1870'], exp: 'Le décret d’abolition porté notamment par Victor Schœlcher date du 27 avril 1848.' },
-            { q: 'Quel événement de 1962 a opposé les États-Unis et l’URSS au sujet de missiles nucléaires ?', a: 'La crise de Cuba', d: ['Le blocus de Berlin', 'La guerre de Corée', 'Les accords d’Helsinki'], exp: 'La crise des missiles de Cuba en octobre 1962 a été l’un des moments les plus tendus de la guerre froide.' }
+            { q: 'Quel pharaon est célèbre pour la découverte de sa tombe quasi intacte en 1922 ?', a: 'Toutânkhamon', d: ['Ramsès II', 'Khéops', 'Akhenaton'], exp: 'Howard Carter a découvert le tombeau de Toutânkhamon en 1922.' },
+            { q: 'Quel empire avait pour capitale Constantinople avant 1453 ?', a: 'L’Empire byzantin', d: ['L’Empire ottoman', 'L’Empire carolingien', 'L’Empire sassanide'], exp: 'Constantinople était la capitale de l’Empire romain d’Orient.' },
+            { q: 'En quelle année l’esclavage a-t-il été définitivement aboli en France ?', a: '1848', d: ['1794', '1815', '1870'], exp: 'Le décret d’abolition porté par Victor Schœlcher date du 27 avril 1848.' },
+            { q: 'Quelle crise de 1962 a opposé les États-Unis et l’URSS au sujet de missiles ?', a: 'La crise de Cuba', d: ['Le blocus de Berlin', 'La guerre de Corée', 'Les accords d’Helsinki'], exp: 'La crise des missiles de Cuba en octobre 1962 a été un point culminant de la guerre froide.' }
           ],
           difficile: [
             { q: 'Quel traité de 1648 a mis fin à la guerre de Trente Ans ?', a: 'Les traités de Westphalie', d: ['La paix d’Augsbourg', 'Le traité de Nimègue', 'Le traité de Campo-Formio'], exp: 'Signés à Münster et Osnabrück en 1648, ils ont redessiné l’équilibre européen.' },
-            { q: 'Qui fut le maire du palais carolingien victorieux à Poitiers en 732 ?', a: 'Charles Martel', d: ['Pépin le Bref', 'Hugues Capet', 'Clovis Ier'], exp: 'Charles Martel a repoussé une expédition venue d’al-Andalus près de Poitiers en 732.' },
-            { q: 'Quel édit de 1598 accordait une liberté de culte limitée aux protestants en France ?', a: 'L’édit de Nantes', d: ['L’édit de Fontainebleau', 'L’édit de Villers-Cotterêts', 'L’édit de Tolérance'], exp: 'Henri IV a promulgué l’édit de Nantes en avril 1598 ; il fut révoqué en 1685.' },
-            { q: 'Quelle dynastie a régné sur la Chine de 1368 à 1644 ?', a: 'La dynastie Ming', d: ['La dynastie Qing', 'La dynastie Tang', 'La dynastie Song'], exp: 'La dynastie Ming a succédé aux Yuan et précédé les Qing, construisant une grande partie de la Grande Muraille actuelle.' },
-            { q: 'Quel chancelier prussien a orchestré l’unification allemande en 1871 ?', a: 'Otto von Bismarck', d: ['Konrad Adenauer', 'Klemens von Metternich', 'Gustav Stresemann'], exp: 'Bismarck a mené les guerres d’unification avant la proclamation de l’Empire allemand à Versailles en 1871.' },
-            { q: 'En quelle année fut signée la Grande Charte (Magna Carta) en Angleterre ?', a: '1215', d: ['1066', '1346', '1415'], exp: 'Le roi Jean sans Terre a apposé son sceau sur la Magna Carta en juin 1215 à Runnymede.' },
-            { q: 'Quel souverain de l’Empire du Mali a accompli un célèbre pèlerinage à La Mecque en 1324 ?', a: 'Mansa Moussa', d: ['Soundiata Keïta', 'Askia Mohammed', 'Sunni Ali'], exp: 'Le faste de Mansa Moussa lors de son pèlerinage en 1324 a marqué les chroniques méditerranéennes.' },
-            { q: 'Quel historien grec de l’Antiquité a rédigé l’Histoire de la guerre du Péloponnèse ?', a: 'Thucydide', d: ['Hérodote', 'Xénophon', 'Polybe'], exp: 'Thucydide a analysé le conflit entre Athènes et Sparte avec une méthode centrée sur les causes politiques et stratégiques.' }
+            { q: 'Qui fut le maire du palais carolingien victorieux à Poitiers en 732 ?', a: 'Charles Martel', d: ['Pépin le Bref', 'Hugues Capet', 'Clovis Ier'], exp: 'Charles Martel a repoussé une expédition venue d’al-Andalus près de Poitiers.' },
+            { q: 'Quel édit de 1598 accordait une liberté de culte limitée aux protestants en France ?', a: 'L’édit de Nantes', d: ['L’édit de Fontainebleau', 'L’édit de Villers-Cotterêts', 'L’édit de Tolérance'], exp: 'Henri IV a promulgué l’édit de Nantes en avril 1598.' },
+            { q: 'Quelle dynastie a régné sur la Chine de 1368 à 1644 ?', a: 'La dynastie Ming', d: ['La dynastie Qing', 'La dynastie Tang', 'La dynastie Song'], exp: 'La dynastie Ming a succédé aux Yuan et précédé les Qing.' },
+            { q: 'Quel chancelier prussien a orchestré l’unification allemande en 1871 ?', a: 'Otto von Bismarck', d: ['Konrad Adenauer', 'Klemens von Metternich', 'Gustav Stresemann'], exp: 'Bismarck a mené les guerres d’unification avant la proclamation de l’Empire allemand.' },
+            { q: 'En quelle année fut signée la Magna Carta en Angleterre ?', a: '1215', d: ['1066', '1346', '1415'], exp: 'Le roi Jean sans Terre a apposé son sceau sur la Magna Carta en juin 1215.' },
+            { q: 'Quel souverain de l’Empire du Mali a accompli un célèbre pèlerinage à La Mecque en 1324 ?', a: 'Mansa Moussa', d: ['Soundiata Keïta', 'Askia Mohammed', 'Sunni Ali'], exp: 'Le faste de Mansa Moussa lors de son pèlerinage en 1324 a marqué les chroniques.' },
+            { q: 'Quel historien grec a rédigé l’Histoire de la guerre du Péloponnèse ?', a: 'Thucydide', d: ['Hérodote', 'Xénophon', 'Polybe'], exp: 'Thucydide a analysé le conflit entre Athènes et Sparte.' }
           ]
         },
         geographie: {
           facile: [
-            { q: 'Quelle est la capitale du Japon ?', a: 'Tokyo', d: ['Kyoto', 'Osaka', 'Séoul'], exp: 'Tokyo est la capitale et la plus grande agglomération du Japon.' },
-            { q: 'Quel est le plus long fleuve d’Afrique ?', a: 'Le Nil', d: ['Le Congo', 'Le Zambèze', 'Le Niger'], exp: 'Le Nil s’écoule vers la Méditerranée sur plus de 6 600 km.' },
+            { q: 'Quelle est la capitale du Japon ?', a: 'Tokyo', d: ['Kyoto', 'Osaka', 'Séoul'], exp: 'Tokyo est la capitale du Japon.' },
+            { q: 'Quel est le plus long fleuve d’Afrique ?', a: 'Le Nil', d: ['Le Congo', 'Le Zambèze', 'Le Niger'], exp: 'Le Nil s’écoule sur plus de 6 600 km.' },
             { q: 'Quel océan borde la côte ouest de la France métropolitaine ?', a: 'L’océan Atlantique', d: ['L’océan Indien', 'L’océan Pacifique', 'L’océan Arctique'], exp: 'La façade ouest de la France donne sur l’océan Atlantique.' },
-            { q: 'Quelle est la capitale du Canada ?', a: 'Ottawa', d: ['Toronto', 'Vancouver', 'Montréal'], exp: 'Ottawa est la capitale fédérale du Canada, située en Ontario.' },
-            { q: 'Sur quel continent se situe le désert du Sahara ?', a: 'L’Afrique', d: ['L’Asie', 'L’Amérique du Sud', 'L’Océanie'], exp: 'Le Sahara s’étend sur une grande partie de l’Afrique du Nord.' },
-            { q: 'Quel est le plus grand pays du monde par sa superficie ?', a: 'La Russie', d: ['Le Canada', 'La Chine', 'Les États-Unis'], exp: 'La Russie couvre environ 17 millions de km² sur deux continents.' },
-            { q: 'Quelle chaîne de montagnes sépare principalement la France de l’Espagne ?', a: 'Les Pyrénées', d: ['Les Alpes', 'Le Jura', 'Les Carpates'], exp: 'Les Pyrénées forment la frontière naturelle entre la France et l’Espagne.' },
-            { q: 'Quelle est la capitale de l’Italie ?', a: 'Rome', d: ['Milan', 'Naples', 'Florence'], exp: 'Rome est la capitale de l’Italie dans la région du Latium.' }
+            { q: 'Quelle est la capitale du Canada ?', a: 'Ottawa', d: ['Toronto', 'Vancouver', 'Montréal'], exp: 'Ottawa est la capitale fédérale du Canada.' },
+            { q: 'Sur quel continent se situe le désert du Sahara ?', a: 'L’Afrique', d: ['L’Asie', 'L’Amérique du Sud', 'L’Océanie'], exp: 'Le Sahara couvre une grande partie de l’Afrique du Nord.' },
+            { q: 'Quel est le plus grand pays du monde par sa superficie ?', a: 'La Russie', d: ['Le Canada', 'La Chine', 'Les États-Unis'], exp: 'La Russie couvre environ 17 millions de km².' },
+            { q: 'Quelle chaîne de montagnes sépare la France de l’Espagne ?', a: 'Les Pyrénées', d: ['Les Alpes', 'Le Jura', 'Les Carpates'], exp: 'Les Pyrénées forment la frontière naturelle entre la France et l’Espagne.' },
+            { q: 'Quelle est la capitale de l’Italie ?', a: 'Rome', d: ['Milan', 'Naples', 'Florence'], exp: 'Rome est la capitale de l’Italie.' }
           ],
           intermediaire: [
-            { q: 'Quel détroit sépare l’Europe de l’Afrique au niveau du Maroc et de l’Espagne ?', a: 'Le détroit de Gibraltar', d: ['Le détroit du Bosphore', 'Le détroit d’Ormuz', 'Le détroit de Béring'], exp: 'Le détroit de Gibraltar relie l’océan Atlantique à la mer Méditerranée.' },
-            { q: 'Quelle est la capitale de l’Australie ?', a: 'Canberra', d: ['Sydney', 'Melbourne', 'Perth'], exp: 'Canberra a été choisie comme capitale fédérale entre Sydney et Melbourne.' },
-            { q: 'Quel fleuve traverse Budapest, Vienne et Bratislava ?', a: 'Le Danube', d: ['Le Rhin', 'L’Elbe', 'La Vistule'], exp: 'Le Danube est le deuxième plus long fleuve d’Europe après la Volga.' },
-            { q: 'Dans quel pays se trouve le lac Baïkal, le plus profond du monde ?', a: 'La Russie', d: ['La Mongolie', 'Le Kazakhstan', 'Le Kirghizistan'], exp: 'Le lac Baïkal se situe en Sibérie méridionale, en Russie.' },
-            { q: 'Quelle île française est située dans l’océan Indien à l’est de Madagascar ?', a: 'La Réunion', d: ['La Martinique', 'La Guadeloupe', 'Saint-Pierre-et-Miquelon'], exp: 'La Réunion est un département et région d’outre-mer français dans l’océan Indien.' },
+            { q: 'Quel détroit sépare l’Europe de l’Afrique au niveau du Maroc et de l’Espagne ?', a: 'Le détroit de Gibraltar', d: ['Le détroit du Bosphore', 'Le détroit d’Ormuz', 'Le détroit de Béring'], exp: 'Le détroit de Gibraltar relie l’Atlantique à la Méditerranée.' },
+            { q: 'Quelle est la capitale de l’Australie ?', a: 'Canberra', d: ['Sydney', 'Melbourne', 'Perth'], exp: 'Canberra a été choisie comme capitale fédérale.' },
+            { q: 'Quel fleuve traverse Budapest, Vienne et Bratislava ?', a: 'Le Danube', d: ['Le Rhin', 'L’Elbe', 'La Vistule'], exp: 'Le Danube est le deuxième plus long fleuve d’Europe.' },
+            { q: 'Dans quel pays se trouve le lac Baïkal, le plus profond du monde ?', a: 'La Russie', d: ['La Mongolie', 'Le Kazakhstan', 'Le Kirghizistan'], exp: 'Le lac Baïkal se situe en Sibérie méridionale.' },
+            { q: 'Quelle île française est située dans l’océan Indien à l’est de Madagascar ?', a: 'La Réunion', d: ['La Martinique', 'La Guadeloupe', 'Saint-Pierre-et-Miquelon'], exp: 'La Réunion est située dans l’archipel des Mascareignes.' },
             { q: 'Quel pays d’Amérique du Sud a pour langue officielle le portugais ?', a: 'Le Brésil', d: ['L’Argentine', 'Le Pérou', 'La Colombie'], exp: 'Le Brésil est le seul pays lusophone des Amériques.' },
-            { q: 'Quel est le point culminant d’Amérique du Nord ?', a: 'Le mont Denali', d: ['Le mont Logan', 'Le pic d’Orizaba', 'Le mont Rainier'], exp: 'Le mont Denali (autrefois mont McKinley) culmine à plus de 6 190 m en Alaska.' },
-            { q: 'Quelle mer intérieure est bordée par le Kazakhstan et l’Ouzbékistan ?', a: 'La mer d’Aral', d: ['La mer Caspienne', 'La mer Noire', 'La mer d’Azov'], exp: 'La mer d’Aral s’est fortement réduite depuis la seconde moitié du XXe siècle.' }
+            { q: 'Quel est le point culminant d’Amérique du Nord ?', a: 'Le mont Denali', d: ['Le mont Logan', 'Le pic d’Orizaba', 'Le mont Rainier'], exp: 'Le mont Denali culmine à 6 190 m en Alaska.' },
+            { q: 'Quelle mer intérieure est bordée par le Kazakhstan et l’Ouzbékistan ?', a: 'La mer d’Aral', d: ['La mer Caspienne', 'La mer Noire', 'La mer d’Azov'], exp: 'La mer d’Aral s’est fortement réduite depuis le XXe siècle.' }
           ],
           difficile: [
-            { q: 'Quelle est la capitale administrative et officielle de la Côte d’Ivoire ?', a: 'Yamoussoukro', d: ['Abidjan', 'Bouaké', 'San-Pédro'], exp: 'Yamoussoukro est la capitale politique et administrative officielle depuis 1983, tandis qu’Abidjan reste le centre économique.' },
-            { q: 'Quel pays enclave est entièrement entouré par l’Afrique du Sud ?', a: 'Le Lesotho', d: ['L’Eswatini', 'Le Botswana', 'La Namibie'], exp: 'Le Lesotho est un royaume montagneux entièrement enclavé en Afrique du Sud.' },
-            { q: 'Quel courant marin chaud adoucit le climat de l’Europe de l’Ouest ?', a: 'La dérive nord-atlantique', d: ['Le courant de Humboldt', 'Le courant du Benguela', 'Le courant d’Oyashio'], exp: 'Dans le prolongement du Gulf Stream, la dérive nord-atlantique transporte des eaux douces vers l’Atlantique Nord.' },
-            { q: 'Quel est le plus haut sommet d’Afrique ?', a: 'Le Kilimandjaro', d: ['Le mont Kenya', 'Le mont Meru', 'Le Karisimbi'], exp: 'Le pic Uhuru du Kilimandjaro, en Tanzanie, atteint environ 5 895 m d’altitude.' },
-            { q: 'Quel pays possède le plus grand nombre de fuseaux horaires (12 au total) ?', a: 'La France', d: ['La Russie', 'Les États-Unis', 'L’Australie'], exp: 'Grâce à ses territoires d’outre-mer répartis sur plusieurs océans, la France couvre 12 fuseaux horaires.' },
-            { q: 'Quel désert froid s’étend sur le nord de la Chine et le sud de la Mongolie ?', a: 'Le désert de Gobi', d: ['Le désert du Taklamakan', 'Le désert d’Atacama', 'Le désert du Namib'], exp: 'Le désert de Gobi connaît de fortes amplitudes thermiques saisonnières.' },
+            { q: 'Quelle est la capitale officielle de la Côte d’Ivoire ?', a: 'Yamoussoukro', d: ['Abidjan', 'Bouaké', 'San-Pédro'], exp: 'Yamoussoukro est la capitale politique officielle depuis 1983.' },
+            { q: 'Quel pays enclave est entièrement entouré par l’Afrique du Sud ?', a: 'Le Lesotho', d: ['L’Eswatini', 'Le Botswana', 'La Namibie'], exp: 'Le Lesotho est un royaume montagneux enclavé en Afrique du Sud.' },
+            { q: 'Quel courant marin chaud adoucit le climat de l’Europe de l’Ouest ?', a: 'La dérive nord-atlantique', d: ['Le courant de Humboldt', 'Le courant du Benguela', 'Le courant d’Oyashio'], exp: 'Dans le prolongement du Gulf Stream, elle réchauffe l’Atlantique Nord.' },
+            { q: 'Quel est le plus haut sommet d’Afrique ?', a: 'Le Kilimandjaro', d: ['Le mont Kenya', 'Le mont Meru', 'Le Karisimbi'], exp: 'Le Kilimandjaro atteint environ 5 895 m en Tanzanie.' },
+            { q: 'Quel pays couvre le plus grand nombre de fuseaux horaires (12) ?', a: 'La France', d: ['La Russie', 'Les États-Unis', 'L’Australie'], exp: 'Grâce à ses territoires ultramarins, la France couvre 12 fuseaux horaires.' },
+            { q: 'Quel désert froid s’étend sur le nord de la Chine et le sud de la Mongolie ?', a: 'Le désert de Gobi', d: ['Le désert du Taklamakan', 'Le désert d’Atacama', 'Le désert du Namib'], exp: 'Le désert de Gobi connaît de fortes amplitudes thermiques.' },
             { q: 'Quelle mer borde le nord de la Pologne et la côte de la Finlande ?', a: 'La mer Baltique', d: ['La mer du Nord', 'La mer de Barents', 'La mer de Norvège'], exp: 'La mer Baltique est une mer semi-fermée d’Europe du Nord.' },
-            { q: 'Quelle est la capitale de la Kazakhstan / du Kazakhstan ? (Choisissez la bonne ville)', a: 'Astana', d: ['Almaty', 'Tachkent', 'Bichkek'], exp: 'Astana est la capitale du Kazakhstan.' }
+            { q: 'Quelle est la capitale du Kazakhstan ?', a: 'Astana', d: ['Almaty', 'Tachkent', 'Bichkek'], exp: 'Astana est la capitale du Kazakhstan.' }
           ]
         },
         sport: {
           facile: [
-            { q: 'Tous les combien d’années se déroulent les Jeux olympiques d’été ?', a: 'Tous les 4 ans', d: ['Tous les ans', 'Tous les 2 ans', 'Tous les 5 ans'], exp: 'Les Jeux olympiques d’été ont lieu tous les quatre ans (sauf report exceptionnel).' },
-            { q: 'Dans quel sport utilise-t-on un volant (shuttlecock) et une raquette ?', a: 'Le badminton', d: ['Le tennis de table', 'Le squash', 'Le volley-ball'], exp: 'Au badminton, les joueurs échangent un volant par-dessus un filet.' },
-            { q: 'Combien de joueurs composent une équipe de football sur le terrain au coup d’envoi ?', a: '11 joueurs', d: ['9 joueurs', '10 joueurs', '12 joueurs'], exp: 'Chaque équipe aligne 11 joueurs, gardien compris.' },
+            { q: 'Tous les combien d’années se déroulent les Jeux olympiques d’été ?', a: 'Tous les 4 ans', d: ['Tous les ans', 'Tous les 2 ans', 'Tous les 5 ans'], exp: 'Les JO d’été ont lieu tous les quatre ans.' },
+            { q: 'Dans quel sport utilise-t-on un volant et une raquette ?', a: 'Le badminton', d: ['Le tennis de table', 'Le squash', 'Le volley-ball'], exp: 'Au badminton, on échange un volant par-dessus un filet.' },
+            { q: 'Combien de joueurs composent une équipe de football sur le terrain ?', a: '11 joueurs', d: ['9 joueurs', '10 joueurs', '12 joueurs'], exp: 'Chaque équipe aligne 11 joueurs, gardien compris.' },
             { q: 'Quelle compétition cycliste française se déroule chaque été depuis 1903 ?', a: 'Le Tour de France', d: ['Paris-Roubaix', 'Le Critérium du Dauphiné', 'Le Tour d’Espagne'], exp: 'Le Tour de France a été créé en 1903.' },
-            { q: 'Dans quel sport marque-t-on un essai ?', a: 'Le rugby', d: ['Le handball', 'Le basket-ball', 'Le hockey sur glace'], exp: 'L’essai est l’action phare permettant de marquer des points au rugby.' },
-            { q: 'Quelle distance officielle mesure un marathon ?', a: '42,195 km', d: ['21,097 km', '30,000 km', '50,000 km'], exp: 'La distance olympique officielle du marathon est fixée à 42,195 kilomètres.' },
-            { q: 'Dans quel sport s’illustre-t-on sur un ring avec des gants ?', a: 'La boxe', d: ['L’escrime', 'L’aviron', 'Le tir à l’arc'], exp: 'La boxe anglaise se pratique sur un ring avec des gants matelassés.' },
-            { q: 'Combien de sets faut-il généralement gagner pour remporter un match de volley-ball classique ?', a: '3 sets', d: ['2 sets', '4 sets', '5 sets'], exp: 'Un match de volley-ball standard se joue au meilleur des cinq manches (premier à 3 sets).' }
+            { q: 'Dans quel sport marque-t-on un essai ?', a: 'Le rugby', d: ['Le handball', 'Le basket-ball', 'Le hockey sur glace'], exp: 'L’essai est l’action phare du rugby.' },
+            { q: 'Quelle distance officielle mesure un marathon ?', a: '42,195 km', d: ['21,097 km', '30,000 km', '50,000 km'], exp: 'La distance officielle du marathon est de 42,195 km.' },
+            { q: 'Dans quel sport combat-on sur un ring avec des gants ?', a: 'La boxe', d: ['L’escrime', 'L’aviron', 'Le tir à l’arc'], exp: 'La boxe anglaise se pratique sur un ring.' },
+            { q: 'Combien de sets faut-il gagner pour remporter un match de volley-ball standard ?', a: '3 sets', d: ['2 sets', '4 sets', '5 sets'], exp: 'Un match de volley-ball se joue au meilleur des cinq manches.' }
           ],
           intermediaire: [
-            { q: 'Sur quelle surface se joue le tournoi de tennis de Roland-Garros ?', a: 'La terre battue', d: ['Le gazon', 'Le dur extérieur', 'Le parquet'], exp: 'Roland-Garros est célèbre pour sa terre battue ocre.' },
-            { q: 'Combien de minutes dure un match de football professionnel (hors arrêts de jeu et prolongations) ?', a: '90 minutes', d: ['80 minutes', '60 minutes', '100 minutes'], exp: 'Il se compose de deux mi-temps de 45 minutes.' },
-            { q: 'Quel nageur détient le record du plus grand nombre de médailles d’or olympiques ?', a: 'Michael Phelps', d: ['Mark Spitz', 'Ian Thorpe', 'Caeleb Dressel'], exp: 'Michael Phelps a remporté 23 titres olympiques en natation.' },
-            { q: 'Dans quel sport utilise-t-on un fleuret, une épée ou un sabre ?', a: 'L’escrime', d: ['Le curling', 'Le tir sportif', 'Le pentathlon'], exp: 'Ce sont les trois armes de l’escrime olympique.' },
-            { q: 'En basket-ball, combien vaut un tir réussi derrière la ligne des 3 points ?', a: '3 points', d: ['2 points', '4 points', '1 point'], exp: 'Un panier primé derrière l’arc rapporte 3 points.' },
-            { q: 'Quelle équipe nationale a remporté la Coupe du monde de football en 2018 ?', a: 'La France', d: ['La Croatie', 'Le Brésil', 'L’Allemagne'], exp: 'L’équipe de France a remporté sa deuxième étoile en juillet 2018 en Russie.' },
-            { q: 'Quel sport combine ski de fond et tir à la carabine ?', a: 'Le biathlon', d: ['Le combiné nordique', 'Le slalom', 'Le curling'], exp: 'Le biathlon enchaîne boucles de ski de fond et passages sur le pas de tir.' },
-            { q: 'Combien de joueurs sont sur le terrain par équipe en handball ?', a: '7 joueurs', d: ['6 joueurs', '8 joueurs', '5 joueurs'], exp: 'Chaque équipe compte 6 joueurs de champ et 1 gardien.' }
+            { q: 'Sur quelle surface se joue le tournoi de Roland-Garros ?', a: 'La terre battue', d: ['Le gazon', 'Le dur extérieur', 'Le parquet'], exp: 'Roland-Garros se dispute sur terre battue.' },
+            { q: 'Combien de minutes dure un match de football (hors arrêts de jeu) ?', a: '90 minutes', d: ['80 minutes', '60 minutes', '100 minutes'], exp: 'Deux mi-temps de 45 minutes.' },
+            { q: 'Quel nageur détient le record de médailles d’or olympiques ?', a: 'Michael Phelps', d: ['Mark Spitz', 'Ian Thorpe', 'Caeleb Dressel'], exp: 'Michael Phelps a remporté 23 titres olympiques.' },
+            { q: 'Dans quel sport utilise-t-on un fleuret, une épée ou un sabre ?', a: 'L’escrime', d: ['Le curling', 'Le tir sportif', 'Le pentathlon'], exp: 'Ce sont les trois armes de l’escrime.' },
+            { q: 'Combien vaut un panier réussi derrière l’arc au basket-ball ?', a: '3 points', d: ['2 points', '4 points', '1 point'], exp: 'Un tir longue distance rapporte 3 points.' },
+            { q: 'Quelle équipe a remporté la Coupe du monde de football en 2018 ?', a: 'La France', d: ['La Croatie', 'Le Brésil', 'L’Allemagne'], exp: 'La France a gagné en finale face à la Croatie (4-2).' },
+            { q: 'Quel sport combine ski de fond et tir à la carabine ?', a: 'Le biathlon', d: ['Le combiné nordique', 'Le slalom', 'Le curling'], exp: 'Le biathlon alterne ski de fond et tir.' },
+            { q: 'Combien de joueurs par équipe sont sur le terrain en handball ?', a: '7 joueurs', d: ['6 joueurs', '8 joueurs', '5 joueurs'], exp: '6 joueurs de champ et 1 gardien.' }
           ],
           difficile: [
-            { q: 'Quelle est la largeur réglementaire d’un terrain de basket-ball selon les règles FIBA ?', a: '15 mètres', d: ['12 mètres', '18 mètres', '20 mètres'], exp: 'Un terrain FIBA mesure 28 mètres de long sur 15 mètres de large.' },
-            { q: 'En athlétisme, quelle est la hauteur des haies pour le 110 m haies masculin ?', a: '1,067 m', d: ['0,838 m', '0,914 m', '1,200 m'], exp: 'La hauteur réglementaire des haies au 110 m haies est de 3 pieds 6 pouces, soit 1,067 m.' },
-            { q: 'En quelle année les Jeux olympiques d’hiver ont-ils été dissociés des Jeux d’été ?', a: '1994', d: ['1984', '1992', '1998'], exp: 'À partir de Lillehammer en 1994, les JO d’hiver ont lieu les années paires non bissextiles.' },
-            { q: 'Dans quel sport parle-t-on de « grand chelem » en remportant les 4 tournois majeurs la même année ?', a: 'Le tennis', d: ['Le golf', 'Le rugby', 'L’athlétisme'], exp: 'L’expression provient du bridge et du whist avant d’être associée au tennis et au golf.' },
-            { q: 'Combien de trous comporte un parcours standard de golf ?', a: '18 trous', d: ['9 trous', '12 trous', '24 trous'], exp: 'Un parcours de golf réglementaire compte 18 trous.' },
-            { q: 'Quel cycliste a remporté le Tour de France à cinq reprises sans jamais dépasser ce total ?', a: 'Jacques Anquetil', d: ['Lance Armstrong', 'Chris Froome', 'Louison Bobet'], exp: 'Jacques Anquetil, Eddy Merckx, Bernard Hinault et Miguel Indurain comptent chacun 5 victoires.' },
-            { q: 'Quelle discipline de gymnastique artistique n’est pratiquée que par les femmes aux JO ?', a: 'La poutre', d: ['La barre fixe', 'Les anneaux', 'Le cheval d’arçons'], exp: 'La poutre et les barres asymétriques sont des agrès féminins.' },
-            { q: 'Quelle est la durée d’une période réglementaire en rugby à XV ?', a: '40 minutes', d: ['35 minutes', '45 minutes', '30 minutes'], exp: 'Un match de rugby à XV se joue en deux périodes de 40 minutes.' }
+            { q: 'Quelle est la largeur réglementaire d’un terrain de basket-ball FIBA ?', a: '15 mètres', d: ['12 mètres', '18 mètres', '20 mètres'], exp: 'Un terrain FIBA mesure 28 m sur 15 m.' },
+            { q: 'Quelle est la hauteur des haies au 110 m haies masculin ?', a: '1,067 m', d: ['0,838 m', '0,914 m', '1,200 m'], exp: 'Soit 3 pieds 6 pouces (1,067 m).' },
+            { q: 'En quelle année les JO d’hiver ont-ils été dissociés des JO d’été ?', a: '1994', d: ['1984', '1992', '1998'], exp: 'Depuis Lillehammer en 1994, ils ont lieu en décalé de 2 ans.' },
+            { q: 'Dans quel sport remporte-t-on le Grand Chelem en gagnant 4 tournois majeurs la même année ?', a: 'Le tennis', d: ['Le golf', 'Le rugby', 'L’athlétisme'], exp: 'Open d’Australie, Roland-Garros, Wimbledon et US Open.' },
+            { q: 'Combien de trous comporte un parcours standard de golf ?', a: '18 trous', d: ['9 trous', '12 trous', '24 trous'], exp: 'Un parcours réglementaire compte 18 trous.' },
+            { q: 'Quel cycliste a remporté le Tour de France à 5 reprises ?', a: 'Jacques Anquetil', d: ['Chris Froome', 'Louison Bobet', 'Laurent Fignon'], exp: 'Anquetil, Merckx, Hinault et Indurain comptent chacun 5 succès.' },
+            { q: 'Quel agrès de gymnastique est exclusivement féminin aux JO ?', a: 'La poutre', d: ['La barre fixe', 'Les anneaux', 'Le cheval d’arçons'], exp: 'La poutre et les barres asymétriques sont féminines.' },
+            { q: 'Quelle est la durée d’une mi-temps en rugby à XV ?', a: '40 minutes', d: ['35 minutes', '45 minutes', '30 minutes'], exp: 'Deux mi-temps de 40 minutes.' }
           ]
         },
         musique: {
           facile: [
-            { q: 'Combien de touches compte généralement un piano standard complet ?', a: '88 touches', d: ['61 touches', '76 touches', '100 touches'], exp: 'Un piano acoustique standard comporte 88 touches (52 blanches et 36 noires).' },
-            { q: 'Quel groupe britannique a sorti l’album Abbey Road en 1969 ?', a: 'The Beatles', d: ['Queen', 'Pink Floyd', 'The Rolling Stones'], exp: 'Abbey Road est l’un des albums les plus célèbres des Beatles.' },
-            { q: 'Combien de cordes possède une guitare classique standard ?', a: '6 cordes', d: ['4 cordes', '5 cordes', '8 cordes'], exp: 'La guitare standard est montée avec six cordes.' },
-            { q: 'Quel compositeur a écrit La Symphonie n° 9 avec l’Ode à la joie ?', a: 'Ludwig van Beethoven', d: ['Wolfgang Amadeus Mozart', 'Johann Sebastian Bach', 'Frédéric Chopin'], exp: 'Beethoven a achevé sa Neuvième Symphonie en 1824.' },
-            { q: 'Quel instrument à vent est généralement fabriqué en cuivre et doté de pistons ?', a: 'La trompette', d: ['La flûte traversière', 'Le hautbois', 'La clarinette'], exp: 'La trompette est un cuivre muni de trois pistons.' },
-            { q: 'Comment appelle-t-on un ensemble de quatre musiciens jouant souvent des instruments à cordes frottées ?', a: 'Un quatuor', d: ['Un duo', 'Un trio', 'Un quintette'], exp: 'Un quatuor à cordes réunit généralement deux violons, un alto et un violoncelle.' },
-            { q: 'Quel est le nom des sept notes de la gamme en notation latine en commençant par Do ?', a: 'Do, Ré, Mi, Fa, Sol, La, Si', d: ['La, Si, Do, Ré, Mi, Fa, Sol', 'Do, Ré, Mi, Sol, La, Si, Ut', 'Ré, Mi, Fa, Sol, La, Si, Do'], exp: 'La suite commence bien par Do, Ré, Mi, Fa, Sol, La, Si.' },
-            { q: 'Quel instrument à clavier utilise des tuyaux alimentés en air ?', a: 'L’orgue', d: ['Le clavecin', 'Le célesta', 'L’accordéon'], exp: 'L’orgue à tuyaux produit des sons grâce à l’air envoyé dans des tuyaux de tailles variées.' }
+            { q: 'Combien de touches compte un piano standard complet ?', a: '88 touches', d: ['61 touches', '76 touches', '100 touches'], exp: '52 touches blanches et 36 touches noires.' },
+            { q: 'Quel groupe britannique a sorti l’album Abbey Road en 1969 ?', a: 'The Beatles', d: ['Queen', 'Pink Floyd', 'The Rolling Stones'], exp: 'Abbey Road est un album emblématique des Beatles.' },
+            { q: 'Combien de cordes possède une guitare classique standard ?', a: '6 cordes', d: ['4 cordes', '5 cordes', '8 cordes'], exp: 'Une guitare standard a six cordes.' },
+            { q: 'Quel compositeur a écrit l’Ode à la joie dans sa 9e Symphonie ?', a: 'Ludwig van Beethoven', d: ['Wolfgang Amadeus Mozart', 'Johann Sebastian Bach', 'Frédéric Chopin'], exp: 'Beethoven a achevé sa 9e Symphonie en 1824.' },
+            { q: 'Quel cuivre est muni de trois pistons ?', a: 'La trompette', d: ['La flûte traversière', 'Le hautbois', 'La clarinette'], exp: 'La trompette est un instrument de la famille des cuivres.' },
+            { q: 'Comment appelle-t-on un ensemble de quatre musiciens ?', a: 'Un quatuor', d: ['Un duo', 'Un trio', 'Un quintette'], exp: 'Un quatuor réunit quatre instrumentistes ou chanteurs.' },
+            { q: 'Quelle est la suite des sept notes en notation latine depuis Do ?', a: 'Do, Ré, Mi, Fa, Sol, La, Si', d: ['La, Si, Do, Ré, Mi, Fa, Sol', 'Do, Ré, Mi, Sol, La, Si, Ut', 'Ré, Mi, Fa, Sol, La, Si, Do'], exp: 'Do, Ré, Mi, Fa, Sol, La, Si.' },
+            { q: 'Quel instrument à clavier fonctionne avec des tuyaux à air ?', a: 'L’orgue', d: ['Le clavecin', 'Le célesta', 'L’accordéon'], exp: 'L’orgue à tuyaux utilise de l’air sous pression.' }
           ],
           intermediaire: [
-            { q: 'Quel compositeur a écrit Les Quatre Saisons ?', a: 'Antonio Vivaldi', d: ['Georg Friedrich Haendel', 'Claude Debussy', 'Maurice Ravel'], exp: 'Les Quatre Saisons est un ensemble de quatre concertos pour violon d’Antonio Vivaldi.' },
-            { q: 'Combien de dièses ou de bémols comporte l’armure de Do majeur / La mineur ?', a: 'Aucun (0 altération)', d: ['1 dièse', '1 bémol', '2 dièses'], exp: 'Do majeur et son relatif La mineur ne comportent aucune altération à la clé.' },
-            { q: 'Quel style musical est né dans les communautés afro-américaines au début du XXe siècle à La Nouvelle-Orléans ?', a: 'Le jazz', d: ['Le reggae', 'La bossa nova', 'Le flamenco'], exp: 'Le jazz s’est développé au tournant du XXe siècle, notamment à La Nouvelle-Orléans.' },
-            { q: 'Quel instrument de l’orchestre symphonique se joue avec un archet ou en pizzicato ?', a: 'Le violoncelle', d: ['Le basson', 'Le xylophone', 'Le cor anglais'], exp: 'Le violoncelle fait partie des cordes frottées.' },
-            { q: 'Quel compositeur romantique polonais est célèbre pour ses nocturnes et valses pour piano ?', a: 'Frédéric Chopin', d: ['Franz Liszt', 'Johannes Brahms', 'Igor Stravinsky'], exp: 'Frédéric Chopin a composé de nombreuses œuvres majeures pour piano.' },
-            { q: 'Dans une mesure à 4/4, combien de noires équivalent à une ronde ?', a: '4 noires', d: ['2 noires', '3 noires', '8 noires'], exp: 'Une ronde vaut quatre temps, soit quatre noires en mesure simple.' },
-            { q: 'Quel chanteur et musicien jamaïcain a popularisé le reggae à l’international ?', a: 'Bob Marley', d: ['Fela Kuti', 'Miles Davis', 'Elvis Presley'], exp: 'Bob Marley a contribué au rayonnement mondial du reggae dans les années 1970.' },
-            { q: 'Quelle voix est généralement la plus aiguë dans un chœur classique ?', a: 'Soprano', d: ['Alto', 'Ténor', 'Baryton'], exp: 'Le registre soprano correspond aux voix féminines (ou d’enfants) les plus aiguës.' }
+            { q: 'Quel compositeur a écrit Les Quatre Saisons ?', a: 'Antonio Vivaldi', d: ['Georg Friedrich Haendel', 'Claude Debussy', 'Maurice Ravel'], exp: 'Quatre concertos pour violon composés par Vivaldi.' },
+            { q: 'Combien d’altérations comporte l’armure de Do majeur ?', a: 'Aucune (0 altération)', d: ['1 dièse', '1 bémol', '2 dièses'], exp: 'Do majeur n’a ni dièse ni bémol à la clé.' },
+            { q: 'Dans quelle ville le jazz a-t-il pris son essor au début du XXe siècle ?', a: 'La Nouvelle-Orléans', d: ['Chicago', 'Detroit', 'Nashville'], exp: 'La Nouvelle-Orléans est le berceau historique du jazz.' },
+            { q: 'Quel instrument à cordes frottées se joue assis avec une pique au sol ?', a: 'Le violoncelle', d: ['Le basson', 'Le xylophone', 'Le cor anglais'], exp: 'Le violoncelle repose au sol sur une pique.' },
+            { q: 'Quel compositeur polonais est célèbre pour ses nocturnes pour piano ?', a: 'Frédéric Chopin', d: ['Franz Liszt', 'Johannes Brahms', 'Igor Stravinsky'], exp: 'Chopin a consacré presque toute son œuvre au piano.' },
+            { q: 'Dans une mesure à 4/4, combien de noires vaut une ronde ?', a: '4 noires', d: ['2 noires', '3 noires', '8 noires'], exp: 'Une ronde dure 4 temps.' },
+            { q: 'Quel musicien jamaïcain a popularisé le reggae dans le monde ?', a: 'Bob Marley', d: ['Fela Kuti', 'Miles Davis', 'Elvis Presley'], exp: 'Bob Marley est la figure majeure du reggae.' },
+            { q: 'Quelle voix est la plus aiguë dans un chœur mixte ?', a: 'Soprano', d: ['Alto', 'Ténor', 'Baryton'], exp: 'Le registre soprano est le plus aigu.' }
           ],
           difficile: [
-            { q: 'Quel intervalle sépare Do de Sol dans une gamme majeure ?', a: 'Une quinte juste', d: ['Une quarte juste', 'Une tierce majeure', 'Une sixte majeure'], exp: 'De Do à Sol, on compte cinq degrés : c’est une quinte juste.' },
-            { q: 'Quel ballet d’Igor Stravinsky a provoqué un scandale lors de sa création à Paris en 1913 ?', a: 'Le Sacre du printemps', d: ['L’Oiseau de feu', 'Petrouchka', 'Daphnis et Chloé'], exp: 'La création du Sacre du printemps au Théâtre des Champs-Élysées en 1913 est célèbre pour ses rythmes et l’accueil houleux du public.' },
-            { q: 'Quelle indication de tempo signifie « modérément lent » ou « allant » ?', a: 'Andante', d: ['Allegro', 'Presto', 'Vivace'], exp: 'Andante indique un mouvement calme et modéré.' },
-            { q: 'Combien de préludes et fugues comporte chacun des deux livres du Clavier bien tempéré de Bach ?', a: '24', d: ['12', '18', '36'], exp: 'Chaque livre comprend 24 préludes et fugues parcourant les 24 tonalités majeures et mineures.' },
-            { q: 'Quel mode ecclésiastique correspond à la suite de touches blanches de Ré à Ré ?', a: 'Le mode dorien', d: ['Le mode phrygien', 'Le mode lydien', 'Le mode mixolydien'], exp: 'De Ré à Ré sur les touches blanches, on obtient le mode dorien.' },
-            { q: 'Quel compositeur français a écrit le Boléro créé en 1928 ?', a: 'Maurice Ravel', d: ['Claude Debussy', 'Erik Satie', 'Camille Saint-Saëns'], exp: 'Maurice Ravel a composé le Boléro en 1928.' },
-            { q: 'Quel signe musical place une note un demi-ton plus bas que sa hauteur naturelle ?', a: 'Le bémol', d: ['Le dièse', 'Le bécarre', 'Le point d’orgue'], exp: 'Le bémol abaisse la note d’un demi-ton chromatique.' },
-            { q: 'Dans l’orchestre symphonique, quel instrument est un bois à anche double ?', a: 'Le hautbois', d: ['La flûte traversière', 'La clarinette', 'Le tuba'], exp: 'Le hautbois et le basson utilisent une anche double.' }
+            { q: 'Quel intervalle sépare Do de Sol en montant ?', a: 'Une quinte juste', d: ['Une quarte juste', 'Une tierce majeure', 'Une sixte majeure'], exp: 'De Do à Sol, on compte cinq degrés : une quinte juste.' },
+            { q: 'Quel ballet de Stravinsky a fait scandale à Paris en 1913 ?', a: 'Le Sacre du printemps', d: ['L’Oiseau de feu', 'Petrouchka', 'Daphnis et Chloé'], exp: 'Créé en mai 1913 au Théâtre des Champs-Élysées.' },
+            { q: 'Quelle indication de tempo signifie « modérément lent / allant » ?', a: 'Andante', d: ['Allegro', 'Presto', 'Vivace'], exp: 'Andante indique une allure calme et régulière.' },
+            { q: 'Combien de préludes et fugues compte un livre du Clavier bien tempéré de Bach ?', a: '24', d: ['12', '18', '36'], exp: '24 préludes et fugues dans toutes les tonalités.' },
+            { q: 'Quel mode correspond aux touches blanches de Ré à Ré ?', a: 'Le mode dorien', d: ['Le mode phrygien', 'Le mode lydien', 'Le mode mixolydien'], exp: 'De Ré à Ré sur les touches blanches.' },
+            { q: 'Quel compositeur français a écrit le Boléro en 1928 ?', a: 'Maurice Ravel', d: ['Claude Debussy', 'Erik Satie', 'Camille Saint-Saëns'], exp: 'Maurice Ravel a créé le Boléro en 1928.' },
+            { q: 'Quel signe abaisse une note d’un demi-ton ?', a: 'Le bémol', d: ['Le dièse', 'Le bécarre', 'Le point d’orgue'], exp: 'Le bémol abaisse la note d’un demi-ton.' },
+            { q: 'Quel bois de l’orchestre utilise une anche double ?', a: 'Le hautbois', d: ['La flûte traversière', 'La clarinette', 'Le tuba'], exp: 'Le hautbois fonctionne avec une anche double.' }
           ]
         },
         francais: {
           facile: [
-            { q: 'Quel est le participe passé du verbe « faire » ?', a: 'Fait', d: ['Fais', 'Faitte', 'Faisé'], exp: 'Le participe passé de faire est « fait ».' },
-            { q: 'Quel est le féminin de l’adjectif « actif » ?', a: 'Active', d: ['Actife', 'Actives', 'Actifve'], exp: 'Les adjectifs en -if forment généralement leur féminin en -ive.' },
-            { q: 'Quel est le pluriel régulier du mot « journal » ?', a: 'Journaux', d: ['Journals', 'Journalx', 'Journales'], exp: 'Les noms terminés par -al font le plus souvent leur pluriel en -aux.' },
-            { q: 'Quelle classe grammaticale désigne un mot comme « rapidement », « hier » ou « très » ?', a: 'L’adverbe', d: ['La préposition', 'La conjonction', 'L’interjection'], exp: 'Ce sont des mots invariables qui modifient un verbe, un adjectif ou un autre adverbe.' },
-            { q: 'Dans « Le chat dort », quelle est la fonction du mot « Le chat » ?', a: 'Sujet', d: ['Complément d’objet direct', 'Épithète', 'Attribut du sujet'], exp: '« Le chat » commande l’accord du verbe « dort ».' },
-            { q: 'Quel est le contraire (antonyme) du mot « courageux » ?', a: 'Lâche', d: ['Hardi', 'Vaillant', 'Audacieux'], exp: '« Lâche » s’oppose à « courageux ».' },
-            { q: 'Quel accent porte le « e » dans le mot « école » ?', a: 'Un accent aigu', d: ['Un accent grave', 'Un accent circonflexe', 'Un tréma'], exp: 'Le premier « e » d’« école » porte un accent aigu (é).' },
-            { q: 'Quel temps exprime une action en cours ou une habitude au moment où l’on parle ?', a: 'Le présent de l’indicatif', d: ['Le passé simple', 'Le futur antérieur', 'Le plus-que-parfait'], exp: 'Le présent de l’indicatif situe l’action au moment de l’énonciation ou exprime une vérité générale.' }
+            { q: 'Quel est le participe passé du verbe « faire » ?', a: 'Fait', d: ['Fais', 'Faitte', 'Faisé'], exp: 'Participe passé : fait.' },
+            { q: 'Quel est le féminin de l’adjectif « actif » ?', a: 'Active', d: ['Actife', 'Actives', 'Actifve'], exp: 'Les adjectifs en -if font leur féminin en -ive.' },
+            { q: 'Quel est le pluriel du nom « journal » ?', a: 'Journaux', d: ['Journals', 'Journalx', 'Journales'], exp: 'Pluriel irrégulier en -aux.' },
+            { q: 'Quelle est la classe du mot « rapidement » ?', a: 'Adverbe', d: ['Préposition', 'Conjonction', 'Interjection'], exp: 'Mot invariable modifiant un verbe ou un adjectif.' },
+            { q: 'Dans « Le chat dort », quelle est la fonction de « Le chat » ?', a: 'Sujet', d: ['COD', 'Épithète', 'Attribut du sujet'], exp: '« Le chat » fait l’action et commande l’accord.' },
+            { q: 'Quel est l’antonyme de « courageux » ?', a: 'Lâche', d: ['Hardi', 'Vaillant', 'Audacieux'], exp: 'Lâche est le contraire de courageux.' },
+            { q: 'Quel accent porte le « e » dans « école » ?', a: 'Accent aigu', d: ['Accent grave', 'Accent circonflexe', 'Tréma'], exp: 'Le « é » porte un accent aigu.' },
+            { q: 'Quel temps exprime une action qui se déroule au moment où l’on parle ?', a: 'Le présent de l’indicatif', d: ['Le passé simple', 'Le futur antérieur', 'Le plus-que-parfait'], exp: 'Le présent situe l’action dans l’actualité.' }
           ],
           intermediaire: [
-            { q: 'Quelle figure de style consiste à atténuer une idée pour ne pas heurter ?', a: 'La litote (ou l’euphémisme)', d: ['L’hyperbole', 'L’anaphore', 'L’oxymore'], exp: 'La litote dit moins pour laisser entendre davantage ; l’euphémisme adoucit une réalité brute.' },
-            { q: 'Quel est le participe passé du verbe « résoudre » ?', a: 'Résolu', d: ['Résout', 'Résolvé', 'Résolué'], exp: 'Le participe passé de résoudre est « résolu ».' },
-            { q: 'Avec quel auxiliaire se conjugue le plus souvent le verbe « aller » aux temps composés ?', a: 'L’auxiliaire être', d: ['L’auxiliaire avoir', 'L’auxiliaire faire', 'L’auxiliaire devenir'], exp: 'On dit « je suis allé(e) ».' },
-            { q: 'Quelle figure de style associe deux termes de sens opposés comme « une obscure clarté » ?', a: 'L’oxymore', d: ['La métaphore', 'La comparaison', 'La gradation'], exp: 'L’oxymore rapproche deux mots contradictoires dans un même syntagme.' },
-            { q: 'Quel est l’accord correct dans « Les pommes que j’ai ___ » ?', a: 'mangées', d: ['mangé', 'mangée', 'mangés'], exp: 'Avec l’auxiliaire avoir, le participe passé s’accorde avec le COD « que » (remplaçant « les pommes », féminin pluriel) placé avant le verbe.' },
-            { q: 'Quel mode verbal exprime souvent un souhait, un doute ou une nécessité ?', a: 'Le subjonctif', d: ['L’impératif', 'L’indicatif', 'Le conditionnel'], exp: 'Le subjonctif est fréquemment employé après des verbes ou locutions exprimant le souhait, le doute ou l’obligation.' },
-            { q: 'Quel est le synonyme soutenu de « éphémère » ?', a: 'Fugace', d: ['Pérenne', 'Immuable', 'Éternel'], exp: '« Fugace » désigne ce qui ne dure que peu de temps, comme « éphémère ».' },
-            { q: 'Quelle est la nature grammaticale du mot « mais » dans « Il pleut, mais je sors » ?', a: 'Conjonction de coordination', d: ['Conjonction de subordination', 'Adverbe', 'Pronom relatif'], exp: '« Mais » fait partie des conjonctions de coordination (mais, ou, et, donc, or, ni, car).' }
+            { q: 'Quelle figure de style consiste à dire moins pour laisser entendre plus ?', a: 'La litote', d: ['L’hyperbole', 'L’anaphore', 'L’oxymore'], exp: 'Exemple célèbre : « Va, je ne te hais point ».' },
+            { q: 'Quel est le participe passé du verbe « résoudre » ?', a: 'Résolu', d: ['Résout', 'Résolvé', 'Résolué'], exp: 'Participe passé : résolu.' },
+            { q: 'Avec quel auxiliaire se conjugue le verbe « aller » aux temps composés ?', a: 'Être', d: ['Avoir', 'Faire', 'Devenir'], exp: 'On dit « je suis allé ».' },
+            { q: 'Quelle figure rapproche deux mots opposés comme « une obscure clarté » ?', a: 'L’oxymore', d: ['La métaphore', 'La comparaison', 'La gradation'], exp: 'L’oxymore unit deux contraires.' },
+            { q: 'Complétez : « Les pommes que j’ai ___ ».', a: 'mangées', d: ['mangé', 'mangée', 'mangés'], exp: 'Accord avec le COD « que » (les pommes) placé avant avoir.' },
+            { q: 'Quel mode exprime souvent un souhait, un doute ou une obligation ?', a: 'Le subjonctif', d: ['L’impératif', 'L’indicatif', 'Le conditionnel'], exp: 'Exemple : « Il faut qu’il vienne ».' },
+            { q: 'Quel est un synonyme soutenu de « éphémère » ?', a: 'Fugace', d: ['Pérenne', 'Immuable', 'Éternel'], exp: 'Fugace signifie qui passe vite.' },
+            { q: 'Quelle est la nature du mot « mais » ?', a: 'Conjonction de coordination', d: ['Conjonction de subordination', 'Adverbe', 'Pronom relatif'], exp: 'Mais, ou, et, donc, or, ni, car.' }
           ],
           difficile: [
-            { q: 'Quel est l’imparfait du subjonctif du verbe « être » à la 3e personne du singulier ?', a: 'Qu’il fût', d: ['Qu’il soit', 'Qu’il fut', 'Qu’il fûtte'], exp: 'À l’imparfait du subjonctif, la 3e personne du singulier d’être s’écrit « qu’il fût » (avec accent circonflexe).' },
-            { q: 'Comment appelle-t-on une proposition subordonnée introduite par un pronom relatif ?', a: 'Une subordonnée relative', d: ['Une subordonnée circonstancielle', 'Une proposition indépendante', 'Une incise'], exp: 'Elle complète un antécédent (nom ou pronom) et est introduite par qui, que, quoi, dont, où, lequel…' },
-            { q: 'Quel est le sens précis du mot « conjecture » ?', a: 'Hypothèse fondée sur des indices', d: ['Conjonction de deux événements', 'Certitude absolue', 'Réunion de plusieurs textes'], exp: 'Une conjecture est une supposition ou hypothèse tirée d’indices ou d’observations.' },
-            { q: 'Quel est le féminin de l’adjectif « péremptoire » ?', a: 'Péremptoire', d: ['Péremptoiree', 'Péremptoirive', 'Péremptrice'], exp: 'Les adjectifs terminés par -e au masculin singulier ne changent pas au féminin singulier.' },
-            { q: 'Dans la versification classique, quel mètre comporte douze syllabes ?', a: 'L’alexandrin', d: ['L’octosyllabe', 'Le décasyllabe', 'L’hexamètre'], exp: 'L’alexandrin est un vers de douze syllabes, souvent doté d’une césure à l’hémistiche.' },
-            { q: 'Quel est le passé simple de « vaincre » à la 3e personne du singulier ?', a: 'Il vainquit', d: ['Il vainqua', 'Il vaincut', 'Il vainquît'], exp: 'Le passé simple de vaincre suit la conjugaison en -is, -is, -it : « il vainquit ».' },
-            { q: 'Quel procédé consiste à omettre un mot facilement suppléé par le contexte ?', a: 'L’ellipse', d: ['Le pléonasme', 'La périphrase', 'L’allitération'], exp: 'L’ellipse allège l’énoncé en sous-entendant un élément compréhensible par le contexte.' },
-            { q: 'Quel est le sens de l’adjectif « oiseux » ?', a: 'Vain, inutile ou sans portée pratique', d: ['Paresseux de nature', 'Joyeux et enjoué', 'Bruyant et agité'], exp: '« Oiseux » qualifie ce qui est futile, sans utilité ou sans véritable intérêt (ex. : un débat oiseux).' }
+            { q: 'Quel est l’imparfait du subjonctif d’« être » à la 3e personne du singulier ?', a: 'Qu’il fût', d: ['Qu’il soit', 'Qu’il fut', 'Qu’il fûtte'], exp: 'Avec un accent circonflexe : qu’il fût.' },
+            { q: 'Comment nomme-t-on une subordonnée introduite par « qui, que, dont, où » ?', a: 'Une subordonnée relative', d: ['Une subordonnée circonstancielle', 'Une indépendante', 'Une incise'], exp: 'Elle complète un nom ou un pronom antécédent.' },
+            { q: 'Que signifie le mot « conjecture » ?', a: 'Hypothèse fondée sur des indices', d: ['Conjonction d’événements', 'Certitude absolue', 'Recueil de lois'], exp: 'Une supposition raisonnée.' },
+            { q: 'Quel est le féminin de « péremptoire » ?', a: 'Péremptoire', d: ['Péremptoiree', 'Péremptoirive', 'Péremptrice'], exp: 'Épicène : identique au masculin et au féminin.' },
+            { q: 'Combien de syllabes compte un alexandrin classique ?', a: '12 syllabes', d: ['8 syllabes', '10 syllabes', '14 syllabes'], exp: 'Vers de douze syllabes.' },
+            { q: 'Quel est le passé simple de « vaincre » à la 3e personne du singulier ?', a: 'Il vainquit', d: ['Il vainqua', 'Il vaincut', 'Il vainquît'], exp: 'Conjugaison : il vainquit.' },
+            { q: 'Comment appelle-t-on l’omission volontaire d’un mot compréhensible par le contexte ?', a: 'L’ellipse', d: ['Le pléonasme', 'La périphrase', 'L’allitération'], exp: 'L’ellipse raccourcit la phrase sans nuire au sens.' },
+            { q: 'Que signifie l’adjectif « oiseux » ?', a: 'Vain, inutile', d: ['Paresseux', 'Joyeux', 'Bruyant'], exp: 'Exemple : une discussion oiseuse (sans intérêt).' }
           ]
         },
         informatique: {
           facile: [
-            { q: 'Que signifie l’acronyme HTTP dans une adresse web ?', a: 'HyperText Transfer Protocol', d: ['High Transfer Text Process', 'Hyperlink Terminal Type Protocol', 'Host Transfer Tool Protocol'], exp: 'HTTP est le protocole de transfert hypertexte utilisé sur le World Wide Web.' },
-            { q: 'Quel composant exécute les instructions d’un ordinateur ?', a: 'Le processeur (CPU)', d: ['Le clavier', 'L’écran', 'La carte réseau'], exp: 'Le processeur (Central Processing Unit) exécute les instructions des programmes.' },
-            { q: 'Combien de bits composent un octet standard ?', a: '8 bits', d: ['4 bits', '16 bits', '32 bits'], exp: 'Un octet correspond à 8 bits.' },
-            { q: 'Quel périphérique permet principalement de saisir du texte ?', a: 'Le clavier', d: ['La souris', 'Le scanner', 'L’imprimante'], exp: 'Le clavier est un périphérique d’entrée dédié à la saisie de caractères.' },
-            { q: 'Que signifie l’acronyme URL ?', a: 'Uniform Resource Locator', d: ['Universal Routing Link', 'Unified Remote Language', 'User Resource List'], exp: 'Une URL identifie l’adresse d’une ressource sur un réseau comme le web.' },
-            { q: 'Quel type de mémoire perd généralement son contenu à la coupure de l’alimentation ?', a: 'La mémoire vive (RAM)', d: ['Le disque SSD', 'La clé USB', 'La mémoire ROM'], exp: 'La RAM est une mémoire volatile utilisée pour les données en cours de traitement.' },
-            { q: 'Quel langage structure le contenu d’une page web ?', a: 'HTML', d: ['SQL', 'C++', 'Bash'], exp: 'HTML (HyperText Markup Language) structure les éléments d’une page web.' },
-            { q: 'Que signifie l’acronyme PDF ?', a: 'Portable Document Format', d: ['Public Data File', 'Printed Document Folder', 'Programmed Digital Format'], exp: 'PDF est un format de document conçu pour conserver la mise en page indépendamment du logiciel.' }
+            { q: 'Que signifie l’acronyme HTTP ?', a: 'HyperText Transfer Protocol', d: ['High Transfer Text Process', 'Hyperlink Terminal Type Protocol', 'Host Transfer Tool Protocol'], exp: 'Protocole de transfert hypertexte du Web.' },
+            { q: 'Quel composant exécute les calculs et instructions d’un ordinateur ?', a: 'Le processeur (CPU)', d: ['Le clavier', 'L’écran', 'La carte réseau'], exp: 'Le CPU est le cerveau de calcul.' },
+            { q: 'Combien de bits composent un octet ?', a: '8 bits', d: ['4 bits', '16 bits', '32 bits'], exp: '1 octet = 8 bits.' },
+            { q: 'Quel périphérique permet de saisir du texte ?', a: 'Le clavier', d: ['La souris', 'Le scanner', 'L’imprimante'], exp: 'Périphérique d’entrée de caractères.' },
+            { q: 'Que signifie l’acronyme URL ?', a: 'Uniform Resource Locator', d: ['Universal Routing Link', 'Unified Remote Language', 'User Resource List'], exp: 'Adresse d’une ressource sur le Web.' },
+            { q: 'Quelle mémoire s’efface lorsqu’on éteint l’ordinateur ?', a: 'La mémoire vive (RAM)', d: ['Le disque SSD', 'La clé USB', 'La mémoire ROM'], exp: 'La RAM est une mémoire volatile.' },
+            { q: 'Quel langage structure le contenu d’une page web ?', a: 'HTML', d: ['SQL', 'C++', 'Bash'], exp: 'HTML structure les titres, paragraphes et liens.' },
+            { q: 'Que signifie l’acronyme PDF ?', a: 'Portable Document Format', d: ['Public Data File', 'Printed Document Folder', 'Programmed Digital Format'], exp: 'Format de document portable.' }
           ],
           intermediaire: [
-            { q: 'Quel protocole traduit un nom de domaine en adresse IP ?', a: 'DNS', d: ['SMTP', 'FTP', 'SSH'], exp: 'Le système DNS (Domain Name System) résout les noms de domaine en adresses IP.' },
-            { q: 'Quelle structure de données fonctionne selon le principe LIFO (Last In, First Out) ?', a: 'La pile (Stack)', d: ['La file (Queue)', 'L’arbre binaire', 'La table de hachage'], exp: 'Dans une pile, le dernier élément empilé est le premier dépilé.' },
-            { q: 'Quel langage est principalement utilisé pour interroger et manipuler des bases relationnelles ?', a: 'SQL', d: ['CSS', 'XML', 'YAML'], exp: 'SQL (Structured Query Language) sert à requêter et gérer les bases de données relationnelles.' },
-            { q: 'Quel code HTTP indique que la ressource demandée est introuvable ?', a: '404', d: ['200', '301', '500'], exp: 'Le code 404 signale que le serveur n’a pas trouvé la ressource à l’URI demandée.' },
-            { q: 'Quelle technique consiste à stocker plusieurs versions d’un code et suivre l’historique ?', a: 'Le versioning (ex. Git)', d: ['La compilation', 'La défragmentation', 'L’overclocking'], exp: 'Git est un système de gestion de versions distribué très répandu.' },
-            { q: 'Dans le modèle OSI, quelle couche est associée au routage et aux adresses IP ?', a: 'La couche Réseau (Couche 3)', d: ['La couche Physique (Couche 1)', 'La couche Session (Couche 5)', 'La couche Présentation (Couche 6)'], exp: 'La couche réseau gère l’acheminement des paquets entre réseaux via l’adressage logique (IP).' },
-            { q: 'Quel principe de sécurité consiste à n’accorder que les droits strictement nécessaires ?', a: 'Le principe du moindre privilège', d: ['La défense en profondeur', 'Le non-repudiation', 'Le chiffrement symétrique'], exp: 'Limiter les permissions réduit la surface d’attaque en cas de compromission.' },
-            { q: 'Quelle complexité algorithmique correspond à une recherche dichotomique dans un tableau trié ?', a: 'O(log n)', d: ['O(n)', 'O(n²)', 'O(1)'], exp: 'La recherche dichotomique divise l’espace de recherche par deux à chaque étape : O(log n).' }
+            { q: 'Quel système traduit un nom de domaine en adresse IP ?', a: 'DNS', d: ['SMTP', 'FTP', 'SSH'], exp: 'Domain Name System.' },
+            { q: 'Quelle structure fonctionne en LIFO (dernier entré, premier sorti) ?', a: 'La pile (Stack)', d: ['La file (Queue)', 'L’arbre binaire', 'La table de hachage'], exp: 'Une pile dépile en premier le dernier élément ajouté.' },
+            { q: 'Quel langage interroge les bases de données relationnelles ?', a: 'SQL', d: ['CSS', 'XML', 'YAML'], exp: 'Structured Query Language.' },
+            { q: 'Quel code HTTP signale une page introuvable ?', a: '404', d: ['200', '301', '500'], exp: 'Erreur 404 Not Found.' },
+            { q: 'Quel outil permet de gérer l’historique des versions d’un code source ?', a: 'Git', d: ['Docker', 'Nginx', 'Webpack'], exp: 'Git est un gestionnaire de versions décentralisé.' },
+            { q: 'À quelle couche OSI appartient le protocole IP ?', a: 'Couche 3 (Réseau)', d: ['Couche 1 (Physique)', 'Couche 5 (Session)', 'Couche 6 (Présentation)'], exp: 'La couche réseau gère l’adressage IP et le routage.' },
+            { q: 'Quel principe limite les accès aux seuls droits indispensables ?', a: 'Le moindre privilège', d: ['Le chiffrement symétrique', 'La redondance', 'La virtualisation'], exp: 'Réduit l’impact d’une compromission.' },
+            { q: 'Quelle est la complexité d’une recherche dichotomique dans un tableau trié ?', a: 'O(log n)', d: ['O(n)', 'O(n²)', 'O(1)'], exp: 'On divise l’intervalle par deux à chaque étape.' }
           ],
           difficile: [
-            { q: 'Quel algorithme de chiffrement asymétrique repose notamment sur la factorisation de grands nombres ?', a: 'RSA', d: ['AES', 'SHA-256', 'ChaCha20'], exp: 'RSA est un algorithme asymétrique fondé sur la difficulté de factoriser le produit de deux grands nombres premiers.' },
-            { q: 'Quelle propriété ACID garantit qu’une transaction est exécutée en totalité ou pas du tout ?', a: 'L’atomicité', d: ['La cohérence', 'L’isolation', 'La durabilité'], exp: 'L’atomicité assure qu’une transaction est indivisible (tout est validé ou tout est annulé).' },
-            { q: 'Quel est le nom du théorème décrivant les compromis d’un système distribué face à une partition réseau ?', a: 'Le théorème CAP', d: ['Le théorème de Bayes', 'La loi de Moore', 'Le théorème de Nyquist'], exp: 'Le théorème CAP porte sur la cohérence (Consistency), la disponibilité (Availability) et la tolérance aux partitions (Partition tolerance).' },
-            { q: 'Quel type d’attaque consiste à injecter des entrées non assainies interprétées comme du code ou des commandes ?', a: 'L’injection (ex. SQLi / XSS)', d: ['Le déni de service distribué', 'Le vol de session physique', 'L’attaque par dictionnaire'], exp: 'Une injection survient lorsque des données fournies par l’utilisateur sont interprétées comme des instructions.' },
-            { q: 'Quel parcours d’arbre binaire visite d’abord le sous-arbre gauche, puis la racine, puis le sous-arbre droit ?', a: 'Le parcours infixe (in-order)', d: ['Le parcours préfixe', 'Le parcours suffixe', 'Le parcours en largeur'], exp: 'Sur un arbre binaire de recherche, le parcours infixe visite les clés dans l’ordre croissant.' },
-            { q: 'Quel en-tête HTTP permet de contrôler les origines autorisées pour des requêtes cross-origin ?', a: 'Access-Control-Allow-Origin', d: ['Content-Security-Policy', 'X-Frame-Options', 'Strict-Transport-Security'], exp: 'Access-Control-Allow-Origin fait partie du mécanisme CORS.' },
-            { q: 'Quelle structure de données permet des opérations d’accès, insertion et suppression en O(1) en moyenne ?', a: 'La table de hachage', d: ['La liste chaînée simple', 'Le tas binaire', 'Le graphe orienté'], exp: 'Grâce à une fonction de hachage, une table de hachage offre un temps moyen constant O(1).' },
-            { q: 'Dans TCP, quel mécanisme assure la remise fiable et ordonnée des segments ?', a: 'Les numéros de séquence et acquittements (ACK)', d: ['Le routage BGP', 'La résolution ARP', 'Le bail DHCP'], exp: 'TCP utilise des numéros de séquence et des acquittements pour détecter les pertes et réordonner les données.' }
+            { q: 'Quel algorithme de chiffrement asymétrique repose sur de grands nombres premiers ?', a: 'RSA', d: ['AES', 'SHA-256', 'ChaCha20'], exp: 'Rivest-Shamir-Adleman.' },
+            { q: 'Quelle propriété ACID garantit qu’une transaction est tout ou rien ?', a: 'L’atomicité', d: ['La cohérence', 'L’isolation', 'La durabilité'], exp: 'Une transaction atomique est indivisible.' },
+            { q: 'Quel théorème relie Cohérence, Disponibilité et Tolérance aux partitions ?', a: 'Le théorème CAP', d: ['Le théorème de Bayes', 'La loi de Moore', 'Le théorème de Nyquist'], exp: 'Consistency, Availability, Partition tolerance.' },
+            { q: 'Quelle faille consiste à insérer du code malveillant dans une requête SQL ?', a: 'L’injection SQL (SQLi)', d: ['Le déni de service', 'L’attaque par force brute', 'L’usurpation ARP'], exp: 'Exploite des entrées utilisateur non filtrées.' },
+            { q: 'Quel parcours d’un arbre binaire de recherche visite les nœuds dans l’ordre trié ?', a: 'Le parcours infixe', d: ['Le parcours préfixe', 'Le parcours suffixe', 'Le parcours en largeur'], exp: 'Sous-arbre gauche, racine, sous-arbre droit.' },
+            { q: 'Quel en-tête HTTP autorise les requêtes cross-origin (CORS) ?', a: 'Access-Control-Allow-Origin', d: ['Content-Security-Policy', 'X-Frame-Options', 'Strict-Transport-Security'], exp: 'Contrôle les domaines autorisés à lire la réponse.' },
+            { q: 'Quelle structure offre une recherche en O(1) en moyenne grâce à une fonction de hachage ?', a: 'La table de hachage', d: ['La liste chaînée', 'Le tas binaire', 'La pile'], exp: 'Accès direct par clé hachée.' },
+            { q: 'Dans TCP, quel mécanisme confirme la bonne réception des paquets ?', a: 'Les acquittements (ACK)', d: ['Le bail DHCP', 'La résolution ARP', 'Le routage BGP'], exp: 'TCP utilise des numéros de séquence et des ACK.' }
           ]
         },
         anglais: {
           facile: [
-            { q: 'Quel est le prétérit (simple past) irrégulier du verbe « to go » ?', a: 'went', d: ['goed', 'gone', 'going'], exp: 'Le prétérit de « to go » est « went » (et le participe passé est « gone »).' },
-            { q: 'Que signifie l’expression « It’s a piece of cake » ?', a: 'C’est très facile / un jeu d’enfant', d: ['Il faut acheter un gâteau', 'C’est très cher', 'Il pleut beaucoup'], exp: '« A piece of cake » signifie que quelque chose est facile à faire.' },
-            { q: 'Quel est le pluriel irrégulier du mot « child » ?', a: 'children', d: ['childs', 'childrens', 'childes'], exp: 'Le pluriel de « child » est « children ».' },
-            { q: 'Comment dit-on « mercredi » en anglais ?', a: 'Wednesday', d: ['Tuesday', 'Thursday', 'Saturday'], exp: '« Wednesday » désigne le mercredi.' },
-            { q: 'Quel mot signifie « bibliothèque » (et non librairie) en anglais ?', a: 'library', d: ['bookshop', 'magazine', 'notebook'], exp: '« Library » signifie bibliothèque ; une librairie se dit « bookshop » ou « bookstore ».' },
-            { q: 'Quel est le prétérit du verbe « to buy » ?', a: 'bought', d: ['buyed', 'bringed', 'thought'], exp: 'Le prétérit de « to buy » est « bought ».' },
-            { q: 'Quelle question permet de demander l’heure poliment en anglais ?', a: 'What time is it?', d: ['How old are you?', 'Where is the station?', 'Why are you late?'], exp: '« What time is it? » ou « Do you have the time? » sert à demander l’heure.' },
-            { q: 'Quel est le contraire de « expensive » ?', a: 'cheap', d: ['heavy', 'noisy', 'wide'], exp: '« Cheap » signifie bon marché, à l’opposé de « expensive » (cher).' }
+            { q: 'Quel est le prétérit du verbe « to go » ?', a: 'went', d: ['goed', 'gone', 'going'], exp: 'Go – went – gone.' },
+            { q: 'Que signifie « It’s a piece of cake » ?', a: 'C’est un jeu d’enfant / très facile', d: ['C’est un gâteau', 'C’est très cher', 'Il pleut'], exp: 'Expression idiomatique signifiant que c’est très facile.' },
+            { q: 'Quel est le pluriel de « child » ?', a: 'children', d: ['childs', 'childrens', 'childes'], exp: 'Pluriel irrégulier : children.' },
+            { q: 'Comment dit-on « mercredi » en anglais ?', a: 'Wednesday', d: ['Tuesday', 'Thursday', 'Saturday'], exp: 'Wednesday = mercredi.' },
+            { q: 'Que signifie le mot anglais « library » ?', a: 'Bibliothèque', d: ['Librairie', 'Librarie', 'Livre'], exp: 'Faux ami : library = bibliothèque.' },
+            { q: 'Quel est le prétérit du verbe « to buy » ?', a: 'bought', d: ['buyed', 'bringed', 'thought'], exp: 'Buy – bought – bought.' },
+            { q: 'Comment demande-t-on l’heure en anglais ?', a: 'What time is it?', d: ['How old are you?', 'Where is it?', 'Why are you late?'], exp: 'What time is it?' },
+            { q: 'Quel est le contraire de « expensive » ?', a: 'cheap', d: ['heavy', 'noisy', 'wide'], exp: 'Cheap = bon marché.' }
           ],
           intermediaire: [
-            { q: 'Que signifie le phrasal verb « to put off » dans « We had to put off the meeting » ?', a: 'Reporter / remettre à plus tard', d: ['Annuler définitivement', 'Commencer plus tôt', 'Enregistrer'], exp: '« To put off » signifie reporter ou différer.' },
-            { q: 'Quelle préposition suit généralement l’adjectif « interested » en anglais ?', a: 'in', d: ['on', 'at', 'for'], exp: 'On dit « interested in something ».' },
-            { q: 'Quel temps est utilisé dans « She has lived here for five years » ?', a: 'Present perfect', d: ['Simple past', 'Past continuous', 'Future simple'], exp: 'Le present perfect relie une action commencée dans le passé à une situation présente.' },
-            { q: 'Que signifie l’idiome « to break the ice » ?', a: 'Briser la glace / détendre l’atmosphère au début', d: ['Casser un verre', 'Avoir très froid', 'Arrêter un projet'], exp: '« To break the ice » signifie lancer la conversation pour mettre les gens à l’aise.' },
-            { q: 'Quel est le participe passé du verbe « to write » ?', a: 'written', d: ['wrote', 'writed', 'writen'], exp: 'Les formes de « to write » sont : write – wrote – written.' },
-            { q: 'Comment traduit-on « despite » en français ?', a: 'Malgré / en dépit de', d: ['Pendant', 'À cause de', 'Grâce à'], exp: '« Despite » (ou « in spite of ») signifie malgré.' },
-            { q: 'Quel pronom relatif convient dans « The person ___ called is my cousin » ?', a: 'who', d: ['which', 'whose', 'whom'], exp: '« Who » s’emploie pour désigner le sujet humain d’une proposition relative.' },
-            { q: 'Que signifie « actually » en anglais courant ?', a: 'En réalité / en fait', d: ['Actuellement', 'Annuellement', 'Rapidement'], exp: 'C’est un faux ami célèbre : « actually » signifie « en réalité », pas « actuellement ».' }
+            { q: 'Que signifie « to put off » dans « put off the meeting » ?', a: 'Reporter à plus tard', d: ['Annuler', 'Commencer tôt', 'Enregistrer'], exp: 'To put off = différer, reporter.' },
+            { q: 'Quelle préposition suit « interested » ?', a: 'in', d: ['on', 'at', 'for'], exp: 'Interested in something.' },
+            { q: 'Quel temps est utilisé dans « She has lived here for 5 years » ?', a: 'Present perfect', d: ['Simple past', 'Past continuous', 'Future simple'], exp: 'Action commencée dans le passé qui continue au présent.' },
+            { q: 'Que signifie « to break the ice » ?', a: 'Détendre l’atmosphère / briser la glace', d: ['Casser un verre', 'Avoir froid', 'Arrêter un travail'], exp: 'Lancer la conversation avec aisance.' },
+            { q: 'Quel est le participe passé de « to write » ?', a: 'written', d: ['wrote', 'writed', 'writen'], exp: 'Write – wrote – written.' },
+            { q: 'Comment traduit-on « despite » ?', a: 'Malgré', d: ['Pendant', 'À cause de', 'Grâce à'], exp: 'Despite = malgré.' },
+            { q: 'Complétez : « The person ___ called is my cousin ».', a: 'who', d: ['which', 'whose', 'whom'], exp: 'Who pour un sujet humain.' },
+            { q: 'Que signifie le faux ami « actually » ?', a: 'En réalité / en fait', d: ['Actuellement', 'Annuellement', 'Vite'], exp: 'Actually = en fait.' }
           ],
           difficile: [
-            { q: 'Quelle structure exprime un regret ou une hypothèse irréelle sur le passé ?', a: 'Third conditional (If + past perfect, would have + p.p.)', d: ['First conditional (If + present, will + base)', 'Zero conditional (If + present, present)', 'Present continuous'], exp: 'Le third conditional évoque une condition non réalisée dans le passé.' },
-            { q: 'Que signifie l’idiome « to bite the bullet » ?', a: 'Se résoudre à faire quelque chose de difficile ou pénible', d: ['Mordre une balle en métal', 'Parler trop vite', 'Fuir une responsabilité'], exp: '« To bite the bullet » signifie affronter courageusement une épreuve désagréable.' },
-            { q: 'Quel est le sens de l’adjectif « ubiquitous » ?', a: 'Omniprésent / présent partout à la fois', d: ['Rare et précieux', 'Éphémère', 'Ambigu'], exp: '« Ubiquitous » désigne ce qui semble présent partout.' },
-            { q: 'Dans « Had I known, I would have stayed », quel procédé grammatical est utilisé ?', a: 'L’inversion conditionnelle (sans « if »)', d: ['Le discours indirect', 'La voix passive', 'Le comparatif de supériorité'], exp: 'En anglais soutenu, on peut omettre « if » en inversant l’auxiliaire et le sujet.' },
-            { q: 'Que signifie le phrasal verb « to come across » dans « I came across an old letter » ?', a: 'Tomber par hasard sur', d: ['Traverser une rivière', 'Accepter une offre', 'Critiquer ouvertement'], exp: '« To come across » signifie trouver ou rencontrer par hasard.' },
-            { q: 'Quel est le participe passé de « to bear » (dans le sens de supporter/porter) ?', a: 'borne', d: ['beared', 'borned', 'bore'], exp: 'Le participe passé de « to bear » est « borne » (tandis que « born » s’emploie surtout pour la naissance).' },
-            { q: 'Que signifie l’expression « once in a blue moon » ?', a: 'Très rarement / une fois tous les 36 du mois', d: ['Toutes les nuits de pleine lune', 'Chaque mois', 'À minuit pile'], exp: '« Once in a blue moon » désigne un événement très rare.' },
-            { q: 'Quel mot signifie « ambigu » ou « équivoque » en anglais ?', a: 'ambiguous', d: ['ambitious', 'amenable', 'amiable'], exp: '« Ambiguous » signifie ambigu ou à double sens.' }
+            { q: 'Quel conditionnel exprime un regret sur le passé ?', a: 'Third conditional', d: ['First conditional', 'Zero conditional', 'Second conditional'], exp: 'If + past perfect, would have + participe passé.' },
+            { q: 'Que signifie « to bite the bullet » ?', a: 'Affronter courageusement une épreuve pénible', d: ['Mordre une balle', 'Parler trop vite', 'Fuir'], exp: 'Se résoudre à faire quelque chose de difficile.' },
+            { q: 'Que signifie l’adjectif « ubiquitous » ?', a: 'Omniprésent', d: ['Rare', 'Éphémère', 'Ambigu'], exp: 'Présent partout à la fois.' },
+            { q: 'Quelle tournure est utilisée dans « Had I known, I would have stayed » ?', a: 'Inversion conditionnelle sans « if »', d: ['Voix passive', 'Discours indirect', 'Impératif'], exp: 'Forme soutenue remplaçant « If I had known ».' },
+            { q: 'Que signifie « to come across an old letter » ?', a: 'Tomber par hasard sur une vieille lettre', d: ['Traverser une rivière', 'Écrire une lettre', 'Déchirer une lettre'], exp: 'To come across = trouver par hasard.' },
+            { q: 'Quel est le participe passé de « to bear » (supporter) ?', a: 'borne', d: ['beared', 'borned', 'bore'], exp: 'Bear – bore – borne.' },
+            { q: 'Que signifie « once in a blue moon » ?', a: 'Très rarement', d: ['Chaque nuit', 'Tous les mois', 'À minuit'], exp: 'Un événement exceptionnellement rare.' },
+            { q: 'Comment dit-on « équivoque / ambigu » en anglais ?', a: 'ambiguous', d: ['ambitious', 'amenable', 'amiable'], exp: 'Ambiguous.' }
           ]
         }
       };
@@ -694,20 +508,123 @@
     }
 
     /**
-     * Génère exactement 1 000 questions uniques pour un thème donné,
-     * réparties équitablement entre 'facile' (334), 'intermediaire' (333) et 'difficile' (333).
+     * Génère des questions distinctes par thème (1 000 par thème) en combinant
+     * les bases factuelles et des générateurs dynamiques (dates, calculs binaires,
+     * capitales, conversions, etc.) pour éviter les textes identiques.
      */
+    function generateDynamicQuestion(themeId, diff, index, rng) {
+      if (themeId === 'informatique') {
+        if (diff === 'facile') {
+          const val = (index % 240) + 12;
+          const bin = val.toString(2);
+          const d1 = (val + 1).toString(2);
+          const d2 = (val ^ 2).toString(2);
+          const d3 = (val + 4).toString(2);
+          return {
+            q: `Quelle est l’écriture binaire du nombre décimal ${val} ?`,
+            a: bin,
+            d: [d1, d2, d3],
+            exp: `${val} en base 10 s’écrit ${bin} en base 2.`
+          };
+        }
+        if (diff === 'intermediaire') {
+          const val = (index % 230) + 20;
+          const hex = val.toString(16).toUpperCase();
+          return {
+            q: `Quelle est la valeur hexadécimale (base 16) du nombre décimal ${val} ?`,
+            a: `0x${hex}`,
+            d: [`0x${(val + 1).toString(16).toUpperCase()}`, `0x${(val + 3).toString(16).toUpperCase()}`, `0x${(val - 2).toString(16).toUpperCase()}`],
+            exp: `${val} divisé par 16 donne ${hex} en hexadécimal.`
+          };
+        }
+        const bits = (index % 12) + 5;
+        const states = Math.pow(2, bits);
+        return {
+          q: `Combien de valeurs distinctes peut-on coder sur ${bits} bits non signés ?`,
+          a: `${states.toLocaleString('fr-FR')} valeurs`,
+          d: [`${(states / 2).toLocaleString('fr-FR')} valeurs`, `${(states * 2).toLocaleString('fr-FR')} valeurs`, `${(bits * 8).toLocaleString('fr-FR')} valeurs`],
+          exp: `Sur n bits, on code 2^n valeurs, soit 2^${bits} = ${states}.`
+        };
+      }
+
+      if (themeId === 'histoire') {
+        const events = [
+          { ev: 'la prise de la Bastille', yr: 1789 },
+          { ev: 'la découverte de l’Amérique par Christophe Colomb', yr: 1492 },
+          { ev: 'la chute du mur de Berlin', yr: 1989 },
+          { ev: 'l’armistice de la Première Guerre mondiale', yr: 1918 },
+          { ev: 'le sacre de Napoléon Ier', yr: 1804 },
+          { ev: 'l’édit de Nantes', yr: 1598 },
+          { ev: 'la bataille de Marignan', yr: 1515 },
+          { ev: 'l’appel du 18 Juin du général de Gaulle', yr: 1940 },
+          { ev: 'la signature du traité de Rome', yr: 1957 },
+          { ev: 'les premiers pas de Neil Armstrong sur la Lune', yr: 1969 },
+          { ev: 'la Révolution russe d’Octobre', yr: 1917 },
+          { ev: 'la proclamation de la IIIe République française', yr: 1870 }
+        ];
+        const item = events[index % events.length];
+        const centuries = ['XVe siècle', 'XVIe siècle', 'XVIIIe siècle', 'XIXe siècle', 'XXe siècle'];
+        const correctCentury = item.yr < 1500 ? 'XVe siècle' : item.yr < 1600 ? 'XVIe siècle' : item.yr < 1800 ? 'XVIIIe siècle' : item.yr < 1900 ? 'XIXe siècle' : 'XXe siècle';
+        if (index % 2 === 0) {
+          return {
+            q: `Au cours de quel siècle s’est déroulée ${item.ev} ?`,
+            a: correctCentury,
+            d: centuries.filter(c => c !== correctCentury).slice(0, 3),
+            exp: `${item.ev.charAt(0).toUpperCase() + item.ev.slice(1)} a eu lieu en ${item.yr} (${correctCentury}).`
+          };
+        }
+        return {
+          q: `Combien d’années séparent ${item.ev} (${item.yr}) de l’an 2000 ?`,
+          a: `${2000 - item.yr} ans`,
+          d: [`${2000 - item.yr + 10} ans`, `${2000 - item.yr - 10} ans`, `${2000 - item.yr + 25} ans`],
+          exp: `2000 − ${item.yr} = ${2000 - item.yr} ans.`
+        };
+      }
+
+      if (themeId === 'geographie') {
+        const pairs = [
+          { country: 'la Norvège', cap: 'Oslo', wrong: ['Stockholm', 'Helsinki', 'Copenhague'] },
+          { country: 'la Suède', cap: 'Stockholm', wrong: ['Oslo', 'Riga', 'Tallinn'] },
+          { country: 'la Finlande', cap: 'Helsinki', wrong: ['Oslo', 'Stockholm', 'Vilnius'] },
+          { country: 'la Pologne', cap: 'Varsovie', wrong: ['Prague', 'Cracovie', 'Budapest'] },
+          { country: 'la Hongrie', cap: 'Budapest', wrong: ['Bucarest', 'Vienne', 'Sofia'] },
+          { country: 'la Roumanie', cap: 'Bucarest', wrong: ['Budapest', 'Belgrade', 'Chisinau'] },
+          { country: 'le Pérou', cap: 'Lima', wrong: ['Quito', 'La Paz', 'Bogota'] },
+          { country: 'la Colombie', cap: 'Bogota', wrong: ['Caracas', 'Lima', 'Quito'] },
+          { country: 'le Chili', cap: 'Santiago', wrong: ['Buenos Aires', 'Montevideo', 'Lima'] },
+          { country: 'l’Argentine', cap: 'Buenos Aires', wrong: ['Santiago', 'Montevideo', 'Asuncion'] },
+          { country: 'le Maroc', cap: 'Rabat', wrong: ['Casablanca', 'Marrakech', 'Fès'] },
+          { country: 'la Thaïlande', cap: 'Bangkok', wrong: ['Hanoï', 'Manille', 'Jakarta'] },
+          { country: 'le Vietnam', cap: 'Hanoï', wrong: ['Bangkok', 'Phnom Penh', 'Vientiane'] },
+          { country: 'la Corée du Sud', cap: 'Séoul', wrong: ['Busan', 'Tokyo', 'Taipei'] },
+          { country: 'la Nouvelle-Zélande', cap: 'Wellington', wrong: ['Auckland', 'Canberra', 'Sydney'] }
+        ];
+        const p = pairs[index % pairs.length];
+        if (index % 2 === 0) {
+          return {
+            q: `Quelle est la capitale de ${p.country} ?`,
+            a: p.cap,
+            d: p.wrong,
+            exp: `${p.cap} est la capitale de ${p.country}.`
+          };
+        }
+        const otherCountries = pairs.filter(x => x.country !== p.country).map(x => x.country).slice(0, 3);
+        return {
+          q: `De quel pays ${p.cap} est-elle la capitale ?`,
+          a: p.country.charAt(0).toUpperCase() + p.country.slice(1),
+          d: otherCountries.map(c => c.charAt(0).toUpperCase() + c.slice(1)),
+          exp: `${p.cap} est la capitale de ${p.country}.`
+        };
+      }
+
+      return null;
+    }
+
     function generateQuestionsForTheme(theme) {
       const kb = getThemeKnowledgeBase(theme.id);
       const questions = [];
       const difficultiesOrder = ['facile', 'intermediaire', 'difficile'];
-
-      // Répartition exacte : 334 + 333 + 333 = 1000 questions par thème
-      const quotas = {
-        facile: 334,
-        intermediaire: 333,
-        difficile: 333
-      };
+      const quotas = { facile: 334, intermediaire: 333, difficile: 333 };
 
       let globalSeq = 1;
 
@@ -718,42 +635,39 @@
         for (let idx = 0; idx < countForDiff; idx++) {
           const seed = (theme.id.split('').reduce((acc, ch) => acc * 31 + ch.charCodeAt(0), 7) + globalSeq * 104729) >>> 0;
           const rng = createSeededRng(seed);
-          const baseItem = pool[idx % pool.length];
-          const variantIndex = Math.floor(idx / pool.length) + 1;
 
-          // Multi-templates de formulation pour rendre chaque entrée distincte et variée
-          const templateVariant = idx % 5;
-          let questionText = baseItem.q;
-          let explanationText = baseItem.exp;
-
-          if (variantIndex > 1) {
-            if (templateVariant === 0) {
-              questionText = `[Série ${variantIndex}] ${baseItem.q}`;
-            } else if (templateVariant === 1) {
-              questionText = `En ${theme.name} (fiche #${idx + 1}) : ${baseItem.q}`;
-            } else if (templateVariant === 2) {
-              questionText = `Question ${idx + 1} (${theme.name}) — ${baseItem.q}`;
-            } else if (templateVariant === 3) {
-              questionText = `Vérifiez vos repères en ${theme.name} : ${baseItem.q}`;
-              explanationText = `${baseItem.exp} (Variante d'entraînement #${variantIndex})`;
+          let item;
+          if (idx < pool.length) {
+            item = pool[idx];
+          } else {
+            const dyn = generateDynamicQuestion(theme.id, diff, idx, rng);
+            if (dyn) {
+              item = dyn;
             } else {
-              questionText = `Point de culture en ${theme.name} : ${baseItem.q}`;
-              explanationText = `${baseItem.exp} (Fiche #${variantIndex})`;
+              const baseItem = pool[idx % pool.length];
+              item = {
+                q: baseItem.q,
+                a: baseItem.a,
+                d: baseItem.d,
+                exp: baseItem.exp
+              };
             }
           }
 
-          const rawOptions = [baseItem.a, ...baseItem.d];
+          const rawOptions = [item.a, ...item.d];
           const { shuffledOptions, newAnswerIndex } = shuffleOptionsDeterministic(rawOptions, 0, rng);
+          const fingerprint = normalizeFingerprint(`${theme.id}:${item.q}:${item.a}`);
 
           questions.push({
             id: `${theme.id}-${diff}-${String(idx + 1).padStart(3, '0')}`,
+            fingerprint,
             theme: theme.id,
             themeName: theme.name,
             difficulty: diff,
-            question: questionText,
+            question: item.q,
             options: shuffledOptions,
             answerIndex: newAnswerIndex,
-            explanation: explanationText
+            explanation: item.exp
           });
 
           globalSeq++;
@@ -763,95 +677,108 @@
       return questions;
     }
 
-    /**
-     * Construit la banque complète de 7 000 questions (1 000 par thème).
-     */
     function buildFullQuestionBank() {
       const allQuestions = [];
       for (const theme of THEMES) {
-        const themeQs = generateQuestionsForTheme(theme);
-        allQuestions.push(...themeQs);
+        allQuestions.push(...generateQuestionsForTheme(theme));
       }
       return allQuestions;
     }
 
     // =========================================================================
-    // 3. RÈGLE ANTI-RÉPÉTITION STRICTE SUR 300 QUESTIONS (FENÊTRE GLISSANTE FIFO)
+    // 3. DOUBLE VERROU ANTI-DOUBLON (SESSION + FENÊTRE GLISSANTE 300 QUESTIONS)
     // =========================================================================
     function loadRecentHistory() {
       try {
         const raw = localStorage.getItem(HISTORY_STORAGE_KEY);
-        if (!raw) return [];
+        if (!raw) return { ids: [], fps: [] };
         const parsed = JSON.parse(raw);
-        if (!Array.isArray(parsed)) return [];
-        return parsed.slice(-ANTI_REPEAT_WINDOW);
+        return {
+          ids: Array.isArray(parsed.ids) ? parsed.ids.slice(-ANTI_REPEAT_WINDOW) : [],
+          fps: Array.isArray(parsed.fps) ? parsed.fps.slice(-ANTI_REPEAT_WINDOW) : []
+        };
       } catch (err) {
-        return [];
+        return { ids: [], fps: [] };
       }
     }
 
-    function saveRecentHistory(historyIds) {
+    function saveRecentHistory(historyObj) {
       try {
-        const trimmed = historyIds.slice(-ANTI_REPEAT_WINDOW);
-        localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(trimmed));
-      } catch (err) {
-        // Ignore storage quota issues gracefully
-      }
+        localStorage.setItem(
+          HISTORY_STORAGE_KEY,
+          JSON.stringify({
+            ids: historyObj.ids.slice(-ANTI_REPEAT_WINDOW),
+            fps: historyObj.fps.slice(-ANTI_REPEAT_WINDOW)
+          })
+        );
+      } catch (err) {}
     }
 
-    /**
-     * Enregistre une question posée dans la file glissante FIFO de taille maximale 300.
-     * Si la file dépasse 300 éléments, le plus ancien (index 0) est éjecté.
-     */
-    function recordQuestionInSlidingWindow(questionId) {
-      state.recentHistoryIds.push(questionId);
-      while (state.recentHistoryIds.length > ANTI_REPEAT_WINDOW) {
-        state.recentHistoryIds.shift();
+    function recordQuestionInSlidingWindow(question) {
+      state.recentHistory.ids.push(question.id);
+      state.recentHistory.fps.push(question.fingerprint);
+      while (state.recentHistory.ids.length > ANTI_REPEAT_WINDOW) {
+        state.recentHistory.ids.shift();
       }
-      saveRecentHistory(state.recentHistoryIds);
+      while (state.recentHistory.fps.length > ANTI_REPEAT_WINDOW) {
+        state.recentHistory.fps.shift();
+      }
+      saveRecentHistory(state.recentHistory);
       updateAntiRepeatUI();
     }
 
     function resetSlidingWindowHistory() {
-      state.recentHistoryIds = [];
-      saveRecentHistory([]);
+      state.recentHistory = { ids: [], fps: [] };
+      saveRecentHistory(state.recentHistory);
       updateAntiRepeatUI();
-      showToast('Historique anti-doublon réinitialisé (0/300 questions protégées).');
+      showToast('Historique anti-doublon réinitialisé (0/300).');
     }
 
     /**
-     * Sélectionne une question éligible selon le thème et la difficulté,
-     * en interdisant strictement toute question présente dans les 300 dernières posées.
+     * Sélectionne une question en interdisant :
+     * 1) Toute question déjà posée dans la partie en cours (ID ou sujet)
+     * 2) Toute question figurant dans la fenêtre glissante des 300 dernières posées
      */
     function pickNextQuestion(themeFilter, difficultyFilter) {
-      const protectedSet = new Set(state.recentHistoryIds);
+      const protectedIds = new Set(state.recentHistory.ids);
+      const protectedFps = new Set(state.recentHistory.fps);
+      const sessionIds = state.game ? state.game.sessionUsedIds : new Set();
+      const sessionFps = state.game ? state.game.sessionUsedFps : new Set();
 
-      let candidates = state.questionBank.filter(q => {
+      const matchThemeAndDiff = q => {
         const themeMatch = !themeFilter || themeFilter === 'mixed' || themeFilter === 'all' || q.theme === themeFilter;
         const diffMatch = !difficultyFilter || difficultyFilter === 'all' || q.difficulty === difficultyFilter;
         return themeMatch && diffMatch;
-      });
+      };
 
-      // Filtre strict contre la fenêtre des 300 dernières questions
-      let eligible = candidates.filter(q => !protectedSet.has(q.id));
+      const isStrictlyFresh = q =>
+        !sessionIds.has(q.id) &&
+        !sessionFps.has(q.fingerprint) &&
+        !protectedIds.has(q.id) &&
+        !protectedFps.has(q.fingerprint);
 
-      // Si une contrainte très étroite a épuisé toutes les questions non-protégées (ex. 333 questions sur un sous-ensemble),
-      // on élargit aux autres difficultés du même thème tout en respectant strictement les 300 questions protégées.
+      // 1. Priorité absolue : thème + difficulté + sujet inédit (session + 300)
+      let eligible = state.questionBank.filter(q => matchThemeAndDiff(q) && isStrictlyFresh(q));
+
+      // 2. Si le sous-ensemble a épuisé ses sujets inédits, on élargit aux autres difficultés du thème tout en gardant l'inédit strict
       if (eligible.length === 0) {
-        const broaderCandidates = state.questionBank.filter(q =>
-          !themeFilter || themeFilter === 'mixed' || themeFilter === 'all' || q.theme === themeFilter
-        );
-        eligible = broaderCandidates.filter(q => !protectedSet.has(q.id));
+        eligible = state.questionBank.filter(q => {
+          const themeMatch = !themeFilter || themeFilter === 'mixed' || themeFilter === 'all' || q.theme === themeFilter;
+          return themeMatch && isStrictlyFresh(q);
+        });
       }
 
-      // Dernier recours absolu : n'importe quelle question hors des 300 protégées
+      // 3. Élargissement à tous les thèmes tout en bloquant toute répétition dans la partie et les 300 dernières
       if (eligible.length === 0) {
-        eligible = state.questionBank.filter(q => !protectedSet.has(q.id));
+        eligible = state.questionBank.filter(q => isStrictlyFresh(q));
       }
 
+      // 4. Ultime filet : jamais posée dans la partie en cours
       if (eligible.length === 0) {
-        return null;
+        eligible = state.questionBank.filter(q => !sessionIds.has(q.id) && !sessionFps.has(q.fingerprint));
       }
+
+      if (eligible.length === 0) return null;
 
       const randomIndex = Math.floor(Math.random() * eligible.length);
       return eligible[randomIndex];
@@ -892,89 +819,56 @@
         } else {
           osc.type = 'sine';
           osc.frequency.setValueAtTime(440, now);
-          gain.gain.setValueAtTime(0.06, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
+          gain.gain.setValueAtTime(0.05, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
           osc.start(now);
-          osc.stop(now + 0.09);
+          osc.stop(now + 0.08);
         }
-      } catch (e) {
-        // Audio bloqué avant interaction utilisateur
-      }
+      } catch (e) {}
     }
 
     // =========================================================================
-    // 5. ÉTAT GLOBAL DE L'APPLICATION
+    // 5. ÉTAT GLOBAL & INTERACTIONS DU JEU
     // =========================================================================
     const state = {
       questionBank: [],
-      recentHistoryIds: loadRecentHistory(),
-      selectedDifficulty: 'intermediaire', // 'facile' | 'intermediaire' | 'difficile' | 'all'
+      recentHistory: loadRecentHistory(),
+      selectedDifficulty: 'intermediaire',
       soundEnabled: true,
-      externalConfig: {
-        geminiApiKey: '',
-        firebaseConfig: ''
-      },
-      aiSystemPrompt:
-        'Tu es un maître du jeu francophone rigoureux. Génère des questions de culture générale variées, exactes et adaptées au niveau demandé, en évitant strictement les identifiants ou sujets déjà posés.',
-      aiBuffer: [],
-      game: null, // Objet décrivant la partie en cours
-      localPlayers: ['Joueur 1', 'Joueur 2']
+      game: null
     };
 
-    function loadExternalConfig() {
-      try {
-        const raw = localStorage.getItem(CONFIG_STORAGE_KEY);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          state.externalConfig.geminiApiKey = parsed.geminiApiKey || '';
-          state.externalConfig.firebaseConfig = parsed.firebaseConfig || '';
-        }
-      } catch (e) {}
-    }
-
-    function saveExternalConfig() {
-      try {
-        localStorage.setItem(CONFIG_STORAGE_KEY, JSON.stringify(state.externalConfig));
-      } catch (e) {}
-    }
-
-    // =========================================================================
-    // 6. RENDU INTERFACE & GESTION DE PARTIE (SOLO + PASS & PLAY)
-    // =========================================================================
     function showToast(msg) {
       const banner = document.getElementById('toast-banner');
       document.getElementById('toast-message').textContent = msg;
       banner.classList.remove('hidden');
+      clearTimeout(banner._hideTimer);
+      banner._hideTimer = setTimeout(() => banner.classList.add('hidden'), 3500);
     }
 
     function updateAntiRepeatUI() {
-      const count = state.recentHistoryIds.length;
-      const text = `Anti-doublon actif : ${ANTI_REPEAT_WINDOW} questions protégées • Historique : ${count}/${ANTI_REPEAT_WINDOW}`;
-      document.getElementById('anti-repeat-counter').textContent = text;
-      document.getElementById('live-antidup-indicator').textContent = text;
+      const count = state.recentHistory.ids.length;
+      document.getElementById('anti-repeat-counter').textContent =
+        `7 000 Q • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
     }
 
     function renderThemesGrid() {
       const grid = document.getElementById('themes-grid');
-      const localThemeSelect = document.getElementById('local-theme-select');
       grid.innerHTML = '';
-      localThemeSelect.innerHTML = '<option value="mixed">Mode Mixte (7 thèmes)</option>';
 
       THEMES.forEach(theme => {
         const card = document.createElement('button');
         card.type = 'button';
         card.className =
-          'rounded-2xl border border-slate-800 bg-slate-900/80 p-4 text-left hover:border-indigo-500/60 hover:bg-slate-900 transition flex flex-col justify-between gap-3';
+          'btn-3d game-card rounded-2xl border border-slate-800/90 p-3.5 text-left hover:border-indigo-500/60 flex items-center gap-3';
         card.innerHTML = `
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="text-2xl">${theme.icon}</span>
-              <span class="rounded-full bg-slate-800 px-2.5 py-0.5 text-[11px] font-bold text-slate-300">1 000 Q</span>
-            </div>
-            <h3 class="mt-2.5 text-base font-extrabold text-white">${theme.name}</h3>
-            <p class="mt-1 text-xs text-slate-400">${theme.desc}</p>
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-slate-950/90 text-2xl border border-slate-800">
+            ${theme.icon}
+          </span>
+          <div class="min-w-0">
+            <div class="truncate text-sm font-extrabold text-white">${theme.name}</div>
+            <div class="text-[11px] font-semibold text-indigo-400">1 000 Q →</div>
           </div>
-          <div class="text-xs font-bold text-indigo-400">Jouer ce thème →</div>
         `;
         card.addEventListener('click', () => {
           startSoloGame({
@@ -984,28 +878,24 @@
           });
         });
         grid.appendChild(card);
-
-        const opt = document.createElement('option');
-        opt.value = theme.id;
-        opt.textContent = `${theme.icon} ${theme.name}`;
-        localThemeSelect.appendChild(opt);
       });
     }
 
     function updateDifficultyButtons() {
       document.querySelectorAll('.diff-btn').forEach(btn => {
-        const diff = btn.dataset.difficulty;
-        const active = diff === state.selectedDifficulty;
+        const active = btn.dataset.difficulty === state.selectedDifficulty;
         btn.classList.toggle('border-2', active);
         btn.classList.toggle('border-indigo-400', active);
-        btn.classList.toggle('ring-2', active);
-        btn.classList.toggle('ring-indigo-500/30', active);
+        btn.classList.toggle('bg-indigo-600/25', active);
+        btn.classList.toggle('border', !active);
+        btn.classList.toggle('border-slate-700/80', !active);
+        btn.classList.toggle('bg-slate-900/80', !active);
       });
     }
 
     function getDifficultyMeta(diffId) {
       if (diffId === 'all') {
-        return { id: 'all', label: 'Toutes difficultés', multiplier: 1.4, basePoints: 140 };
+        return { id: 'all', label: 'Mix', basePoints: 140 };
       }
       return DIFFICULTIES.find(d => d.id === diffId) || DIFFICULTIES[1];
     }
@@ -1017,7 +907,6 @@
       const maxQuestions = isInfinite ? Infinity : (parseInt(lengthVal, 10) || 20);
 
       state.game = {
-        mode: 'solo',
         themeId,
         themeLabel,
         isMarathon,
@@ -1031,51 +920,12 @@
         streak: 0,
         correctCount: 0,
         answeredCount: 0,
+        sessionUsedIds: new Set(),
+        sessionUsedFps: new Set(),
         currentQuestion: null,
         answered: false,
         timerInterval: null,
         timeLeft: timerSec,
-        perThemeStats: {}
-      };
-
-      THEMES.forEach(t => {
-        state.game.perThemeStats[t.id] = { correct: 0, total: 0, name: t.name, icon: t.icon };
-      });
-
-      switchView('game');
-      loadNextQuestion();
-    }
-
-    function startLocalGame() {
-      if (state.localPlayers.length < 2) {
-        showToast('Ajoutez au moins 2 joueurs pour lancer le mode Multijoueur Local.');
-        return;
-      }
-      const themeId = document.getElementById('local-theme-select').value;
-      const themeObj = THEMES.find(t => t.id === themeId);
-      const difficulty = document.getElementById('local-difficulty-select').value;
-      const maxQuestions = parseInt(document.getElementById('local-questions-select').value, 10) || 15;
-
-      state.game = {
-        mode: 'local',
-        themeId,
-        themeLabel: themeObj ? `${themeObj.icon} ${themeObj.name}` : 'Mode Mixte (7 thèmes)',
-        isMarathon: false,
-        difficulty,
-        isInfinite: false,
-        maxQuestions,
-        timerSec: 0,
-        questionIndex: 0,
-        players: state.localPlayers.map(name => ({ name, score: 0, streak: 0, correct: 0 })),
-        turnIndex: 0,
-        score: 0,
-        streak: 0,
-        correctCount: 0,
-        answeredCount: 0,
-        currentQuestion: null,
-        answered: false,
-        timerInterval: null,
-        timeLeft: 0,
         perThemeStats: {}
       };
 
@@ -1105,65 +955,53 @@
       if (g.isMarathon) {
         const currentTheme = THEMES[g.marathonIndex % THEMES.length];
         activeThemeFilter = currentTheme.id;
-        activeThemeLabel = `Parcours • ${currentTheme.icon} ${currentTheme.name}`;
+        activeThemeLabel = `${currentTheme.icon} ${currentTheme.name}`;
         g.marathonIndex++;
       }
 
       const q = pickNextQuestion(activeThemeFilter, g.difficulty);
       if (!q) {
-        showToast('Aucune question disponible.');
+        showToast('Toutes les questions disponibles ont été jouées.');
         finishGame();
         return;
       }
 
       g.currentQuestion = q;
       g.questionIndex++;
-      recordQuestionInSlidingWindow(q.id);
+      g.sessionUsedIds.add(q.id);
+      g.sessionUsedFps.add(q.fingerprint);
+      recordQuestionInSlidingWindow(q);
 
-      // Mise à jour de l'en-tête
       document.getElementById('game-theme-badge').textContent = activeThemeLabel;
       const diffMeta = getDifficultyMeta(q.difficulty);
-      document.getElementById('game-difficulty-badge').textContent = `Difficulté : ${diffMeta.label}`;
-      document.getElementById('game-progress-text').textContent = g.isInfinite
-        ? `Question #${g.questionIndex} (Infini ∞)`
-        : `Question ${g.questionIndex} / ${g.maxQuestions}`;
+      document.getElementById('game-difficulty-badge').textContent = diffMeta.label;
 
-      document.getElementById('question-id-label').textContent = `ID : ${q.id}`;
-      document.getElementById('question-source-label').textContent = `Banque 7 000 • ${q.themeName}`;
-      document.getElementById('question-text').textContent = q.question;
-
-      // Bandeau joueur actif en mode local
-      const turnBanner = document.getElementById('turn-banner');
-      if (g.mode === 'local') {
-        const activePlayer = g.players[g.turnIndex];
-        turnBanner.classList.remove('hidden');
-        document.getElementById('turn-player-text').textContent = `Tour de : ${activePlayer.name}`;
-        document.getElementById('local-scoreboard-mini').textContent = g.players
-          .map(p => `${p.name}: ${p.score} pts`)
-          .join(' • ');
-        document.getElementById('game-score-badge').textContent = `${activePlayer.name} : ${activePlayer.score} pts`;
-        document.getElementById('game-streak-badge').textContent = `Série : ${activePlayer.streak}`;
+      if (g.isInfinite) {
+        document.getElementById('game-progress-text').textContent = `#${g.questionIndex} ∞`;
+        document.getElementById('game-progress-bar').style.width = '100%';
       } else {
-        turnBanner.classList.add('hidden');
-        document.getElementById('game-score-badge').textContent = `Score : ${g.score} pts`;
-        document.getElementById('game-streak-badge').textContent = `Série : ${g.streak}`;
+        document.getElementById('game-progress-text').textContent = `${g.questionIndex}/${g.maxQuestions}`;
+        const pct = Math.round((g.questionIndex / g.maxQuestions) * 100);
+        document.getElementById('game-progress-bar').style.width = `${pct}%`;
       }
 
-      // Affichage des 4 options
+      document.getElementById('game-score-badge').textContent = `${g.score} pts`;
+      document.getElementById('game-streak-badge').textContent = `🔥 ${g.streak}`;
+      document.getElementById('question-text').textContent = q.question;
+
       const optionsContainer = document.getElementById('options-container');
       optionsContainer.innerHTML = '';
-      const letters = ['A', 'B', 'C', 'D'];
 
       q.options.forEach((optText, idx) => {
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className =
-          'option-card w-full rounded-2xl border border-slate-700 bg-slate-800/70 p-4 text-left hover:border-indigo-400 hover:bg-slate-800 flex items-center gap-3.5';
+          'option-card w-full rounded-2xl border border-slate-700/90 bg-slate-900/90 p-3.5 text-left hover:border-indigo-400 hover:bg-slate-800/90 flex items-center gap-3';
         btn.innerHTML = `
-          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-slate-900 border border-slate-700 text-xs font-extrabold text-indigo-300">
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-slate-950 border border-slate-800 text-xs font-black text-indigo-300">
             ${idx + 1}
           </span>
-          <span class="text-sm sm:text-base font-semibold text-white">${optText}</span>
+          <span class="text-sm sm:text-base font-bold text-white">${optText}</span>
         `;
         btn.addEventListener('click', () => handleAnswer(idx));
         optionsContainer.appendChild(btn);
@@ -1188,7 +1026,7 @@
         badge.textContent = `${g.timeLeft}s`;
         if (g.timeLeft <= 0) {
           clearTimer();
-          handleAnswer(-1); // Temps écoulé
+          handleAnswer(-1);
         }
       }, 1000);
     }
@@ -1220,78 +1058,58 @@
         g.correctCount++;
       }
 
-      // Coloration des boutons d'options
       const optionBtns = document.querySelectorAll('#options-container button');
       optionBtns.forEach((btn, idx) => {
         btn.disabled = true;
-        btn.classList.remove('hover:border-indigo-400', 'hover:bg-slate-800');
+        btn.classList.remove('hover:border-indigo-400', 'hover:bg-slate-800/90');
         if (idx === q.answerIndex) {
-          btn.classList.add('border-emerald-500', 'bg-emerald-950/60');
+          btn.classList.add('border-emerald-500', 'bg-emerald-950/70');
         } else if (idx === selectedIdx && !isCorrect) {
-          btn.classList.add('border-rose-500', 'bg-rose-950/60');
+          btn.classList.add('border-rose-500', 'bg-rose-950/70');
         } else {
-          btn.classList.add('opacity-55');
+          btn.classList.add('opacity-45');
         }
       });
 
       let earnedPoints = 0;
-
-      if (g.mode === 'local') {
-        const player = g.players[g.turnIndex];
-        if (isCorrect) {
-          player.streak++;
-          player.correct++;
-          const streakBonus = Math.max(0, (player.streak - 1) * 25);
-          earnedPoints = Math.round(diffMeta.basePoints + streakBonus);
-          player.score += earnedPoints;
-          playTone('correct');
-        } else {
-          player.streak = 0;
-          playTone('wrong');
-        }
-        document.getElementById('game-score-badge').textContent = `${player.name} : ${player.score} pts`;
-        document.getElementById('game-streak-badge').textContent = `Série : ${player.streak}`;
-        g.turnIndex = (g.turnIndex + 1) % g.players.length;
+      if (isCorrect) {
+        g.streak++;
+        const streakBonus = Math.max(0, (g.streak - 1) * 25);
+        earnedPoints = Math.round(diffMeta.basePoints + streakBonus);
+        g.score += earnedPoints;
+        playTone('correct');
       } else {
-        if (isCorrect) {
-          g.streak++;
-          const streakBonus = Math.max(0, (g.streak - 1) * 25);
-          earnedPoints = Math.round(diffMeta.basePoints + streakBonus);
-          g.score += earnedPoints;
-          playTone('correct');
-        } else {
-          g.streak = 0;
-          playTone('wrong');
-        }
-        document.getElementById('game-score-badge').textContent = `Score : ${g.score} pts`;
-        document.getElementById('game-streak-badge').textContent = `Série : ${g.streak}`;
+        g.streak = 0;
+        playTone('wrong');
       }
+
+      document.getElementById('game-score-badge').textContent = `${g.score} pts`;
+      document.getElementById('game-streak-badge').textContent = `🔥 ${g.streak}`;
 
       const feedbackBox = document.getElementById('feedback-box');
       const feedbackTitle = document.getElementById('feedback-title');
       const feedbackPoints = document.getElementById('feedback-points');
 
       if (selectedIdx === -1) {
-        feedbackTitle.textContent = 'Temps écoulé !';
-        feedbackTitle.className = 'text-sm font-extrabold text-amber-300';
+        feedbackTitle.textContent = '⏱ Temps écoulé !';
+        feedbackTitle.className = 'text-sm font-black text-amber-300';
         feedbackPoints.textContent = '+0 pts';
       } else if (isCorrect) {
-        feedbackTitle.textContent = 'Bonne réponse !';
-        feedbackTitle.className = 'text-sm font-extrabold text-emerald-400';
+        feedbackTitle.textContent = '✓ Bonne réponse !';
+        feedbackTitle.className = 'text-sm font-black text-emerald-400';
         feedbackPoints.textContent = `+${earnedPoints} pts`;
       } else {
-        feedbackTitle.textContent = 'Réponse incorrecte';
-        feedbackTitle.className = 'text-sm font-extrabold text-rose-400';
+        feedbackTitle.textContent = '✕ Mauvaise réponse';
+        feedbackTitle.className = 'text-sm font-black text-rose-400';
         feedbackPoints.textContent = '+0 pts';
       }
 
-      document.getElementById('feedback-explanation').textContent =
-        `Réponse attendue : ${q.options[q.answerIndex]} — ${q.explanation}`;
+      document.getElementById('feedback-explanation').textContent = q.explanation;
       feedbackBox.classList.remove('hidden');
 
       const nextBtn = document.getElementById('next-question-btn');
       const isLast = !g.isInfinite && g.questionIndex >= g.maxQuestions;
-      nextBtn.textContent = isLast ? 'Voir le bilan →' : 'Question suivante →';
+      nextBtn.textContent = isLast ? 'VOIR MON SCORE →' : 'CONTINUER →';
     }
 
     function finishGame() {
@@ -1300,39 +1118,21 @@
       switchView('summary');
 
       document.getElementById('summary-subtitle').textContent =
-        `Thème : ${g.themeLabel} • Difficulté : ${getDifficultyMeta(g.difficulty).label}`;
-
-      if (g.mode === 'local') {
-        const sorted = [...g.players].sort((a, b) => b.score - a.score);
-        document.getElementById('summary-score').textContent = `Vainqueur : ${sorted[0].name}`;
-        document.getElementById('summary-accuracy').textContent = `${sorted[0].score} pts`;
-
-        const lb = document.getElementById('summary-leaderboard');
-        lb.classList.remove('hidden');
-        lb.innerHTML = '<h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-2">Classement local</h3>';
-        sorted.forEach((p, i) => {
-          const row = document.createElement('div');
-          row.className = 'flex items-center justify-between rounded-xl border border-slate-800 bg-slate-950/70 px-4 py-2.5 text-sm';
-          row.innerHTML = `<span class="font-bold text-white">#${i + 1} ${p.name}</span><span class="font-extrabold text-emerald-400">${p.score} pts (${p.correct} bonnes réponses)</span>`;
-          lb.appendChild(row);
-        });
-      } else {
-        document.getElementById('summary-leaderboard').classList.add('hidden');
-        document.getElementById('summary-score').textContent = `${g.score} pts`;
-        const pct = g.answeredCount > 0 ? Math.round((g.correctCount / g.answeredCount) * 100) : 0;
-        document.getElementById('summary-accuracy').textContent =
-          `${g.correctCount} / ${g.answeredCount} bonnes réponses (${pct}%)`;
-      }
+        `${g.themeLabel} • ${getDifficultyMeta(g.difficulty).label}`;
+      document.getElementById('summary-score').textContent = `${g.score} pts`;
+      const pct = g.answeredCount > 0 ? Math.round((g.correctCount / g.answeredCount) * 100) : 0;
+      document.getElementById('summary-accuracy').textContent =
+        `${g.correctCount} / ${g.answeredCount} bonnes réponses (${pct}%)`;
 
       const breakdown = document.getElementById('summary-themes-breakdown');
       breakdown.innerHTML = '';
       Object.values(g.perThemeStats).forEach(st => {
         if (st.total === 0) return;
         const card = document.createElement('div');
-        card.className = 'rounded-2xl border border-slate-800 bg-slate-950/70 p-3.5 flex items-center justify-between';
+        card.className = 'rounded-2xl border border-slate-800 bg-slate-950/80 p-3 flex items-center justify-between';
         card.innerHTML = `
-          <span class="text-sm font-bold text-white">${st.icon} ${st.name}</span>
-          <span class="text-xs font-extrabold text-indigo-300">${st.correct} / ${st.total}</span>
+          <span class="text-xs font-bold text-white">${st.icon} ${st.name}</span>
+          <span class="text-xs font-black text-indigo-400">${st.correct}/${st.total}</span>
         `;
         breakdown.appendChild(card);
       });
@@ -1344,50 +1144,7 @@
       document.getElementById('summary-view').classList.toggle('hidden', viewName !== 'summary');
     }
 
-    // =========================================================================
-    // 7. GESTION JOUEURS LOCAUX & MODALES
-    // =========================================================================
-    function renderLocalPlayers() {
-      const container = document.getElementById('local-players-list');
-      container.innerHTML = '';
-      state.localPlayers.forEach((name, index) => {
-        const pill = document.createElement('span');
-        pill.className = 'inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-800 px-3.5 py-1.5 text-xs font-bold text-white';
-        pill.innerHTML = `
-          <span>${name}</span>
-          ${state.localPlayers.length > 2 ? `<button type="button" data-remove-idx="${index}" class="text-rose-400 hover:text-rose-300">×</button>` : ''}
-        `;
-        container.appendChild(pill);
-      });
-
-      container.querySelectorAll('button[data-remove-idx]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const idx = parseInt(btn.dataset.removeIdx, 10);
-          state.localPlayers.splice(idx, 1);
-          renderLocalPlayers();
-        });
-      });
-    }
-
     function bindEvents() {
-      // Onglets mode
-      document.querySelectorAll('.mode-tab').forEach(tab => {
-        tab.addEventListener('click', () => {
-          const target = tab.dataset.modeTab;
-          document.querySelectorAll('.mode-tab').forEach(t => {
-            const active = t.dataset.modeTab === target;
-            t.classList.toggle('bg-indigo-600', active);
-            t.classList.toggle('text-white', active);
-            t.classList.toggle('shadow-md', active);
-            t.classList.toggle('text-slate-300', !active);
-          });
-          document.getElementById('solo-panel').classList.toggle('hidden', target !== 'solo');
-          document.getElementById('local-panel').classList.toggle('hidden', target !== 'local');
-          document.getElementById('online-panel').classList.toggle('hidden', target !== 'online');
-        });
-      });
-
-      // Sélecteur de difficulté (Facile / Intermédiaire / Difficile / Toutes)
       document.querySelectorAll('.diff-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           state.selectedDifficulty = btn.dataset.difficulty;
@@ -1396,18 +1153,16 @@
         });
       });
 
-      // Boutons de lancement Solo
       document.getElementById('start-mixed-btn').addEventListener('click', () => {
-        startSoloGame({ themeId: 'mixed', themeLabel: 'Mode Mixte (7 thèmes)', isMarathon: false });
-      });
-      document.getElementById('start-marathon-btn').addEventListener('click', () => {
-        startSoloGame({ themeId: 'all', themeLabel: 'Parcours Complet', isMarathon: true });
+        startSoloGame({ themeId: 'mixed', themeLabel: '🎲 Mixte', isMarathon: false });
       });
 
-      // Réinitialiser l'historique des 300 questions
+      document.getElementById('start-marathon-btn').addEventListener('click', () => {
+        startSoloGame({ themeId: 'all', themeLabel: '🏆 Parcours', isMarathon: true });
+      });
+
       document.getElementById('reset-history-btn').addEventListener('click', resetSlidingWindowHistory);
 
-      // Boutons jeu & bilan
       document.getElementById('next-question-btn').addEventListener('click', () => {
         if (!state.game) return;
         if (!state.game.isInfinite && state.game.questionIndex >= state.game.maxQuestions) {
@@ -1424,86 +1179,34 @@
 
       document.getElementById('replay-same-btn').addEventListener('click', () => {
         if (!state.game) return;
-        if (state.game.mode === 'local') {
-          startLocalGame();
-        } else {
-          startSoloGame({
-            themeId: state.game.themeId,
-            themeLabel: state.game.themeLabel,
-            isMarathon: state.game.isMarathon
-          });
-        }
+        startSoloGame({
+          themeId: state.game.themeId,
+          themeLabel: state.game.themeLabel,
+          isMarathon: state.game.isMarathon
+        });
       });
 
-      document.getElementById('back-to-menu-btn').addEventListener('click', () => {
-        switchView('setup');
-      });
-
+      document.getElementById('back-to-menu-btn').addEventListener('click', () => switchView('setup'));
       document.getElementById('home-logo-btn').addEventListener('click', () => {
         clearTimer();
         switchView('setup');
       });
 
-      // Joueurs locaux
-      document.getElementById('add-local-player-btn').addEventListener('click', () => {
-        const input = document.getElementById('local-player-input');
-        const val = input.value.trim();
-        if (!val) return;
-        if (state.localPlayers.length >= 8) {
-          showToast('Maximum de 8 joueurs atteint en mode local.');
-          return;
-        }
-        state.localPlayers.push(val);
-        input.value = '';
-        renderLocalPlayers();
-      });
-
-      document.getElementById('start-local-game-btn').addEventListener('click', startLocalGame);
-
-      // Son & Toast
       document.getElementById('toggle-sound-btn').addEventListener('click', () => {
         state.soundEnabled = !state.soundEnabled;
-        document.getElementById('toggle-sound-btn').textContent = `Son : ${state.soundEnabled ? 'ON' : 'OFF'}`;
+        document.getElementById('toggle-sound-btn').textContent = state.soundEnabled ? '🔊' : '🔇';
       });
 
       document.getElementById('toast-close').addEventListener('click', () => {
         document.getElementById('toast-banner').classList.add('hidden');
       });
 
-      // Modales Atelier IA & Config API
-      document.getElementById('open-ai-studio-btn').addEventListener('click', () => {
-        document.getElementById('ai-system-prompt').value = state.aiSystemPrompt;
-        document.getElementById('ai-studio-modal').classList.remove('hidden');
-      });
-      document.getElementById('close-ai-studio-btn').addEventListener('click', () => {
-        state.aiSystemPrompt = document.getElementById('ai-system-prompt').value;
-        document.getElementById('ai-studio-modal').classList.add('hidden');
-      });
-
-      document.getElementById('open-config-btn').addEventListener('click', () => {
-        document.getElementById('gemini-api-key-input').value = state.externalConfig.geminiApiKey;
-        document.getElementById('firebase-config-input').value = state.externalConfig.firebaseConfig;
-        document.getElementById('config-modal').classList.remove('hidden');
-      });
-      document.getElementById('close-config-btn').addEventListener('click', () => {
-        document.getElementById('config-modal').classList.add('hidden');
-      });
-      document.getElementById('save-config-btn').addEventListener('click', () => {
-        state.externalConfig.geminiApiKey = document.getElementById('gemini-api-key-input').value.trim();
-        state.externalConfig.firebaseConfig = document.getElementById('firebase-config-input').value.trim();
-        saveExternalConfig();
-        document.getElementById('config-modal').classList.add('hidden');
-        showToast('Configuration API enregistrée dans votre navigateur.');
-      });
-
-      // Raccourcis clavier (1-4 pour répondre, Entrée / Espace pour question suivante)
       document.addEventListener('keydown', e => {
         const gameVisible = !document.getElementById('game-view').classList.contains('hidden');
         if (!gameVisible || !state.game) return;
 
         if (!state.game.answered && ['1', '2', '3', '4'].includes(e.key)) {
-          const idx = parseInt(e.key, 10) - 1;
-          handleAnswer(idx);
+          handleAnswer(parseInt(e.key, 10) - 1);
         } else if (state.game.answered && (e.key === 'Enter' || e.key === ' ')) {
           e.preventDefault();
           document.getElementById('next-question-btn').click();
@@ -1512,19 +1215,13 @@
     }
 
     // =========================================================================
-    // 8. INITIALISATION
+    // 6. INITIALISATION
     // =========================================================================
     window.addEventListener('DOMContentLoaded', () => {
-      loadExternalConfig();
       state.questionBank = buildFullQuestionBank();
-
-      document.getElementById('bank-status-text').textContent =
-        `${state.questionBank.length.toLocaleString('fr-FR')} questions chargées • ${QUESTIONS_PER_THEME.toLocaleString('fr-FR')} / thème`;
-
       updateAntiRepeatUI();
       updateDifficultyButtons();
       renderThemesGrid();
-      renderLocalPlayers();
       bindEvents();
     });
   </script>
