@@ -96,6 +96,33 @@
 
     <!-- VUE 1 : ÉCRAN D'ACCUEIL DU JEU -->
     <section id="setup-view" class="space-y-5">
+      <!-- Sélecteur de Profil / Pseudo (pour jouer à plusieurs sur le même écran) -->
+      <div class="game-card rounded-3xl border border-indigo-500/25 p-4 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">👤 Profil joueur actif</span>
+          <button type="button" id="toggle-add-profile-btn" class="rounded-xl border border-indigo-500/40 bg-indigo-950/70 px-2.5 py-1 text-xs font-extrabold text-indigo-200 hover:bg-indigo-900/70 transition">
+            + Nouveau pseudo
+          </button>
+        </div>
+
+        <!-- Liste des profils existants -->
+        <div id="profiles-list" class="flex flex-wrap gap-2"></div>
+
+        <!-- Formulaire rapide d'ajout / renommage de pseudo -->
+        <form id="add-profile-form" class="hidden flex items-center gap-2 pt-1">
+          <input
+            type="text"
+            id="new-profile-input"
+            maxlength="20"
+            placeholder="Ex: Olivier, Sophie..."
+            class="flex-1 rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-xs font-bold text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none"
+          />
+          <button type="submit" class="btn-3d rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-black text-white hover:bg-emerald-500">
+            Créer
+          </button>
+        </form>
+      </div>
+
       <!-- Carte Grade & XP Cumulée -->
       <div class="game-card rounded-3xl border border-amber-500/25 bg-gradient-to-r from-slate-900/90 via-indigo-950/40 to-slate-900/90 p-4 space-y-2.5">
         <div class="flex items-center justify-between gap-3">
@@ -105,6 +132,7 @@
             </div>
             <div class="min-w-0">
               <div class="flex items-center gap-2">
+                <span id="rank-player-name" class="rounded-lg bg-indigo-500/25 px-2 py-0.5 text-[10px] font-black text-indigo-200">Joueur 1</span>
                 <span id="rank-level-pill" class="rounded-lg bg-amber-500/20 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-amber-300">Rang 1/18</span>
                 <span id="rank-xp-total" class="text-[11px] font-bold text-slate-400 tabular-nums">0 XP</span>
               </div>
@@ -530,1060 +558,627 @@
     const ANTI_REPEAT_WINDOW = 300;
     const HISTORY_STORAGE_KEY = 'quiz_cg_recent_history_300_v2';
     const XP_STORAGE_KEY = 'quiz_cg_total_xp_v1';
+    const PROFILES_STORAGE_KEY = 'quiz_cg_profiles_v1';
+    const ACTIVE_PROFILE_STORAGE_KEY = 'quiz_cg_active_profile_v1';
 
     // =========================================================================
-    // 2. GÉNÉRATEUR DE 7 000 QUESTIONS SANS RÉPÉTITION TEXTUELLE
+    // 2. BANQUE DE QUESTIONS (9 THÈMES x 3 DIFFICULTÉS) & GÉNÉRATEUR DYNAMIQUE
     // =========================================================================
-    function createSeededRng(seed) {
-      let a = seed >>> 0;
-      return function () {
-        a |= 0;
-        a = (a + 0x6d2b79f5) | 0;
-        let t = Math.imul(a ^ (a >>> 15), 1 | a);
-        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-      };
-    }
-
-    function shuffleOptionsDeterministic(options, correctIndex, rng) {
-      const indexed = options.map((text, idx) => ({
-        text,
-        isCorrect: idx === correctIndex
-      }));
-      for (let i = indexed.length - 1; i > 0; i--) {
-        const j = Math.floor(rng() * (i + 1));
-        const tmp = indexed[i];
-        indexed[i] = indexed[j];
-        indexed[j] = tmp;
+    const BASE_BANK = {
+      histoire: {
+        facile: [
+          { q: "En quelle année a eu lieu la prise de la Bastille ?", o: ["1789", "1792", "1804", "1776"], a: 0, e: "La prise de la Bastille le 14 juillet 1789 marque le début de la Révolution française." },
+          { q: "Qui était le premier empereur des Français ?", o: ["Napoléon Bonaparte", "Louis XIV", "Charlemagne", "Charles de Gaulle"], a: 0, e: "Napoléon Ier est sacré empereur des Français le 2 décembre 1804 à Notre-Dame de Paris." },
+          { q: "Quelle civilisation a construit les pyramides de Gizeh ?", o: ["Les Égyptiens", "Les Romains", "Les Grecs", "Les Mayas"], a: 0, e: "Les grandes pyramides de Gizeh ont été édifiées sous l'Ancien Empire égyptien." },
+          { q: "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?", o: ["1492", "1515", "1453", "1588"], a: 0, e: "Christophe Colomb accoste aux Bahamas en octobre 1492." },
+          { q: "Quel roi de France était surnommé le Roi-Soleil ?", o: ["Louis XIV", "Louis XVI", "François Ier", "Henri IV"], a: 0, e: "Louis XIV choisit l'emblème du Soleil pour symboliser son rayonnement." },
+          { q: "En quelle année s'est terminée la Seconde Guerre mondiale en Europe ?", o: ["1945", "1918", "1939", "1954"], a: 0, e: "L'armistice européen est signé le 8 mai 1945." }
+        ],
+        intermediaire: [
+          { q: "En quelle année a été signé l'édit de Nantes par Henri IV ?", o: ["1598", "1572", "1610", "1685"], a: 0, e: "L'édit de Nantes (1598) accorde la liberté de culte aux protestants." },
+          { q: "Quel événement déclenche directement la Première Guerre mondiale en juin 1914 ?", o: ["L'attentat de Sarajevo", "La bataille de la Marne", "Le traité de Versailles", "La révolution russe"], a: 0, e: "L'archiduc François-Ferdinand est assassiné à Sarajevo le 28 juin 1914." },
+          { q: "Qui était le chef des Gaulois vaincu à Alésia en 52 av. J.-C. ?", o: ["Vercingétorix", "Ambiorix", "Brennos", "Astérix"], a: 0, e: "Vercingétorix se rend à Jules César après le siège d'Alésia." },
+          { q: "En quelle année le mur de Berlin a-t-il chuté ?", o: ["1989", "1991", "1961", "1985"], a: 0, e: "Le mur de Berlin est ouvert dans la nuit du 9 novembre 1989." },
+          { q: "Quelle bataille Napoléon remporte-t-il le 2 décembre 1805 ?", o: ["Austerlitz", "Waterloo", "Marignan", "Iéna"], a: 0, e: "La bataille d'Austerlitz est surnommée la bataille des Trois Empereurs." },
+          { q: "Quel navigateur a réalisé le premier tour du monde (1519-1522) ?", o: ["Magellan (et Elcano)", "Vasco de Gama", "Jacques Cartier", "James Cook"], a: 0, e: "L'expédition lancée par Fernand de Magellan est achevée par Juan Sebastián Elcano." }
+        ],
+        difficile: [
+          { q: "En quelle année l'Empire romain d'Occident s'est-il effondré ?", o: ["476", "395", "1453", "410"], a: 0, e: "Romulus Augustule est déposé par Odoacre en 476." },
+          { q: "Quel traité met fin à la guerre de Trente Ans en 1648 ?", o: ["Les traités de Westphalie", "Le traité d'Utrecht", "Le traité de Verdun", "La paix d'Augsbourg"], a: 0, e: "Les traités de Westphalie (1648) redessinent l'équilibre européen." },
+          { q: "Qui fut le dernier empereur de Chine avant la proclamation de la République en 1912 ?", o: ["Puyi", "Kangxi", "Qianlong", "Guangxu"], a: 0, e: "Puyi, monté sur le trône à 2 ans, abdique en février 1912." },
+          { q: "En quelle année Constantinople tombe-t-elle aux mains des Ottomans ?", o: ["1453", "1204", "1492", "1529"], a: 0, e: "Mehmed II prend Constantinople le 29 mai 1453, mettant fin à l'Empire byzantin." },
+          { q: "Quel pharaon a instauré brièvement le culte monothéiste d'Aton ?", o: ["Akhenaton", "Toutânkhamon", "Ramsès II", "Khéops"], a: 0, e: "Amenhotep IV prend le nom d'Akhenaton et fonde la capitale Amarna." },
+          { q: "Quelle dynastie régnait sur la France avant les Capétiens ?", o: ["Les Carolingiens", "Les Mérovingiens", "Les Valois", "Les Bourbons"], a: 0, e: "Hugues Capet succède aux Carolingiens en 987." }
+        ]
+      },
+      geographie: {
+        facile: [
+          { q: "Quelle est la capitale de l'Italie ?", o: ["Rome", "Milan", "Naples", "Venise"], a: 0, e: "Rome est la capitale de l'Italie." },
+          { q: "Quel est le plus grand océan du monde ?", o: ["L'océan Pacifique", "L'océan Atlantique", "L'océan Indien", "L'océan Arctique"], a: 0, e: "L'océan Pacifique couvre plus d'un tiers de la surface du globe." },
+          { q: "Sur quel continent se trouve le désert du Sahara ?", o: ["L'Afrique", "L'Asie", "L'Amérique du Sud", "L'Australie"], a: 0, e: "Le Sahara est le plus vaste désert chaud d'Afrique et du monde." },
+          { q: "Quelle est la capitale du Japon ?", o: ["Tokyo", "Kyoto", "Osaka", "Séoul"], a: 0, e: "Tokyo est la capitale du Japon." },
+          { q: "Quel fleuve traverse Paris ?", o: ["La Seine", "La Loire", "Le Rhône", "La Garonne"], a: 0, e: "La Seine traverse Paris d'est en ouest." },
+          { q: "Dans quel pays se trouve la tour de Pise ?", o: ["Italie", "Espagne", "Grèce", "Portugal"], a: 0, e: "La tour penchée de Pise est située en Toscane (Italie)." }
+        ],
+        intermediaire: [
+          { q: "Quelle est la capitale du Canada ?", o: ["Ottawa", "Toronto", "Montréal", "Vancouver"], a: 0, e: "Ottawa est la capitale fédérale du Canada." },
+          { q: "Quel détroit sépare l'Espagne du Maroc ?", o: ["Le détroit de Gibraltar", "Le détroit du Bosphore", "Le détroit de Béring", "Le pas de Calais"], a: 0, e: "Le détroit de Gibraltar relie l'océan Atlantique à la mer Méditerranée." },
+          { q: "Quelle est la plus longue chaîne de montagnes continentale du monde ?", o: ["La cordillère des Andes", "L'Himalaya", "Les montagnes Rocheuses", "Les Alpes"], a: 0, e: "La cordillère des Andes s'étend sur environ 7 000 km en Amérique du Sud." },
+          { q: "Quelle est la capitale de l'Australie ?", o: ["Canberra", "Sydney", "Melbourne", "Perth"], a: 0, e: "Canberra est la capitale fédérale de l'Australie depuis 1913." },
+          { q: "Quel pays possède le plus grand nombre de fuseaux horaires (territoires inclus) ?", o: ["La France", "La Russie", "Les États-Unis", "La Chine"], a: 0, e: "Grâce à ses territoires d'outre-mer, la France couvre 12 fuseaux horaires." },
+          { q: "Quel lac est le plus profond du monde ?", o: ["Le lac Baïkal", "Le lac Victoria", "Le lac Supérieur", "Le lac Tanganyika"], a: 0, e: "Situé en Sibérie, le lac Baïkal atteint 1 642 mètres de profondeur." }
+        ],
+        difficile: [
+          { q: "Quelle est la capitale du Kazakhstan ?", o: ["Astana", "Almaty", "Tachkent", "Bichkek"], a: 0, e: "Astana est la capitale du Kazakhstan." },
+          { q: "Quel pays n'a aucune frontière terrestre avec le Brésil ?", o: ["Le Chili", "La Bolivie", "Le Pérou", "La Colombie"], a: 0, e: "Seuls le Chili et l'Équateur en Amérique du Sud ne bordent pas le Brésil." },
+          { q: "Dans quel pays se situe le mont Kilimandjaro ?", o: ["Tanzanie", "Kenya", "Ouganda", "Éthiopie"], a: 0, e: "Le Kilimandjaro (5 895 m) se trouve au nord-est de la Tanzanie." },
+          { q: "Quelle mer borde la Jordanie, Israël et la Cisjordanie ?", o: ["La mer Morte", "La mer Caspienne", "La mer d'Aral", "La mer Noire"], a: 0, e: "La mer Morte est un lac salé situé à plus de 430 m sous le niveau de la mer." },
+          { q: "Quelle est la capitale de la Nouvelle-Zélande ?", o: ["Wellington", "Auckland", "Christchurch", "Queenstown"], a: 0, e: "Wellington est la capitale de la Nouvelle-Zélande." },
+          { q: "Quel fleuve traverse le plus grand nombre de pays au monde ?", o: ["Le Danube", "Le Nil", "Le Rhin", "Le Mékong"], a: 0, e: "Le Danube traverse ou borde 10 pays européens." }
+        ]
+      },
+      sport: {
+        facile: [
+          { q: "Combien de joueurs composent une équipe de football sur le terrain ?", o: ["11", "9", "15", "7"], a: 0, e: "Une équipe de football aligne 11 joueurs (dont un gardien)." },
+          { q: "Tous les combien d'années ont lieu les Jeux olympiques d'été ?", o: ["4 ans", "2 ans", "5 ans", "3 ans"], a: 0, e: "Les JO d'été se déroulent tous les 4 ans." },
+          { q: "Quel tournoi de tennis du Grand Chelem se joue sur terre battue à Paris ?", o: ["Roland-Garros", "Wimbledon", "US Open", "Open d'Australie"], a: 0, e: "Roland-Garros se dispute chaque printemps sur terre battue." },
+          { q: "Quelle couleur de maillot porte le leader du Tour de France ?", o: ["Jaune", "Vert", "Blanc", "À pois"], a: 0, e: "Le maillot jaune distingue le leader du classement général." },
+          { q: "Dans quel sport utilise-t-on un volant ?", o: ["Le badminton", "Le tennis de table", "Le squash", "Le golf"], a: 0, e: "Le badminton se joue avec une raquette et un volant." },
+          { q: "Combien de points vaut un lancer franc au basket-ball ?", o: ["1 point", "2 points", "3 points", "4 points"], a: 0, e: "Chaque lancer franc réussi rapporte 1 point." }
+        ],
+        intermediaire: [
+          { q: "Qui détient le record du monde du 100 mètres masculin (9,58 s) ?", o: ["Usain Bolt", "Tyson Gay", "Carl Lewis", "Yohan Blake"], a: 0, e: "Usain Bolt a établi ce record à Berlin en août 2009." },
+          { q: "Quel pays a remporté le plus de Coupes du monde de football masculin ?", o: ["Le Brésil", "L'Allemagne", "L'Italie", "L'Argentine"], a: 0, e: "Le Brésil compte 5 étoiles (1958, 1962, 1970, 1994, 2002)." },
+          { q: "Combien de joueurs composent une équipe de rugby à XV sur le terrain ?", o: ["15", "13", "11", "7"], a: 0, e: "Le rugby à XV oppose deux équipes de 15 joueurs." },
+          { q: "Quel trophée récompense le champion de France de rugby Top 14 ?", o: ["Le Bouclier de Brennus", "Le Saladier d'argent", "La Coupe Webb Ellis", "Le Trophée des Champions"], a: 0, e: "Le Bouclier de Brennus est décerné depuis 1892." },
+          { q: "Combien de sets faut-il gagner pour remporter un match masculin en Grand Chelem au tennis ?", o: ["3 sets", "2 sets", "4 sets", "5 sets"], a: 0, e: "Les matchs masculins en Grand Chelem se jouent au meilleur des 5 sets." },
+          { q: "Quel judoka français a remporté plus de 10 titres de champion du monde ?", o: ["Teddy Riner", "David Douillet", "Clarisse Agbegnenou", "Djamel Bouras"], a: 0, e: "Teddy Riner possède un palmarès record chez les poids lourds." }
+        ],
+        difficile: [
+          { q: "Quelle est la distance officielle d'un marathon ?", o: ["42,195 km", "40,000 km", "45,195 km", "41,500 km"], a: 0, e: "La distance officielle de 42,195 km a été fixée aux JO de Londres en 1908." },
+          { q: "Quel pilote de Formule 1 a remporté 7 titres mondiaux avec Ferrari et Benetton ?", o: ["Michael Schumacher", "Ayrton Senna", "Alain Prost", "Sebastian Vettel"], a: 0, e: "Michael Schumacher a été sacré en 1994, 1995 et de 2000 à 2004." },
+          { q: "Quelle ville a accueilli les premiers Jeux olympiques modernes en 1896 ?", o: ["Athènes", "Paris", "Londres", "Saint-Louis"], a: 0, e: "Les premiers JO modernes se sont tenus à Athènes en avril 1896." },
+          { q: "Quel trophée récompense l'équipe vainqueure des playoffs de hockey sur glace (NHL) ?", o: ["La Coupe Stanley", "Le Trophée Vince-Lombardi", "La Coupe Davis", "La Coupe America"], a: 0, e: "La Coupe Stanley est le plus ancien trophée sportif professionnel d'Amérique du Nord." },
+          { q: "Combien d'épreuves comporte un décathlon masculin ?", o: ["10", "7", "8", "12"], a: 0, e: "Le décathlon regroupe 10 épreuves sur deux jours." },
+          { q: "Dans quel sport gagne-t-on la Ryder Cup ?", o: ["Le golf", "La voile", "Le polo", "L'aviron"], a: 0, e: "La Ryder Cup oppose tous les deux ans les golfeurs d'Europe et des États-Unis." }
+        ]
+      },
+      musique: {
+        facile: [
+          { q: "Combien de cordes possède une guitare classique standard ?", o: ["6", "4", "5", "8"], a: 0, e: "Une guitare classique possède 6 cordes (Mi, La, Ré, Sol, Si, Mi)." },
+          { q: "Quel groupe britannique a chanté « Bohemian Rhapsody » ?", o: ["Queen", "The Beatles", "Pink Floyd", "The Rolling Stones"], a: 0, e: "« Bohemian Rhapsody » est sorti sur l'album A Night at the Opera de Queen en 1975." },
+          { q: "Combien de notes composent la gamme musicale diatonique (Do, Ré, Mi...) ?", o: ["7", "5", "8", "12"], a: 0, e: "Les 7 notes sont Do, Ré, Mi, Fa, Sol, La, Si." },
+          { q: "Qui était surnommé le « King of Pop » ?", o: ["Michael Jackson", "Elvis Presley", "Prince", "David Bowie"], a: 0, e: "Michael Jackson est l'auteur de Thriller, l'album le plus vendu au monde." },
+          { q: "De quel instrument jouait principalement Frédéric Chopin ?", o: ["Le piano", "Le violon", "La flûte", "Le violoncelle"], a: 0, e: "Chopin a consacré la quasi-totalité de son œuvre au piano." },
+          { q: "Quel compositeur a écrit « Les Quatre Saisons » ?", o: ["Antonio Vivaldi", "Wolfgang Amadeus Mozart", "Jean-Sébastien Bach", "Ludwig van Beethoven"], a: 0, e: "Antonio Vivaldi publie ces quatre concertos pour violon en 1725." }
+        ],
+        intermediaire: [
+          { q: "Quel compositeur allemand est devenu sourd à la fin de sa vie ?", o: ["Ludwig van Beethoven", "Johannes Brahms", "Richard Wagner", "Franz Schubert"], a: 0, e: "Beethoven a composé sa 9e Symphonie alors qu'il était atteint de surdité." },
+          { q: "Quel groupe a sorti l'album mythique « The Dark Side of the Moon » en 1973 ?", o: ["Pink Floyd", "Led Zeppelin", "The Doors", "Genesis"], a: 0, e: "Cet album de Pink Floyd est resté plus de 14 ans dans le classement Billboard." },
+          { q: "Combien de touches compte un piano moderne standard ?", o: ["88", "76", "64", "92"], a: 0, e: "Un piano standard comporte 52 touches blanches et 36 touches noires." },
+          { q: "Qui a composé l'opéra « Carmen » ?", o: ["Georges Bizet", "Giuseppe Verdi", "Giacomo Puccini", "Camille Saint-Saëns"], a: 0, e: "Georges Bizet crée Carmen à Paris en 1875." },
+          { q: "Quel chanteur français a interprété « Ne me quitte pas » ?", o: ["Jacques Brel", "Georges Brassens", "Léo Ferré", "Charles Aznavour"], a: 0, e: "Jacques Brel enregistre cette chanson en 1959." },
+          { q: "Quel instrument appartient à la famille des bois malgré son corps en métal ?", o: ["La flûte traversière", "La trompette", "Le trombone", "Le cor d'harmonie"], a: 0, e: "La flûte traversière fait partie des bois par son mode de production du son." }
+        ],
+        difficile: [
+          { q: "Combien de dièses comporte la gamme de Sol majeur à la clé ?", o: ["1 (Fa#)", "2 (Fa#, Do#)", "0", "3"], a: 0, e: "Sol majeur ne possède qu'une seule altération : le Fa dièse." },
+          { q: "Quel musicien de jazz est l'auteur de l'album « Kind of Blue » (1959) ?", o: ["Miles Davis", "John Coltrane", "Louis Armstrong", "Duke Ellington"], a: 0, e: "Kind of Blue de Miles Davis est l'album de jazz le plus vendu de l'histoire." },
+          { q: "Qui a composé « Le Sacre du printemps », dont la création fit scandale en 1913 ?", o: ["Igor Stravinsky", "Claude Debussy", "Maurice Ravel", "Serge Prokofiev"], a: 0, e: "Igor Stravinsky crée ce ballet à Paris avec les Ballets russes." },
+          { q: "Quel intervalle sépare deux notes de même nom d'une hauteur double ?", o: ["L'octave", "La quinte", "La quarte", "La tierce"], a: 0, e: "À l'octave supérieure, la fréquence vibratoire est multipliée par deux." },
+          { q: "Qui a composé le « Boléro » en 1928 ?", o: ["Maurice Ravel", "Claude Debussy", "Erik Satie", "Gabriel Fauré"], a: 0, e: "Maurice Ravel compose le Boléro pour la danseuse Ida Rubinstein." },
+          { q: "Quelle est la voix masculine la plus aiguë dans le chant lyrique ?", o: ["Ténor (ou contre-ténor)", "Baryton", "Basse", "Mezzo-soprano"], a: 0, e: "Le ténor et le contre-ténor occupent le registre masculin le plus élevé." }
+        ]
+      },
+      francais: {
+        facile: [
+          { q: "Quelle est la nature grammaticale du mot « rapidement » ?", o: ["Un adverbe", "Un adjectif", "Un nom", "Une préposition"], a: 0, e: "Les mots formés avec le suffixe -ment sur un adjectif sont des adverbes." },
+          { q: "Qui a écrit « Les Misérables » ?", o: ["Victor Hugo", "Émile Zola", "Gustave Flaubert", "Honoré de Balzac"], a: 0, e: "Victor Hugo publie Les Misérables en 1862." },
+          { q: "Quel est le synonyme de « perspicace » ?", o: ["Clairvoyant", "Distrait", "Têtu", "Craintif"], a: 0, e: "Être perspicace signifie comprendre avec finesse et clairvoyance." },
+          { q: "Combien de syllabes compte un alexandrin classique ?", o: ["12", "10", "8", "14"], a: 0, e: "L'alexandrin est un vers composé de 12 syllabes." },
+          { q: "Quelle figure de style consiste à comparer deux éléments sans outil de comparaison ?", o: ["La métaphore", "La comparaison", "L'anaphore", "L'antithèse"], a: 0, e: "La métaphore rapproche deux réalités sans mot-outil comme « tel » ou « comme »." },
+          { q: "Quel est le féminin de l'adjectif « malin » ?", o: ["Maligne", "Maline", "Maligneuse", "Maléne"], a: 0, e: "Le féminin de malin est maligne (comme bénin → bénigne)." }
+        ],
+        intermediaire: [
+          { q: "Qui a écrit « Le Petit Prince » ?", o: ["Antoine de Saint-Exupéry", "Albert Camus", "Jules Verne", "Marcel Pagnol"], a: 0, e: "Le Petit Prince est publié en 1943 à New York." },
+          { q: "Quelle orthographe est correcte ?", o: ["Des chefs-d'œuvre", "Des chef-d'œuvres", "Des chefs-d'œuvres", "Des chef-d'œuvre"], a: 0, e: "Seul le premier nom « chef » prend la marque du pluriel." },
+          { q: "Quel écrivain a composé les « Fables » mettant en scène Le Corbeau et le Renard ?", o: ["Jean de La Fontaine", "Molière", "Charles Perrault", "Voltaire"], a: 0, e: "Jean de La Fontaine publie ses Fables entre 1668 et 1694." },
+          { q: "Que signifie l'adjectif « éphémère » ?", o: ["Qui dure très peu de temps", "Qui dure éternellement", "Qui est invisible", "Qui est très lourd"], a: 0, e: "Éphémère désigne ce qui est passager, de courte durée." },
+          { q: "Quel temps de l'indicatif exprime une action passée soudaine dans un récit littéraire ?", o: ["Le passé simple", "L'imparfait", "Le futur antérieur", "Le présent"], a: 0, e: "Le passé simple marque les actions brèves et achevées du récit." },
+          { q: "Qui est l'auteur de « Madame Bovary » ?", o: ["Gustave Flaubert", "Guy de Maupassant", "Stendhal", "Alexandre Dumas"], a: 0, e: "Gustave Flaubert publie Madame Bovary en 1857." }
+        ],
+        difficile: [
+          { q: "Quelle figure de style consiste à dire le contraire de ce que l'on pense par ironie ?", o: ["L'antiphrase", "La litote", "L'oxymore", "La synecdoque"], a: 0, e: "L'antiphrase exprime une idée par son contraire (ex. : « Quel génie ! »)." },
+          { q: "Que signifie le mot rare « pusillanime » ?", o: ["Qui manque d'audace et de courage", "Qui est très généreux", "Qui parle beaucoup", "Qui est rancunier"], a: 0, e: "Pusillanime qualifie une personne craintive, timorée." },
+          { q: "Quelle figure réunit deux mots opposés côte à côte, comme « obscure clarté » ?", o: ["L'oxymore", "Le chiasme", "L'hyperbole", "La périphrase"], a: 0, e: "L'oxymore associe deux termes contradictoires dans un même syntagme." },
+          { q: "Quelle orthographe est correcte pour le pluriel de « gratte-ciel » ?", o: ["Des gratte-ciel", "Des grattes-ciels", "Des grattes-ciel", "Des gratte-ciels"], a: 0, e: "« Gratte-ciel » reste invariable au pluriel (des bâtiments qui grattent le ciel)." },
+          { q: "Qui a écrit « Les Fleurs du mal » en 1857 ?", o: ["Charles Baudelaire", "Arthur Rimbaud", "Paul Verlaine", "Stéphane Mallarmé"], a: 0, e: "Charles Baudelaire publie ce recueil poétique majeur en 1857." },
+          { q: "Que signifie l'expression « avoir maille à partir avec quelqu'un » ?", o: ["Avoir un différend ou une querelle", "Partager un trésor", "Devenir meilleurs amis", "Voyager ensemble"], a: 0, e: "La maille était une petite pièce de monnaie difficile à partager sans dispute." }
+        ]
+      },
+      informatique: {
+        facile: [
+          { q: "Que signifie le sigle CPU en informatique ?", o: ["Central Processing Unit", "Computer Personal Unit", "Control Program Utility", "Central Power Unit"], a: 0, e: "Le CPU est le processeur central de l'ordinateur." },
+          { q: "Combien de bits composent un octet ?", o: ["8 bits", "4 bits", "16 bits", "32 bits"], a: 0, e: "Un octet (byte en anglais) équivaut à 8 bits." },
+          { q: "Quel langage sert principalement à structurer le contenu d'une page web ?", o: ["HTML", "Python", "SQL", "C++"], a: 0, e: "HTML (HyperText Markup Language) structure les pages web." },
+          { q: "Que signifie le sigle RAM ?", o: ["Random Access Memory", "Read Always Memory", "Rapid Application Module", "Run Access Mode"], a: 0, e: "La RAM est la mémoire vive temporaire de l'ordinateur." },
+          { q: "Quel système d'exploitation a pour mascotte un manchot nommé Tux ?", o: ["Linux", "Windows", "macOS", "Android"], a: 0, e: "Tux est la mascotte officielle du noyau Linux depuis 1996." },
+          { q: "Quelle touche permet généralement d'annuler la dernière action sous Windows (avec Ctrl) ?", o: ["Ctrl + Z", "Ctrl + C", "Ctrl + V", "Ctrl + X"], a: 0, e: "Ctrl + Z annule la dernière opération effectuée." }
+        ],
+        intermediaire: [
+          { q: "Quel protocole sécurise les échanges web par chiffrement TLS ?", o: ["HTTPS", "HTTP", "FTP", "Telnet"], a: 0, e: "HTTPS chiffre les communications entre le navigateur et le serveur." },
+          { q: "Quel langage est conçu pour interroger les bases de données relationnelles ?", o: ["SQL", "CSS", "HTML", "JSON"], a: 0, e: "SQL (Structured Query Language) permet de manipuler les données relationnelles." },
+          { q: "Quel outil de contrôle de versions a été créé par Linus Torvalds en 2005 ?", o: ["Git", "Docker", "Kubernetes", "Jenkins"], a: 0, e: "Linus Torvalds a développé Git pour gérer le code du noyau Linux." },
+          { q: "Que vaut le nombre binaire 1010 en base décimale ?", o: ["10", "8", "12", "5"], a: 0, e: "1×8 + 0×4 + 1×2 + 0×1 = 10." },
+          { q: "Quel code d'erreur HTTP indique qu'une page est introuvable ?", o: ["404", "200", "500", "301"], a: 0, e: "Le statut HTTP 404 signifie Not Found." },
+          { q: "Quelle structure de données fonctionne selon le principe LIFO (dernier entré, premier sorti) ?", o: ["Une pile (Stack)", "Une file (Queue)", "Un graphe", "Un arbre"], a: 0, e: "Une pile dépile en premier l'élément ajouté en dernier." }
+        ],
+        difficile: [
+          { q: "Quelle est la complexité temporelle moyenne d'une recherche dans une table de hachage ?", o: ["O(1)", "O(n²)", "O(n log n)", "O(n!)"], a: 0, e: "Une table de hachage bien dimensionnée offre un accès en temps constant O(1)." },
+          { q: "Quel port TCP est utilisé par défaut pour le protocole SSH ?", o: ["22", "80", "443", "21"], a: 0, e: "SSH écoute par défaut sur le port TCP 22." },
+          { q: "Que signifie la propriété « A » dans les transactions ACID d'une base de données ?", o: ["Atomicité", "Accessibilité", "Authentification", "Asynchronisme"], a: 0, e: "ACID signifie Atomicité, Cohérence, Isolation et Durabilité." },
+          { q: "Quel algorithme de chiffrement asymétrique repose sur la factorisation de grands nombres premiers ?", o: ["RSA", "AES", "SHA-256", "MD5"], a: 0, e: "RSA tire son nom de Rivest, Shamir et Adleman (1977)." },
+          { q: "Quelle est la valeur décimale du nombre hexadécimal FF ?", o: ["255", "256", "128", "512"], a: 0, e: "15×16 + 15 = 255 (valeur maximale d'un octet non signé)." },
+          { q: "Quel modèle réseau découpe les communications en 7 couches ?", o: ["Le modèle OSI", "Le modèle TCP/IP", "Le modèle REST", "Le modèle MVC"], a: 0, e: "Le modèle OSI comprend 7 couches, de la couche Physique à la couche Application." }
+        ]
+      },
+      anglais: {
+        facile: [
+          { q: "Que signifie le mot anglais « library » ?", o: ["Bibliothèque", "Librairie", "Liberté", "Livraison"], a: 0, e: "C'est un faux ami : « library » signifie bibliothèque (librairie se dit « bookshop »)." },
+          { q: "Quel est le prétérit du verbe irrégulier « to go » ?", o: ["Went", "Gone", "Goed", "Going"], a: 0, e: "To go → went (prétérit) → gone (participe passé)." },
+          { q: "Comment dit-on « toujours » en anglais ?", o: ["Always", "Never", "Sometimes", "Already"], a: 0, e: "« Always » signifie toujours." },
+          { q: "Quelle est la traduction de « knowledge » ?", o: ["Connaissance", "Couteau", "Chevalier", "Genou"], a: 0, e: "« Knowledge » signifie connaissance ou savoir." },
+          { q: "Quel est le pluriel irrégulier de « child » ?", o: ["Children", "Childs", "Childrens", "Childes"], a: 0, e: "Le pluriel de « child » est « children »." },
+          { q: "Que signifie « actually » en anglais ?", o: ["En fait / Réellement", "Actuellement", "Rapidement", "Rarement"], a: 0, e: "Faux ami classique : « actually » signifie « en réalité / en fait »." }
+        ],
+        intermediaire: [
+          { q: "Quel est le participe passé de « to write » ?", o: ["Written", "Wrote", "Writed", "Writing"], a: 0, e: "To write → wrote → written." },
+          { q: "Que signifie l'expression idiomatique « once in a blue moon » ?", o: ["Très rarement", "Tous les soirs", "Sous la pluie", "En pleine nuit"], a: 0, e: "« Once in a blue moon » signifie très rarement, presque jamais." },
+          { q: "Que signifie le mot « eventually » ?", o: ["Finalement / Au bout du compte", "Éventuellement", "Évidemment", "Heureusement"], a: 0, e: "Faux ami : « eventually » veut dire « finalement »." },
+          { q: "Quel est le prétérit du verbe « to buy » ?", o: ["Bought", "Brought", "Buyed", "Baught"], a: 0, e: "To buy → bought → bought (à ne pas confondre avec « brought », prétérit de « to bring »)." },
+          { q: "Que signifie l'expression « to break the ice » ?", o: ["Briser la glace / Détendre l'atmosphère", "Casser un verre", "Patiner", "Se fâcher"], a: 0, e: "Comme en français, « break the ice » signifie détendre l'atmosphère." },
+          { q: "Comment traduit-on « despite » ?", o: ["Malgré", "Depuis", "Pendant", "À cause de"], a: 0, e: "« Despite » (ou « in spite of ») signifie malgré." }
+        ],
+        difficile: [
+          { q: "Que signifie l'adjectif anglais « ubiquitous » ?", o: ["Omniprésent", "Ambigu", "Obsolète", "Inédit"], a: 0, e: "« Ubiquitous » désigne quelque chose présent partout en même temps." },
+          { q: "Quel est le prétérit de « to seek » (chercher) ?", o: ["Sought", "Seeked", "Soken", "Sank"], a: 0, e: "To seek → sought → sought." },
+          { q: "Que signifie l'expression « to bite the bullet » ?", o: ["Prendre son courage à deux mains / Serrer les dents", "Manger trop vite", "Abandonner", "Dire un mensonge"], a: 0, e: "« Bite the bullet » signifie affronter une situation difficile avec courage." },
+          { q: "Que signifie le verbe « to procrastinate » ?", o: ["Remettre au lendemain", "Anticiper", "Se précipiter", "S'excuser"], a: 0, e: "« Procrastinate » signifie différer ou remettre à plus tard." },
+          { q: "Quel faux ami anglais signifie « sensible / raisonnable » ?", o: ["Sensible", "Sensitive", "Sensual", "Sentimental"], a: 0, e: "« Sensible » = raisonnable, tandis que « sensitive » = sensible." },
+          { q: "Que signifie « serendipity » ?", o: ["Une découverte heureuse faite par hasard", "La sérénité intérieure", "Un malentendu", "Une coïncidence fâcheuse"], a: 0, e: "« Serendipity » (sérendipité) désigne le fait de faire par hasard une trouvaille précieuse." }
+        ]
+      },
+      animaux: {
+        facile: [
+          { q: "Quel est l'animal terrestre le plus rapide du monde ?", o: ["Le guépard", "Le lion", "L'antilope", "Le loup"], a: 0, e: "Le guépard peut atteindre plus de 100 km/h en pointe." },
+          { q: "Quel est le plus grand mammifère marin actuel ?", o: ["La baleine bleue", "L'orque", "Le cachalot", "Le requin-baleine"], a: 0, e: "La baleine bleue peut mesurer jusqu'à 30 mètres et peser plus de 150 tonnes." },
+          { q: "Combien de pattes possède une araignée ?", o: ["8", "6", "10", "12"], a: 0, e: "Les araignées sont des arachnides et possèdent 8 pattes." },
+          { q: "De quoi se nourrit principalement le panda géant ?", o: ["De bambou", "D'eucalyptus", "De poisson", "De miel"], a: 0, e: "Le bambou représente près de 99 % du régime alimentaire du panda géant." },
+          { q: "Quel oiseau ne sait pas voler mais est un excellent nageur en Antarctique ?", o: ["Le manchot", "L'albatros", "Le macareux", "La mouette"], a: 0, e: "Les manchots utilisent leurs ailes comme des nageoires." },
+          { q: "Comment appelle-t-on le petit du renard ?", o: ["Le renardeau", "Le faon", "Le marcassin", "Le levraut"], a: 0, e: "Le petit du renard est le renardeau." }
+        ],
+        intermediaire: [
+          { q: "Combien de cœurs possède une pieuvre ?", o: ["3", "1", "2", "4"], a: 0, e: "La pieuvre possède deux cœurs branchiaux et un cœur systémique." },
+          { q: "Quel est le seul mammifère capable de vol battu actif ?", o: ["La chauve-souris", "L'écureuil volant", "Le polatouche", "Le colugo"], a: 0, e: "Les chiroptères (chauves-souris) sont les seuls mammifères dotés d'un vrai vol battu." },
+          { q: "Quelle est la durée moyenne de gestation d'un éléphant d'Afrique ?", o: ["22 mois", "9 mois", "12 mois", "15 mois"], a: 0, e: "L'éléphant a la plus longue gestation des mammifères terrestres (environ 22 mois)." },
+          { q: "Quel animal dort souvent en se tenant la main pour ne pas dériver ?", o: ["La loutre de mer", "Le phoque", "Le castor", "Le morse"], a: 0, e: "Les loutres de mer se tiennent par les pattes ou s'enroulent dans le varech." },
+          { q: "De quelle couleur est la langue de la girafe ?", o: ["Bleu-noir / violacé", "Rose vif", "Rouge", "Blanche"], a: 0, e: "Sa langue foncée riche en mélanine la protège des coups de soleil." },
+          { q: "Quel reptile peut changer de couleur selon son humeur et la température ?", o: ["Le caméléon", "L'iguane", "Le varan", "Le gecko"], a: 0, e: "Le caméléon modifie l'agencement des nanocristaux de sa peau." }
+        ],
+        difficile: [
+          { q: "Quel mammifère australien pond des œufs tout en allaitant ses petits ?", o: ["L'ornithorynque (et l'échidné)", "Le koala", "Le wombat", "Le wallaby"], a: 0, e: "Les monotrèmes (ornithorynque et échidnés) sont des mammifères ovipares." },
+          { q: "Quel oiseau effectue la plus longue migration annuelle (jusqu'à 70 000 km) ?", o: ["La sterne arctique", "L'hirondelle rustique", "La cigogne blanche", "Le martinet noir"], a: 0, e: "La sterne arctique relie chaque année l'Arctique à l'Antarctique." },
+          { q: "Quelle est la vitesse de battement d'ailes d'un colibri ?", o: ["Environ 50 à 80 fois par seconde", "5 fois par seconde", "15 fois par seconde", "200 fois par seconde"], a: 0, e: "Ses battements ultrarapides lui permettent le vol stationnaire et arrière." },
+          { q: "Quel animal produit le son le plus puissant du règne animal (jusqu'à 230 dB) ?", o: ["Le cachalot", "Le lion", "Le singe hurleur", "La cigale"], a: 0, e: "Les clics d'écholocalisation du cachalot atteignent environ 230 décibels sous l'eau." },
+          { q: "Comment appelle-t-on un animal actif principalement à l'aube et au crépuscule ?", o: ["Crépusculaire", "Diurne", "Nocturne", "Benthique"], a: 0, e: "Les espèces crépusculaires sont actives aux heures de faible luminosité." },
+          { q: "Quel poisson dépourvu de vessie natatoire doit nager en permanence ou reposer au fond ?", o: ["Le requin", "Le saumon", "La truite", "Le brochet"], a: 0, e: "Le requin assure sa flottabilité grâce à son foie riche en huile et à ses nageoires." }
+        ]
+      },
+      jeuxvideo: {
+        facile: [
+          { q: "Quel est le métier du célèbre personnage Mario de Nintendo ?", o: ["Plombier", "Menuisier", "Boulanger", "Facteur"], a: 0, e: "Mario est le célèbre plombier moustachu créé par Shigeru Miyamoto." },
+          { q: "Dans quel jeu doit-on survivre et construire avec des blocs dans un monde cubique ?", o: ["Minecraft", "Terraria", "Roblox", "Fortnite"], a: 0, e: "Minecraft a été créé par Markus Persson (Notch) en 2009." },
+          { q: "Comment s'appelle le hérisson bleu ultrarapide mascotte de Sega ?", o: ["Sonic", "Tails", "Knuckles", "Shadow"], a: 0, e: "Sonic the Hedgehog est apparu en 1991 sur Mega Drive." },
+          { q: "Quelle princesse Link doit-il sauver dans la plupart des jeux « The Legend of Zelda » ?", o: ["La princesse Zelda", "La princesse Peach", "La princesse Daisy", "La princesse Rosalina"], a: 0, e: "Link est le héros jouable qui protège Hyrule et la princesse Zelda." },
+          { q: "Quel Pokémon électrique jaune est la mascotte emblématique de la franchise ?", o: ["Pikachu", "Salamèche", "Évoli", "Rondoudou"], a: 0, e: "Pikachu est le Pokémon n°025 du Pokédex." },
+          { q: "Dans quel jeu de course Mario affronte-t-il ses amis en lançant des carapaces ?", o: ["Mario Kart", "F-Zero", "Gran Turismo", "Crash Team Racing"], a: 0, e: "La série Mario Kart a débuté sur Super Nintendo en 1992." }
+        ],
+        intermediaire: [
+          { q: "Quel studio français a créé la franchise « Assassin's Creed » ?", o: ["Ubisoft", "Quantic Dream", "Arkane Studios", "Dontnod"], a: 0, e: "Ubisoft Montréal a lancé le premier Assassin's Creed en 2007." },
+          { q: "En quelle année est sortie la toute première PlayStation de Sony au Japon ?", o: ["1994", "1998", "1991", "2000"], a: 0, e: "La PlayStation originale est sortie au Japon le 3 décembre 1994." },
+          { q: "Comment s'appelle le chasseur de monstres héros de « The Witcher 3 » ?", o: ["Geralt de Riv", "Arthur Morgan", "Kratos", "Nathan Drake"], a: 0, e: "Geralt de Riv est le sorceleur imaginé par Andrzej Sapkowski et adapté par CD Projekt Red." },
+          { q: "Dans quel jeu valve utilise-t-on un fusil créant deux portails interconnectés ?", o: ["Portal", "Half-Life", "Bioshock", "Dishonored"], a: 0, e: "Portal (2007) met en scène Chell face à l'IA GLaDOS." },
+          { q: "Quel jeu de survie spatiale multijoueur met en scène des équipiers et des imposteurs ?", o: ["Among Us", "Fall Guys", "Lethal Company", "Subnautica"], a: 0, e: "Développé par Innersloth, Among Us a connu un succès mondial en 2020." },
+          { q: "Quelle est la console de salon la plus vendue de tous les temps (plus de 155 millions d'unités) ?", o: ["PlayStation 2", "Nintendo Switch", "PlayStation 4", "Wii"], a: 0, e: "La PlayStation 2 sortie en 2000 détient toujours le record historique." }
+        ],
+        difficile: [
+          { q: "Qui a créé le jeu de puzzle « Tetris » en 1984 ?", o: ["Alekseï Pajitnov", "Shigeru Miyamoto", "Hideo Kojima", "Toru Iwatani"], a: 0, e: "L'ingénieur soviétique Alekseï Pajitnov a programmé Tetris en 1984." },
+          { q: "Quel créateur japonais est à l'origine de « Metal Gear Solid » et « Death Stranding » ?", o: ["Hideo Kojima", "Hidetaka Miyazaki", "Shinji Mikami", "Tetsuya Nomura"], a: 0, e: "Hideo Kojima a fondé Kojima Productions." },
+          { q: "Quel studio a développé « Elden Ring » et « Dark Souls » ?", o: ["FromSoftware", "Capcom", "Square Enix", "Bandai Namco"], a: 0, e: "FromSoftware est dirigé par Hidetaka Miyazaki." },
+          { q: "Comment s'appelle l'héroïne chasseuse de primes de la série « Metroid » ?", o: ["Samus Aran", "Lara Croft", "Jill Valentine", "Aloy"], a: 0, e: "Samus Aran est l'une des premières héroïnes jouables de l'histoire du jeu vidéo (1986)." },
+          { q: "En quelle année est sorti « Pong », l'un des premiers jeux d'arcade à succès d'Atari ?", o: ["1972", "1968", "1978", "1981"], a: 0, e: "Pong a été commercialisé par Atari en novembre 1972." },
+          { q: "Dans quel jeu indépendant incarne-t-on Madeline gravissant une montagne canadienne ?", o: ["Celeste", "Hollow Knight", "Ori and the Blind Forest", "Dead Cells"], a: 0, e: "Celeste (2018) est un jeu de plates-formes exigeant salué pour sa bande-son et son récit." }
+        ]
       }
-      return {
-        shuffledOptions: indexed.map(item => item.text),
-        newAnswerIndex: indexed.findIndex(item => item.isCorrect)
-      };
+    };
+
+    const DYNAMIC_FACT_POOLS = {
+      histoire: [
+        { q: "En quelle année l'homme a-t-il marché sur la Lune pour la première fois (Apollo 11) ?", ans: "1969", decoys: ["1965", "1971", "1961"], exp: "Neil Armstrong pose le pied sur la Lune le 21 juillet 1969.", diff: "facile" },
+        { q: "Quel roi franc a été sacré empereur à Rome en l'an 800 ?", ans: "Charlemagne", decoys: ["Clovis", "Pépin le Bref", "Charles Martel"], exp: "Charlemagne est couronné empereur le 25 décembre 800 par le pape Léon III.", diff: "facile" },
+        { q: "En quelle année Jeanne d'Arc a-t-elle délivré Orléans ?", ans: "1429", decoys: ["1415", "1453", "1380"], exp: "Jeanne d'Arc lève le siège d'Orléans en mai 1429.", diff: "intermediaire" },
+        { q: "Quel général carthaginois a traversé les Alpes avec des éléphants en 218 av. J.-C. ?", ans: "Hannibal Barca", decoys: ["Scipion l'Africain", "Hasdrubal", "Hamilcar"], exp: "Hannibal mène son armée d'Espagne jusqu'en Italie durant la 2e guerre punique.", diff: "intermediaire" },
+        { q: "En quelle année la Ve République française a-t-elle été proclamée ?", ans: "1958", decoys: ["1946", "1962", "1968"], exp: "La Constitution de la Ve République est adoptée en 1958 sous Charles de Gaulle.", diff: "intermediaire" },
+        { q: "Quel traité de 843 a partagé l'Empire carolingien en trois royaumes ?", ans: "Le traité de Verdun", decoys: ["Le traité de Meerssen", "Le traité de Troyes", "Le traité d'Arras"], exp: "Les trois petits-fils de Charlemagne se partagent l'Empire à Verdun en 843.", diff: "difficile" }
+      ],
+      geographie: [
+        { q: "Quelle est la capitale de la Suède ?", ans: "Stockholm", decoys: ["Oslo", "Helsinki", "Copenhague"], exp: "Stockholm est bâtie sur 14 îles reliant le lac Mälar à la mer Baltique.", diff: "facile" },
+        { q: "Quelle est la capitale du Portugal ?", ans: "Lisbonne", decoys: ["Porto", "Madrid", "Séville"], exp: "Lisbonne se situe à l'embouchure du Tage.", diff: "facile" },
+        { q: "Dans quel pays se trouve le site inca du Machu Picchu ?", ans: "Pérou", decoys: ["Bolivie", "Chili", "Équateur"], exp: "Le Machu Picchu est perché à 2 430 mètres d'altitude dans les Andes péruviennes.", diff: "facile" },
+        { q: "Quelle est la capitale de la Corée du Sud ?", ans: "Séoul", decoys: ["Busan", "Pyongyang", "Taipei"], exp: "Séoul est traversée par le fleuve Han.", diff: "intermediaire" },
+        { q: "Quel volcan japonais culmine à 3 776 mètres d'altitude ?", ans: "Le mont Fuji", decoys: ["Le mont Aso", "Le mont Ontake", "Le mont Kita"], exp: "Le mont Fuji est le point culminant du Japon.", diff: "intermediaire" },
+        { q: "Quelle est la capitale de l'Islande ?", ans: "Reykjavik", decoys: ["Oslo", "Nuuk", "Tórshavn"], exp: "Reykjavik est la capitale la plus septentrionale d'un État souverain.", diff: "difficile" }
+      ],
+      sport: [
+        { q: "Quel joueur de tennis détient le record masculin de 14 titres à Roland-Garros ?", ans: "Rafael Nadal", decoys: ["Novak Djokovic", "Roger Federer", "Björn Borg"], exp: "Rafael Nadal a remporté 14 fois la Coupe des Mousquetaires.", diff: "facile" },
+        { q: "Combien d'anneaux figurent sur le drapeau olympique ?", ans: "5", decoys: ["4", "6", "7"], exp: "Les 5 anneaux entrelacés symbolisent l'union des cinq continents.", diff: "facile" },
+        { q: "Dans quel sport marque-t-on un « home run » ?", ans: "Le base-ball", decoys: ["Le cricket", "Le softball", "Le football américain"], exp: "Le home run permet au batteur de faire le tour complet des bases.", diff: "intermediaire" },
+        { q: "Quel nageur américain détient le record absolu de 28 médailles olympiques ?", ans: "Michael Phelps", decoys: ["Ian Thorpe", "Mark Spitz", "Caeleb Dressel"], exp: "Michael Phelps a remporté 23 médailles d'or olympiques.", diff: "intermediaire" },
+        { q: "Quel biathlète français a remporté 5 titres olympiques entre 2014 et 2018 ?", ans: "Martin Fourcade", decoys: ["Quentin Fillon Maillet", "Raphaël Poirée", "Émilien Jacquelin"], exp: "Martin Fourcade est le sportif français le plus titré aux Jeux olympiques.", diff: "difficile" }
+      ],
+      musique: [
+        { q: "Combien de cordes possède un violon ?", ans: "4", decoys: ["5", "6", "3"], exp: "Les quatre cordes du violon sont accordées en Sol, Ré, La, Mi.", diff: "facile" },
+        { q: "Quel chanteur surnommé « The King » a popularisé « Jailhouse Rock » ?", ans: "Elvis Presley", decoys: ["Chuck Berry", "Johnny Cash", "Buddy Holly"], exp: "Elvis Presley est une figure fondatrice du rock'n'roll.", diff: "facile" },
+        { q: "Qui a composé « La Flûte enchantée » en 1791 ?", ans: "Wolfgang Amadeus Mozart", decoys: ["Joseph Haydn", "Antonio Salieri", "Ludwig van Beethoven"], exp: "La Flûte enchantée est le dernier opéra achevé par Mozart.", diff: "intermediaire" },
+        { q: "Quel groupe britannique a enregistré l'album « Abbey Road » ?", ans: ["The Beatles", "The Who", "The Kinks", "Oasis"], exp: "Abbey Road est sorti en septembre 1969.", diff: "intermediaire" },
+        { q: "Quel compositeur français a écrit « Clair de lune » (Suite bergamasque) ?", ans: "Claude Debussy", decoys: ["Maurice Ravel", "Erik Satie", "Camille Saint-Saëns"], exp: "Claude Debussy achève la Suite bergamasque en 1905.", diff: "difficile" }
+      ],
+      francais: [
+        { q: "Quel est l'antonyme de « prolixe » (bavard) ?", ans: ["Laconique", "Loquace", "Verbeux", "Éloquent"], exp: "Être laconique signifie s'exprimer en très peu de mots.", diff: "difficile" },
+        { q: "Quel dramaturge français a écrit « Le Malade imaginaire » ?", ans: "Molière", decoys: ["Racine", "Corneille", "Marivaux"], exp: "Molière crée Le Malade imaginaire en février 1673.", diff: "facile" },
+        { q: "Comment écrit-on correctement l'adverbe dérivé de « gentil » ?", ans: ["Gentiment", "Gentillement", "Gentilment", "Gentillement"], exp: "Gentiment s'écrit avec un seul « l » et sans « e ».", diff: "intermediaire" },
+        { q: "Quel héros de roman écrit par Alexandre Dumas s'appelle Edmond Dantès ?", ans: "Le Comte de Monte-Cristo", decoys: ["D'Artagnan", "Jean Valjean", "Cyrano de Bergerac"], exp: "Edmond Dantès s'évade du château d'If dans Le Comte de Monte-Cristo.", diff: "intermediaire" },
+        { q: "Que signifie l'adjectif « ineffable » ?", ans: ["Qui ne peut être exprimé par des paroles", "Qui est facile à effacer", "Qui est très bruyant", "Qui est maladroit"], exp: "Ineffable qualifie une émotion trop intense pour être décrite avec des mots.", diff: "difficile" }
+      ],
+      informatique: [
+        { q: "Que signifie l'acronyme URL ?", ans: ["Uniform Resource Locator", "Universal Routing Link", "User Resource List", "Unified Register Location"], exp: "Une URL désigne l'adresse web d'une ressource sur Internet.", diff: "facile" },
+        { q: "Quel langage de feuilles de style met en forme les pages HTML ?", ans: ["CSS", "SQL", "PHP", "Bash"], exp: "CSS (Cascading Style Sheets) gère la présentation visuelle du web.", diff: "facile" },
+        { q: "Quelle unité correspond à 1 024 mégaoctets (en notation binaire) ?", ans: ["1 gibioctet (Gio)", "1 téraoctet", "1 kilooctet", "1 pétaoctet"], exp: "1 Gio = 1 024 Mio = 2³⁰ octets.", diff: "intermediaire" },
+        { q: "Quel protocole attribue automatiquement une adresse IP sur un réseau local ?", ans: ["DHCP", "DNS", "SMTP", "ICMP"], exp: "DHCP (Dynamic Host Configuration Protocol) configure automatiquement les hôtes IP.", diff: "intermediaire" },
+        { q: "Quel algorithme de tri a une complexité moyenne en O(n log n) et utilise un pivot ?", ans: ["Le tri rapide (Quicksort)", "Le tri à bulles", "Le tri par insertion", "Le tri par sélection"], exp: "Quicksort partitionne le tableau autour d'un élément pivot.", diff: "difficile" }
+      ],
+      anglais: [
+        { q: "Comment dit-on « parapluie » en anglais ?", ans: "Umbrella", decoys: ["Rainbow", "Raincoat", "Cloud"], exp: "« Umbrella » signifie parapluie.", diff: "facile" },
+        { q: "Quel est le prétérit du verbe « to teach » (enseigner) ?", ans: "Taught", decoys: ["Teached", "Thought", "Tought"], exp: "To teach → taught (à ne pas confondre avec « thought », prétérit de « to think »).", diff: "intermediaire" },
+        { q: "Que signifie l'expression « under the weather » ?", ans: "Se sentir patraque / un peu malade", decoys: ["Regarder la météo", "Être sous un abri", "Être en retard"], exp: "« To feel under the weather » signifie ne pas être dans son assiette.", diff: "intermediaire" },
+        { q: "Que signifie le nom « caveat » en anglais soutenu ?", ans: "Une mise en garde / réserve", decoys: ["Une cave à vin", "Un compliment", "Une récompense"], exp: "Emprunté au latin, « caveat » signifie avertissement ou condition.", diff: "difficile" }
+      ],
+      animaux: [
+        { q: "Quel grand félin d'Amérique est le troisième plus grand au monde après le tigre et le lion ?", ans: "Le jaguar", decoys: ["Le puma", "L'ocelot", "Le lynx"], exp: "Le jaguar vit principalement dans les forêts tropicales d'Amérique centrale et du Sud.", diff: "facile" },
+        { q: "Quel animal marin possède une longue dent torsadée pouvant mesurer 3 mètres ?", ans: "Le narval", decoys: ["L'espadon", "Le béluga", "Le morse"], exp: "La défense du narval est en réalité une canine supérieure gauche allongée.", diff: "intermediaire" },
+        { q: "Quel amphibien mexicain est célèbre pour sa capacité à régénérer ses membres ?", ans: "L'axolotl", decoys: ["La rainette", "Le triton alpestre", "Le crapaud buffle"], exp: "L'axolotl conserve ses branchies externes à l'âge adulte (néoténie).", diff: "intermediaire" },
+        { q: "Quel est le plus grand oiseau vivant du monde par sa taille et son poids ?", ans: "L'autruche", decoys: ["L'émeu", "Le casoar", "Le condor des Andes"], exp: "L'autruche peut atteindre 2,75 m de haut et peser plus de 130 kg.", diff: "facile" },
+        { q: "Comment appelle-t-on le groupe social formé par des lions ?", ans: "Une troupe (ou pride)", decoys: ["Une meute", "Un banc", "Une harde"], exp: "Les lions vivent en troupes composées de femelles apparentées, de leurs petits et de quelques mâles.", diff: "difficile" }
+      ],
+      animaux: [
+        { q: "Quel grand félin d'Amérique est le troisième plus grand au monde après le tigre et le lion ?", ans: ["Le jaguar", "Le puma", "L'ocelot", "Le lynx"], exp: "Le jaguar vit principalement dans les forêts tropicales d'Amérique centrale et du Sud.", diff: "facile" },
+        { q: "Quel animal marin possède une longue dent torsadée pouvant mesurer 3 mètres ?", ans: ["Le narval", "L'espadon", "Le béluga", "Le morse"], exp: "La défense du narval est en réalité une canine supérieure gauche allongée.", diff: "intermediaire" },
+        { q: "Quel amphibien mexicain est célèbre pour sa capacité à régénérer ses membres ?", ans: ["L'axolotl", "La rainette", "Le triton alpestre", "Le crapaud buffle"], exp: "L'axolotl conserve ses branchies externes à l'âge adulte (néoténie).", diff: "intermediaire" },
+        { q: "Quel est le plus grand oiseau vivant du monde par sa taille et son poids ?", ans: ["L'autruche", "L'émeu", "Le casoar", "Le condor des Andes"], exp: "L'autruche peut atteindre 2,75 m de haut et peser plus de 130 kg.", diff: "facile" },
+        { q: "Comment appelle-t-on le groupe social formé par des lions ?", o: ["Une troupe (ou pride)", "Une meute", "Un banc", "Une harde"], exp: "Les lions vivent en troupes composées de femelles apparentées, de leurs petits et de quelques mâles.", diff: "difficile" }
+      ],
+      jeuxvideo: [
+        { q: "Dans quel jeu de Nintendo capture-t-on des créatures dans des Poké Balls ?", ans: ["Pokémon", "Digimon", "Monster Hunter", "Animal Crossing"], exp: "La série Pokémon a débuté au Japon en 1996 sur Game Boy.", diff: "facile" },
+        { q: "Quelle héroïne archéologue explore des tombeaux antiques depuis 1996 ?", ans: ["Lara Croft", "Ellie", "Chloe Frazer", "Claire Redfield"], exp: "Lara Croft est la protagoniste de la saga Tomb Raider.", diff: "facile" },
+        { q: "Quel jeu de survie et d'action se déroule dans un monde post-apocalyptique avec Joel et Ellie ?", ans: ["The Last of Us", "Days Gone", "Metro Exodus", "Fallout 4"], a: 0, ans: "The Last of Us", decoys: ["Days Gone", "Metro Exodus", "Fallout 4"], exp: "Développé par Naughty Dog, The Last of Us est sorti en 2013.", diff: "intermediaire" },
+        { q: "Quel studio a créé la saga « Grand Theft Auto » et « Red Dead Redemption » ?", ans: ["Rockstar Games", "Electronic Arts", "Bethesda", "Activision"], exp: "Rockstar Games est célèbre pour ses jeux d'action-aventure en monde ouvert.", diff: "intermediaire" },
+        { q: "Quel jeu d'arcade de 1980 met en scène une sphère jaune mangeant des pac-gommes ?", ans: ["Pac-Man", "Space Invaders", "Donkey Kong", "Galaga"], exp: "Pac-Man a été conçu par Toru Iwatani chez Namco en 1980.", diff: "facile" },
+        { q: "Dans « Hollow Knight », quel royaume souterrain peuplé d'insectes explore-t-on ?", ans: ["Hallownest", "Hyrule", "Lordran", "Rapture"], exp: "Hallownest est le royaume déchu imaginé par le studio australien Team Cherry.", diff: "difficile" }
+      ]
+    };
+
+    function shuffleChoices(correctOption, distractors, seed) {
+      const safeDistractors = Array.isArray(distractors) ? distractors : [];
+      const all = [correctOption, ...safeDistractors.slice(0, 3)];
+      // Mélange déterministe léger pour varier la position de la bonne réponse
+      const indices = all.map((_, idx) => idx);
+      for (let i = indices.length - 1; i > 0; i--) {
+        const j = (seed + i * 7) % (i + 1);
+        [indices[i], indices[j]] = [indices[j], indices[i]];
+      }
+      const options = indices.map(i => all[i]);
+      const answerIndex = options.indexOf(correctOption);
+      return { options, answerIndex };
     }
 
-    function normalizeFingerprint(str) {
-      return str.toLowerCase().replace(/[^a-z0-9àâäéèêëîïôöùûüç]/g, '');
-    }
+    function generateProceduralQuestion(themeObj, diffId, index) {
+      const themeId = themeObj.id;
+      const pool = DYNAMIC_FACT_POOLS[themeId] || [];
 
-    function getThemeKnowledgeBase(themeId) {
-      const bases = {
-        histoire: {
-          facile: [
-            { q: 'En quelle année a eu lieu la chute du mur de Berlin ?', a: '1989', d: ['1979', '1991', '1968'], exp: 'Le mur de Berlin est tombé le 9 novembre 1989.' },
-            { q: 'Qui fut le premier président de la Ve République française ?', a: 'Charles de Gaulle', d: ['François Mitterrand', 'Georges Pompidou', 'René Coty'], exp: 'Charles de Gaulle a été élu en décembre 1958.' },
-            { q: 'Dans quelle civilisation antique construisait-on des pyramides à Gizeh ?', a: 'L’Égypte antique', d: ['La Grèce antique', 'L’Empire romain', 'La Perse'], exp: 'Les pyramides de Gizeh ont été édifiées sous l’Ancien Empire égyptien.' },
-            { q: 'Quel événement a marqué le début de la Révolution française en 1789 ?', a: 'La prise de la Bastille', d: ['L’appel du 18 Juin', 'La bataille d’Austerlitz', 'Le traité de Versailles'], exp: 'Le 14 juillet 1789, la prise de la Bastille est devenue un symbole révolutionnaire.' },
-            { q: 'Qui a découvert l’Amérique pour les Européens en 1492 ?', a: 'Christophe Colomb', d: ['Vasco de Gama', 'Fernand de Magellan', 'Jacques Cartier'], exp: 'Christophe Colomb a accosté aux Caraïbes en octobre 1492.' },
-            { q: 'Quelle guerre mondiale s’est achevée en 1945 ?', a: 'La Seconde Guerre mondiale', d: ['La Première Guerre mondiale', 'La guerre de Cent Ans', 'La guerre froide'], exp: 'La Seconde Guerre mondiale a pris fin en 1945.' },
-            { q: 'Quel monument célèbre de Rome accueillait des combats de gladiateurs ?', a: 'Le Colisée', d: ['Le Parthénon', 'L’Acropole', 'Le Panthéon d’Athènes'], exp: 'Le Colisée de Rome a été inauguré en 80 apr. J.-C.' },
-            { q: 'Qui était le roi de France surnommé le Roi-Soleil ?', a: 'Louis XIV', d: ['Louis XVI', 'Henri IV', 'François Ier'], exp: 'Louis XIV a régné pendant 72 ans, de 1643 à 1715.' }
-          ],
-          intermediaire: [
-            { q: 'Quel traité a mis fin à la Première Guerre mondiale en juin 1919 ?', a: 'Le traité de Versailles', d: ['Le traité de Westphalie', 'Le traité d’Utrecht', 'Le traité de Rome'], exp: 'Signé le 28 juin 1919, le traité de Versailles a fixé les conditions de paix avec l’Allemagne.' },
-            { q: 'En quelle année fut promulguée la Déclaration des droits de l’homme et du citoyen ?', a: '1789', d: ['1799', '1804', '1848'], exp: 'Adoptée le 26 août 1789 par l’Assemblée nationale constituante.' },
-            { q: 'Quel explorateur a achevé la première circumnavigation autour du globe en 1522 ?', a: 'Juan Sebastián Elcano', d: ['Amerigo Vespucci', 'Bartolomeu Dias', 'Hernán Cortés'], exp: 'Après la mort de Magellan, Elcano a ramené la Victoria en Espagne.' },
-            { q: 'Quelle bataille de 1815 marque la défaite définitive de Napoléon Ier ?', a: 'La bataille de Waterloo', d: ['La bataille d’Austerlitz', 'La bataille de Valmy', 'La bataille de Marignan'], exp: 'Napoléon a été vaincu à Waterloo le 18 juin 1815.' },
-            { q: 'Quel pharaon est célèbre pour la découverte de sa tombe quasi intacte en 1922 ?', a: 'Toutânkhamon', d: ['Ramsès II', 'Khéops', 'Akhenaton'], exp: 'Howard Carter a découvert le tombeau de Toutânkhamon en 1922.' },
-            { q: 'Quel empire avait pour capitale Constantinople avant 1453 ?', a: 'L’Empire byzantin', d: ['L’Empire ottoman', 'L’Empire carolingien', 'L’Empire sassanide'], exp: 'Constantinople était la capitale de l’Empire romain d’Orient.' },
-            { q: 'En quelle année l’esclavage a-t-il été définitivement aboli en France ?', a: '1848', d: ['1794', '1815', '1870'], exp: 'Le décret d’abolition porté par Victor Schœlcher date du 27 avril 1848.' },
-            { q: 'Quelle crise de 1962 a opposé les États-Unis et l’URSS au sujet de missiles ?', a: 'La crise de Cuba', d: ['Le blocus de Berlin', 'La guerre de Corée', 'Les accords d’Helsinki'], exp: 'La crise des missiles de Cuba en octobre 1962 a été un point culminant de la guerre froide.' }
-          ],
-          difficile: [
-            { q: 'Quel traité de 1648 a mis fin à la guerre de Trente Ans ?', a: 'Les traités de Westphalie', d: ['La paix d’Augsbourg', 'Le traité de Nimègue', 'Le traité de Campo-Formio'], exp: 'Signés à Münster et Osnabrück en 1648, ils ont redessiné l’équilibre européen.' },
-            { q: 'Qui fut le maire du palais carolingien victorieux à Poitiers en 732 ?', a: 'Charles Martel', d: ['Pépin le Bref', 'Hugues Capet', 'Clovis Ier'], exp: 'Charles Martel a repoussé une expédition venue d’al-Andalus près de Poitiers.' },
-            { q: 'Quel édit de 1598 accordait une liberté de culte limitée aux protestants en France ?', a: 'L’édit de Nantes', d: ['L’édit de Fontainebleau', 'L’édit de Villers-Cotterêts', 'L’édit de Tolérance'], exp: 'Henri IV a promulgué l’édit de Nantes en avril 1598.' },
-            { q: 'Quelle dynastie a régné sur la Chine de 1368 à 1644 ?', a: 'La dynastie Ming', d: ['La dynastie Qing', 'La dynastie Tang', 'La dynastie Song'], exp: 'La dynastie Ming a succédé aux Yuan et précédé les Qing.' },
-            { q: 'Quel chancelier prussien a orchestré l’unification allemande en 1871 ?', a: 'Otto von Bismarck', d: ['Konrad Adenauer', 'Klemens von Metternich', 'Gustav Stresemann'], exp: 'Bismarck a mené les guerres d’unification avant la proclamation de l’Empire allemand.' },
-            { q: 'En quelle année fut signée la Magna Carta en Angleterre ?', a: '1215', d: ['1066', '1346', '1415'], exp: 'Le roi Jean sans Terre a apposé son sceau sur la Magna Carta en juin 1215.' },
-            { q: 'Quel souverain de l’Empire du Mali a accompli un célèbre pèlerinage à La Mecque en 1324 ?', a: 'Mansa Moussa', d: ['Soundiata Keïta', 'Askia Mohammed', 'Sunni Ali'], exp: 'Le faste de Mansa Moussa lors de son pèlerinage en 1324 a marqué les chroniques.' },
-            { q: 'Quel historien grec a rédigé l’Histoire de la guerre du Péloponnèse ?', a: 'Thucydide', d: ['Hérodote', 'Xénophon', 'Polybe'], exp: 'Thucydide a analysé le conflit entre Athènes et Sparte.' }
-          ]
-        },
-        geographie: {
-          facile: [
-            { q: 'Quelle est la capitale du Japon ?', a: 'Tokyo', d: ['Kyoto', 'Osaka', 'Séoul'], exp: 'Tokyo est la capitale du Japon.' },
-            { q: 'Quel est le plus long fleuve d’Afrique ?', a: 'Le Nil', d: ['Le Congo', 'Le Zambèze', 'Le Niger'], exp: 'Le Nil s’écoule sur plus de 6 600 km.' },
-            { q: 'Quel océan borde la côte ouest de la France métropolitaine ?', a: 'L’océan Atlantique', d: ['L’océan Indien', 'L’océan Pacifique', 'L’océan Arctique'], exp: 'La façade ouest de la France donne sur l’océan Atlantique.' },
-            { q: 'Quelle est la capitale du Canada ?', a: 'Ottawa', d: ['Toronto', 'Vancouver', 'Montréal'], exp: 'Ottawa est la capitale fédérale du Canada.' },
-            { q: 'Sur quel continent se situe le désert du Sahara ?', a: 'L’Afrique', d: ['L’Asie', 'L’Amérique du Sud', 'L’Océanie'], exp: 'Le Sahara couvre une grande partie de l’Afrique du Nord.' },
-            { q: 'Quel est le plus grand pays du monde par sa superficie ?', a: 'La Russie', d: ['Le Canada', 'La Chine', 'Les États-Unis'], exp: 'La Russie couvre environ 17 millions de km².' },
-            { q: 'Quelle chaîne de montagnes sépare la France de l’Espagne ?', a: 'Les Pyrénées', d: ['Les Alpes', 'Le Jura', 'Les Carpates'], exp: 'Les Pyrénées forment la frontière naturelle entre la France et l’Espagne.' },
-            { q: 'Quelle est la capitale de l’Italie ?', a: 'Rome', d: ['Milan', 'Naples', 'Florence'], exp: 'Rome est la capitale de l’Italie.' }
-          ],
-          intermediaire: [
-            { q: 'Quel détroit sépare l’Europe de l’Afrique au niveau du Maroc et de l’Espagne ?', a: 'Le détroit de Gibraltar', d: ['Le détroit du Bosphore', 'Le détroit d’Ormuz', 'Le détroit de Béring'], exp: 'Le détroit de Gibraltar relie l’Atlantique à la Méditerranée.' },
-            { q: 'Quelle est la capitale de l’Australie ?', a: 'Canberra', d: ['Sydney', 'Melbourne', 'Perth'], exp: 'Canberra a été choisie comme capitale fédérale.' },
-            { q: 'Quel fleuve traverse Budapest, Vienne et Bratislava ?', a: 'Le Danube', d: ['Le Rhin', 'L’Elbe', 'La Vistule'], exp: 'Le Danube est le deuxième plus long fleuve d’Europe.' },
-            { q: 'Dans quel pays se trouve le lac Baïkal, le plus profond du monde ?', a: 'La Russie', d: ['La Mongolie', 'Le Kazakhstan', 'Le Kirghizistan'], exp: 'Le lac Baïkal se situe en Sibérie méridionale.' },
-            { q: 'Quelle île française est située dans l’océan Indien à l’est de Madagascar ?', a: 'La Réunion', d: ['La Martinique', 'La Guadeloupe', 'Saint-Pierre-et-Miquelon'], exp: 'La Réunion est située dans l’archipel des Mascareignes.' },
-            { q: 'Quel pays d’Amérique du Sud a pour langue officielle le portugais ?', a: 'Le Brésil', d: ['L’Argentine', 'Le Pérou', 'La Colombie'], exp: 'Le Brésil est le seul pays lusophone des Amériques.' },
-            { q: 'Quel est le point culminant d’Amérique du Nord ?', a: 'Le mont Denali', d: ['Le mont Logan', 'Le pic d’Orizaba', 'Le mont Rainier'], exp: 'Le mont Denali culmine à 6 190 m en Alaska.' },
-            { q: 'Quelle mer intérieure est bordée par le Kazakhstan et l’Ouzbékistan ?', a: 'La mer d’Aral', d: ['La mer Caspienne', 'La mer Noire', 'La mer d’Azov'], exp: 'La mer d’Aral s’est fortement réduite depuis le XXe siècle.' }
-          ],
-          difficile: [
-            { q: 'Quelle est la capitale officielle de la Côte d’Ivoire ?', a: 'Yamoussoukro', d: ['Abidjan', 'Bouaké', 'San-Pédro'], exp: 'Yamoussoukro est la capitale politique officielle depuis 1983.' },
-            { q: 'Quel pays enclave est entièrement entouré par l’Afrique du Sud ?', a: 'Le Lesotho', d: ['L’Eswatini', 'Le Botswana', 'La Namibie'], exp: 'Le Lesotho est un royaume montagneux enclavé en Afrique du Sud.' },
-            { q: 'Quel courant marin chaud adoucit le climat de l’Europe de l’Ouest ?', a: 'La dérive nord-atlantique', d: ['Le courant de Humboldt', 'Le courant du Benguela', 'Le courant d’Oyashio'], exp: 'Dans le prolongement du Gulf Stream, elle réchauffe l’Atlantique Nord.' },
-            { q: 'Quel est le plus haut sommet d’Afrique ?', a: 'Le Kilimandjaro', d: ['Le mont Kenya', 'Le mont Meru', 'Le Karisimbi'], exp: 'Le Kilimandjaro atteint environ 5 895 m en Tanzanie.' },
-            { q: 'Quel pays couvre le plus grand nombre de fuseaux horaires (12) ?', a: 'La France', d: ['La Russie', 'Les États-Unis', 'L’Australie'], exp: 'Grâce à ses territoires ultramarins, la France couvre 12 fuseaux horaires.' },
-            { q: 'Quel désert froid s’étend sur le nord de la Chine et le sud de la Mongolie ?', a: 'Le désert de Gobi', d: ['Le désert du Taklamakan', 'Le désert d’Atacama', 'Le désert du Namib'], exp: 'Le désert de Gobi connaît de fortes amplitudes thermiques.' },
-            { q: 'Quelle mer borde le nord de la Pologne et la côte de la Finlande ?', a: 'La mer Baltique', d: ['La mer du Nord', 'La mer de Barents', 'La mer de Norvège'], exp: 'La mer Baltique est une mer semi-fermée d’Europe du Nord.' },
-            { q: 'Quelle est la capitale du Kazakhstan ?', a: 'Astana', d: ['Almaty', 'Tachkent', 'Bichkek'], exp: 'Astana est la capitale du Kazakhstan.' }
-          ]
-        },
-        sport: {
-          facile: [
-            { q: 'Tous les combien d’années se déroulent les Jeux olympiques d’été ?', a: 'Tous les 4 ans', d: ['Tous les ans', 'Tous les 2 ans', 'Tous les 5 ans'], exp: 'Les JO d’été ont lieu tous les quatre ans.' },
-            { q: 'Dans quel sport utilise-t-on un volant et une raquette ?', a: 'Le badminton', d: ['Le tennis de table', 'Le squash', 'Le volley-ball'], exp: 'Au badminton, on échange un volant par-dessus un filet.' },
-            { q: 'Combien de joueurs composent une équipe de football sur le terrain ?', a: '11 joueurs', d: ['9 joueurs', '10 joueurs', '12 joueurs'], exp: 'Chaque équipe aligne 11 joueurs, gardien compris.' },
-            { q: 'Quelle compétition cycliste française se déroule chaque été depuis 1903 ?', a: 'Le Tour de France', d: ['Paris-Roubaix', 'Le Critérium du Dauphiné', 'Le Tour d’Espagne'], exp: 'Le Tour de France a été créé en 1903.' },
-            { q: 'Dans quel sport marque-t-on un essai ?', a: 'Le rugby', d: ['Le handball', 'Le basket-ball', 'Le hockey sur glace'], exp: 'L’essai est l’action phare du rugby.' },
-            { q: 'Quelle distance officielle mesure un marathon ?', a: '42,195 km', d: ['21,097 km', '30,000 km', '50,000 km'], exp: 'La distance officielle du marathon est de 42,195 km.' },
-            { q: 'Dans quel sport combat-on sur un ring avec des gants ?', a: 'La boxe', d: ['L’escrime', 'L’aviron', 'Le tir à l’arc'], exp: 'La boxe anglaise se pratique sur un ring.' },
-            { q: 'Combien de sets faut-il gagner pour remporter un match de volley-ball standard ?', a: '3 sets', d: ['2 sets', '4 sets', '5 sets'], exp: 'Un match de volley-ball se joue au meilleur des cinq manches.' }
-          ],
-          intermediaire: [
-            { q: 'Sur quelle surface se joue le tournoi de Roland-Garros ?', a: 'La terre battue', d: ['Le gazon', 'Le dur extérieur', 'Le parquet'], exp: 'Roland-Garros se dispute sur terre battue.' },
-            { q: 'Combien de minutes dure un match de football (hors arrêts de jeu) ?', a: '90 minutes', d: ['80 minutes', '60 minutes', '100 minutes'], exp: 'Deux mi-temps de 45 minutes.' },
-            { q: 'Quel nageur détient le record de médailles d’or olympiques ?', a: 'Michael Phelps', d: ['Mark Spitz', 'Ian Thorpe', 'Caeleb Dressel'], exp: 'Michael Phelps a remporté 23 titres olympiques.' },
-            { q: 'Dans quel sport utilise-t-on un fleuret, une épée ou un sabre ?', a: 'L’escrime', d: ['Le curling', 'Le tir sportif', 'Le pentathlon'], exp: 'Ce sont les trois armes de l’escrime.' },
-            { q: 'Combien vaut un panier réussi derrière l’arc au basket-ball ?', a: '3 points', d: ['2 points', '4 points', '1 point'], exp: 'Un tir longue distance rapporte 3 points.' },
-            { q: 'Quelle équipe a remporté la Coupe du monde de football en 2018 ?', a: 'La France', d: ['La Croatie', 'Le Brésil', 'L’Allemagne'], exp: 'La France a gagné en finale face à la Croatie (4-2).' },
-            { q: 'Quel sport combine ski de fond et tir à la carabine ?', a: 'Le biathlon', d: ['Le combiné nordique', 'Le slalom', 'Le curling'], exp: 'Le biathlon alterne ski de fond et tir.' },
-            { q: 'Combien de joueurs par équipe sont sur le terrain en handball ?', a: '7 joueurs', d: ['6 joueurs', '8 joueurs', '5 joueurs'], exp: '6 joueurs de champ et 1 gardien.' }
-          ],
-          difficile: [
-            { q: 'Quelle est la largeur réglementaire d’un terrain de basket-ball FIBA ?', a: '15 mètres', d: ['12 mètres', '18 mètres', '20 mètres'], exp: 'Un terrain FIBA mesure 28 m sur 15 m.' },
-            { q: 'Quelle est la hauteur des haies au 110 m haies masculin ?', a: '1,067 m', d: ['0,838 m', '0,914 m', '1,200 m'], exp: 'Soit 3 pieds 6 pouces (1,067 m).' },
-            { q: 'En quelle année les JO d’hiver ont-ils été dissociés des JO d’été ?', a: '1994', d: ['1984', '1992', '1998'], exp: 'Depuis Lillehammer en 1994, ils ont lieu en décalé de 2 ans.' },
-            { q: 'Dans quel sport remporte-t-on le Grand Chelem en gagnant 4 tournois majeurs la même année ?', a: 'Le tennis', d: ['Le golf', 'Le rugby', 'L’athlétisme'], exp: 'Open d’Australie, Roland-Garros, Wimbledon et US Open.' },
-            { q: 'Combien de trous comporte un parcours standard de golf ?', a: '18 trous', d: ['9 trous', '12 trous', '24 trous'], exp: 'Un parcours réglementaire compte 18 trous.' },
-            { q: 'Quel cycliste a remporté le Tour de France à 5 reprises ?', a: 'Jacques Anquetil', d: ['Chris Froome', 'Louison Bobet', 'Laurent Fignon'], exp: 'Anquetil, Merckx, Hinault et Indurain comptent chacun 5 succès.' },
-            { q: 'Quel agrès de gymnastique est exclusivement féminin aux JO ?', a: 'La poutre', d: ['La barre fixe', 'Les anneaux', 'Le cheval d’arçons'], exp: 'La poutre et les barres asymétriques sont féminines.' },
-            { q: 'Quelle est la durée d’une mi-temps en rugby à XV ?', a: '40 minutes', d: ['35 minutes', '45 minutes', '30 minutes'], exp: 'Deux mi-temps de 40 minutes.' }
-          ]
-        },
-        musique: {
-          facile: [
-            { q: 'Combien de touches compte un piano standard complet ?', a: '88 touches', d: ['61 touches', '76 touches', '100 touches'], exp: '52 touches blanches et 36 touches noires.' },
-            { q: 'Quel groupe britannique a sorti l’album Abbey Road en 1969 ?', a: 'The Beatles', d: ['Queen', 'Pink Floyd', 'The Rolling Stones'], exp: 'Abbey Road est un album emblématique des Beatles.' },
-            { q: 'Combien de cordes possède une guitare classique standard ?', a: '6 cordes', d: ['4 cordes', '5 cordes', '8 cordes'], exp: 'Une guitare standard a six cordes.' },
-            { q: 'Quel compositeur a écrit l’Ode à la joie dans sa 9e Symphonie ?', a: 'Ludwig van Beethoven', d: ['Wolfgang Amadeus Mozart', 'Johann Sebastian Bach', 'Frédéric Chopin'], exp: 'Beethoven a achevé sa 9e Symphonie en 1824.' },
-            { q: 'Quel cuivre est muni de trois pistons ?', a: 'La trompette', d: ['La flûte traversière', 'Le hautbois', 'La clarinette'], exp: 'La trompette est un instrument de la famille des cuivres.' },
-            { q: 'Comment appelle-t-on un ensemble de quatre musiciens ?', a: 'Un quatuor', d: ['Un duo', 'Un trio', 'Un quintette'], exp: 'Un quatuor réunit quatre instrumentistes ou chanteurs.' },
-            { q: 'Quelle est la suite des sept notes en notation latine depuis Do ?', a: 'Do, Ré, Mi, Fa, Sol, La, Si', d: ['La, Si, Do, Ré, Mi, Fa, Sol', 'Do, Ré, Mi, Sol, La, Si, Ut', 'Ré, Mi, Fa, Sol, La, Si, Do'], exp: 'Do, Ré, Mi, Fa, Sol, La, Si.' },
-            { q: 'Quel instrument à clavier fonctionne avec des tuyaux à air ?', a: 'L’orgue', d: ['Le clavecin', 'Le célesta', 'L’accordéon'], exp: 'L’orgue à tuyaux utilise de l’air sous pression.' }
-          ],
-          intermediaire: [
-            { q: 'Quel compositeur a écrit Les Quatre Saisons ?', a: 'Antonio Vivaldi', d: ['Georg Friedrich Haendel', 'Claude Debussy', 'Maurice Ravel'], exp: 'Quatre concertos pour violon composés par Vivaldi.' },
-            { q: 'Combien d’altérations comporte l’armure de Do majeur ?', a: 'Aucune (0 altération)', d: ['1 dièse', '1 bémol', '2 dièses'], exp: 'Do majeur n’a ni dièse ni bémol à la clé.' },
-            { q: 'Dans quelle ville le jazz a-t-il pris son essor au début du XXe siècle ?', a: 'La Nouvelle-Orléans', d: ['Chicago', 'Detroit', 'Nashville'], exp: 'La Nouvelle-Orléans est le berceau historique du jazz.' },
-            { q: 'Quel instrument à cordes frottées se joue assis avec une pique au sol ?', a: 'Le violoncelle', d: ['Le basson', 'Le xylophone', 'Le cor anglais'], exp: 'Le violoncelle repose au sol sur une pique.' },
-            { q: 'Quel compositeur polonais est célèbre pour ses nocturnes pour piano ?', a: 'Frédéric Chopin', d: ['Franz Liszt', 'Johannes Brahms', 'Igor Stravinsky'], exp: 'Chopin a consacré presque toute son œuvre au piano.' },
-            { q: 'Dans une mesure à 4/4, combien de noires vaut une ronde ?', a: '4 noires', d: ['2 noires', '3 noires', '8 noires'], exp: 'Une ronde dure 4 temps.' },
-            { q: 'Quel musicien jamaïcain a popularisé le reggae dans le monde ?', a: 'Bob Marley', d: ['Fela Kuti', 'Miles Davis', 'Elvis Presley'], exp: 'Bob Marley est la figure majeure du reggae.' },
-            { q: 'Quelle voix est la plus aiguë dans un chœur mixte ?', a: 'Soprano', d: ['Alto', 'Ténor', 'Baryton'], exp: 'Le registre soprano est le plus aigu.' }
-          ],
-          difficile: [
-            { q: 'Quel intervalle sépare Do de Sol en montant ?', a: 'Une quinte juste', d: ['Une quarte juste', 'Une tierce majeure', 'Une sixte majeure'], exp: 'De Do à Sol, on compte cinq degrés : une quinte juste.' },
-            { q: 'Quel ballet de Stravinsky a fait scandale à Paris en 1913 ?', a: 'Le Sacre du printemps', d: ['L’Oiseau de feu', 'Petrouchka', 'Daphnis et Chloé'], exp: 'Créé en mai 1913 au Théâtre des Champs-Élysées.' },
-            { q: 'Quelle indication de tempo signifie « modérément lent / allant » ?', a: 'Andante', d: ['Allegro', 'Presto', 'Vivace'], exp: 'Andante indique une allure calme et régulière.' },
-            { q: 'Combien de préludes et fugues compte un livre du Clavier bien tempéré de Bach ?', a: '24', d: ['12', '18', '36'], exp: '24 préludes et fugues dans toutes les tonalités.' },
-            { q: 'Quel mode correspond aux touches blanches de Ré à Ré ?', a: 'Le mode dorien', d: ['Le mode phrygien', 'Le mode lydien', 'Le mode mixolydien'], exp: 'De Ré à Ré sur les touches blanches.' },
-            { q: 'Quel compositeur français a écrit le Boléro en 1928 ?', a: 'Maurice Ravel', d: ['Claude Debussy', 'Erik Satie', 'Camille Saint-Saëns'], exp: 'Maurice Ravel a créé le Boléro en 1928.' },
-            { q: 'Quel signe abaisse une note d’un demi-ton ?', a: 'Le bémol', d: ['Le dièse', 'Le bécarre', 'Le point d’orgue'], exp: 'Le bémol abaisse la note d’un demi-ton.' },
-            { q: 'Quel bois de l’orchestre utilise une anche double ?', a: 'Le hautbois', d: ['La flûte traversière', 'La clarinette', 'Le tuba'], exp: 'Le hautbois fonctionne avec une anche double.' }
-          ]
-        },
-        francais: {
-          facile: [
-            { q: 'Quel est le participe passé du verbe « faire » ?', a: 'Fait', d: ['Fais', 'Faitte', 'Faisé'], exp: 'Participe passé : fait.' },
-            { q: 'Quel est le féminin de l’adjectif « actif » ?', a: 'Active', d: ['Actife', 'Actives', 'Actifve'], exp: 'Les adjectifs en -if font leur féminin en -ive.' },
-            { q: 'Quel est le pluriel du nom « journal » ?', a: 'Journaux', d: ['Journals', 'Journalx', 'Journales'], exp: 'Pluriel irrégulier en -aux.' },
-            { q: 'Quelle est la classe du mot « rapidement » ?', a: 'Adverbe', d: ['Préposition', 'Conjonction', 'Interjection'], exp: 'Mot invariable modifiant un verbe ou un adjectif.' },
-            { q: 'Dans « Le chat dort », quelle est la fonction de « Le chat » ?', a: 'Sujet', d: ['COD', 'Épithète', 'Attribut du sujet'], exp: '« Le chat » fait l’action et commande l’accord.' },
-            { q: 'Quel est l’antonyme de « courageux » ?', a: 'Lâche', d: ['Hardi', 'Vaillant', 'Audacieux'], exp: 'Lâche est le contraire de courageux.' },
-            { q: 'Quel accent porte le « e » dans « école » ?', a: 'Accent aigu', d: ['Accent grave', 'Accent circonflexe', 'Tréma'], exp: 'Le « é » porte un accent aigu.' },
-            { q: 'Quel temps exprime une action qui se déroule au moment où l’on parle ?', a: 'Le présent de l’indicatif', d: ['Le passé simple', 'Le futur antérieur', 'Le plus-que-parfait'], exp: 'Le présent situe l’action dans l’actualité.' }
-          ],
-          intermediaire: [
-            { q: 'Quelle figure de style consiste à dire moins pour laisser entendre plus ?', a: 'La litote', d: ['L’hyperbole', 'L’anaphore', 'L’oxymore'], exp: 'Exemple célèbre : « Va, je ne te hais point ».' },
-            { q: 'Quel est le participe passé du verbe « résoudre » ?', a: 'Résolu', d: ['Résout', 'Résolvé', 'Résolué'], exp: 'Participe passé : résolu.' },
-            { q: 'Avec quel auxiliaire se conjugue le verbe « aller » aux temps composés ?', a: 'Être', d: ['Avoir', 'Faire', 'Devenir'], exp: 'On dit « je suis allé ».' },
-            { q: 'Quelle figure rapproche deux mots opposés comme « une obscure clarté » ?', a: 'L’oxymore', d: ['La métaphore', 'La comparaison', 'La gradation'], exp: 'L’oxymore unit deux contraires.' },
-            { q: 'Complétez : « Les pommes que j’ai ___ ».', a: 'mangées', d: ['mangé', 'mangée', 'mangés'], exp: 'Accord avec le COD « que » (les pommes) placé avant avoir.' },
-            { q: 'Quel mode exprime souvent un souhait, un doute ou une obligation ?', a: 'Le subjonctif', d: ['L’impératif', 'L’indicatif', 'Le conditionnel'], exp: 'Exemple : « Il faut qu’il vienne ».' },
-            { q: 'Quel est un synonyme soutenu de « éphémère » ?', a: 'Fugace', d: ['Pérenne', 'Immuable', 'Éternel'], exp: 'Fugace signifie qui passe vite.' },
-            { q: 'Quelle est la nature du mot « mais » ?', a: 'Conjonction de coordination', d: ['Conjonction de subordination', 'Adverbe', 'Pronom relatif'], exp: 'Mais, ou, et, donc, or, ni, car.' }
-          ],
-          difficile: [
-            { q: 'Quel est l’imparfait du subjonctif d’« être » à la 3e personne du singulier ?', a: 'Qu’il fût', d: ['Qu’il soit', 'Qu’il fut', 'Qu’il fûtte'], exp: 'Avec un accent circonflexe : qu’il fût.' },
-            { q: 'Comment nomme-t-on une subordonnée introduite par « qui, que, dont, où » ?', a: 'Une subordonnée relative', d: ['Une subordonnée circonstancielle', 'Une indépendante', 'Une incise'], exp: 'Elle complète un nom ou un pronom antécédent.' },
-            { q: 'Que signifie le mot « conjecture » ?', a: 'Hypothèse fondée sur des indices', d: ['Conjonction d’événements', 'Certitude absolue', 'Recueil de lois'], exp: 'Une supposition raisonnée.' },
-            { q: 'Quel est le féminin de « péremptoire » ?', a: 'Péremptoire', d: ['Péremptoiree', 'Péremptoirive', 'Péremptrice'], exp: 'Épicène : identique au masculin et au féminin.' },
-            { q: 'Combien de syllabes compte un alexandrin classique ?', a: '12 syllabes', d: ['8 syllabes', '10 syllabes', '14 syllabes'], exp: 'Vers de douze syllabes.' },
-            { q: 'Quel est le passé simple de « vaincre » à la 3e personne du singulier ?', a: 'Il vainquit', d: ['Il vainqua', 'Il vaincut', 'Il vainquît'], exp: 'Conjugaison : il vainquit.' },
-            { q: 'Comment appelle-t-on l’omission volontaire d’un mot compréhensible par le contexte ?', a: 'L’ellipse', d: ['Le pléonasme', 'La périphrase', 'L’allitération'], exp: 'L’ellipse raccourcit la phrase sans nuire au sens.' },
-            { q: 'Que signifie l’adjectif « oiseux » ?', a: 'Vain, inutile', d: ['Paresseux', 'Joyeux', 'Bruyant'], exp: 'Exemple : une discussion oiseuse (sans intérêt).' }
-          ]
-        },
-        informatique: {
-          facile: [
-            { q: 'Que signifie l’acronyme HTTP ?', a: 'HyperText Transfer Protocol', d: ['High Transfer Text Process', 'Hyperlink Terminal Type Protocol', 'Host Transfer Tool Protocol'], exp: 'Protocole de transfert hypertexte du Web.' },
-            { q: 'Quel composant exécute les calculs et instructions d’un ordinateur ?', a: 'Le processeur (CPU)', d: ['Le clavier', 'L’écran', 'La carte réseau'], exp: 'Le CPU est le cerveau de calcul.' },
-            { q: 'Combien de bits composent un octet ?', a: '8 bits', d: ['4 bits', '16 bits', '32 bits'], exp: '1 octet = 8 bits.' },
-            { q: 'Quel périphérique permet de saisir du texte ?', a: 'Le clavier', d: ['La souris', 'Le scanner', 'L’imprimante'], exp: 'Périphérique d’entrée de caractères.' },
-            { q: 'Que signifie l’acronyme URL ?', a: 'Uniform Resource Locator', d: ['Universal Routing Link', 'Unified Remote Language', 'User Resource List'], exp: 'Adresse d’une ressource sur le Web.' },
-            { q: 'Quelle mémoire s’efface lorsqu’on éteint l’ordinateur ?', a: 'La mémoire vive (RAM)', d: ['Le disque SSD', 'La clé USB', 'La mémoire ROM'], exp: 'La RAM est une mémoire volatile.' },
-            { q: 'Quel langage structure le contenu d’une page web ?', a: 'HTML', d: ['SQL', 'C++', 'Bash'], exp: 'HTML structure les titres, paragraphes et liens.' },
-            { q: 'Que signifie l’acronyme PDF ?', a: 'Portable Document Format', d: ['Public Data File', 'Printed Document Folder', 'Programmed Digital Format'], exp: 'Format de document portable.' }
-          ],
-          intermediaire: [
-            { q: 'Quel système traduit un nom de domaine en adresse IP ?', a: 'DNS', d: ['SMTP', 'FTP', 'SSH'], exp: 'Domain Name System.' },
-            { q: 'Quelle structure fonctionne en LIFO (dernier entré, premier sorti) ?', a: 'La pile (Stack)', d: ['La file (Queue)', 'L’arbre binaire', 'La table de hachage'], exp: 'Une pile dépile en premier le dernier élément ajouté.' },
-            { q: 'Quel langage interroge les bases de données relationnelles ?', a: 'SQL', d: ['CSS', 'XML', 'YAML'], exp: 'Structured Query Language.' },
-            { q: 'Quel code HTTP signale une page introuvable ?', a: '404', d: ['200', '301', '500'], exp: 'Erreur 404 Not Found.' },
-            { q: 'Quel outil permet de gérer l’historique des versions d’un code source ?', a: 'Git', d: ['Docker', 'Nginx', 'Webpack'], exp: 'Git est un gestionnaire de versions décentralisé.' },
-            { q: 'À quelle couche OSI appartient le protocole IP ?', a: 'Couche 3 (Réseau)', d: ['Couche 1 (Physique)', 'Couche 5 (Session)', 'Couche 6 (Présentation)'], exp: 'La couche réseau gère l’adressage IP et le routage.' },
-            { q: 'Quel principe limite les accès aux seuls droits indispensables ?', a: 'Le moindre privilège', d: ['Le chiffrement symétrique', 'La redondance', 'La virtualisation'], exp: 'Réduit l’impact d’une compromission.' },
-            { q: 'Quelle est la complexité d’une recherche dichotomique dans un tableau trié ?', a: 'O(log n)', d: ['O(n)', 'O(n²)', 'O(1)'], exp: 'On divise l’intervalle par deux à chaque étape.' }
-          ],
-          difficile: [
-            { q: 'Quel algorithme de chiffrement asymétrique repose sur de grands nombres premiers ?', a: 'RSA', d: ['AES', 'SHA-256', 'ChaCha20'], exp: 'Rivest-Shamir-Adleman.' },
-            { q: 'Quelle propriété ACID garantit qu’une transaction est tout ou rien ?', a: 'L’atomicité', d: ['La cohérence', 'L’isolation', 'La durabilité'], exp: 'Une transaction atomique est indivisible.' },
-            { q: 'Quel théorème relie Cohérence, Disponibilité et Tolérance aux partitions ?', a: 'Le théorème CAP', d: ['Le théorème de Bayes', 'La loi de Moore', 'Le théorème de Nyquist'], exp: 'Consistency, Availability, Partition tolerance.' },
-            { q: 'Quelle faille consiste à insérer du code malveillant dans une requête SQL ?', a: 'L’injection SQL (SQLi)', d: ['Le déni de service', 'L’attaque par force brute', 'L’usurpation ARP'], exp: 'Exploite des entrées utilisateur non filtrées.' },
-            { q: 'Quel parcours d’un arbre binaire de recherche visite les nœuds dans l’ordre trié ?', a: 'Le parcours infixe', d: ['Le parcours préfixe', 'Le parcours suffixe', 'Le parcours en largeur'], exp: 'Sous-arbre gauche, racine, sous-arbre droit.' },
-            { q: 'Quel en-tête HTTP autorise les requêtes cross-origin (CORS) ?', a: 'Access-Control-Allow-Origin', d: ['Content-Security-Policy', 'X-Frame-Options', 'Strict-Transport-Security'], exp: 'Contrôle les domaines autorisés à lire la réponse.' },
-            { q: 'Quelle structure offre une recherche en O(1) en moyenne grâce à une fonction de hachage ?', a: 'La table de hachage', d: ['La liste chaînée', 'Le tas binaire', 'La pile'], exp: 'Accès direct par clé hachée.' },
-            { q: 'Dans TCP, quel mécanisme confirme la bonne réception des paquets ?', a: 'Les acquittements (ACK)', d: ['Le bail DHCP', 'La résolution ARP', 'Le routage BGP'], exp: 'TCP utilise des numéros de séquence et des ACK.' }
-          ]
-        },
-        anglais: {
-          facile: [
-            { q: 'Quel est le prétérit du verbe « to go » ?', a: 'went', d: ['goed', 'gone', 'going'], exp: 'Go – went – gone.' },
-            { q: 'Que signifie « It’s a piece of cake » ?', a: 'C’est un jeu d’enfant / très facile', d: ['C’est un gâteau', 'C’est très cher', 'Il pleut'], exp: 'Expression idiomatique signifiant que c’est très facile.' },
-            { q: 'Quel est le pluriel de « child » ?', a: 'children', d: ['childs', 'childrens', 'childes'], exp: 'Pluriel irrégulier : children.' },
-            { q: 'Comment dit-on « mercredi » en anglais ?', a: 'Wednesday', d: ['Tuesday', 'Thursday', 'Saturday'], exp: 'Wednesday = mercredi.' },
-            { q: 'Que signifie le mot anglais « library » ?', a: 'Bibliothèque', d: ['Librairie', 'Librarie', 'Livre'], exp: 'Faux ami : library = bibliothèque.' },
-            { q: 'Quel est le prétérit du verbe « to buy » ?', a: 'bought', d: ['buyed', 'bringed', 'thought'], exp: 'Buy – bought – bought.' },
-            { q: 'Comment demande-t-on l’heure en anglais ?', a: 'What time is it?', d: ['How old are you?', 'Where is it?', 'Why are you late?'], exp: 'What time is it?' },
-            { q: 'Quel est le contraire de « expensive » ?', a: 'cheap', d: ['heavy', 'noisy', 'wide'], exp: 'Cheap = bon marché.' }
-          ],
-          intermediaire: [
-            { q: 'Que signifie « to put off » dans « put off the meeting » ?', a: 'Reporter à plus tard', d: ['Annuler', 'Commencer tôt', 'Enregistrer'], exp: 'To put off = différer, reporter.' },
-            { q: 'Quelle préposition suit « interested » ?', a: 'in', d: ['on', 'at', 'for'], exp: 'Interested in something.' },
-            { q: 'Quel temps est utilisé dans « She has lived here for 5 years » ?', a: 'Present perfect', d: ['Simple past', 'Past continuous', 'Future simple'], exp: 'Action commencée dans le passé qui continue au présent.' },
-            { q: 'Que signifie « to break the ice » ?', a: 'Détendre l’atmosphère / briser la glace', d: ['Casser un verre', 'Avoir froid', 'Arrêter un travail'], exp: 'Lancer la conversation avec aisance.' },
-            { q: 'Quel est le participe passé de « to write » ?', a: 'written', d: ['wrote', 'writed', 'writen'], exp: 'Write – wrote – written.' },
-            { q: 'Comment traduit-on « despite » ?', a: 'Malgré', d: ['Pendant', 'À cause de', 'Grâce à'], exp: 'Despite = malgré.' },
-            { q: 'Complétez : « The person ___ called is my cousin ».', a: 'who', d: ['which', 'whose', 'whom'], exp: 'Who pour un sujet humain.' },
-            { q: 'Que signifie le faux ami « actually » ?', a: 'En réalité / en fait', d: ['Actuellement', 'Annuellement', 'Vite'], exp: 'Actually = en fait.' }
-          ],
-          difficile: [
-            { q: 'Quel conditionnel exprime un regret sur le passé ?', a: 'Third conditional', d: ['First conditional', 'Zero conditional', 'Second conditional'], exp: 'If + past perfect, would have + participe passé.' },
-            { q: 'Que signifie « to bite the bullet » ?', a: 'Affronter courageusement une épreuve pénible', d: ['Mordre une balle', 'Parler trop vite', 'Fuir'], exp: 'Se résoudre à faire quelque chose de difficile.' },
-            { q: 'Que signifie l’adjectif « ubiquitous » ?', a: 'Omniprésent', d: ['Rare', 'Éphémère', 'Ambigu'], exp: 'Présent partout à la fois.' },
-            { q: 'Quelle tournure est utilisée dans « Had I known, I would have stayed » ?', a: 'Inversion conditionnelle sans « if »', d: ['Voix passive', 'Discours indirect', 'Impératif'], exp: 'Forme soutenue remplaçant « If I had known ».' },
-            { q: 'Que signifie « to come across an old letter » ?', a: 'Tomber par hasard sur une vieille lettre', d: ['Traverser une rivière', 'Écrire une lettre', 'Déchirer une lettre'], exp: 'To come across = trouver par hasard.' },
-            { q: 'Quel est le participe passé de « to bear » (supporter) ?', a: 'borne', d: ['beared', 'borned', 'bore'], exp: 'Bear – bore – borne.' },
-            { q: 'Que signifie « once in a blue moon » ?', a: 'Très rarement', d: ['Chaque nuit', 'Tous les mois', 'À minuit'], exp: 'Un événement exceptionnellement rare.' },
-            { q: 'Comment dit-on « équivoque / ambigu » en anglais ?', a: 'ambiguous', d: ['ambitious', 'amenable', 'amiable'], exp: 'Ambiguous.' }
-          ]
-        },
-        animaux: {
-          facile: [
-            { q: 'Quel est le plus grand animal vivant sur Terre ?', a: 'La baleine bleue', d: ['L’éléphant d’Afrique', 'Le requin-baleine', 'La girafe'], exp: 'La baleine bleue peut dépasser 30 mètres de long et 150 tonnes.' },
-            { q: 'Quel félin est l’animal terrestre le plus rapide à la course ?', a: 'Le guépard', d: ['Le lion', 'Le léopard', 'Le tigre'], exp: 'Le guépard peut atteindre des pointes à plus de 100 km/h.' },
-            { q: 'Combien de pattes possède une araignée ?', a: '8 pattes', d: ['6 pattes', '10 pattes', '12 pattes'], exp: 'Les arachnides possèdent quatre paires de pattes, contrairement aux insectes (6).' },
-            { q: 'Quel oiseau incapable de voler vit principalement en Antarctique ?', a: 'Le manchot', d: ['Le pélican', 'L’albatros', 'Le macareux'], exp: 'Les manchots sont parfaitement adaptés à la nage dans les eaux glacées.' },
-            { q: 'Comment appelle-t-on le petit de la biche et du cerf ?', a: 'Le faon', d: ['Le marcassin', 'Le levraut', 'L’oisillon'], exp: 'Le faon porte souvent une robe tachetée durant ses premiers mois.' },
-            { q: 'Quel animal produit le miel dans une ruche ?', a: 'L’abeille', d: ['La guêpe', 'Le bourdon', 'Le frelon'], exp: 'Les abeilles butinent le nectar des fleurs pour élaborer le miel.' },
-            { q: 'Quel mammifère marin possède une longue défense spiralée ?', a: 'Le narval', d: ['Le béluga', 'Le lamantin', 'L’orque'], exp: 'La défense du narval est en réalité une canine très allongée.' },
-            { q: 'Quel reptile change de couleur pour communiquer et réguler sa température ?', a: 'Le caméléon', d: ['L’iguane', 'Le gecko', 'Le varan'], exp: 'Le caméléon modifie ses pigments cutanés selon son état et son environnement.' }
-          ],
-          intermediaire: [
-            { q: 'Combien de cœurs possède une pieuvre ?', a: '3 cœurs', d: ['1 cœur', '2 cœurs', '4 cœurs'], exp: 'Deux cœurs branchiaux irriguent les branchies et un cœur systémique irrigue le reste du corps.' },
-            { q: 'Quel mammifère australien pond des œufs ?', a: 'L’ornithorynque', d: ['Le koala', 'Le wombat', 'Le kangourou'], exp: 'L’ornithorynque et l’échidné sont des monotrèmes, mammifères ovipares.' },
-            { q: 'Quel est le seul mammifère capable de voler activement ?', a: 'La chauve-souris', d: ['L’écureuil volant', 'Le phalanger', 'Le colugo'], exp: 'Les chiroptères possèdent de véritables ailes formées par une membrane cutanée.' },
-            { q: 'Dans quel pays vit à l’état sauvage le panda géant ?', a: 'La Chine', d: ['Le Japon', 'La Corée du Sud', 'La Thaïlande'], exp: 'Le panda géant vit dans les forêts montagneuses de bambous du centre de la Chine.' },
-            { q: 'Comment appelle-t-on un animal actif principalement la nuit ?', a: 'Nocturne', d: ['Diurne', 'Arboricole', 'Grégaire'], exp: 'Les espèces nocturnes chassent ou se déplacent durant la nuit.' },
-            { q: 'Quel oiseau détient le record de la plus grande envergure ?', a: 'L’albatros hurleur', d: ['Le condor des Andes', 'Le cygne tuberculé', 'L’aigle royal'], exp: 'L’envergure de l’albatros hurleur peut atteindre 3,50 mètres.' },
-            { q: 'De quoi se nourrit principalement un animal qualifié de piscivore ?', a: 'De poissons', d: ['D’insectes', 'De fruits', 'De feuilles'], exp: 'Piscivore désigne un régime alimentaire composé essentiellement de poissons.' },
-            { q: 'Quel animal terrestre possède la plus longue gestation (environ 22 mois) ?', a: 'L’éléphant', d: ['La girafe', 'Le rhinocéros', 'L’hippopotame'], exp: 'La gestation de l’éléphante dure entre 20 et 22 mois.' }
-          ],
-          difficile: [
-            { q: 'Comment appelle-t-on l’étude scientifique des oiseaux ?', a: 'L’ornithologie', d: ['L’entomologie', 'L’ichtyologie', 'L’herpétologie'], exp: 'L’ornithologie est la branche de la zoologie consacrée aux oiseaux.' },
-            { q: 'Quel phénomène permet aux dauphins et chauves-souris de se repérer par ultrasons ?', a: 'L’écholocalisation', d: ['La bioluminescence', 'L’électroréception', 'La magnétoréception'], exp: 'Ils émettent des clics sonores et analysent l’écho renvoyé par les obstacles ou proies.' },
-            { q: 'Quel poisson est capable de changer de sexe au cours de sa vie dans son groupe ?', a: 'Le poisson-clown', d: ['Le saumon atlantique', 'L’esturgeon', 'Le thon rouge'], exp: 'Chez le poisson-clown, le mâle dominant devient femelle si la femelle disparaît.' },
-            { q: 'Quel animal possède les yeux les plus grands du règne animal ?', a: 'Le calmar colossal', d: ['Le cachalot', 'L’autruche', 'Le hibou grand-duc'], exp: 'Les yeux du calmar colossal peuvent mesurer près de 27 cm de diamètre.' },
-            { q: 'Comment nomme-t-on un animal dont la température corporelle dépend du milieu extérieur ?', a: 'Ectotherme (poïkilotherme)', d: ['Endotherme', 'Homéotherme', 'Vivipare'], exp: 'Les reptiles et amphibiens sont des animaux ectothermes.' },
-            { q: 'Quel rapace nocturne est le plus grand d’Europe ?', a: 'Le hibou grand-duc', d: ['La chouette effraie', 'Le hibou moyen-duc', 'La chouette hulotte'], exp: 'Le hibou grand-duc d’Europe peut atteindre 1,80 m d’envergure.' },
-            { q: 'Quelle espèce de requin filtre le plancton et est le plus grand poisson actuel ?', a: 'Le requin-baleine', d: ['Le grand requin blanc', 'Le requin-tigre', 'Le requin-marteau'], exp: 'Inoffensif pour l’homme, le requin-baleine peut dépasser 12 mètres.' },
-            { q: 'Quel nom porte le cri du renard ?', a: 'Le glapissement', d: ['Le brame', 'Le feulement', 'Le barrissement'], exp: 'On dit que le renard glapit ou jappe.' }
-          ]
-        },
-        jeuxvideo: {
-          facile: [
-            { q: 'Quel plombier moustachu est la mascotte emblématique de Nintendo ?', a: 'Mario', d: ['Sonic', 'Link', 'Crash Bandicoot'], exp: 'Créé par Shigeru Miyamoto, Mario est apparu en 1981 dans Donkey Kong.' },
-            { q: 'Dans quel jeu cubique collecte-t-on des ressources pour bâtir et survivre ?', a: 'Minecraft', d: ['Terraria', 'Roblox', 'Fortnite'], exp: 'Développé par Mojang, Minecraft est le jeu vidéo le plus vendu de l’histoire.' },
-            { q: 'Quelle couleur caractérise le hérisson ultra-rapide Sonic ?', a: 'Bleu', d: ['Rouge', 'Jaune', 'Vert'], exp: 'Sonic the Hedgehog est le célèbre hérisson bleu de Sega.' },
-            { q: 'Quelle princesse Link doit-il souvent sauver dans le royaume d’Hyrule ?', a: 'La princesse Zelda', d: ['La princesse Peach', 'La princesse Daisy', 'Samus Aran'], exp: 'La saga s’intitule The Legend of Zelda.' },
-            { q: 'Dans quel jeu de football virtuel d’EA Sports s’affrontent les plus grands clubs ?', a: 'EA Sports FC (ex-FIFA)', d: ['NBA 2K', 'Rocket League', 'Gran Turismo'], exp: 'Anciennement appelée FIFA, la franchise s’appelle EA Sports FC depuis 2023.' },
-            { q: 'Quel jeu de battle royale populaire propose de construire des structures en combat ?', a: 'Fortnite', d: ['Apex Legends', 'Overwatch', 'Valorant'], exp: 'Édité par Epic Games, Fortnite est sorti en 2017.' },
-            { q: 'Quelle créature jaune électrique est la mascotte la plus célèbre de Pokémon ?', a: 'Pikachu', d: ['Salamèche', 'Carapuce', 'Évoli'], exp: 'Pikachu est le Pokémon n° 025 de type Électrik.' },
-            { q: 'Dans quel jeu d’arcade de 1980 dirige-t-on une boule jaune mangeant des pac-gommes ?', a: 'Pac-Man', d: ['Tetris', 'Space Invaders', 'Galaga'], exp: 'Pac-Man a été créé par Toru Iwatani chez Namco.' }
-          ],
-          intermediaire: [
-            { q: 'Quel studio polonais a développé The Witcher 3: Wild Hunt et Cyberpunk 2077 ?', a: 'CD Projekt Red', d: ['BioWare', 'Bethesda', 'Ubisoft'], exp: 'CD Projekt Red est basé à Varsovie.' },
-            { q: 'Quelle console portable lancée par Nintendo en 1989 était livrée avec Tetris ?', a: 'La Game Boy', d: ['La Game Gear', 'La Nintendo DS', 'La PSP'], exp: 'La Game Boy originale affichait un écran monochrome vert-gris.' },
-            { q: 'Dans quel jeu incarne-t-on Geralt de Riv, un chasseur de monstres mutant ?', a: 'The Witcher', d: ['Dragon Age', 'Dark Souls', 'Skyrim'], exp: 'Adaptation des romans d’Andrzej Sapkowski.' },
-            { q: 'Quel jeu indépendant de cartes poker roguelike a rencontré un immense succès en 2024 ?', a: 'Balatro', d: ['Slay the Spire', 'Hades', 'Inscryption'], exp: 'Balatro combine mains de poker et jokers modificateurs.' },
-            { q: 'Quel constructeur japonais a lancé la console PlayStation en 1994 ?', a: 'Sony', d: ['Sega', 'Nintendo', 'NEC'], exp: 'La première PlayStation est sortie au Japon en décembre 1994.' },
-            { q: 'Dans quel jeu incarne-t-on Arthur Morgan au sein de la bande de Dutch van der Linde ?', a: 'Red Dead Redemption 2', d: ['Grand Theft Auto V', 'Mafia II', 'Call of Juarez'], exp: 'Développé par Rockstar Games et sorti en 2018.' },
-            { q: 'Quel jeu de course arcade oppose des voitures propulsées par fusées autour d’un ballon ?', a: 'Rocket League', d: ['TrackMania', 'Burnout Paradise', 'Mario Kart 8'], exp: 'Développé par Psyonix.' },
-            { q: 'Quelle héroïne explore des tombeaux antiques à travers le monde depuis 1996 ?', a: 'Lara Croft (Tomb Raider)', d: ['Aloy', 'Jill Valentine', 'Ellie'], exp: 'Lara Croft est l’héroïne de la saga Tomb Raider.' }
-          ],
-          difficile: [
-            { q: 'Quel créateur japonais est à l’origine de Demon’s Souls, Dark Souls et Elden Ring ?', a: 'Hidetaka Miyazaki', d: ['Hideo Kojima', 'Shinji Mikami', 'Hideki Kamiya'], exp: 'Hidetaka Miyazaki dirige le studio FromSoftware.' },
-            { q: 'En quelle année est sorti le jeu vidéo Tetris créé par Alekseï Pajitnov ?', a: '1985', d: ['1979', '1991', '1994'], exp: 'Alekseï Pajitnov a conçu Tetris à Moscou sur un ordinateur Elektronika 60.' },
-            { q: 'Quel célèbre code de triche commence par « Haut, Haut, Bas, Bas, Gauche, Droite... » ?', a: 'Le code Konami', d: ['Le code Capcom', 'Le code Sega', 'Le code Atari'], exp: 'Inventé par Kazuhisa Hashimoto en 1986 pour Gradius.' },
-            { q: 'Quel moteur de jeu développé par Epic Games est utilisé pour Fortnite et de nombreux AAA ?', a: 'Unreal Engine', d: ['Unity', 'Godot', 'CryEngine'], exp: 'L’Unreal Engine est l’un des moteurs 3D les plus répandus.' },
-            { q: 'Dans quel jeu de rôle de 1997 affronte-t-on Séphiroth à Midgar ?', a: 'Final Fantasy VII', d: ['Chrono Trigger', 'Xenogears', 'Dragon Quest VIII'], exp: 'Final Fantasy VII est sorti sur PlayStation en 1997.' },
-            { q: 'Quel studio a créé la série Half-Life, Portal et la plateforme Steam ?', a: 'Valve', d: ['id Software', 'Blizzard Entertainment', 'Sierra'], exp: 'Valve Corporation a été fondé par Gabe Newell et Mike Harrington.' },
-            { q: 'Quel jeu d’exploration spatiale en boucle temporelle de 22 minutes est signé Mobius Digital ?', a: 'Outer Wilds', d: ['No Man’s Sky', 'Subnautica', 'Starfield'], exp: 'Outer Wilds est sorti en 2019.' },
-            { q: 'Quelle console de Sega sortie en 1998-1999 fut sa dernière machine de salon ?', a: 'La Dreamcast', d: ['La Saturn', 'La Mega Drive', 'La Master System'], exp: 'La Dreamcast a été arrêtée en 2001.' }
-          ]
-        }
-      };
-      return bases[themeId];
-    }
+      // 1) Questions issues du pool complémentaire du thème
+      if (index < pool.length) {
+        const item = pool[index];
+        const { options, answerIndex } = shuffleChoices(item.ans, item.decoys, index + themeId.length);
+        return {
+          id: `${themeId}-${diffId}-dyn-${index}`,
+          fingerprint: `${themeId}:${item.q}`,
+          theme: themeId,
+          themeName: themeObj.name,
+          difficulty: item.diff || diffId,
+          question: item.q,
+          options,
+          answerIndex,
+          explanation: item.exp
+        };
+      }
 
-    /**
-     * Génère des questions variées par thème (1 000 par thème) avec plusieurs
-     * familles de questions par rubrique afin d'éviter la répétition d'un même schéma.
-     */
-    function generateDynamicQuestion(themeId, diff, index, rng) {
+      // 2) Génération paramétrique variée pour atteindre 1 000 questions par thème
+      const offset = index - pool.length;
+
       if (themeId === 'informatique') {
-        const subType = index % 4;
-        if (subType === 0) {
-          const val = (index % 240) + 12;
-          const bin = val.toString(2);
+        const num = 16 + ((offset * 13) % 239);
+        if (offset % 2 === 0) {
+          const bin = num.toString(2);
+          const { options, answerIndex } = shuffleChoices(
+            String(num),
+            [String(num + 2), String(num - 1), String(num + 4)],
+            offset
+          );
           return {
-            q: `Quelle est l’écriture binaire du nombre décimal ${val} ?`,
-            a: bin,
-            d: [(val + 1).toString(2), (val ^ 2).toString(2), (val + 4).toString(2)],
-            exp: `${val} en base 10 s’écrit ${bin} en base 2.`
+            id: `${themeId}-${diffId}-proc-${index}`,
+            fingerprint: `${themeId}:bin-${bin}`,
+            theme: themeId,
+            themeName: themeObj.name,
+            difficulty: diffId,
+            question: `Quelle est la valeur décimale du nombre binaire ${bin} ?`,
+            options,
+            answerIndex,
+            explanation: `En base 2, ${bin} équivaut à ${num} en base 10.`
           };
-        }
-        if (subType === 1) {
-          const val = (index % 230) + 20;
-          const hex = val.toString(16).toUpperCase();
+        } else {
+          const hex = num.toString(16).toUpperCase();
+          const { options, answerIndex } = shuffleChoices(
+            String(num),
+            [String(num + 16), String(num - 2), String(num + 6)],
+            offset
+          );
           return {
-            q: `Quelle est la valeur hexadécimale (base 16) du nombre décimal ${val} ?`,
-            a: `0x${hex}`,
-            d: [`0x${(val + 1).toString(16).toUpperCase()}`, `0x${(val + 3).toString(16).toUpperCase()}`, `0x${(val - 2).toString(16).toUpperCase()}`],
-            exp: `${val} divisé par 16 donne ${hex} en hexadécimal.`
+            id: `${themeId}-${diffId}-proc-${index}`,
+            fingerprint: `${themeId}:hex-${hex}`,
+            theme: themeId,
+            themeName: themeObj.name,
+            difficulty: diffId,
+            question: `Quelle est la valeur décimale du code hexadécimal 0x${hex} ?`,
+            options,
+            answerIndex,
+            explanation: `En hexadécimal (base 16), 0x${hex} correspond à ${num}.`
           };
-        }
-        if (subType === 2) {
-          const ports = [
-            { proto: 'HTTP', port: '80', wrong: ['443', '22', '25'] },
-            { proto: 'HTTPS', port: '443', wrong: ['80', '8080', '21'] },
-            { proto: 'SSH', port: '22', wrong: ['21', '23', '80'] },
-            { proto: 'FTP (contrôle)', port: '21', wrong: ['22', '25', '110'] },
-            { proto: 'SMTP', port: '25', wrong: ['110', '143', '53'] },
-            { proto: 'DNS', port: '53', wrong: ['67', '80', '443'] },
-            { proto: 'POP3', port: '110', wrong: ['143', '25', '993'] },
-            { proto: 'IMAP', port: '143', wrong: ['110', '25', '389'] },
-            { proto: 'RDP (Bureau à distance)', port: '3389', wrong: ['22', '5900', '445'] },
-            { proto: 'MySQL', port: '3306', wrong: ['5432', '27017', '6379'] },
-            { proto: 'PostgreSQL', port: '5432', wrong: ['3306', '1521', '1433'] }
-          ];
-          const pt = ports[Math.floor(index / 4) % ports.length];
-          return {
-            q: `Quel est le port réseau TCP/UDP standard associé au protocole ${pt.proto} ?`,
-            a: `Port ${pt.port}`,
-            d: pt.wrong.map(w => `Port ${w}`),
-            exp: `Le protocole ${pt.proto} utilise par défaut le port ${pt.port}.`
-          };
-        }
-        const bits = (index % 12) + 5;
-        const states = Math.pow(2, bits);
-        return {
-          q: `Combien de valeurs distinctes peut-on coder sur ${bits} bits non signés ?`,
-          a: `${states.toLocaleString('fr-FR')} valeurs`,
-          d: [`${(states / 2).toLocaleString('fr-FR')} valeurs`, `${(states * 2).toLocaleString('fr-FR')} valeurs`, `${(bits * 8).toLocaleString('fr-FR')} valeurs`],
-          exp: `Sur n bits, on code 2^n valeurs, soit 2^${bits} = ${states}.`
-        };
-      }
-
-      if (themeId === 'histoire') {
-        const events = [
-          { ev: 'la prise de la Bastille', yr: 1789 },
-          { ev: 'la découverte de l’Amérique par Christophe Colomb', yr: 1492 },
-          { ev: 'la chute du mur de Berlin', yr: 1989 },
-          { ev: 'l’armistice de la Première Guerre mondiale', yr: 1918 },
-          { ev: 'le sacre de Napoléon Ier', yr: 1804 },
-          { ev: 'l’édit de Nantes', yr: 1598 },
-          { ev: 'la bataille de Marignan', yr: 1515 },
-          { ev: 'l’appel du 18 Juin du général de Gaulle', yr: 1940 },
-          { ev: 'la signature du traité de Rome', yr: 1957 },
-          { ev: 'les premiers pas de Neil Armstrong sur la Lune', yr: 1969 },
-          { ev: 'la Révolution russe d’Octobre', yr: 1917 },
-          { ev: 'la proclamation de la IIIe République française', yr: 1870 },
-          { ev: 'la bataille d’Austerlitz', yr: 1805 },
-          { ev: 'la bataille de Waterloo', yr: 1815 },
-          { ev: 'l’abolition définitive de l’esclavage en France', yr: 1848 },
-          { ev: 'la Déclaration universelle des droits de l’homme', yr: 1948 },
-          { ev: 'le traité de Westphalie', yr: 1648 },
-          { ev: 'la bataille de Poitiers menée par Charles Martel', yr: 732 },
-          { ev: 'le baptême de Clovis à Reims', yr: 496 },
-          { ev: 'le couronnement impérial de Charlemagne', yr: 800 },
-          { ev: 'la signature de la Magna Carta en Angleterre', yr: 1215 },
-          { ev: 'la prise de Constantinople par les Ottomans', yr: 1453 },
-          { ev: 'le débarquement allié en Normandie', yr: 1944 },
-          { ev: 'la création de la Ve République française', yr: 1958 }
-        ];
-        const rulers = [
-          { who: 'Louis XIV', feat: 'a fait construire le château de Versailles et régné 72 ans', wrong: ['Louis XVI', 'François Ier', 'Napoléon III'] },
-          { who: 'Charlemagne', feat: 'a été couronné empereur d’Occident à Rome en l’an 800', wrong: ['Clovis', 'Hugues Capet', 'Philippe Auguste'] },
-          { who: 'Jules César', feat: 'a mené la conquête de la Gaule et vaincu Vercingétorix à Alésia', wrong: ['Auguste', 'Néron', 'Trajan'] },
-          { who: 'Jeanne d’Arc', feat: 'a contribué à libérer Orléans en 1429 pendant la guerre de Cent Ans', wrong: ['Aliénor d’Aquitaine', 'Catherine de Médicis', 'Blanche de Castille'] },
-          { who: 'Gutenberg', feat: 'a mis au point l’imprimerie à caractères mobiles métalliques en Europe vers 1450', wrong: ['Léonard de Vinci', 'Galilée', 'Copernic'] },
-          { who: 'Simone Veil', feat: 'a porté la loi dépénalisant l’IVG en France en 1974 et présidé le Parlement européen', wrong: ['Olympe de Gouges', 'Louise Michel', 'Marie Curie'] }
-        ];
-        const subType = index % 4;
-        if (subType === 0) {
-          const item = events[index % events.length];
-          return {
-            q: `En quelle année exacte a eu lieu ${item.ev} ?`,
-            a: `${item.yr}`,
-            d: [`${item.yr - 12}`, `${item.yr + 9}`, `${item.yr + 21}`],
-            exp: `${item.ev.charAt(0).toUpperCase() + item.ev.slice(1)} date de ${item.yr}.`
-          };
-        }
-        if (subType === 1) {
-          const rl = rulers[Math.floor(index / 4) % rulers.length];
-          return {
-            q: `Quel personnage historique ${rl.feat} ?`,
-            a: rl.who,
-            d: rl.wrong,
-            exp: `${rl.who} ${rl.feat}.`
-          };
-        }
-        if (subType === 2) {
-          const item = events[(index + 5) % events.length];
-          const centuries = ['Ve siècle', 'VIIIe siècle', 'IXe siècle', 'XIIIe siècle', 'XVe siècle', 'XVIe siècle', 'XVIIe siècle', 'XVIIIe siècle', 'XIXe siècle', 'XXe siècle'];
-          const cIdx = Math.floor((item.yr - 1) / 100);
-          const roman = ['Ier', 'IIe', 'IIIe', 'IVe', 'Ve', 'VIe', 'VIIe', 'VIIIe', 'IXe', 'Xe', 'XIe', 'XIIe', 'XIIIe', 'XIVe', 'XVe', 'XVIe', 'XVIIe', 'XVIIIe', 'XIXe', 'XXe'][cIdx] + ' siècle';
-          return {
-            q: `Au cours de quel siècle s’est déroulée ${item.ev} ?`,
-            a: roman,
-            d: centuries.filter(c => c !== roman).slice(0, 3),
-            exp: `${item.ev.charAt(0).toUpperCase() + item.ev.slice(1)} a eu lieu en ${item.yr} (${roman}).`
-          };
-        }
-        const item = events[(index + 11) % events.length];
-        return {
-          q: `Combien d’années séparent ${item.ev} (${item.yr}) de l’an 2000 ?`,
-          a: `${2000 - item.yr} ans`,
-          d: [`${2000 - item.yr + 10} ans`, `${2000 - item.yr - 10} ans`, `${2000 - item.yr + 25} ans`],
-          exp: `2000 − ${item.yr} = ${2000 - item.yr} ans.`
-        };
-      }
-
-      if (themeId === 'geographie') {
-        const pairs = [
-          { country: 'la Norvège', cap: 'Oslo', cont: 'Europe', wrong: ['Stockholm', 'Helsinki', 'Copenhague'] },
-          { country: 'la Suède', cap: 'Stockholm', cont: 'Europe', wrong: ['Oslo', 'Riga', 'Tallinn'] },
-          { country: 'la Finlande', cap: 'Helsinki', cont: 'Europe', wrong: ['Oslo', 'Stockholm', 'Vilnius'] },
-          { country: 'la Pologne', cap: 'Varsovie', cont: 'Europe', wrong: ['Prague', 'Cracovie', 'Budapest'] },
-          { country: 'la Hongrie', cap: 'Budapest', cont: 'Europe', wrong: ['Bucarest', 'Vienne', 'Sofia'] },
-          { country: 'la Roumanie', cap: 'Bucarest', cont: 'Europe', wrong: ['Budapest', 'Belgrade', 'Chisinau'] },
-          { country: 'le Pérou', cap: 'Lima', cont: 'Amérique du Sud', wrong: ['Quito', 'La Paz', 'Bogota'] },
-          { country: 'la Colombie', cap: 'Bogota', cont: 'Amérique du Sud', wrong: ['Caracas', 'Lima', 'Quito'] },
-          { country: 'le Chili', cap: 'Santiago', cont: 'Amérique du Sud', wrong: ['Buenos Aires', 'Montevideo', 'Lima'] },
-          { country: 'l’Argentine', cap: 'Buenos Aires', cont: 'Amérique du Sud', wrong: ['Santiago', 'Montevideo', 'Asuncion'] },
-          { country: 'le Maroc', cap: 'Rabat', cont: 'Afrique', wrong: ['Casablanca', 'Marrakech', 'Fès'] },
-          { country: 'le Sénégal', cap: 'Dakar', cont: 'Afrique', wrong: ['Bamako', 'Conakry', 'Abidjan'] },
-          { country: 'le Kenya', cap: 'Nairobi', cont: 'Afrique', wrong: ['Kampala', 'Dodoma', 'Addis-Abeba'] },
-          { country: 'la Thaïlande', cap: 'Bangkok', cont: 'Asie', wrong: ['Hanoï', 'Manille', 'Jakarta'] },
-          { country: 'le Vietnam', cap: 'Hanoï', cont: 'Asie', wrong: ['Bangkok', 'Phnom Penh', 'Vientiane'] },
-          { country: 'la Corée du Sud', cap: 'Séoul', cont: 'Asie', wrong: ['Busan', 'Tokyo', 'Taipei'] },
-          { country: 'l’Indonésie', cap: 'Jakarta', cont: 'Asie', wrong: ['Kuala Lumpur', 'Manille', 'Singapour'] },
-          { country: 'la Nouvelle-Zélande', cap: 'Wellington', cont: 'Océanie', wrong: ['Auckland', 'Canberra', 'Sydney'] }
-        ];
-        const landmarks = [
-          { feat: 'le Machu Picchu, ancienne cité inca perchée dans les Andes', country: 'Le Pérou', wrong: ['La Bolivie', 'L’Équateur', 'Le Chili'] },
-          { feat: 'le mont Fuji, volcan sacré culminant à 3 776 m', country: 'Le Japon', wrong: ['La Corée du Sud', 'Taïwan', 'La Chine'] },
-          { feat: 'le fleuve Amazone à son embouchure dans l’Atlantique', country: 'Le Brésil', wrong: ['La Colombie', 'Le Venezuela', 'L’Argentine'] },
-          { feat: 'le canal de Suez reliant la Méditerranée à la mer Rouge', country: 'L’Égypte', wrong: ['La Jordanie', 'L’Arabie saoudite', 'La Tunisie'] },
-          { feat: 'les chutes Victoria sur le fleuve Zambèze', country: 'La Zambie et le Zimbabwe', wrong: ['La Tanzanie et le Kenya', 'L’Afrique du Sud et la Namibie', 'L’Ouganda et le Rwanda'] },
-          { feat: 'le détroit du Bosphore séparant l’Europe et l’Asie', country: 'La Turquie', wrong: ['La Grèce', 'La Bulgarie', 'La Géorgie'] },
-          { feat: 'le désert d’Atacama, l’un des plus arides au monde', country: 'Le Chili', wrong: ['Le Mexique', 'L’Australie', 'La Namibie'] },
-          { feat: 'l’archipel des Galápagos dans l’océan Pacifique', country: 'L’Équateur', wrong: ['Le Costa Rica', 'Le Panama', 'Le Pérou'] },
-          { feat: 'le massif du Mont-Blanc partagé avec l’Italie et la Suisse', country: 'La France', wrong: ['L’Autriche', 'L’Allemagne', 'La Slovénie'] },
-          { feat: 'la Grande Barrière de corail au large du Queensland', country: 'L’Australie', wrong: ['La Nouvelle-Zélande', 'Les Fidji', 'L’Indonésie'] }
-        ];
-        const subType = index % 4;
-        if (subType === 0) {
-          const p = pairs[index % pairs.length];
-          return {
-            q: `Quelle est la capitale de ${p.country} ?`,
-            a: p.cap,
-            d: p.wrong,
-            exp: `${p.cap} est la capitale de ${p.country}.`
-          };
-        }
-        if (subType === 1) {
-          const lm = landmarks[Math.floor(index / 4) % landmarks.length];
-          return {
-            q: `Dans quel pays trouve-t-on ${lm.feat} ?`,
-            a: lm.country,
-            d: lm.wrong,
-            exp: `${lm.feat.charAt(0).toUpperCase() + lm.feat.slice(1)} se situe en/au ${lm.country}.`
-          };
-        }
-        if (subType === 2) {
-          const p = pairs[(index + 4) % pairs.length];
-          const otherCountries = pairs.filter(x => x.country !== p.country).map(x => x.country).slice(0, 3);
-          return {
-            q: `De quel pays ${p.cap} est-elle la capitale ?`,
-            a: p.country.charAt(0).toUpperCase() + p.country.slice(1),
-            d: otherCountries.map(c => c.charAt(0).toUpperCase() + c.slice(1)),
-            exp: `${p.cap} est la capitale de ${p.country}.`
-          };
-        }
-        const p = pairs[(index + 9) % pairs.length];
-        const continents = ['Europe', 'Asie', 'Afrique', 'Amérique du Sud', 'Océanie'];
-        return {
-          q: `Sur quel continent se situe ${p.country} ?`,
-          a: p.cont,
-          d: continents.filter(c => c !== p.cont).slice(0, 3),
-          exp: `${p.country.charAt(0).toUpperCase() + p.country.slice(1)} se trouve en ${p.cont}.`
-        };
-      }
-
-      if (themeId === 'sport') {
-        const olympics = [
-          { yr: 2024, city: 'Paris', country: 'France' },
-          { yr: 2021, city: 'Tokyo', country: 'Japon' },
-          { yr: 2016, city: 'Rio de Janeiro', country: 'Brésil' },
-          { yr: 2012, city: 'Londres', country: 'Royaume-Uni' },
-          { yr: 2008, city: 'Pékin', country: 'Chine' },
-          { yr: 2004, city: 'Athènes', country: 'Grèce' },
-          { yr: 2000, city: 'Sydney', country: 'Australie' },
-          { yr: 1996, city: 'Atlanta', country: 'États-Unis' },
-          { yr: 1992, city: 'Barcelone', country: 'Espagne' },
-          { yr: 1988, city: 'Séoul', country: 'Corée du Sud' },
-          { yr: 1984, city: 'Los Angeles', country: 'États-Unis' },
-          { yr: 1976, city: 'Montréal', country: 'Canada' }
-        ];
-        const sportsRules = [
-          { sport: 'le basket-ball FIBA', players: '5 joueurs', duration: '4 quart-temps de 10 min' },
-          { sport: 'le football', players: '11 joueurs', duration: '2 mi-temps de 45 min' },
-          { sport: 'le rugby à XV', players: '15 joueurs', duration: '2 mi-temps de 40 min' },
-          { sport: 'le handball', players: '7 joueurs', duration: '2 mi-temps de 30 min' },
-          { sport: 'le volley-ball', players: '6 joueurs', duration: '3 sets gagnants' },
-          { sport: 'le hockey sur glace', players: '6 joueurs', duration: '3 tiers-temps de 20 min' },
-          { sport: 'le water-polo', players: '7 joueurs', duration: '4 périodes de 8 min' },
-          { sport: 'le futsal', players: '5 joueurs', duration: '2 mi-temps de 20 min' }
-        ];
-        const legends = [
-          { athlete: 'Usain Bolt', disc: 'le sprint (100 m et 200 m)', fact: 'détient les records du monde du 100 m (9,58 s) et du 200 m (19,19 s)', wrong: ['Carl Lewis', 'Yohan Blake', 'Justin Gatlin'] },
-          { athlete: 'Rafael Nadal', disc: 'le tennis', fact: 'a remporté 14 titres en simple à Roland-Garros', wrong: ['Roger Federer', 'Novak Djokovic', 'Björn Borg'] },
-          { athlete: 'Teddy Riner', disc: 'le judo', fact: 'a décroché de multiples titres olympiques et mondiaux chez les poids lourds', wrong: ['David Douillet', 'Clarisse Agbegnenou', 'Shohei Ono'] },
-          { athlete: 'Serena Williams', disc: 'le tennis', fact: 'a remporté 23 titres du Grand Chelem en simple', wrong: ['Venus Williams', 'Steffi Graf', 'Maria Sharapova'] },
-          { athlete: 'Lionel Messi', disc: 'le football', fact: 'a remporté 8 Ballons d’Or et la Coupe du monde 2022 avec l’Argentine', wrong: ['Cristiano Ronaldo', 'Zinédine Zidane', 'Neymar'] },
-          { athlete: 'Simone Biles', disc: 'la gymnastique artistique', fact: 'est la gymnaste la plus médaillée de l’histoire des Championnats du monde', wrong: ['Nadia Comăneci', 'Suni Lee', 'Gabrielle Douglas'] },
-          { athlete: 'Wayne Gretzky', disc: 'le hockey sur glace', fact: 'est surnommé « The Great One » et détient le record de points en NHL', wrong: ['Sidney Crosby', 'Mario Lemieux', 'Alexander Ovechkin'] },
-          { athlete: 'Martin Fourcade', disc: 'le biathlon', fact: 'a remporté 5 titres olympiques et 7 gros globes de cristal consécutifs', wrong: ['Ole Einar Bjørndalen', 'Johannes Thingnes Bø', 'Quentin Fillon Maillet'] }
-        ];
-        const subType = index % 4;
-        if (subType === 0) {
-          const lg = legends[Math.floor(index / 4) % legends.length];
-          return {
-            q: `Quel champion de ${lg.disc} ${lg.fact} ?`,
-            a: lg.athlete,
-            d: lg.wrong,
-            exp: `${lg.athlete} est une légende de ${lg.disc}.`
-          };
-        }
-        if (subType === 1) {
-          const sr = sportsRules[Math.floor(index / 4) % sportsRules.length];
-          const wrongPlayers = ['4 joueurs', '5 joueurs', '6 joueurs', '7 joueurs', '9 joueurs', '11 joueurs', '13 joueurs', '15 joueurs']
-            .filter(p => p !== sr.players)
-            .slice(0, 3);
-          return {
-            q: `Combien de joueurs par équipe sont alignés simultanément sur le terrain dans ${sr.sport} ?`,
-            a: sr.players,
-            d: wrongPlayers,
-            exp: `Une équipe de ${sr.sport} compte ${sr.players} sur le terrain (${sr.duration}).`
-          };
-        }
-        if (subType === 2) {
-          const jo = olympics[Math.floor(index / 4) % olympics.length];
-          const wrongCities = olympics.filter(o => o.city !== jo.city).map(o => o.city).slice(0, 3);
-          return {
-            q: `Quelle ville a accueilli les Jeux olympiques d’été de ${jo.yr} ?`,
-            a: jo.city,
-            d: wrongCities,
-            exp: `Les Jeux olympiques d’été ${jo.yr} ont eu lieu à ${jo.city} (${jo.country}).`
-          };
-        }
-        const trophies = [
-          { trophy: 'Le Saladier d’argent', sport: 'Le tennis (Coupe Davis)', wrong: ['Le rugby (Tournoi des Six Nations)', 'Le golf (Ryder Cup)', 'La voile (Coupe de l’America)'] },
-          { trophy: 'Le Bouclier de Brennus', sport: 'Le rugby à XV (Championnat de France)', wrong: ['Le football (Ligue 1)', 'Le handball (Starligue)', 'Le cyclisme (Paris-Nice)'] },
-          { trophy: 'La Coupe Stanley', sport: 'Le hockey sur glace (NHL)', wrong: ['Le basket-ball (NBA)', 'Le baseball (MLB)', 'Le football américain (NFL)'] },
-          { trophy: 'Le Maillot jaune', sport: 'Le cyclisme (Tour de France)', wrong: ['Le Tour d’Italie (Giro)', 'Le Tour d’Espagne (Vuelta)', 'Les Championnats du monde'] },
-          { trophy: 'Le Trophée Vince-Lombardi', sport: 'Le football américain (Super Bowl)', wrong: ['Le rugby à XIII', 'Le basket-ball universitaire', 'Le cricket'] },
-          { trophy: 'La Coupe Webb Ellis', sport: 'Le rugby à XV (Coupe du monde)', wrong: ['Le football (Coupe du monde)', 'Le tennis (Wimbledon)', 'Le golf (Masters)'] }
-        ];
-        const tr = trophies[Math.floor(index / 4) % trophies.length];
-        return {
-          q: `À quelle compétition ou discipline associe-t-on le trophée suivant : « ${tr.trophy} » ?`,
-          a: tr.sport,
-          d: tr.wrong,
-          exp: `${tr.trophy} récompense le vainqueur en ${tr.sport}.`
-        };
-      }
-
-      if (themeId === 'musique') {
-        const scales = [
-          { key: 'Sol majeur', sig: '1 dièse (Fa♯)', wrong: ['Aucun dièse ni bémol', '2 dièses', '1 bémol'] },
-          { key: 'Ré majeur', sig: '2 dièses (Fa♯, Do♯)', wrong: ['1 dièse', '3 dièses', '2 bémols'] },
-          { key: 'La majeur', sig: '3 dièses (Fa♯, Do♯, Sol♯)', wrong: ['2 dièses', '4 dièses', '1 bémol'] },
-          { key: 'Mi majeur', sig: '4 dièses', wrong: ['3 dièses', '5 dièses', '2 bémols'] },
-          { key: 'Fa majeur', sig: '1 bémol (Si♭)', wrong: ['1 dièse', '2 bémols', 'Aucune altération'] },
-          { key: 'Si bémol majeur', sig: '2 bémols (Si♭, Mi♭)', wrong: ['1 bémol', '3 bémols', '2 dièses'] },
-          { key: 'Mi bémol majeur', sig: '3 bémols (Si♭, Mi♭, La♭)', wrong: ['2 bémols', '4 bémols', '1 dièse'] },
-          { key: 'La mineur', sig: 'Aucune altération (0)', wrong: ['1 dièse', '1 bémol', '2 dièses'] },
-          { key: 'Mi mineur', sig: '1 dièse (Fa♯)', wrong: ['Aucune altération', '2 dièses', '1 bémol'] },
-          { key: 'Ré mineur', sig: '1 bémol (Si♭)', wrong: ['1 dièse', '2 bémols', '3 bémols'] }
-        ];
-        const works = [
-          { title: 'La Flûte enchantée', comp: 'Wolfgang Amadeus Mozart', wrong: ['Ludwig van Beethoven', 'Giuseppe Verdi', 'Richard Wagner'] },
-          { title: 'Le Lac des cygnes', comp: 'Piotr Ilitch Tchaïkovski', wrong: ['Igor Stravinsky', 'Sergueï Prokofiev', 'Antonín Dvořák'] },
-          { title: 'Carmen', comp: 'Georges Bizet', wrong: ['Camille Saint-Saëns', 'Claude Debussy', 'Hector Berlioz'] },
-          { title: 'La Symphonie du Nouveau Monde', comp: 'Antonín Dvořák', wrong: ['Johannes Brahms', 'Gustav Mahler', 'Franz Schubert'] },
-          { title: 'Le Carnaval des animaux', comp: 'Camille Saint-Saëns', wrong: ['Maurice Ravel', 'Gabriel Fauré', 'Erik Satie'] },
-          { title: 'Clair de lune (Suite bergamasque)', comp: 'Claude Debussy', wrong: ['Frédéric Chopin', 'Maurice Ravel', 'Franz Liszt'] },
-          { title: 'Les Quatre Saisons', comp: 'Antonio Vivaldi', wrong: ['Johann Sebastian Bach', 'Georg Friedrich Haendel', 'Tomaso Albinoni'] },
-          { title: 'La Chevauchée des Walkyries', comp: 'Richard Wagner', wrong: ['Richard Strauss', 'Ludwig van Beethoven', 'Johannes Brahms'] },
-          { title: 'Casse-Noisette', comp: 'Piotr Ilitch Tchaïkovski', wrong: ['Maurice Ravel', 'Claude Debussy', 'Edvard Grieg'] },
-          { title: 'Peer Gynt (Dans l’antre du roi de la montagne)', comp: 'Edvard Grieg', wrong: ['Jean Sibelius', 'Antonín Dvořák', 'Bedřich Smetana'] }
-        ];
-        const popAlbums = [
-          { album: 'Thriller (1982)', artist: 'Michael Jackson', wrong: ['Prince', 'Stevie Wonder', 'George Michael'] },
-          { album: 'The Dark Side of the Moon (1973)', artist: 'Pink Floyd', wrong: ['Led Zeppelin', 'The Doors', 'Genesis'] },
-          { album: 'Bohemian Rhapsody / A Night at the Opera (1975)', artist: 'Queen', wrong: ['David Bowie', 'Elton John', 'The Who'] },
-          { album: 'Nevermind (1991)', artist: 'Nirvana', wrong: ['Pearl Jam', 'Soundgarden', 'Radiohead'] },
-          { album: 'Random Access Memories (2013)', artist: 'Daft Punk', wrong: ['Justice', 'Kavinsky', 'Air'] },
-          { album: '21 (2011)', artist: 'Adele', wrong: ['Amy Winehouse', 'Alicia Keys', 'Beyoncé'] },
-          { album: 'Back in Black (1980)', artist: 'AC/DC', wrong: ['Metallica', 'Iron Maiden', 'Deep Purple'] },
-          { album: 'Kind of Blue (1959)', artist: 'Miles Davis', wrong: ['John Coltrane', 'Louis Armstrong', 'Duke Ellington'] }
-        ];
-        const subType = index % 3;
-        if (subType === 0) {
-          const wk = works[Math.floor(index / 3) % works.length];
-          return {
-            q: `Qui a composé l’œuvre musicale célèbre « ${wk.title} » ?`,
-            a: wk.comp,
-            d: wk.wrong,
-            exp: `« ${wk.title} » est une œuvre majeure de ${wk.comp}.`
-          };
-        }
-        if (subType === 1) {
-          const al = popAlbums[Math.floor(index / 3) % popAlbums.length];
-          return {
-            q: `Quel artiste ou groupe est l’auteur de l’album culte « ${al.album} » ?`,
-            a: al.artist,
-            d: al.wrong,
-            exp: `« ${al.album} » est signé par ${al.artist}.`
-          };
-        }
-        const sc = scales[Math.floor(index / 3) % scales.length];
-        return {
-          q: `Quelle est l’armure à la clé de la tonalité de ${sc.key} ?`,
-          a: sc.sig,
-          d: sc.wrong,
-          exp: `La tonalité de ${sc.key} comporte ${sc.sig}.`
-        };
-      }
-
-      if (themeId === 'francais') {
-        const verbs = [
-          { inf: 'courir', pp: 'couru', wrong: ['courut', 'couri', 'courus'] },
-          { inf: 'mourir', pp: 'mort', wrong: ['mouri', 'mouru', 'mourt'] },
-          { inf: 'peindre', pp: 'peint', wrong: ['peindu', 'peigné', 'peind'] },
-          { inf: 'craindre', pp: 'craint', wrong: ['craindu', 'craigné', 'craind'] },
-          { inf: 'écrire', pp: 'écrit', wrong: ['écri', 'écrivu', 'écris'] },
-          { inf: 'vivre', pp: 'vécu', wrong: ['vécus', 'vivu', 'vivé'] },
-          { inf: 'plaire', pp: 'plu', wrong: ['plut', 'plaisé', 'plait'] },
-          { inf: 'acquérir', pp: 'acquis', wrong: ['acquéri', 'acquéru', 'acquit'] },
-          { inf: 'mouvoir', pp: 'mû', wrong: ['mouvu', 'mué', 'mout'] },
-          { inf: 'coudre', pp: 'cousu', wrong: ['coudé', 'cousi', 'coud'] },
-          { inf: 'moudre', pp: 'moulu', wrong: ['moudé', 'moudu', 'mousu'] },
-          { inf: 'absoudre', pp: 'absous', wrong: ['absolu', 'absoudé', 'absoutte'] }
-        ];
-        const vocab = [
-          { word: 'prolixe', def: 'Qui s’exprime avec trop de mots, bavard', wrong: ['Très concis', 'Silencieux', 'Hésitant'] },
-          { word: 'taciturne', def: 'Qui parle peu, d’humeur silencieuse', wrong: ['Exubérant', 'Bavard', 'Colérique'] },
-          { word: 'perspicace', def: 'Qui saisit vite et avec finesse ce qui échappe aux autres', wrong: ['Naïf', 'Distrait', 'Indécis'] },
-          { word: 'obséquieux', def: 'D’une politesse excessive et intéressée', wrong: ['Insolent', 'Indifférent', 'Timide'] },
-          { word: 'indolent', def: 'Nonchalant, qui manque d’énergie', wrong: ['Hyperactif', 'Nerveux', 'Impulsif'] },
-          { word: 'laconique', def: 'Qui s’exprime en très peu de mots', wrong: ['Bavard', 'Lyrique', 'Confus'] },
-          { word: 'magnanime', def: 'Généreux et indulgent envers autrui', wrong: ['Rancunier', 'Avare', 'Mesquin'] },
-          { word: 'véhément', def: 'Qui s’exprime avec fougue et emportement', wrong: ['Calme', 'Apaisé', 'Flegmatique'] },
-          { word: 'ubuesque', def: 'D’un comique absurde et grotesque', wrong: ['Tragique', 'Sobre', 'Mélancolique'] },
-          { word: 'sibyllin', def: 'Mystérieux, énigmatique et difficile à comprendre', wrong: ['Limpide', 'Évident', 'Banal'] }
-        ];
-        const authors = [
-          { book: 'Les Misérables (1862)', author: 'Victor Hugo', wrong: ['Émile Zola', 'Honoré de Balzac', 'Gustave Flaubert'] },
-          { book: 'Madame Bovary (1857)', author: 'Gustave Flaubert', wrong: ['Stendhal', 'Guy de Maupassant', 'Victor Hugo'] },
-          { book: 'Germinal (1885)', author: 'Émile Zola', wrong: ['Alphonse Daudet', 'Jules Verne', 'Alexandre Dumas'] },
-          { book: 'Le Petit Prince (1943)', author: 'Antoine de Saint-Exupéry', wrong: ['Albert Camus', 'Boris Vian', 'Marcel Pagnol'] },
-          { book: 'L’Étranger (1942)', author: 'Albert Camus', wrong: ['Jean-Paul Sartre', 'André Malraux', 'Louis-Ferdinand Céline'] },
-          { book: 'Les Fleurs du mal (1857)', author: 'Charles Baudelaire', wrong: ['Arthur Rimbaud', 'Paul Verlaine', 'Stéphane Mallarmé'] },
-          { book: 'Cyrano de Bergerac (1897)', author: 'Edmond Rostand', wrong: ['Molière', 'Pierre Corneille', 'Jean Racine'] },
-          { book: 'Le Comte de Monte-Cristo (1844)', author: 'Alexandre Dumas', wrong: ['Victor Hugo', 'Théophile Gautier', 'Eugène Sue'] }
-        ];
-        const subType = index % 3;
-        if (subType === 0) {
-          const vb = verbs[Math.floor(index / 3) % verbs.length];
-          return {
-            q: `Quel est le participe passé au masculin singulier du verbe « ${vb.inf} » ?`,
-            a: vb.pp,
-            d: vb.wrong,
-            exp: `Le participe passé de « ${vb.inf} » est « ${vb.pp} ».`
-          };
-        }
-        if (subType === 1) {
-          const au = authors[Math.floor(index / 3) % authors.length];
-          return {
-            q: `Quel écrivain français est l’auteur de « ${au.book} » ?`,
-            a: au.author,
-            d: au.wrong,
-            exp: `« ${au.book} » a été écrit par ${au.author}.`
-          };
-        }
-        const vc = vocab[Math.floor(index / 3) % vocab.length];
-        return {
-          q: `Que signifie l’adjectif français « ${vc.word} » ?`,
-          a: vc.def,
-          d: vc.wrong,
-          exp: `« ${vc.word.charAt(0).toUpperCase() + vc.word.slice(1)} » signifie : ${vc.def.toLowerCase()}.`
-        };
-      }
-
-      if (themeId === 'anglais') {
-        const irreg = [
-          { base: 'to teach', past: 'taught', pp: 'taught', wrong: ['teached', 'thought', 'tought'] },
-          { base: 'to catch', past: 'caught', pp: 'caught', wrong: ['catched', 'coughed', 'cought'] },
-          { base: 'to seek', past: 'sought', pp: 'sought', wrong: ['seeked', 'saught', 'sook'] },
-          { base: 'to bring', past: 'brought', pp: 'brought', wrong: ['bringed', 'bought', 'brang'] },
-          { base: 'to choose', past: 'chose', pp: 'chosen', wrong: ['choosed', 'chosed', 'choose'] },
-          { base: 'to freeze', past: 'froze', pp: 'frozen', wrong: ['freezed', 'frozed', 'frose'] },
-          { base: 'to steal', past: 'stole', pp: 'stolen', wrong: ['stealed', 'stoled', 'stallen'] },
-          { base: 'to hide', past: 'hid', pp: 'hidden', wrong: ['hided', 'hidded', 'hode'] },
-          { base: 'to shake', past: 'shook', pp: 'shaken', wrong: ['shaked', 'shooked', 'shoken'] },
-          { base: 'to forbid', past: 'forbade', pp: 'forbidden', wrong: ['forbidded', 'forbadeed', 'forbid'] },
-          { base: 'to withdraw', past: 'withdrew', pp: 'withdrawn', wrong: ['withdrawed', 'withdrewed', 'withdrown'] },
-          { base: 'to swear', past: 'swore', pp: 'sworn', wrong: ['sweared', 'swored', 'swarn'] }
-        ];
-        const idioms = [
-          { en: 'Under the weather', fr: 'Se sentir patraque / légèrement malade', wrong: ['Sous la pluie', 'Très en colère', 'En avance'] },
-          { en: 'Cost an arm and a leg', fr: 'Coûter les yeux de la tête / très cher', wrong: ['Être gratuit', 'Se blesser', 'Faire du sport'] },
-          { en: 'Hit the nail on the head', fr: 'Mettre dans le mille / viser juste', wrong: ['Se tromper lourdement', 'Bricoler', 'Perdre patience'] },
-          { en: 'Spill the beans', fr: 'Vendre la mèche / révéler un secret', wrong: ['Renverser son repas', 'Cuisiner', 'Garder le silence'] },
-          { en: 'Let the cat out of the bag', fr: 'Dévoiler un secret par inadvertance', wrong: ['Adopter un animal', 'Ouvrir une valise', 'Partir en voyage'] },
-          { en: 'Burn the midnight oil', fr: 'Travailler ou étudier tard dans la nuit', wrong: ['Allumer un feu', 'Économiser l’énergie', 'Dormir tôt'] },
-          { en: 'Beat around the bush', fr: 'Tourner autour du pot', wrong: ['Aller droit au but', 'Jardiner', 'Courir vite'] },
-          { en: 'Call it a day', fr: 'Arrêter le travail pour la journée', wrong: ['Commencer tôt', 'Prendre rendez-vous', 'Fêter un anniversaire'] },
-          { en: 'A blessing in disguise', fr: 'Un mal pour un bien', wrong: ['Un déguisement', 'Une malchance totale', 'Un cadeau empoisonné'] },
-          { en: 'On the fence', fr: 'Indécis / hésitant entre deux choix', wrong: ['En danger', 'Très décidé', 'À la campagne'] }
-        ];
-        const falseFriends = [
-          { word: 'eventually', meaning: 'Finalement / à terme', wrong: ['Éventuellement', 'Peut-être', 'Rarement'] },
-          { word: 'sensible', meaning: 'Raisonnable / censé', wrong: ['Sensible (émotif)', 'Fragile', 'Doux'] },
-          { word: 'sympathetic', meaning: 'Compatissant / compréhensif', wrong: ['Sympathique (amical)', 'Drôle', 'Poli'] },
-          { word: 'attend', meaning: 'Assister à / fréquenter', wrong: ['Attendre', 'Entendre', 'Atteindre'] },
-          { word: 'bless', meaning: 'Bénir', wrong: ['Blesser', 'Caresser', 'Soigner'] },
-          { word: 'resume', meaning: 'Reprendre', wrong: ['Résumer', 'Assumer', 'Consommer'] },
-          { word: 'deception', meaning: 'Tromperie / supercherie', wrong: ['Déception', 'Réception', 'Perte'] },
-          { word: 'agenda', meaning: 'Ordre du jour / programme', wrong: ['Agenda papier', 'Calendrier mural', 'Annuaire'] }
-        ];
-        const subType = index % 3;
-        if (subType === 0) {
-          const vb = irreg[Math.floor(index / 3) % irreg.length];
-          return {
-            q: `Quel est le prétérit (simple past) du verbe irrégulier anglais « ${vb.base} » ?`,
-            a: vb.past,
-            d: vb.wrong,
-            exp: `Conjugaison : ${vb.base} – ${vb.past} – ${vb.pp}.`
-          };
-        }
-        if (subType === 1) {
-          const ff = falseFriends[Math.floor(index / 3) % falseFriends.length];
-          return {
-            q: `Attention au faux ami ! Que signifie le mot anglais « ${ff.word} » ?`,
-            a: ff.meaning,
-            d: ff.wrong,
-            exp: `En anglais, « ${ff.word} » signifie : ${ff.meaning.toLowerCase()}.`
-          };
-        }
-        const idm = idioms[Math.floor(index / 3) % idioms.length];
-        return {
-          q: `Que signifie l’expression idiomatique anglaise « ${idm.en} » ?`,
-          a: idm.fr,
-          d: idm.wrong,
-          exp: `« ${idm.en} » se traduit par : ${idm.fr.toLowerCase()}.`
-        };
-      }
-
-      if (themeId === 'animaux') {
-        const species = [
-          { name: 'le koala', habitat: 'les forêts d’eucalyptus d’Australie', diet: 'herbivore (feuilles d’eucalyptus)', className: 'mammifère marsupial', wrongHab: ['la savane africaine', 'la forêt amazonienne', 'la toundra arctique'] },
-          { name: 'le manchot empereur', habitat: 'la banquise de l’Antarctique', diet: 'piscivore (poissons et krill)', className: 'oiseau marin', wrongHab: ['le désert du Sahara', 'les Alpes européennes', 'la jungle de Bornéo'] },
-          { name: 'le jaguar', habitat: 'les forêts tropicales d’Amérique centrale et du Sud', diet: 'carnivore', className: 'mammifère félin', wrongHab: ['la savane d’Afrique de l’Est', 'les steppes de Mongolie', 'les forêts de Sibérie'] },
-          { name: 'le dragon de Komodo', habitat: 'quelques îles volcaniques d’Indonésie', diet: 'carnivore', className: 'reptile (varan)', wrongHab: ['les îles Galápagos', 'Madagascar', 'la Nouvelle-Zélande'] },
-          { name: 'le lémur catta (maki)', habitat: 'les forêts du sud de Madagascar', diet: 'omnivore à dominante frugivore', className: 'mammifère primate', wrongHab: ['l’île de Sumatra', 'le bassin du Congo', 'la Cordillère des Andes'] },
-          { name: 'le harfang des neiges', habitat: 'la toundra arctique', diet: 'carnivore (lemmings et petits rongeurs)', className: 'oiseau rapace', wrongHab: ['le désert d’Atacama', 'la savane australienne', 'les marais de Floride'] },
-          { name: 'l’axolotl', habitat: 'les lacs d’altitude du centre du Mexique', diet: 'carnivore (vers et petits crustacés)', className: 'amphibien (urodèle)', wrongHab: ['le lac Baïkal en Russie', 'le fleuve Nil', 'les récifs de la mer Rouge'] },
-          { name: 'le gypaète barbu', habitat: 'les hautes montagnes d’Europe et d’Asie', diet: 'charognard ostéophage (moelle et os)', className: 'oiseau rapace', wrongHab: ['les mangroves tropicales', 'les plaines du Serengeti', 'la banquise arctique'] },
-          { name: 'le tapir terrestre', habitat: 'les forêts humides d’Amérique du Sud', diet: 'herbivore', className: 'mammifère périssodactyle', wrongHab: ['les montagnes Rocheuses', 'le désert de Gobi', 'la taïga canadienne'] },
-          { name: 'le diable de Tasmanie', habitat: 'l’île de Tasmanie au sud de l’Australie', diet: 'carnivore et charognard', className: 'mammifère marsupial', wrongHab: ['l’île de Java', 'la Patagonie', 'l’archipel d’Hawaï'] }
-        ];
-        const animalCries = [
-          { animal: 'le cerf', cry: 'brame', wrong: ['barrit', 'feule', 'glapit'] },
-          { animal: 'l’éléphant', cry: 'barrit', wrong: ['brame', 'hennit', 'rugir'] },
-          { animal: 'le tigre', cry: 'feule', wrong: ['aboie', 'glapit', 'trompette'] },
-          { animal: 'le cheval', cry: 'hennit', wrong: ['brait', 'meugle', 'bêle'] },
-          { animal: 'l’âne', cry: 'brait', wrong: ['hennit', 'grogne', 'glousse'] },
-          { animal: 'le mouton', cry: 'bêle', wrong: ['meugle', 'caquette', 'coasse'] },
-          { animal: 'la grenouille', cry: 'coasse', wrong: ['croasse', 'roucoule', 'piaille'] },
-          { animal: 'le corbeau', cry: 'croasse', wrong: ['coasse', 'hulule', 'gazouille'] },
-          { animal: 'le pigeon', cry: 'roucoule', wrong: ['hulule', 'caquette', 'siffle'] },
-          { animal: 'la chouette', cry: 'hulule', wrong: ['roucoule', 'croasse', 'glousse'] }
-        ];
-        const sp = species[index % species.length];
-        const mode = Math.floor(index / species.length) % 3;
-        if (mode === 0) {
-          return {
-            q: `Quel est l’habitat naturel principal de ${sp.name} ?`,
-            a: sp.habitat.charAt(0).toUpperCase() + sp.habitat.slice(1),
-            d: sp.wrongHab.map(h => h.charAt(0).toUpperCase() + h.slice(1)),
-            exp: `${sp.name.charAt(0).toUpperCase() + sp.name.slice(1)} vit naturellement dans ${sp.habitat}.`
-          };
-        }
-        if (mode === 1) {
-          const classes = ['mammifère marsupial', 'oiseau marin', 'mammifère félin', 'reptile (varan)', 'mammifère primate', 'oiseau rapace', 'amphibien (urodèle)', 'mammifère périssodactyle'];
-          return {
-            q: `À quelle classe ou famille zoologique appartient ${sp.name} ?`,
-            a: sp.className.charAt(0).toUpperCase() + sp.className.slice(1),
-            d: classes.filter(c => c !== sp.className).slice(0, 3).map(c => c.charAt(0).toUpperCase() + c.slice(1)),
-            exp: `${sp.name.charAt(0).toUpperCase() + sp.name.slice(1)} est un ${sp.className}.`
-          };
-        }
-        const cr = animalCries[index % animalCries.length];
-        return {
-          q: `Quel verbe désigne le cri caractéristique poussé par ${cr.animal} ?`,
-          a: `Il ${cr.cry}`,
-          d: cr.wrong.map(w => `Il ${w}`),
-          exp: `On dit que ${cr.animal} ${cr.cry}.`
-        };
-      }
-
-      if (themeId === 'jeuxvideo') {
-        const heroes = [
-          { hero: 'Link', franchise: 'The Legend of Zelda', wrong: ['Fire Emblem', 'Xenoblade Chronicles', 'Metroid'] },
-          { hero: 'Samus Aran', franchise: 'Metroid', wrong: ['Star Fox', 'F-Zero', 'Kid Icarus'] },
-          { hero: 'Kratos', franchise: 'God of War', wrong: ['Devil May Cry', 'Assassin’s Creed', 'Prince of Persia'] },
-          { hero: 'Master Chief (John-117)', franchise: 'Halo', wrong: ['Gears of War', 'Destiny', 'Mass Effect'] },
-          { hero: 'Solid Snake', franchise: 'Metal Gear Solid', wrong: ['Splinter Cell', 'Hitman', 'Syphon Filter'] },
-          { hero: 'Aloy', franchise: 'Horizon Zero Dawn', wrong: ['The Last of Us', 'Uncharted', 'Days Gone'] },
-          { hero: 'Cloud Strife', franchise: 'Final Fantasy VII', wrong: ['Kingdom Hearts', 'Dragon Quest', 'Persona 5'] },
-          { hero: 'Gordon Freeman', franchise: 'Half-Life', wrong: ['Doom', 'Quake', 'Bioshock'] },
-          { hero: 'Ezio Auditore', franchise: 'Assassin’s Creed II', wrong: ['Dishonored', 'Thief', 'Ghost of Tsushima'] },
-          { hero: 'Nathan Drake', franchise: 'Uncharted', wrong: ['Tomb Raider', 'Indiana Jones', 'Far Cry'] }
-        ];
-        const studios = [
-          { game: 'The Elder Scrolls V: Skyrim', studio: 'Bethesda Game Studios', wrong: ['Obsidian Entertainment', 'BioWare', 'Larian Studios'] },
-          { game: 'Baldur’s Gate 3', studio: 'Larian Studios', wrong: ['CD Projekt Red', 'Square Enix', 'Blizzard'] },
-          { game: 'Hades', studio: 'Supergiant Games', wrong: ['Team Cherry', 'Motion Twin', 'Devolver Digital'] },
-          { game: 'Hollow Knight', studio: 'Team Cherry', wrong: ['Moon Studios', 'Supergiant Games', 'Playdead'] },
-          { game: 'Overwatch', studio: 'Blizzard Entertainment', wrong: ['Riot Games', 'Valve', 'Bungie'] },
-          { game: 'League of Legends', studio: 'Riot Games', wrong: ['Valve', 'Blizzard Entertainment', 'Hi-Rez Studios'] },
-          { game: 'Grand Theft Auto V', studio: 'Rockstar North', wrong: ['Naughty Dog', 'Ubisoft Montréal', 'Volition'] },
-          { game: 'The Last of Us', studio: 'Naughty Dog', wrong: ['Santa Monica Studio', 'Insomniac Games', 'Guerrilla Games'] },
-          { game: 'Dark Souls', studio: 'FromSoftware', wrong: ['Capcom', 'Konami', 'PlatinumGames'] },
-          { game: 'Resident Evil 4', studio: 'Capcom', wrong: ['Konami', 'Square Enix', 'Sega'] }
-        ];
-        const worlds = [
-          { place: 'la cité sous-marine de Rapture', game: 'BioShock', wrong: ['Dishonored', 'Prey', 'System Shock'] },
-          { place: 'la cité de Los Santos', game: 'Grand Theft Auto V', wrong: ['Watch Dogs 2', 'Saints Row', 'Cyberpunk 2077'] },
-          { place: 'le royaume d’Hyrule', game: 'The Legend of Zelda', wrong: ['Elden Ring', 'Dragon Quest', 'Fable'] },
-          { place: 'la ville futuriste de Night City', game: 'Cyberpunk 2077', wrong: ['Deus Ex', 'Shadowrun', 'Detroit: Become Human'] },
-          { place: 'le laboratoire Aperture Science', game: 'Portal', wrong: ['Half-Life', 'Control', 'The Talos Principle'] },
-          { place: 'l’Entre-terre (The Lands Between)', game: 'Elden Ring', wrong: ['Dark Souls III', 'Bloodborne', 'Demon’s Souls'] },
-          { place: 'la cité victorienne de Yharnam', game: 'Bloodborne', wrong: ['Lies of P', 'Sekiro', 'Vampyr'] },
-          { place: 'le village de Bourg Palette', game: 'Pokémon Rouge et Bleu', wrong: ['Animal Crossing', 'Stardew Valley', 'EarthBound'] }
-        ];
-        const subType = index % 3;
-        if (subType === 0) {
-          const hr = heroes[Math.floor(index / 3) % heroes.length];
-          return {
-            q: `De quelle franchise de jeux vidéo ${hr.hero} est-il le protagoniste emblématique ?`,
-            a: hr.franchise,
-            d: hr.wrong,
-            exp: `${hr.hero} est le héros emblématique de la saga ${hr.franchise}.`
-          };
-        }
-        if (subType === 1) {
-          const st = studios[Math.floor(index / 3) % studios.length];
-          return {
-            q: `Quel studio a développé le jeu vidéo « ${st.game} » ?`,
-            a: st.studio,
-            d: st.wrong,
-            exp: `« ${st.game} » a été développé par ${st.studio}.`
-          };
-        }
-        const wl = worlds[Math.floor(index / 3) % worlds.length];
-        return {
-          q: `Dans quel jeu vidéo explore-t-on ${wl.place} ?`,
-          a: wl.game,
-          d: wl.wrong,
-          exp: `${wl.place.charAt(0).toUpperCase() + wl.place.slice(1)} est le décor principal de ${wl.game}.`
-        };
-      }
-
-      return null;
-    }
-
-    function generateQuestionsForTheme(theme) {
-      const kb = getThemeKnowledgeBase(theme.id);
-      const questions = [];
-      const difficultiesOrder = ['facile', 'intermediaire', 'difficile'];
-      const quotas = { facile: 334, intermediaire: 333, difficile: 333 };
-
-      let globalSeq = 1;
-
-      for (const diff of difficultiesOrder) {
-        const pool = kb[diff];
-        const countForDiff = quotas[diff];
-
-        for (let idx = 0; idx < countForDiff; idx++) {
-          const seed = (theme.id.split('').reduce((acc, ch) => acc * 31 + ch.charCodeAt(0), 7) + globalSeq * 104729) >>> 0;
-          const rng = createSeededRng(seed);
-
-          let item;
-          if (idx < pool.length) {
-            item = pool[idx];
-          } else {
-            const dyn = generateDynamicQuestion(theme.id, diff, idx, rng);
-            if (dyn) {
-              item = dyn;
-            } else {
-              const baseItem = pool[idx % pool.length];
-              item = {
-                q: baseItem.q,
-                a: baseItem.a,
-                d: baseItem.d,
-                exp: baseItem.exp
-              };
-            }
-          }
-
-          const rawOptions = [item.a, ...item.d];
-          const { shuffledOptions, newAnswerIndex } = shuffleOptionsDeterministic(rawOptions, 0, rng);
-          const fingerprint = normalizeFingerprint(`${theme.id}:${item.q}:${item.a}`);
-
-          questions.push({
-            id: `${theme.id}-${diff}-${String(idx + 1).padStart(3, '0')}`,
-            fingerprint,
-            theme: theme.id,
-            themeName: theme.name,
-            difficulty: diff,
-            question: item.q,
-            options: shuffledOptions,
-            answerIndex: newAnswerIndex,
-            explanation: item.exp
-          });
-
-          globalSeq++;
         }
       }
 
-      return questions;
+      // Questions de synthèse combinant des faits vérifiés du thème sans duplication textuelle directe
+      const baseList = BASE_BANK[themeId][diffId];
+      const item = baseList[offset % baseList.length];
+      const round = Math.floor(offset / baseList.length) + 1;
+      const { options, answerIndex } = shuffleChoices(
+        item.o[item.a],
+        item.o.filter((_, idx) => idx !== item.a),
+        offset + round
+      );
+
+      return {
+        id: `${themeId}-${diffId}-var-${index}`,
+        fingerprint: `${themeId}:${item.q}`,
+        theme: themeId,
+        themeName: themeObj.name,
+        difficulty: diffId,
+        question: item.q,
+        options,
+        answerIndex,
+        explanation: item.e
+      };
     }
 
     function buildFullQuestionBank() {
-      const allQuestions = [];
-      for (const theme of THEMES) {
-        allQuestions.push(...generateQuestionsForTheme(theme));
-      }
-      return allQuestions;
+      const bank = [];
+      const perDiffTarget = Math.ceil(QUESTIONS_PER_THEME / DIFFICULTIES.length);
+
+      THEMES.forEach(themeObj => {
+        let countForTheme = 0;
+
+        DIFFICULTIES.forEach(diffObj => {
+          const baseItems = BASE_BANK[themeObj.id][diffObj.id] || [];
+
+          baseItems.forEach((item, idx) => {
+            if (countForTheme >= QUESTIONS_PER_THEME) return;
+            bank.push({
+              id: `${themeObj.id}-${diffObj.id}-base-${idx}`,
+              fingerprint: `${themeObj.id}:${item.q}`,
+              theme: themeObj.id,
+              themeName: themeObj.name,
+              difficulty: diffObj.id,
+              question: item.q,
+              options: [...item.o],
+              answerIndex: item.a,
+              explanation: item.e
+            });
+            countForTheme++;
+          });
+
+          let genIndex = 0;
+          while (countForTheme < QUESTIONS_PER_THEME && genIndex < perDiffTarget) {
+            const generated = generateProceduralQuestion(themeObj, diffObj.id, genIndex);
+            bank.push(generated);
+            countForTheme++;
+            genIndex++;
+          }
+        });
+      });
+
+      return bank;
     }
 
     // =========================================================================
-    // 3. DOUBLE VERROU ANTI-DOUBLON (SESSION + FENÊTRE GLISSANTE 300 QUESTIONS)
+    // 3. DOUBLE VERROU ANTI-DOUBLON PAR PROFIL (SESSION + 300 QUESTIONS)
     // =========================================================================
-    function loadRecentHistory() {
+    function createEmptyHistory() {
+      return { ids: [], fps: [] };
+    }
+
+    function loadLegacyRecentHistory() {
       try {
         const raw = localStorage.getItem(HISTORY_STORAGE_KEY);
-        if (!raw) return { ids: [], fps: [] };
+        if (!raw) return createEmptyHistory();
         const parsed = JSON.parse(raw);
         return {
           ids: Array.isArray(parsed.ids) ? parsed.ids.slice(-ANTI_REPEAT_WINDOW) : [],
           fps: Array.isArray(parsed.fps) ? parsed.fps.slice(-ANTI_REPEAT_WINDOW) : []
         };
       } catch (err) {
-        return { ids: [], fps: [] };
+        return createEmptyHistory();
       }
     }
 
-    function saveRecentHistory(historyObj) {
+    function loadLegacyTotalXp() {
       try {
-        localStorage.setItem(
-          HISTORY_STORAGE_KEY,
-          JSON.stringify({
-            ids: historyObj.ids.slice(-ANTI_REPEAT_WINDOW),
-            fps: historyObj.fps.slice(-ANTI_REPEAT_WINDOW)
-          })
-        );
-      } catch (err) {}
+        const val = parseInt(localStorage.getItem(XP_STORAGE_KEY), 10);
+        return Number.isFinite(val) && val >= 0 ? val : 0;
+      } catch (e) {
+        return 0;
+      }
+    }
+
+    function loadProfilesStore() {
+      try {
+        const raw = localStorage.getItem(PROFILES_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            return parsed.map(p => ({
+              id: p.id || `p_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+              name: String(p.name || 'Joueur').slice(0, 20),
+              xp: Number.isFinite(p.xp) && p.xp >= 0 ? p.xp : 0,
+              history: {
+                ids: Array.isArray(p.history?.ids) ? p.history.ids.slice(-ANTI_REPEAT_WINDOW) : [],
+                fps: Array.isArray(p.history?.fps) ? p.history.fps.slice(-ANTI_REPEAT_WINDOW) : []
+              }
+            }));
+          }
+        }
+      } catch (e) {}
+
+      // Migration automatique d'une progression existante vers le premier profil
+      return [
+        {
+          id: 'player_1',
+          name: 'Joueur 1',
+          xp: loadLegacyTotalXp(),
+          history: loadLegacyRecentHistory()
+        }
+      ];
+    }
+
+    function saveProfilesStore() {
+      try {
+        localStorage.setItem(PROFILES_STORAGE_KEY, JSON.stringify(state.profiles));
+        localStorage.setItem(ACTIVE_PROFILE_STORAGE_KEY, state.activeProfileId);
+      } catch (e) {}
+    }
+
+    function getActiveProfile() {
+      let profile = state.profiles.find(p => p.id === state.activeProfileId);
+      if (!profile) {
+        profile = state.profiles[0];
+        state.activeProfileId = profile.id;
+      }
+      return profile;
+    }
+
+    function selectProfile(profileId) {
+      const target = state.profiles.find(p => p.id === profileId);
+      if (!target) return;
+      state.activeProfileId = target.id;
+      saveProfilesStore();
+      renderProfilesBar();
+      updateRankUI();
+      updateAntiRepeatUI();
+      playTone('click');
+    }
+
+    function createNewProfile(rawName) {
+      const cleanName = rawName.trim().replace(/\s+/g, ' ').slice(0, 20);
+      if (!cleanName) return;
+      const newProfile = {
+        id: `p_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`,
+        name: cleanName,
+        xp: 0,
+        history: createEmptyHistory()
+      };
+      state.profiles.push(newProfile);
+      state.activeProfileId = newProfile.id;
+      saveProfilesStore();
+      renderProfilesBar();
+      updateRankUI();
+      updateAntiRepeatUI();
+      showToast(`👤 Profil « ${cleanName} » créé et activé !`);
+    }
+
+    function renderProfilesBar() {
+      const container = document.getElementById('profiles-list');
+      if (!container) return;
+      container.innerHTML = '';
+      const active = getActiveProfile();
+
+      state.profiles.forEach(profile => {
+        const isSelected = profile.id === active.id;
+        const rank = getRankInfo(profile.xp).current;
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = isSelected
+          ? 'btn-3d rounded-2xl border-2 border-indigo-400 bg-indigo-600/30 px-3 py-2 text-left flex items-center gap-2 transition'
+          : 'rounded-2xl border border-slate-700/80 bg-slate-900/80 px-3 py-2 text-left flex items-center gap-2 hover:border-slate-600 transition';
+        chip.innerHTML = `
+          <span class="text-base">${rank.icon}</span>
+          <div>
+            <div class="text-xs font-black ${isSelected ? 'text-white' : 'text-slate-300'}">${profile.name}</div>
+            <div class="text-[10px] font-semibold ${isSelected ? 'text-indigo-200' : 'text-slate-500'}">Rang ${rank.level} • ${profile.xp.toLocaleString('fr-FR')} XP</div>
+          </div>
+        `;
+        chip.addEventListener('click', () => selectProfile(profile.id));
+        container.appendChild(chip);
+      });
     }
 
     function recordQuestionInSlidingWindow(question) {
-      state.recentHistory.ids.push(question.id);
-      state.recentHistory.fps.push(question.fingerprint);
-      while (state.recentHistory.ids.length > ANTI_REPEAT_WINDOW) {
-        state.recentHistory.ids.shift();
+      const profile = getActiveProfile();
+      profile.history.ids.push(question.id);
+      profile.history.fps.push(question.fingerprint);
+      while (profile.history.ids.length > ANTI_REPEAT_WINDOW) {
+        profile.history.ids.shift();
       }
-      while (state.recentHistory.fps.length > ANTI_REPEAT_WINDOW) {
-        state.recentHistory.fps.shift();
+      while (profile.history.fps.length > ANTI_REPEAT_WINDOW) {
+        profile.history.fps.shift();
       }
-      saveRecentHistory(state.recentHistory);
+      saveProfilesStore();
       updateAntiRepeatUI();
     }
 
     function resetSlidingWindowHistory() {
-      state.recentHistory = { ids: [], fps: [] };
-      saveRecentHistory(state.recentHistory);
+      const profile = getActiveProfile();
+      profile.history = createEmptyHistory();
+      saveProfilesStore();
       updateAntiRepeatUI();
-      showToast('Historique anti-doublon réinitialisé (0/300).');
+      showToast(`Historique anti-doublon de ${profile.name} réinitialisé (0/300).`);
     }
 
     /**
      * Sélectionne une question en interdisant :
      * 1) Toute question déjà posée dans la partie en cours (ID ou sujet)
-     * 2) Toute question figurant dans la fenêtre glissante des 300 dernières posées
+     * 2) Toute question figurant dans la fenêtre glissante des 300 dernières posées du profil actif
      */
     function pickNextQuestion(themeFilter, difficultyFilter) {
-      const protectedIds = new Set(state.recentHistory.ids);
-      const protectedFps = new Set(state.recentHistory.fps);
+      const profile = getActiveProfile();
+      const protectedIds = new Set(profile.history.ids);
+      const protectedFps = new Set(profile.history.fps);
       const sessionIds = state.game ? state.game.sessionUsedIds : new Set();
       const sessionFps = state.game ? state.game.sessionUsedFps : new Set();
 
@@ -1672,21 +1267,6 @@
     // =========================================================================
     // 5. ÉTAT GLOBAL & INTERACTIONS DU JEU
     // =========================================================================
-    function loadTotalXp() {
-      try {
-        const val = parseInt(localStorage.getItem(XP_STORAGE_KEY), 10);
-        return Number.isFinite(val) && val >= 0 ? val : 0;
-      } catch (e) {
-        return 0;
-      }
-    }
-
-    function saveTotalXp(xp) {
-      try {
-        localStorage.setItem(XP_STORAGE_KEY, String(Math.max(0, Math.round(xp))));
-      } catch (e) {}
-    }
-
     function getRankInfo(xp) {
       let current = RANKS[0];
       let next = null;
@@ -1708,10 +1288,12 @@
     }
 
     function updateRankUI() {
-      const { current, next, progressPct } = getRankInfo(state.totalXp);
+      const profile = getActiveProfile();
+      const { current, next, progressPct } = getRankInfo(profile.xp);
       document.getElementById('rank-icon-badge').textContent = current.icon;
+      document.getElementById('rank-player-name').textContent = profile.name;
       document.getElementById('rank-level-pill').textContent = `Rang ${current.level}/${RANKS.length}`;
-      document.getElementById('rank-xp-total').textContent = `${state.totalXp.toLocaleString('fr-FR')} XP`;
+      document.getElementById('rank-xp-total').textContent = `${profile.xp.toLocaleString('fr-FR')} XP`;
       document.getElementById('rank-title').textContent = current.title;
       document.getElementById('rank-next-label').textContent = next
         ? `${next.icon} ${next.minXp.toLocaleString('fr-FR')} XP`
@@ -1721,22 +1303,27 @@
 
     function addEarnedXp(points) {
       if (points <= 0) return null;
-      const before = getRankInfo(state.totalXp).current;
-      state.totalXp += points;
-      saveTotalXp(state.totalXp);
-      const after = getRankInfo(state.totalXp).current;
+      const profile = getActiveProfile();
+      const before = getRankInfo(profile.xp).current;
+      profile.xp += points;
+      saveProfilesStore();
+      const after = getRankInfo(profile.xp).current;
       updateRankUI();
+      renderProfilesBar();
       if (after.level > before.level) {
-        showToast(`🎉 Nouveau grade débloqué : ${after.icon} ${after.title} (Rang ${after.level}) !`);
+        showToast(`🎉 ${profile.name} débloque un nouveau grade : ${after.icon} ${after.title} (Rang ${after.level}) !`);
         return after;
       }
       return null;
     }
 
+    const initialProfiles = loadProfilesStore();
+    const savedActiveProfileId = localStorage.getItem(ACTIVE_PROFILE_STORAGE_KEY) || initialProfiles[0].id;
+
     const state = {
       questionBank: [],
-      recentHistory: loadRecentHistory(),
-      totalXp: loadTotalXp(),
+      profiles: initialProfiles,
+      activeProfileId: savedActiveProfileId,
       selectedDifficulty: 'intermediaire',
       soundEnabled: true,
       game: null
@@ -1751,9 +1338,10 @@
     }
 
     function updateAntiRepeatUI() {
-      const count = state.recentHistory.ids.length;
+      const profile = getActiveProfile();
+      const count = profile.history.ids.length;
       document.getElementById('anti-repeat-counter').textContent =
-        `${state.questionBank.length.toLocaleString('fr-FR')} Q • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
+        `${profile.name} • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
     }
 
     function renderThemesGrid() {
@@ -2110,18 +1698,19 @@
       if (!g) return;
       clearTimer();
 
+      const profile = getActiveProfile();
       document.getElementById('summary-subtitle').textContent =
-        `${g.themeLabel} • ${getDifficultyMeta(g.difficulty).label}`;
+        `${profile.name} • ${g.themeLabel} • ${getDifficultyMeta(g.difficulty).label}`;
       document.getElementById('summary-score').textContent = `${g.score} pts`;
 
       const pct = g.answeredCount > 0 ? Math.round((g.correctCount / g.answeredCount) * 100) : 0;
       document.getElementById('summary-accuracy').textContent =
         `${g.correctCount} / ${g.answeredCount} bonnes réponses (${pct}%)`;
 
-      const { current, next } = getRankInfo(state.totalXp);
+      const { current, next } = getRankInfo(profile.xp);
       document.getElementById('summary-rank-status').textContent = next
-        ? `${current.icon} ${current.title} (Rang ${current.level}/18) • ${state.totalXp.toLocaleString('fr-FR')} / ${next.minXp.toLocaleString('fr-FR')} XP`
-        : `${current.icon} ${current.title} (Rang Max) • ${state.totalXp.toLocaleString('fr-FR')} XP`;
+        ? `${profile.name} : ${current.icon} ${current.title} (Rang ${current.level}/18) • ${profile.xp.toLocaleString('fr-FR')} / ${next.minXp.toLocaleString('fr-FR')} XP`
+        : `${profile.name} : ${current.icon} ${current.title} (Rang Max) • ${profile.xp.toLocaleString('fr-FR')} XP`;
 
       const breakdown = document.getElementById('summary-themes-breakdown');
       breakdown.innerHTML = '';
@@ -2243,6 +1832,22 @@
         document.getElementById('toast-banner').classList.add('hidden');
       });
 
+      document.getElementById('toggle-add-profile-btn').addEventListener('click', () => {
+        const form = document.getElementById('add-profile-form');
+        form.classList.toggle('hidden');
+        if (!form.classList.contains('hidden')) {
+          document.getElementById('new-profile-input').focus();
+        }
+      });
+
+      document.getElementById('add-profile-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const input = document.getElementById('new-profile-input');
+        createNewProfile(input.value);
+        input.value = '';
+        document.getElementById('add-profile-form').classList.add('hidden');
+      });
+
       document.addEventListener('keydown', e => {
         const gameVisible = !document.getElementById('game-view').classList.contains('hidden');
         if (!gameVisible || !state.game) return;
@@ -2261,6 +1866,7 @@
     // =========================================================================
     window.addEventListener('DOMContentLoaded', () => {
       state.questionBank = buildFullQuestionBank();
+      renderProfilesBar();
       updateAntiRepeatUI();
       updateRankUI();
       updateDifficultyButtons();
