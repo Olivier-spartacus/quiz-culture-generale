@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#0f172a" />
   <title>Culture Quiz — 75 000 Questions &amp; 15 Thèmes</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -268,14 +269,14 @@
         </div>
 
         <!-- Modes rapides -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4 pt-4 border-t border-slate-800/80">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4 pt-4 border-t border-slate-800/80">
           <button id="btn-start-mix" type="button"
             class="flex items-center justify-between p-3.5 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white shadow-lg shadow-indigo-600/20 transition-all active:scale-[0.99]">
             <div class="flex items-center gap-3 text-left">
               <span class="text-2xl">🎲</span>
               <div>
-                <div class="font-black text-sm sm:text-base">Mode Mixte Aléatoire</div>
-                <div class="text-xs text-indigo-100/85">Mélange surprise parmi les 15 rubriques</div>
+                <div class="font-black text-sm">Mode Mixte</div>
+                <div class="text-[11px] text-indigo-100/85">15 rubriques surprise</div>
               </div>
             </div>
             <span class="font-black text-lg">→</span>
@@ -292,14 +293,26 @@
             </div>
             <span class="font-black text-lg">→</span>
           </button>
+
+          <button id="btn-open-party-setup" type="button"
+            class="sm:col-span-2 flex items-center justify-between p-3.5 rounded-xl bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-400 hover:to-rose-400 text-white shadow-lg shadow-orange-500/20 transition-all active:scale-[0.99]">
+            <div class="flex items-center gap-3 text-left">
+              <span class="text-2xl">📱🎭</span>
+              <div>
+                <div class="font-black text-sm sm:text-base">Soirée Pièges Multijoueur — Chacun son téléphone (ou 1 écran)</div>
+                <div class="text-xs text-amber-50/90">Crée un salon avec QR Code / Code à 4 lettres : choisis 1 piège parmi 3 questions et valide ta réponse pour piéger ton ami !</div>
+              </div>
+            </div>
+            <span class="font-black text-lg">→</span>
+          </button>
         </div>
       </div>
 
       <!-- Grille des 15 thématiques -->
       <div class="space-y-3">
         <div class="flex items-center justify-between">
-          <h2 id="themes-section-title" class="text-sm sm:text-base font-black uppercase tracking-wider text-slate-200">
-            Choisir une rubrique (questions 100 % uniques)
+          <h2 id="themes-section-title" class="text-xs sm:text-sm font-black uppercase tracking-wider text-slate-300">
+            Choisir une rubrique (4 500 questions 100 % uniques)
           </h2>
           <span class="text-xs font-semibold text-slate-400">15 thèmes</span>
         </div>
@@ -307,147 +320,123 @@
       </div>
     </section>
 
-    <!-- ==================== VUE 2 : JEU EN COURS ==================== -->
+    <!-- ==================== VUE 2 : JEU EN COURS (SOLO) ==================== -->
     <section id="view-game" class="hidden space-y-4 animate-pop">
-      <!-- Barre HUD supérieure de partie -->
-      <div class="glass-panel rounded-2xl p-3 sm:p-4 flex items-center justify-between gap-2">
-        <button id="btn-quit-game" type="button"
-          class="px-3 py-1.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-xs font-bold text-slate-300 border border-slate-700/80">
-          ← Quitter
-        </button>
+      <!-- Barre HUD supérieure -->
+      <div class="glass-panel rounded-2xl p-3 sm:p-4 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <button id="btn-quit-game" type="button"
+            class="px-3 py-1.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-xs font-bold text-slate-300 border border-slate-700/80">
+            ← Quitter
+          </button>
 
-        <div class="flex items-center gap-2 sm:gap-4">
-          <div class="text-center">
-            <div class="text-[10px] font-bold uppercase text-slate-400">Question</div>
-            <div id="hud-progress" class="text-xs sm:text-sm font-black text-white">1 / 10</div>
+          <div class="flex items-center gap-2 sm:gap-4">
+            <div class="text-center">
+              <div class="text-[10px] font-bold uppercase text-slate-400">Question</div>
+              <div id="hud-progress" class="text-xs sm:text-sm font-black text-white">1 / 10</div>
+            </div>
+            <div class="text-center">
+              <div class="text-[10px] font-bold uppercase text-slate-400">Score</div>
+              <div id="hud-score" class="text-xs sm:text-sm font-black text-amber-400">0 pts</div>
+            </div>
+            <div class="text-center">
+              <div class="text-[10px] font-bold uppercase text-slate-400">Série</div>
+              <div id="hud-streak" class="text-xs sm:text-sm font-black text-emerald-400">🔥 0</div>
+            </div>
           </div>
 
-          <div class="h-6 w-px bg-slate-800"></div>
-
-          <div class="text-center">
-            <div class="text-[10px] font-bold uppercase text-slate-400">Score</div>
-            <div id="hud-score" class="text-xs sm:text-sm font-black text-amber-400">0 pts</div>
-          </div>
-
-          <div class="h-6 w-px bg-slate-800"></div>
-
-          <div class="text-center">
-            <div class="text-[10px] font-bold uppercase text-slate-400">Série</div>
-            <div id="hud-streak" class="text-xs sm:text-sm font-black text-orange-400">🔥 0</div>
+          <div id="hud-timer-box"
+            class="flex h-9 min-w-[52px] items-center justify-center rounded-xl bg-slate-800 px-3 text-xs sm:text-sm font-black text-emerald-400 border border-slate-700/80">
+            30s
           </div>
         </div>
 
-        <div id="hud-timer-box" class="flex h-9 min-w-[52px] items-center justify-center rounded-xl bg-slate-800 px-3 text-xs sm:text-sm font-black text-emerald-400 border border-slate-700/80">
-          30s
+        <div class="w-full h-1.5 rounded-full bg-slate-950 overflow-hidden">
+          <div id="game-progress-bar" class="h-full bg-indigo-500 transition-all duration-300" style="width: 10%"></div>
         </div>
       </div>
 
-      <!-- Barre de progression de la session -->
-      <div class="w-full h-2 rounded-full bg-slate-900 overflow-hidden border border-slate-800/80">
-        <div id="game-progress-bar" class="h-full bg-gradient-to-r from-indigo-500 to-emerald-400 transition-all duration-300" style="width: 10%"></div>
-      </div>
+      <!-- Carte Question + 4 Choix + Jokers -->
+      <div id="question-card" class="glass-panel rounded-3xl p-5 sm:p-7 shadow-2xl relative overflow-hidden space-y-5">
+        <div id="question-watermark" class="pointer-events-none absolute -right-4 -bottom-6 text-8xl opacity-[0.07] select-none">🧠</div>
 
-      <!-- Carte Question avec habillage thématique -->
-      <div id="question-card" class="relative overflow-hidden glass-panel rounded-3xl p-5 sm:p-7 shadow-2xl border transition-colors duration-300">
-        <!-- Filigrane icône thématique géante -->
-        <div id="question-watermark" class="pointer-events-none select-none absolute -right-4 -bottom-6 text-[110px] sm:text-[140px] opacity-[0.07] leading-none">
-          🌍
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span id="question-theme-badge" class="px-3 py-1 rounded-full text-xs font-extrabold border">🌍 Thème</span>
+          <span id="question-diff-badge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase bg-slate-900 text-slate-300 border border-slate-700/80">Moyen</span>
         </div>
 
-        <!-- En-tête de la question (Badge thème + Difficulté) -->
-        <div class="relative z-10 flex flex-wrap items-center justify-between gap-2 mb-4">
-          <span id="question-theme-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-indigo-500/20 text-indigo-200 border border-indigo-400/30">
-            🌍 Géographie
-          </span>
-          <span id="question-diff-badge" class="px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-slate-800 text-slate-300 border border-slate-700">
-            Moyen
-          </span>
-        </div>
-
-        <!-- Énoncé -->
-        <h2 id="question-text" class="relative z-10 text-lg sm:text-2xl font-extrabold text-white leading-snug mb-5">
+        <h2 id="question-text" class="text-lg sm:text-2xl font-extrabold text-white leading-snug">
           Chargement de la question...
         </h2>
 
-        <!-- Encart Indice (Joker 💡) -->
-        <div id="hint-box" class="hidden relative z-10 mb-4 p-3 rounded-xl bg-amber-500/15 border border-amber-400/35 text-amber-200 text-xs sm:text-sm font-semibold">
-        </div>
+        <!-- Indice joker -->
+        <div id="hint-box" class="hidden p-3 rounded-xl bg-amber-500/15 border border-amber-400/35 text-xs sm:text-sm font-bold text-amber-200"></div>
 
-        <!-- 4 Boutons de réponse -->
-        <div id="answers-grid" class="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        <!-- 4 propositions -->
+        <div id="answers-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
 
-        <!-- Barre des 3 Jokers tactiques (1 fois par partie) -->
-        <div class="relative z-10 mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Jokers (1× / partie) :</span>
-          <div class="flex flex-wrap items-center gap-2">
-            <button id="joker-5050" type="button"
-              class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-indigo-600/30 border border-slate-700 hover:border-indigo-400/50 text-xs font-extrabold text-slate-200 flex items-center gap-1.5 transition-all">
-              <span>✂️</span><span>50 / 50</span>
-            </button>
-            <button id="joker-time" type="button"
-              class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-emerald-600/30 border border-slate-700 hover:border-emerald-400/50 text-xs font-extrabold text-slate-200 flex items-center gap-1.5 transition-all">
-              <span>⏳</span><span>+15s</span>
-            </button>
-            <button id="joker-hint" type="button"
-              class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-amber-600/30 border border-slate-700 hover:border-amber-400/50 text-xs font-extrabold text-slate-200 flex items-center gap-1.5 transition-all">
-              <span>💡</span><span>Indice</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Explication & Bouton Suivant -->
-        <div id="feedback-box" class="hidden relative z-10 mt-5 p-4 rounded-2xl bg-slate-950/90 border border-slate-700/90 space-y-3 animate-pop">
+        <!-- Feedback après réponse -->
+        <div id="feedback-box" class="hidden rounded-2xl bg-slate-950/90 border border-slate-800 p-4 space-y-3 animate-pop">
           <div class="flex items-start gap-2.5">
             <span id="feedback-icon" class="text-xl shrink-0">✅</span>
-            <div>
+            <div class="space-y-1">
               <div id="feedback-title" class="font-black text-sm sm:text-base text-emerald-400">Bonne réponse !</div>
-              <p id="feedback-explanation" class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed"></p>
+              <p id="feedback-explanation" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
             </div>
           </div>
           <div class="flex justify-end">
             <button id="btn-next-question" type="button"
-              class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-black text-white shadow-lg shadow-indigo-600/25 transition-all">
+              class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-extrabold text-white shadow-lg shadow-indigo-600/25">
               Question suivante →
             </button>
+          </div>
+        </div>
+
+        <!-- Barre des 3 jokers -->
+        <div class="pt-3 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Jokers tactiques :</span>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="joker-5050" type="button" class="px-3 py-1.5 rounded-xl border text-xs font-extrabold">🌗 50/50</button>
+            <button id="joker-time" type="button" class="px-3 py-1.5 rounded-xl border text-xs font-extrabold">⏱️ +15s</button>
+            <button id="joker-hint" type="button" class="px-3 py-1.5 rounded-xl border text-xs font-extrabold">💡 Indice</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== VUE 3 : RÉSULTATS ==================== -->
+    <!-- ==================== VUE 3 : RÉSULTATS FIN DE PARTIE ==================== -->
     <section id="view-results" class="hidden space-y-5 animate-pop">
       <div class="glass-panel rounded-3xl p-6 sm:p-8 text-center space-y-5 shadow-2xl">
-        <div id="result-trophy" class="text-5xl sm:text-6xl">🏆</div>
-        <div>
-          <h2 id="result-headline" class="text-2xl sm:text-3xl font-black text-white">Partie terminée !</h2>
-          <p id="result-subline" class="text-sm text-slate-400 mt-1">Voici le bilan de ta session</p>
+        <div id="result-trophy" class="text-6xl">🏆</div>
+        <div class="space-y-1">
+          <h2 id="result-headline" class="text-2xl sm:text-3xl font-black text-white">Bravo !</h2>
+          <p id="result-subline" class="text-sm text-slate-400">0 bonne(s) réponse(s) sur 10 questions</p>
         </div>
 
-        <div class="grid grid-cols-3 gap-3 max-w-lg mx-auto">
+        <div class="grid grid-cols-3 gap-3 max-w-md mx-auto">
           <div class="rounded-2xl bg-slate-950/80 border border-slate-800 p-3">
-            <div class="text-[11px] font-bold uppercase text-slate-400">Score</div>
-            <div id="result-score" class="text-lg sm:text-2xl font-black text-amber-400 mt-0.5">0</div>
+            <div class="text-[10px] font-bold uppercase text-slate-400">Score</div>
+            <div id="result-score" class="text-lg sm:text-xl font-black text-amber-400">0 pts</div>
           </div>
           <div class="rounded-2xl bg-slate-950/80 border border-slate-800 p-3">
-            <div class="text-[11px] font-bold uppercase text-slate-400">Bonnes rép.</div>
-            <div id="result-correct" class="text-lg sm:text-2xl font-black text-emerald-400 mt-0.5">0/10</div>
+            <div class="text-[10px] font-bold uppercase text-slate-400">Réussite</div>
+            <div id="result-correct" class="text-lg sm:text-xl font-black text-emerald-400">0/10</div>
           </div>
           <div class="rounded-2xl bg-slate-950/80 border border-slate-800 p-3">
-            <div class="text-[11px] font-bold uppercase text-slate-400">XP gagnée</div>
-            <div id="result-xp" class="text-lg sm:text-2xl font-black text-indigo-400 mt-0.5">+0 XP</div>
+            <div class="text-[10px] font-bold uppercase text-slate-400">XP gagnée</div>
+            <div id="result-xp" class="text-lg sm:text-xl font-black text-indigo-400">+0 XP</div>
           </div>
         </div>
 
-        <!-- Encart montée de grade si débloqué -->
-        <div id="result-rankup-banner" class="hidden max-w-lg mx-auto p-4 rounded-2xl bg-gradient-to-r from-amber-500/20 via-purple-500/20 to-indigo-500/20 border border-amber-400/40">
-          <div class="text-xs font-black uppercase tracking-wider text-amber-300">🎉 Nouveau grade atteint !</div>
-          <div id="result-rankup-title" class="text-base sm:text-lg font-black text-white mt-0.5">Rang 2 — Apprenti Lecteur</div>
+        <div id="result-rankup-banner" class="hidden max-w-md mx-auto p-3.5 rounded-2xl bg-gradient-to-r from-amber-500/20 to-indigo-500/20 border border-amber-400/40 space-y-1">
+          <div class="text-xs font-black uppercase text-amber-300">🎉 Nouveau rang débloqué !</div>
+          <div id="result-rankup-title" class="text-sm sm:text-base font-black text-white">Rang 2/100</div>
         </div>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
           <button id="btn-replay-same" type="button"
-            class="w-full sm:w-auto px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-black text-white shadow-lg shadow-indigo-600/25">
-            ↻ Rejouer ce mode
+            class="w-full sm:w-auto px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-extrabold text-white shadow-lg shadow-indigo-600/25">
+            🔄 Rejouer
           </button>
           <button id="btn-back-home" type="button"
             class="w-full sm:w-auto px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-sm font-bold text-slate-200 border border-slate-700">
@@ -455,6 +444,141 @@
           </button>
         </div>
       </div>
+    </section>
+
+    <!-- ==================== VUE 4 : CONFIGURATION MULTIJOUEUR (CHACUN SON TÉLÉPHONE / LOCAL) ==================== -->
+    <section id="view-party-setup" class="hidden space-y-5 animate-pop">
+      <div class="glass-panel rounded-3xl p-5 sm:p-7 space-y-5 shadow-2xl">
+        <div class="flex items-center justify-between gap-3 border-b border-slate-800 pb-4">
+          <div class="flex items-center gap-3">
+            <span class="text-3xl">📱🎭</span>
+            <div>
+              <h2 class="text-lg sm:text-2xl font-black text-white">Soirée Pièges — Chacun son téléphone</h2>
+              <p class="text-xs text-slate-400">Choisis 1 question parmi 3 pour piéger ton ami, prouve que tu connais la réponse, et envoie-la sur son écran !</p>
+            </div>
+          </div>
+          <button id="btn-party-back-home" type="button"
+            class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-300 border border-slate-700">
+            ← Accueil
+          </button>
+        </div>
+
+        <!-- Choix : Créer un salon (Hôte) ou Rejoindre un salon (Invité) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Colonne 1 : Créer un salon en ligne (QR code + code 4 lettres) -->
+          <div class="rounded-2xl bg-slate-950/80 border border-indigo-500/35 p-4 sm:p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-black uppercase tracking-wider text-indigo-300">1. Créer un salon (Hôte)</span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-500/20 text-indigo-200">Gratuit • Temps réel</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Manches / joueur</label>
+                <select id="party-rounds-select" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs font-bold text-white">
+                  <option value="2">2 manches / joueur</option>
+                  <option value="3" selected>3 manches / joueur</option>
+                  <option value="5">5 manches / joueur</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-slate-400 mb-1">Chrono cible</label>
+                <select id="party-timer-select" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs font-bold text-white">
+                  <option value="0">Sans chrono</option>
+                  <option value="30" selected>30 secondes</option>
+                  <option value="60">60 secondes</option>
+                </select>
+              </div>
+            </div>
+
+            <button id="btn-create-online-room" type="button"
+              class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs sm:text-sm font-black text-white shadow-lg shadow-indigo-600/20">
+              📡 Ouvrir un salon (Code &amp; QR Code)
+            </button>
+
+            <!-- Zone Salon Ouvert (Code + QR Code + Liste des connectés) -->
+            <div id="host-room-box" class="hidden space-y-3 pt-2 border-t border-slate-800">
+              <div class="flex flex-col sm:flex-row items-center gap-4 bg-slate-900/90 p-3 rounded-2xl border border-slate-800">
+                <div id="room-qr-container" class="bg-white p-2 rounded-xl shrink-0"></div>
+                <div class="text-center sm:text-left space-y-1 flex-1 min-w-0">
+                  <div class="text-[11px] font-bold uppercase text-slate-400">Code du salon à saisir</div>
+                  <div id="room-code-display" class="text-2xl sm:text-3xl font-black tracking-widest text-amber-400">----</div>
+                  <p class="text-[11px] text-slate-400 leading-snug">Scanne le QR code avec l’appareil photo d’un autre téléphone ou entre ce code sur la page du jeu.</p>
+                  <button id="btn-copy-room-link" type="button"
+                    class="mt-1 px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-[11px] font-bold text-indigo-300 border border-slate-700">
+                    📋 Copier le lien d’invitation
+                  </button>
+                </div>
+              </div>
+
+              <div class="space-y-1.5">
+                <div class="text-[11px] font-bold uppercase text-slate-400">Joueurs connectés dans le salon :</div>
+                <div id="online-lobby-players" class="flex flex-wrap gap-2"></div>
+              </div>
+
+              <button id="btn-start-online-party" type="button" disabled
+                class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 disabled:bg-slate-800 disabled:text-slate-500 text-sm font-black text-white transition-all">
+                🚀 Lancer la partie (2 joueurs min.)
+              </button>
+            </div>
+          </div>
+
+          <!-- Colonne 2 : Rejoindre un salon existant (Invité sur son téléphone) -->
+          <div class="rounded-2xl bg-slate-950/80 border border-emerald-500/35 p-4 sm:p-5 flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-black uppercase tracking-wider text-emerald-300">2. Rejoindre un salon (Invité)</span>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/20 text-emerald-200">Sur ton téléphone</span>
+              </div>
+              <p class="text-xs text-slate-400">Entre le code à 4 lettres affiché sur le téléphone de l’organisateur pour rejoindre la partie avec ton profil (<strong id="join-profile-name" class="text-white">Joueur 1</strong>).</p>
+
+              <div class="flex items-center gap-2">
+                <input id="join-room-code-input" type="text" maxlength="6" placeholder="CODE (ex: K7M2)"
+                  class="flex-1 uppercase tracking-widest font-black text-center rounded-xl bg-slate-900 border border-slate-700 px-3 py-2.5 text-base text-white placeholder-slate-600 focus:outline-none focus:border-emerald-400" />
+                <button id="btn-join-online-room" type="button"
+                  class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-xs sm:text-sm font-black text-white shrink-0">
+                  Rejoindre →
+                </button>
+              </div>
+
+              <div id="guest-waiting-box" class="hidden p-3.5 rounded-xl bg-emerald-950/40 border border-emerald-500/40 text-xs text-emerald-200 space-y-1">
+                <div class="font-black">✅ Connecté au salon <span id="guest-room-label"></span> !</div>
+                <div id="guest-players-list" class="text-emerald-100/80">En attente du lancement par l’hôte...</div>
+              </div>
+            </div>
+
+            <!-- Option secondaire : même téléphone (passe-passe) -->
+            <div class="pt-3 border-t border-slate-800/90 flex items-center justify-between gap-2">
+              <span class="text-[11px] text-slate-400">Un seul téléphone disponible ?</span>
+              <button id="btn-start-local-party" type="button"
+                class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-slate-200">
+                🔄 Mode 1 seul écran
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VUE 5 : PARTIE MULTIJOUEUR PIÈGES EN COURS ==================== -->
+    <section id="view-party-game" class="hidden space-y-4 animate-pop">
+      <!-- Tableau des scores en direct -->
+      <div class="glass-panel rounded-2xl p-3 sm:p-4 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <button id="btn-quit-party" type="button"
+            class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-300 border border-slate-700">
+            ← Quitter salon
+          </button>
+          <span id="party-round-badge" class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/35 text-xs font-black text-amber-300">
+            Manche 1
+          </span>
+          <span id="party-mode-badge" class="text-[11px] font-bold text-emerald-400">📡 En direct</span>
+        </div>
+        <div id="party-scoreboard" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2"></div>
+      </div>
+
+      <!-- Carte principale de l'étape en cours -->
+      <div id="party-stage-card" class="glass-panel rounded-3xl p-5 sm:p-7 shadow-2xl space-y-5"></div>
     </section>
 
   </main>
@@ -3790,12 +3914,15 @@
     }
 
     function showView(viewId) {
-      document.getElementById('view-home').classList.add('hidden');
-      document.getElementById('view-game').classList.add('hidden');
-      document.getElementById('view-results').classList.add('hidden');
-      document.getElementById(viewId).classList.remove('hidden');
+      ['view-home', 'view-game', 'view-results', 'view-party-setup', 'view-party-game'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.classList.add('hidden');
+      });
+      const target = document.getElementById(viewId);
+      if (target) target.classList.remove('hidden');
     }
 
+    // ==================== 9. JOKERS & ÉCOUTEURS D'ÉVÉNEMENTS ====================
     function startSession({ mode, themeId = null }) {
       clearInterval(state.timerInterval);
       state.sessionMode = mode;
@@ -4176,18 +4303,18 @@
       });
 
       // Lancement modes rapides
-      document.getElementById('btn-start-mix').addEventListener('click', () => startSession({ mode: 'mix' }));
-      document.getElementById('btn-start-marathon').addEventListener('click', () => startSession({ mode: 'marathon' }));
+      document.getElementById('btn-start-mix')?.addEventListener('click', () => startSession({ mode: 'mix' }));
+      document.getElementById('btn-start-marathon')?.addEventListener('click', () => startSession({ mode: 'marathon' }));
 
       // Navigation pendant la partie
-      document.getElementById('btn-quit-game').addEventListener('click', () => {
+      document.getElementById('btn-quit-game')?.addEventListener('click', () => {
         clearInterval(state.timerInterval);
         applyThemeAtmosphere(null);
         refreshAllProfileUI();
         showView('view-home');
       });
 
-      document.getElementById('btn-next-question').addEventListener('click', () => {
+      document.getElementById('btn-next-question')?.addEventListener('click', () => {
         if (state.currentIndex + 1 >= state.questions.length) {
           finishGame();
         } else {
@@ -4197,19 +4324,741 @@
       });
 
       // Jokers
-      document.getElementById('joker-5050').addEventListener('click', useJoker5050);
-      document.getElementById('joker-time').addEventListener('click', useJokerAddTime);
-      document.getElementById('joker-hint').addEventListener('click', useJokerHint);
+      document.getElementById('joker-5050')?.addEventListener('click', useJoker5050);
+      document.getElementById('joker-time')?.addEventListener('click', useJokerAddTime);
+      document.getElementById('joker-hint')?.addEventListener('click', useJokerHint);
 
       // Écran résultats
-      document.getElementById('btn-replay-same').addEventListener('click', () => {
+      document.getElementById('btn-replay-same')?.addEventListener('click', () => {
         startSession({ mode: state.sessionMode, themeId: state.selectedThemeId });
       });
-      document.getElementById('btn-back-home').addEventListener('click', () => {
+      document.getElementById('btn-back-home')?.addEventListener('click', () => {
         applyThemeAtmosphere(null);
         refreshAllProfileUI();
         showView('view-home');
       });
+
+      // ==================== MODE MULTIJOUEUR « CHACUN SON TÉLÉPHONE » ====================
+      initPartyMultiplayer();
+    }
+
+    // ==================== 11. MOTEUR MULTIJOUEUR PIÈGES (PEERJS WEBRTC + QR CODE + LOCAL) ====================
+    const party = {
+      isOnline: false,
+      isHost: false,
+      peer: null,
+      roomCode: '',
+      hostConn: null,
+      guestConns: new Map(), // peerId -> DataConnection
+      myPeerId: '',
+      players: [], // { id, name, score, trapsSuccess, trapsDodged, isHost }
+      roundsPerPlayer: 3,
+      timerSeconds: 30,
+      turnIndex: 0,
+      totalTurns: 0,
+      step: 'pick_trap', // 'pick_trap' | 'verify_sender' | 'pass_device' | 'answer_target' | 'turn_result' | 'finished'
+      candidates: [],
+      selectedCandidateIdx: null,
+      targetPlayerId: null,
+      doubleOrNothing: false,
+      lastTurnSummary: null,
+      timerInterval: null,
+      timeLeft: 30
+    };
+
+    function generateRoomCode() {
+      const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      let code = '';
+      for (let i = 0; i < 4; i++) {
+        code += chars.charAt(Math.floor(Math.random() * chars.length));
+      }
+      return code;
+    }
+
+    function renderSimpleQrSvg(text) {
+      // Utilise l'API publique gratuite de QR code SVG avec repli visuel propre
+      const encoded = encodeURIComponent(text);
+      return `<img src="https://api.qrserver.com/v1/create-qr-code/?size=116x116&margin=4&data=${encoded}" alt="QR Code Salon" class="w-28 h-28 rounded-lg block" onerror="this.outerHTML='<div class=\\'w-28 h-28 flex items-center justify-center text-center text-[10px] font-black text-slate-900 p-2\\'>Code :<br>${party.roomCode}</div>'" />`;
+    }
+
+    function cleanupPartyNetwork() {
+      clearInterval(party.timerInterval);
+      if (party.peer) {
+        try { party.peer.destroy(); } catch (e) {}
+        party.peer = null;
+      }
+      party.hostConn = null;
+      party.guestConns.clear();
+      party.isOnline = false;
+      party.isHost = false;
+    }
+
+    function getPartyInviteUrl(code) {
+      const url = new URL(window.location.href);
+      url.searchParams.set('room', code);
+      return url.toString();
+    }
+
+    function broadcastPartyState() {
+      if (!party.isOnline || !party.isHost) return;
+      const payload = {
+        type: 'PARTY_STATE',
+        state: {
+          players: party.players,
+          turnIndex: party.turnIndex,
+          totalTurns: party.totalTurns,
+          step: party.step,
+          candidates: party.candidates,
+          selectedCandidateIdx: party.selectedCandidateIdx,
+          targetPlayerId: party.targetPlayerId,
+          doubleOrNothing: party.doubleOrNothing,
+          lastTurnSummary: party.lastTurnSummary,
+          timerSeconds: party.timerSeconds
+        }
+      };
+      party.guestConns.forEach((conn) => {
+        if (conn && conn.open) {
+          conn.send(payload);
+        }
+      });
+    }
+
+    function sendPartyActionToHost(actionObj) {
+      if (party.isHost) {
+        processPartyAction(party.myPeerId, actionObj);
+      } else if (party.hostConn && party.hostConn.open) {
+        party.hostConn.send({ type: 'PARTY_ACTION', action: actionObj });
+      }
+    }
+
+    function renderLobbyPlayersUI() {
+      const hostList = document.getElementById('online-lobby-players');
+      const guestList = document.getElementById('guest-players-list');
+      const startBtn = document.getElementById('btn-start-online-party');
+
+      if (hostList) {
+        hostList.innerHTML = party.players.map((p) => `
+          <span class="px-3 py-1 rounded-xl bg-slate-900 border border-slate-700 text-xs font-extrabold text-white flex items-center gap-1.5">
+            <span>${p.isHost ? '👑' : '📱'}</span><span>${p.name}</span>
+          </span>
+        `).join('');
+      }
+      if (guestList) {
+        guestList.textContent = `Joueurs présents (${party.players.length}) : ${party.players.map((p) => p.name).join(', ')} — En attente du lancement...`;
+      }
+      if (startBtn) {
+        startBtn.disabled = party.players.length < 2;
+        startBtn.textContent = party.players.length >= 2
+          ? `🚀 Lancer la partie (${party.players.length} joueurs)`
+          : '🚀 Lancer la partie (2 joueurs min.)';
+      }
+    }
+
+    function openHostOnlineRoom() {
+      if (typeof Peer === 'undefined') {
+        showToast('Module réseau indisponible hors-ligne. Utilise le mode 1 seul écran.', 'error');
+        return;
+      }
+      cleanupPartyNetwork();
+      const activeProf = getActiveProfile();
+      const code = generateRoomCode();
+      party.isOnline = true;
+      party.isHost = true;
+      party.roomCode = code;
+      party.roundsPerPlayer = Number(document.getElementById('party-rounds-select').value) || 3;
+      party.timerSeconds = Number(document.getElementById('party-timer-select').value) || 0;
+
+      const peerId = `culturequiz-oms-${code}`;
+      const peer = new Peer(peerId);
+      party.peer = peer;
+
+      peer.on('open', (id) => {
+        party.myPeerId = id;
+        party.players = [{
+          id,
+          name: activeProf.name,
+          score: 0,
+          trapsSuccess: 0,
+          trapsDodged: 0,
+          isHost: true
+        }];
+        document.getElementById('host-room-box').classList.remove('hidden');
+        document.getElementById('room-code-display').textContent = code;
+        document.getElementById('room-qr-container').innerHTML = renderSimpleQrSvg(getPartyInviteUrl(code));
+        renderLobbyPlayersUI();
+        showToast(`Salon ${code} ouvert ! Tes amis peuvent rejoindre.`, 'success');
+      });
+
+      peer.on('connection', (conn) => {
+        conn.on('data', (msg) => {
+          if (!msg || typeof msg !== 'object') return;
+          if (msg.type === 'JOIN_REQUEST') {
+            const cleanName = String(msg.name || 'Invité').trim().slice(0, 18);
+            const existing = party.players.find((p) => p.id === conn.peer);
+            if (!existing) {
+              party.players.push({
+                id: conn.peer,
+                name: cleanName,
+                score: 0,
+                trapsSuccess: 0,
+                trapsDodged: 0,
+                isHost: false
+              });
+            }
+            party.guestConns.set(conn.peer, conn);
+            renderLobbyPlayersUI();
+            broadcastPartyState();
+            showToast(`📱 ${cleanName} a rejoint le salon !`, 'info');
+          } else if (msg.type === 'PARTY_ACTION') {
+            processPartyAction(conn.peer, msg.action);
+          }
+        });
+
+        conn.on('close', () => {
+          party.guestConns.delete(conn.peer);
+          party.players = party.players.filter((p) => p.id !== conn.peer);
+          renderLobbyPlayersUI();
+          broadcastPartyState();
+        });
+      });
+
+      peer.on('error', (err) => {
+        showToast(`Erreur salon (${err.type || 'réseau'}). Réessaie ou joue sur 1 écran.`, 'error');
+      });
+    }
+
+    function joinOnlineRoom(rawCode) {
+      const code = String(rawCode || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+      if (code.length < 4) {
+        showToast('Saisis le code du salon à 4 caractères.', 'error');
+        return;
+      }
+      if (typeof Peer === 'undefined') {
+        showToast('Module réseau indisponible hors-ligne.', 'error');
+        return;
+      }
+      cleanupPartyNetwork();
+      const activeProf = getActiveProfile();
+      party.isOnline = true;
+      party.isHost = false;
+      party.roomCode = code;
+
+      const peer = new Peer();
+      party.peer = peer;
+
+      peer.on('open', (myId) => {
+        party.myPeerId = myId;
+        const conn = peer.connect(`culturequiz-oms-${code}`, { reliable: true });
+        party.hostConn = conn;
+
+        conn.on('open', () => {
+          conn.send({ type: 'JOIN_REQUEST', name: activeProf.name });
+          document.getElementById('guest-waiting-box').classList.remove('hidden');
+          document.getElementById('guest-room-label').textContent = code;
+          showToast(`Connecté au salon ${code} !`, 'success');
+        });
+
+        conn.on('data', (msg) => {
+          if (!msg || typeof msg !== 'object') return;
+          if (msg.type === 'PARTY_STATE') {
+            Object.assign(party, msg.state);
+            if (party.step === 'lobby') {
+              renderLobbyPlayersUI();
+            } else {
+              showView('view-party-game');
+              renderPartyView();
+            }
+          }
+        });
+
+        conn.on('close', () => {
+          showToast('Déconnecté du salon de l’hôte.', 'error');
+        });
+      });
+
+      peer.on('error', () => {
+        showToast(`Impossible de trouver le salon ${code}. Vérifie le code.`, 'error');
+      });
+    }
+
+    function pickThreeTrapCandidates() {
+      const pool = pickQuestionsForSession('mix', null, 'all', 3);
+      return pool.map((q) => ({
+        ...q,
+        shuffledChoices: shuffleChoices(q.answer, q.distractors)
+      }));
+    }
+
+    function startPartyMatch(onlineMode) {
+      if (onlineMode) {
+        if (!party.isHost || party.players.length < 2) return;
+      } else {
+        // Mode local 1 seul écran avec les profils enregistrés (ou 2 joueurs par défaut)
+        cleanupPartyNetwork();
+        party.isOnline = false;
+        party.isHost = true;
+        party.roundsPerPlayer = Number(document.getElementById('party-rounds-select').value) || 3;
+        party.timerSeconds = Number(document.getElementById('party-timer-select').value) || 0;
+        const profs = profilesStore.profiles.length >= 2
+          ? profilesStore.profiles
+          : [getActiveProfile(), { id: 'local_guest_2', name: 'Ami(e) 2' }];
+        party.players = profs.map((p, idx) => ({
+          id: p.id,
+          name: p.name,
+          score: 0,
+          trapsSuccess: 0,
+          trapsDodged: 0,
+          isHost: idx === 0
+        }));
+      }
+
+      party.turnIndex = 0;
+      party.totalTurns = party.players.length * party.roundsPerPlayer;
+      party.step = 'pick_trap';
+      party.candidates = pickThreeTrapCandidates();
+      party.selectedCandidateIdx = null;
+      const others = party.players.filter((p) => p.id !== party.players[0].id);
+      party.targetPlayerId = others[0] ? others[0].id : party.players[0].id;
+      party.doubleOrNothing = false;
+      party.lastTurnSummary = null;
+
+      showView('view-party-game');
+      renderPartyView();
+      if (party.isOnline) broadcastPartyState();
+    }
+
+    function processPartyAction(actorId, action) {
+      if (!party.isHost || !action) return;
+      const sender = party.players[party.turnIndex % party.players.length];
+      const target = party.players.find((p) => p.id === party.targetPlayerId) || party.players[0];
+
+      if (action.type === 'SELECT_TRAP' && actorId === sender.id && party.step === 'pick_trap') {
+        party.targetPlayerId = action.targetId;
+        party.selectedCandidateIdx = action.candidateIdx;
+        party.doubleOrNothing = Boolean(action.doubleOrNothing);
+        party.step = 'verify_sender';
+      } else if (action.type === 'SENDER_VERIFY_ANSWER' && actorId === sender.id && party.step === 'verify_sender') {
+        const qObj = party.candidates[party.selectedCandidateIdx];
+        const senderRight = action.choice === qObj.answer;
+        if (senderRight) {
+          // Le lanceur connaît la réponse : on envoie le piège à la cible !
+          party.step = party.isOnline ? 'answer_target' : 'pass_device';
+        } else {
+          // Le lanceur s'est trompé sur son propre piège : retour de bâton !
+          target.score += 100;
+          target.trapsDodged += 1;
+          party.lastTurnSummary = {
+            outcome: 'backfire',
+            senderName: sender.name,
+            targetName: target.name,
+            question: qObj.question,
+            correctAnswer: qObj.answer,
+            explanation: qObj.explanation,
+            deltaText: `${sender.name} ne connaissait pas la réponse ! +100 pts offerts à ${target.name}.`
+          };
+          party.step = 'turn_result';
+        }
+      } else if (action.type === 'CONFIRM_PASS' && !party.isOnline && party.step === 'pass_device') {
+        party.step = 'answer_target';
+      } else if (action.type === 'TARGET_ANSWER' && (actorId === target.id || !party.isOnline) && party.step === 'answer_target') {
+        const qObj = party.candidates[party.selectedCandidateIdx];
+        const targetRight = !action.isTimeout && action.choice === qObj.answer;
+        const mult = party.doubleOrNothing ? 2 : 1;
+
+        if (targetRight) {
+          // La cible déjoue le piège et vole les points !
+          const stolen = 150 * mult;
+          target.score += stolen;
+          target.trapsDodged += 1;
+          if (party.doubleOrNothing) {
+            sender.score = Math.max(0, sender.score - 100);
+          }
+          party.lastTurnSummary = {
+            outcome: 'dodged',
+            senderName: sender.name,
+            targetName: target.name,
+            question: qObj.question,
+            correctAnswer: qObj.answer,
+            explanation: qObj.explanation,
+            deltaText: `Piège déjoué ! ${target.name} empoche +${stolen} pts${party.doubleOrNothing ? ` (et ${sender.name} perd 100 pts sur son pari ×2)` : ''}.`
+          };
+        } else {
+          // Piège réussi !
+          const won = 150 * mult;
+          sender.score += won;
+          sender.trapsSuccess += 1;
+          party.lastTurnSummary = {
+            outcome: 'trapped',
+            senderName: sender.name,
+            targetName: target.name,
+            question: qObj.question,
+            correctAnswer: qObj.answer,
+            explanation: qObj.explanation,
+            deltaText: `Piège réussi ! ${sender.name} marque +${won} pts${party.doubleOrNothing ? ' (Pari Double ou Quitte réussi !)' : ''}.`
+          };
+        }
+        party.step = 'turn_result';
+      } else if (action.type === 'NEXT_TURN' && party.step === 'turn_result') {
+        party.turnIndex += 1;
+        if (party.turnIndex >= party.totalTurns) {
+          party.step = 'finished';
+        } else {
+          const nextSender = party.players[party.turnIndex % party.players.length];
+          const others = party.players.filter((p) => p.id !== nextSender.id);
+          party.targetPlayerId = others[0] ? others[0].id : nextSender.id;
+          party.candidates = pickThreeTrapCandidates();
+          party.selectedCandidateIdx = null;
+          party.doubleOrNothing = false;
+          party.lastTurnSummary = null;
+          party.step = 'pick_trap';
+        }
+      }
+
+      renderPartyView();
+      if (party.isOnline) broadcastPartyState();
+    }
+
+    function renderPartyView() {
+      clearInterval(party.timerInterval);
+      const board = document.getElementById('party-scoreboard');
+      const card = document.getElementById('party-stage-card');
+      const roundBadge = document.getElementById('party-round-badge');
+      const modeBadge = document.getElementById('party-mode-badge');
+
+      const sender = party.players[party.turnIndex % party.players.length];
+      const target = party.players.find((p) => p.id === party.targetPlayerId) || party.players[0];
+      const amISender = !party.isOnline || party.myPeerId === sender.id;
+      const amITarget = !party.isOnline || party.myPeerId === target.id;
+
+      roundBadge.textContent = party.step === 'finished'
+        ? 'Classement final 🏆'
+        : `Tour ${party.turnIndex + 1} / ${party.totalTurns}`;
+      modeBadge.textContent = party.isOnline ? `📡 Salon ${party.roomCode}` : '🔄 1 écran';
+
+      // Rendu du classement en direct
+      const sortedForBoard = [...party.players].sort((a, b) => b.score - a.score);
+      board.innerHTML = sortedForBoard.map((p, idx) => `
+        <div class="rounded-xl bg-slate-950/80 border ${p.id === sender.id && party.step !== 'finished' ? 'border-amber-400/70' : 'border-slate-800'} p-2.5 text-center">
+          <div class="text-[11px] font-bold text-slate-300 truncate">${idx === 0 && p.score > 0 ? '👑 ' : ''}${p.name}</div>
+          <div class="text-sm sm:text-base font-black text-amber-400">${p.score} pts</div>
+          <div class="text-[10px] text-slate-500">🎭 ${p.trapsSuccess} • 🛡️ ${p.trapsDodged}</div>
+        </div>
+      `).join('');
+
+      // ÉTAPE 1 : Choix de la cible + 1 question piège parmi 3
+      if (party.step === 'pick_trap') {
+        if (!amISender) {
+          card.innerHTML = `
+            <div class="text-center py-8 space-y-3">
+              <div class="text-4xl animate-bounce">🕵️</div>
+              <h3 class="text-xl font-black text-white">${sender.name} prépare un piège...</h3>
+              <p class="text-sm text-slate-400 max-w-md mx-auto">Sur son téléphone, ${sender.name} choisit sa cible et sélectionne 1 question piège parmi 3 propositions !</p>
+            </div>
+          `;
+          return;
+        }
+
+        const otherPlayers = party.players.filter((p) => p.id !== sender.id);
+        card.innerHTML = `
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-black">🎭 Tour de ${sender.name}</span>
+              <label class="inline-flex items-center gap-2 cursor-pointer px-3 py-1.5 rounded-xl bg-rose-950/50 border border-rose-500/40 text-xs font-extrabold text-rose-200">
+                <input id="party-double-check" type="checkbox" class="accent-rose-500" ${party.doubleOrNothing ? 'checked' : ''} />
+                <span>🎲 Pari Double ou Quitte (×2 pts / -100 si échec)</span>
+              </label>
+            </div>
+
+            <div>
+              <div class="text-xs font-bold uppercase text-slate-400 mb-2">1. Choisis l’ami(e) à piéger :</div>
+              <div class="flex flex-wrap gap-2">
+                ${otherPlayers.map((op) => `
+                  <button type="button" data-target-id="${op.id}"
+                    class="party-target-btn px-3.5 py-2 rounded-xl border text-xs sm:text-sm font-extrabold transition-all ${
+                      op.id === party.targetPlayerId
+                        ? 'bg-indigo-600 border-indigo-400 text-white'
+                        : 'bg-slate-900 border-slate-700 text-slate-300 hover:border-slate-500'
+                    }">
+                    🎯 ${op.name}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div>
+              <div class="text-xs font-bold uppercase text-slate-400 mb-2">2. Choisis 1 question piège parmi ces 3 propositions (tu devras d’abord y répondre !) :</div>
+              <div class="space-y-2.5">
+                ${party.candidates.map((cand, idx) => {
+                  const th = THEMES.find((t) => t.id === cand.themeId) || THEMES[0];
+                  return `
+                    <button type="button" data-cand-idx="${idx}"
+                      class="party-cand-btn w-full text-left p-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-amber-400/60 transition-all space-y-1.5">
+                      <div class="flex items-center justify-between text-[11px] font-bold">
+                        <span class="text-indigo-300">${th.icon} ${th.name}</span>
+                        <span class="uppercase text-slate-400">${cand.difficulty}</span>
+                      </div>
+                      <div class="text-sm sm:text-base font-extrabold text-white">${cand.question}</div>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+
+        card.querySelectorAll('.party-target-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            party.targetPlayerId = btn.dataset.targetId;
+            renderPartyView();
+          });
+        });
+
+        card.querySelectorAll('.party-cand-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const isDouble = Boolean(document.getElementById('party-double-check')?.checked);
+            sendPartyActionToHost({
+              type: 'SELECT_TRAP',
+              targetId: party.targetPlayerId,
+              candidateIdx: Number(btn.dataset.candIdx),
+              doubleOrNothing: isDouble
+            });
+          });
+        });
+        return;
+      }
+
+      // ÉTAPE 2 : Le lanceur doit prouver qu'il connaît la réponse avant d'envoyer le piège
+      if (party.step === 'verify_sender') {
+        const qObj = party.candidates[party.selectedCandidateIdx];
+        if (!amISender) {
+          card.innerHTML = `
+            <div class="text-center py-8 space-y-3">
+              <div class="text-4xl">🔐</div>
+              <h3 class="text-xl font-black text-white">${sender.name} tente de valider son piège pour ${target.name}...</h3>
+              <p class="text-sm text-slate-400">Pour envoyer la question, ${sender.name} doit d’abord prouver qu’il connaît la bonne réponse !</p>
+            </div>
+          `;
+          return;
+        }
+
+        card.innerHTML = `
+          <div class="space-y-4">
+            <div class="p-3 rounded-xl bg-amber-500/15 border border-amber-400/35 text-xs sm:text-sm font-bold text-amber-200">
+              🔐 Validation obligatoire (${sender.name}) : trouve la bonne réponse pour envoyer ce piège à <strong>${target.name}</strong> !
+            </div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-white">${qObj.question}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${qObj.shuffledChoices.map((ch) => `
+                <button type="button" data-verify-choice="${ch.replace(/"/g, '&quot;')}"
+                  class="party-verify-btn w-full text-left p-3.5 rounded-2xl bg-slate-900 hover:bg-indigo-600/25 border border-slate-700 hover:border-indigo-400 text-sm font-bold text-white">
+                  ${ch}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+
+        card.querySelectorAll('.party-verify-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            sendPartyActionToHost({
+              type: 'SENDER_VERIFY_ANSWER',
+              choice: btn.dataset.verifyChoice
+            });
+          });
+        });
+        return;
+      }
+
+      // ÉTAPE 2B (mode 1 seul écran) : Passage discret du téléphone à la cible
+      if (party.step === 'pass_device') {
+        card.innerHTML = `
+          <div class="text-center py-8 space-y-4">
+            <div class="text-5xl">📲</div>
+            <h3 class="text-xl sm:text-2xl font-black text-white">Piège validé par ${sender.name} !</h3>
+            <p class="text-sm text-slate-300">Passe le téléphone à <strong class="text-amber-400">${target.name}</strong> sans lui montrer la réponse.</p>
+            <button id="btn-confirm-pass" type="button"
+              class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-sm font-black text-white">
+              C’est bon, je suis ${target.name} →
+            </button>
+          </div>
+        `;
+        document.getElementById('btn-confirm-pass')?.addEventListener('click', () => {
+          sendPartyActionToHost({ type: 'CONFIRM_PASS' });
+        });
+        return;
+      }
+
+      // ÉTAPE 3 : La cible reçoit le piège sur son téléphone et doit répondre !
+      if (party.step === 'answer_target') {
+        const qObj = party.candidates[party.selectedCandidateIdx];
+        const th = THEMES.find((t) => t.id === qObj.themeId) || THEMES[0];
+
+        if (!amITarget) {
+          card.innerHTML = `
+            <div class="text-center py-8 space-y-3">
+              <div class="text-4xl animate-pulse">🎯</div>
+              <h3 class="text-xl font-black text-white">Piège envoyé à ${target.name} !</h3>
+              <p class="text-sm text-slate-300 max-w-md mx-auto">
+                Question posée (${th.icon} ${th.name}) : « <em>${qObj.question}</em> »
+              </p>
+              <p class="text-xs text-slate-400">${target.name} est en train de répondre sur son téléphone...</p>
+            </div>
+          `;
+          return;
+        }
+
+        card.innerHTML = `
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-full bg-rose-500/20 border border-rose-400/40 text-xs font-black text-rose-200">
+                🎯 Piège de ${sender.name} pour ${target.name} ${party.doubleOrNothing ? '• PARI ×2 !' : ''}
+              </span>
+              <span id="party-target-timer" class="px-3 py-1 rounded-xl bg-slate-800 text-xs font-black text-emerald-400">
+                ${party.timerSeconds > 0 ? `${party.timerSeconds}s` : '∞'}
+              </span>
+            </div>
+            <div class="text-xs font-bold text-indigo-300">${th.icon} ${th.name} • ${qObj.difficulty.toUpperCase()}</div>
+            <h3 class="text-lg sm:text-2xl font-extrabold text-white">${qObj.question}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${qObj.shuffledChoices.map((ch) => `
+                <button type="button" data-target-choice="${ch.replace(/"/g, '&quot;')}"
+                  class="party-target-ans-btn w-full text-left p-3.5 rounded-2xl bg-slate-900 hover:bg-emerald-600/25 border border-slate-700 hover:border-emerald-400 text-sm sm:text-base font-bold text-white">
+                  ${ch}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+
+        card.querySelectorAll('.party-target-ans-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            clearInterval(party.timerInterval);
+            sendPartyActionToHost({
+              type: 'TARGET_ANSWER',
+              choice: btn.dataset.targetChoice,
+              isTimeout: false
+            });
+          });
+        });
+
+        if (party.timerSeconds > 0) {
+          party.timeLeft = party.timerSeconds;
+          const timerEl = document.getElementById('party-target-timer');
+          party.timerInterval = setInterval(() => {
+            party.timeLeft -= 1;
+            if (timerEl) timerEl.textContent = `${party.timeLeft}s`;
+            if (party.timeLeft <= 0) {
+              clearInterval(party.timerInterval);
+              sendPartyActionToHost({ type: 'TARGET_ANSWER', choice: null, isTimeout: true });
+            }
+          }, 1000);
+        }
+        return;
+      }
+
+      // ÉTAPE 4 : Résultat de la manche
+      if (party.step === 'turn_result' && party.lastTurnSummary) {
+        const sum = party.lastTurnSummary;
+        const icon = sum.outcome === 'trapped' ? '😈' : sum.outcome === 'dodged' ? '🛡️' : '💥';
+        card.innerHTML = `
+          <div class="space-y-4 text-center">
+            <div class="text-5xl">${icon}</div>
+            <h3 class="text-xl sm:text-2xl font-black text-white">${sum.deltaText}</h3>
+            <div class="p-4 rounded-2xl bg-slate-950/85 border border-slate-800 text-left space-y-1.5 max-w-xl mx-auto">
+              <div class="text-xs font-bold text-slate-400">Question : ${sum.question}</div>
+              <div class="text-sm font-black text-emerald-400">Réponse : ${sum.correctAnswer}</div>
+              <p class="text-xs text-slate-300">${sum.explanation}</p>
+            </div>
+            ${party.isHost ? `
+              <button id="btn-party-next-turn" type="button"
+                class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-black text-white">
+                Manche suivante →
+              </button>
+            ` : `<p class="text-xs text-slate-400">En attente de l’hôte pour passer à la manche suivante...</p>`}
+          </div>
+        `;
+        document.getElementById('btn-party-next-turn')?.addEventListener('click', () => {
+          sendPartyActionToHost({ type: 'NEXT_TURN' });
+        });
+        return;
+      }
+
+      // ÉTAPE 5 : Podium final
+      if (party.step === 'finished') {
+        const podium = [...party.players].sort((a, b) => b.score - a.score);
+        card.innerHTML = `
+          <div class="text-center space-y-5">
+            <div class="text-6xl">🏆</div>
+            <h3 class="text-2xl sm:text-3xl font-black text-white">Victoire de ${podium[0].name} !</h3>
+            <div class="max-w-md mx-auto space-y-2">
+              ${podium.map((p, idx) => `
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/85 border ${idx === 0 ? 'border-amber-400' : 'border-slate-800'}">
+                  <span class="font-extrabold text-sm text-white">#${idx + 1} ${p.name}</span>
+                  <span class="font-black text-amber-400">${p.score} pts <span class="text-[11px] text-slate-400 font-normal">(🎭 ${p.trapsSuccess} pièges • 🛡️ ${p.trapsDodged} déjoués)</span></span>
+                </div>
+              `).join('')}
+            </div>
+            <button id="btn-party-finish-home" type="button"
+              class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-black text-white">
+              🏠 Retour à l’accueil
+            </button>
+          </div>
+        `;
+        document.getElementById('btn-party-finish-home')?.addEventListener('click', () => {
+          cleanupPartyNetwork();
+          showView('view-home');
+        });
+      }
+    }
+
+    function initPartyMultiplayer() {
+      document.getElementById('btn-open-party-setup')?.addEventListener('click', () => {
+        document.getElementById('join-profile-name').textContent = getActiveProfile().name;
+        document.getElementById('view-home').classList.add('hidden');
+        document.getElementById('view-party-setup').classList.remove('hidden');
+      });
+
+      document.getElementById('btn-party-back-home')?.addEventListener('click', () => {
+        cleanupPartyNetwork();
+        document.getElementById('view-party-setup').classList.add('hidden');
+        showView('view-home');
+      });
+
+      document.getElementById('btn-create-online-room')?.addEventListener('click', openHostOnlineRoom);
+      document.getElementById('btn-start-online-party')?.addEventListener('click', () => startPartyMatch(true));
+      document.getElementById('btn-start-local-party')?.addEventListener('click', () => startPartyMatch(false));
+
+      document.getElementById('btn-join-online-room')?.addEventListener('click', () => {
+        const val = document.getElementById('join-room-code-input')?.value;
+        joinOnlineRoom(val);
+      });
+
+      document.getElementById('btn-copy-room-link')?.addEventListener('click', () => {
+        const inviteUrl = getPartyInviteUrl(party.roomCode);
+        const tempInput = document.createElement('input');
+        tempInput.value = inviteUrl;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        tempInput.remove();
+        showToast('Lien d’invitation copié ! Envoie-le par SMS ou WhatsApp.', 'success');
+      });
+
+      document.getElementById('btn-quit-party')?.addEventListener('click', () => {
+        cleanupPartyNetwork();
+        document.getElementById('view-party-game').classList.add('hidden');
+        showView('view-home');
+      });
+
+      // Détection automatique si le joueur arrive via le QR code ou le lien ?room=XXXX
+      const params = new URLSearchParams(window.location.search);
+      const roomParam = params.get('room');
+      if (roomParam) {
+        document.getElementById('join-profile-name').textContent = getActiveProfile().name;
+        document.getElementById('join-room-code-input').value = roomParam.toUpperCase();
+        document.getElementById('view-home').classList.add('hidden');
+        document.getElementById('view-party-setup').classList.remove('hidden');
+      }
     }
 
     // ==================== 10. INITIALISATION ====================
