@@ -108,9 +108,9 @@
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
               <span>Base en ligne</span>
             </span>
-            <span id="unique-players-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30" title="Nombre de joueurs uniques ayant joué">
+            <span id="total-players-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30" title="Nombre total de joueurs ayant joué à ce jeu">
               <span>👥</span>
-              <span id="unique-players-count">1 joueur unique</span>
+              <span id="total-players-count">0 joueur a joué</span>
             </span>
           </div>
           <p id="anti-repeat-counter" class="text-[11px] text-slate-400 font-medium">
@@ -697,8 +697,7 @@
     const XP_STORAGE_KEY = 'quiz_cg_total_xp_v1';
     const PROFILES_STORAGE_KEY = 'quiz_cg_profiles_v1';
     const ACTIVE_PROFILE_STORAGE_KEY = 'quiz_cg_active_profile_v1';
-    const UNIQUE_PLAYERS_STORAGE_KEY = 'quiz_cg_unique_players_v1';
-    const VISITOR_DEVICE_ID_KEY = 'quiz_cg_device_uid_v1';
+    const TOTAL_PLAYERS_STORAGE_KEY = 'quiz_cg_total_players_played_v1';
 
     // Génération des 100 grades évolutifs (10 paliers de prestige × 10 titres)
     const GRADES = (() => {
@@ -2733,79 +2732,68 @@
       };
     }
 
-    // ==================== 5B. COMPTEUR DE JOUEURS UNIQUES ====================
-    let globalUniquePlayersCount = null;
+    // ==================== 5B. COMPTEUR DU NOMBRE DE JOUEURS AYANT JOUÉ ====================
+    let globalTotalPlayersCount = null;
 
-    function getOrCreateDeviceVisitorId() {
+    function getLocalTotalPlayersPlayed() {
       try {
-        let uid = localStorage.getItem(VISITOR_DEVICE_ID_KEY);
-        if (!uid) {
-          uid = `dev_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
-          localStorage.setItem(VISITOR_DEVICE_ID_KEY, uid);
-        }
-        return uid;
+        return Math.max(0, Number(localStorage.getItem(TOTAL_PLAYERS_STORAGE_KEY)) || 0);
       } catch (e) {
-        return 'dev_local';
+        return 0;
       }
     }
 
-    function registerUniquePlayerName(playerName) {
-      const clean = String(playerName || '').trim().toLowerCase();
-      if (!clean) return;
+    function updateTotalPlayersUI() {
+      const countEl = document.getElementById('total-players-count');
+      if (!countEl) return;
+      const localCount = getLocalTotalPlayersPlayed();
+      const displayCount = globalTotalPlayersCount !== null
+        ? Math.max(localCount, globalTotalPlayersCount)
+        : localCount;
+      countEl.textContent = displayCount <= 1
+        ? `${displayCount.toLocaleString('fr-FR')} joueur a joué`
+        : `${displayCount.toLocaleString('fr-FR')} joueurs ont joué`;
+    }
+
+    async function recordPlayersPlayed(playerCount = 1) {
+      const increment = Math.max(1, Math.floor(Number(playerCount) || 1));
+      const nextLocal = getLocalTotalPlayersPlayed() + increment;
       try {
-        const raw = localStorage.getItem(UNIQUE_PLAYERS_STORAGE_KEY);
-        const list = raw ? JSON.parse(raw) : [];
-        const set = new Set(Array.isArray(list) ? list : []);
-        set.add(clean);
-        profilesStore.profiles.forEach((p) => {
-          if (p?.name) set.add(p.name.trim().toLowerCase());
-        });
-        localStorage.setItem(UNIQUE_PLAYERS_STORAGE_KEY, JSON.stringify(Array.from(set)));
-        updateUniquePlayersUI();
+        localStorage.setItem(TOTAL_PLAYERS_STORAGE_KEY, String(nextLocal));
       } catch (e) {
         // Ignore
       }
-    }
+      if (globalTotalPlayersCount !== null) {
+        globalTotalPlayersCount += increment;
+      }
+      updateTotalPlayersUI();
 
-    function getLocalUniquePlayersCount() {
-      try {
-        const raw = localStorage.getItem(UNIQUE_PLAYERS_STORAGE_KEY);
-        const list = raw ? JSON.parse(raw) : [];
-        const set = new Set(Array.isArray(list) ? list : []);
-        profilesStore.profiles.forEach((p) => {
-          if (p?.name) set.add(p.name.trim().toLowerCase());
-        });
-        return Math.max(1, set.size);
-      } catch (e) {
-        return Math.max(1, profilesStore.profiles.length);
+      // Synchronisation avec le compteur global en ligne (1 appel /up par joueur participant)
+      for (let i = 0; i < increment; i++) {
+        try {
+          const resp = await fetch('https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/total-players/up');
+          if (resp.ok) {
+            const data = await resp.json();
+            if (typeof data?.count === 'number' && data.count > 0) {
+              globalTotalPlayersCount = Math.max(globalTotalPlayersCount || 0, data.count);
+              updateTotalPlayersUI();
+            }
+          }
+        } catch (e) {
+          // Mode hors-ligne : le compteur local conserve le décompte
+          break;
+        }
       }
     }
 
-    function updateUniquePlayersUI() {
-      const countEl = document.getElementById('unique-players-count');
-      if (!countEl) return;
-      const localCount = getLocalUniquePlayersCount();
-      const displayCount = globalUniquePlayersCount !== null
-        ? Math.max(localCount, globalUniquePlayersCount)
-        : localCount;
-      countEl.textContent = `${displayCount.toLocaleString('fr-FR')} joueur${displayCount > 1 ? 's' : ''} unique${displayCount > 1 ? 's' : ''}`;
-    }
-
-    async function syncGlobalUniquePlayersCounter() {
-      const uid = getOrCreateDeviceVisitorId();
-      const alreadyCountedKey = `quiz_cg_counted_global_${uid}`;
-      const isNewDevice = !localStorage.getItem(alreadyCountedKey);
-      const endpoint = isNewDevice
-        ? 'https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/unique-players/up'
-        : 'https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/unique-players/';
+    async function fetchGlobalTotalPlayersCounter() {
       try {
-        const resp = await fetch(endpoint);
+        const resp = await fetch('https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/total-players/');
         if (!resp.ok) return;
         const data = await resp.json();
-        if (typeof data?.count === 'number' && data.count > 0) {
-          globalUniquePlayersCount = data.count;
-          if (isNewDevice) localStorage.setItem(alreadyCountedKey, '1');
-          updateUniquePlayersUI();
+        if (typeof data?.count === 'number' && data.count >= 0) {
+          globalTotalPlayersCount = data.count;
+          updateTotalPlayersUI();
         }
       } catch (e) {
         // Mode hors-ligne : on garde le compteur local
@@ -2926,7 +2914,6 @@
       profilesStore.profiles.push(newProf);
       profilesStore.activeId = newProf.id;
       saveProfilesStore();
-      registerUniquePlayerName(cleanName);
       refreshAllProfileUI();
       showToast(`Profil « ${cleanName} » créé !`, 'success');
     }
@@ -3325,7 +3312,7 @@
       renderProfilesBar();
       renderGradeAndStatsUI();
       updateAntiRepeatUI();
-      updateUniquePlayersUI();
+      updateTotalPlayersUI();
     }
 
     // ==================== 6. AUDIO SYNTHÉTIQUE (WEB AUDIO API) ====================
@@ -3591,6 +3578,7 @@
 
       // Réservation immédiate dans l'historique pour éviter toute répétition sur la partie suivante
       questions.forEach((q) => recordQuestionSeen(q));
+      recordPlayersPlayed(1);
 
       state.sessionMode = mode;
       state.selectedThemeId = themeId;
@@ -3848,7 +3836,7 @@
       hostWatchdogTimer: null,
       timeLeft: 30
     };
-// ... existing code ... -->
+
     function stopPartyTimer() {
       if (partyState.timerInterval) {
         clearInterval(partyState.timerInterval);
@@ -4083,7 +4071,6 @@
             } else {
               partyState.players.push({ id: conn.peer, name: cleanGuestName, score: 0, isHost: false, switchUsed: false });
             }
-            registerUniquePlayerName(cleanGuestName);
             renderOnlineLobbyUI();
             broadcastPartyState();
             showToast(`📱 ${cleanGuestName} a rejoint le salon !`, 'success');
@@ -4129,7 +4116,6 @@
         saveProfilesStore();
         refreshAllProfileUI();
       }
-      registerUniquePlayerName(chosenName);
 
       cleanupPartyNetwork();
       partyState.isOnline = true;
@@ -4238,7 +4224,6 @@
           showToast('Il faut au moins 2 joueurs.', 'error');
           return;
         }
-        names.forEach((n) => registerUniquePlayerName(n));
         partyState.isOnline = false;
         partyState.isHost = true;
         partyState.roundsPerPlayer = Number(document.getElementById('party-rounds-select')?.value) || 3;
@@ -4267,6 +4252,8 @@
       partyState.partyStatsApplied = false;
       partyState.partyThemeEvents = [];
       partyState.partyXpAwardedMap = {};
+
+      recordPlayersPlayed(partyState.players.length);
 
       prepareNextPartyTurn();
       showView('view-party-game');
@@ -4409,6 +4396,7 @@
           partyState.partyStatsApplied = false;
           partyState.partyThemeEvents = [];
           partyState.partyXpAwardedMap = {};
+          recordPlayersPlayed(partyState.players.length);
           prepareNextPartyTurn();
           showToast('🔄 Nouvelle manche lancée avec les mêmes joueurs !', 'success');
         }
@@ -5055,14 +5043,13 @@
       buildFullQuestionBank();
       loadCachedOnlineQuestions();
       loadProfilesStore();
-      profilesStore.profiles.forEach((p) => registerUniquePlayerName(p.name));
       renderSoloThemesSelector();
       renderThemesGrid();
       refreshAllProfileUI();
       bindEvents();
       checkUrlRoomInvitation();
       fetchFreeOnlineQuestions();
-      syncGlobalUniquePlayersCounter();
+      fetchGlobalTotalPlayersCounter();
     };
   </script>
 </body>
