@@ -108,6 +108,10 @@
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
               <span>Base en ligne</span>
             </span>
+            <span id="unique-players-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30" title="Nombre de joueurs uniques ayant joué">
+              <span>👥</span>
+              <span id="unique-players-count">1 joueur unique</span>
+            </span>
           </div>
           <p id="anti-repeat-counter" class="text-[11px] text-slate-400 font-medium">
             4 500 Q uniques • Protégées : 0/1500
@@ -162,6 +166,30 @@
                 Annuler
               </button>
             </form>
+
+            <!-- Barre de grade et progression XP (100 rangs) -->
+            <div class="pt-1 flex flex-col sm:flex-row sm:items-center gap-2.5">
+              <div class="flex items-center gap-2.5">
+                <span id="grade-icon-badge" class="w-8 h-8 rounded-xl bg-indigo-500/20 border border-indigo-400/35 flex items-center justify-center text-base shrink-0">🌱</span>
+                <div>
+                  <div class="flex items-center gap-1.5 text-xs">
+                    <span id="active-player-name" class="font-black text-white">Joueur 1</span>
+                    <span class="text-slate-600">•</span>
+                    <span id="grade-rank-label" class="font-extrabold text-indigo-300">Rang 1/100</span>
+                  </div>
+                  <div id="grade-title-label" class="text-[11px] font-semibold text-slate-400">Curieux Débutant I (Initié)</div>
+                </div>
+              </div>
+              <div class="flex-1 max-w-xs space-y-1">
+                <div class="flex items-center justify-between text-[10px] font-bold text-slate-400">
+                  <span id="xp-current-label">0 XP</span>
+                  <span id="xp-next-label">Prochain : 200 XP</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-slate-950 overflow-hidden border border-slate-800/80">
+                  <div id="xp-progress-bar" class="h-full bg-gradient-to-r from-indigo-500 to-emerald-400 transition-all duration-300" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
           </div>
 
           <!-- Encart Taux global de réussite + bouton Détail par thème -->
@@ -204,30 +232,15 @@
               <div id="theme-stats-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
             </div>
           </div>
-        </div>
 
-        <!-- Barre de progression du Grade (1 à 100) -->
-        <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div class="flex items-center gap-3 min-w-0">
-            <div id="grade-icon-badge" class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-500/20 to-indigo-500/20 border border-amber-400/30 flex items-center justify-center text-2xl shrink-0">
-              🌱
+          <!-- Palmarès Face-à-Face style Boxeur (Victoires / Défaites par adversaire) -->
+          <div id="h2h-record-panel" class="rounded-2xl bg-slate-950/75 border border-slate-800/90 p-3.5 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300">🥊 Palmarès Face-à-Face (Duels Multijoueur)</span>
+              <span id="h2h-global-record" class="text-xs font-black text-slate-300">0 V • 0 D</span>
             </div>
-            <div class="min-w-0">
-              <div class="flex items-center gap-1.5 flex-wrap">
-                <span id="grade-rank-label" class="rounded-md bg-indigo-500/20 px-2 py-0.5 text-[11px] font-black uppercase text-indigo-300">Rang 1/100</span>
-                <span id="active-player-name" class="truncate text-xs font-bold text-slate-400">Joueur 1</span>
-              </div>
-              <div id="grade-title-label" class="truncate text-base sm:text-lg font-black text-white">Curieux Débutant I (Initié)</div>
-            </div>
-          </div>
-
-          <div class="sm:w-64 space-y-1.5">
-            <div class="flex justify-between text-xs font-bold">
-              <span id="xp-current-label" class="text-amber-300">0 XP</span>
-              <span id="xp-next-label" class="text-slate-400">Prochain : 200 XP</span>
-            </div>
-            <div class="w-full h-2.5 rounded-full bg-slate-950 overflow-hidden border border-slate-800">
-              <div id="xp-progress-bar" class="h-full rounded-full bg-gradient-to-r from-indigo-500 via-purple-500 to-amber-400 transition-all duration-500" style="width: 0%"></div>
+            <div id="h2h-opponents-list" class="flex flex-wrap gap-2 text-xs">
+              <span class="text-slate-500 italic">Aucun duel disputé pour le moment. Lance une Soirée Pièges !</span>
             </div>
           </div>
         </div>
@@ -684,6 +697,8 @@
     const XP_STORAGE_KEY = 'quiz_cg_total_xp_v1';
     const PROFILES_STORAGE_KEY = 'quiz_cg_profiles_v1';
     const ACTIVE_PROFILE_STORAGE_KEY = 'quiz_cg_active_profile_v1';
+    const UNIQUE_PLAYERS_STORAGE_KEY = 'quiz_cg_unique_players_v1';
+    const VISITOR_DEVICE_ID_KEY = 'quiz_cg_device_uid_v1';
 
     // Génération des 100 grades évolutifs (10 paliers de prestige × 10 titres)
     const GRADES = (() => {
@@ -2693,6 +2708,18 @@
           }
         }
       }
+      const faceToFace = {};
+      if (raw && typeof raw.faceToFace === 'object' && raw.faceToFace !== null) {
+        Object.entries(raw.faceToFace).forEach(([oppName, rec]) => {
+          if (rec && typeof rec === 'object') {
+            faceToFace[oppName] = {
+              wins: Math.max(0, Number(rec.wins) || 0),
+              losses: Math.max(0, Number(rec.losses) || 0),
+              draws: Math.max(0, Number(rec.draws) || 0)
+            };
+          }
+        });
+      }
       const historyIds = Array.isArray(raw?.history?.ids) ? raw.history.ids.slice(-ANTI_REPEAT_WINDOW) : [];
       const historyTexts = Array.isArray(raw?.history?.texts) ? raw.history.texts.slice(-ANTI_REPEAT_WINDOW) : [];
       const historyFacts = Array.isArray(raw?.history?.facts) ? raw.history.facts.slice(-ANTI_REPEAT_WINDOW) : [];
@@ -2701,22 +2728,87 @@
         name: (raw?.name && String(raw.name).trim()) || `Joueur ${fallbackIndex}`,
         xp: Math.max(0, Number(raw?.xp) || 0),
         history: { ids: historyIds, texts: historyTexts, facts: historyFacts },
-        stats
+        stats,
+        faceToFace
       };
     }
 
-    function loadLegacyRecentHistory() {
+    // ==================== 5B. COMPTEUR DE JOUEURS UNIQUES ====================
+    let globalUniquePlayersCount = null;
+
+    function getOrCreateDeviceVisitorId() {
       try {
-        const raw = localStorage.getItem(HISTORY_STORAGE_KEY);
-        if (!raw) return { ids: [], texts: [], facts: [] };
-        const parsed = JSON.parse(raw);
-        return {
-          ids: Array.isArray(parsed.ids) ? parsed.ids.slice(-ANTI_REPEAT_WINDOW) : [],
-          texts: Array.isArray(parsed.texts) ? parsed.texts.slice(-ANTI_REPEAT_WINDOW) : [],
-          facts: Array.isArray(parsed.facts) ? parsed.facts.slice(-ANTI_REPEAT_WINDOW) : []
-        };
+        let uid = localStorage.getItem(VISITOR_DEVICE_ID_KEY);
+        if (!uid) {
+          uid = `dev_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
+          localStorage.setItem(VISITOR_DEVICE_ID_KEY, uid);
+        }
+        return uid;
       } catch (e) {
-        return { ids: [], texts: [], facts: [] };
+        return 'dev_local';
+      }
+    }
+
+    function registerUniquePlayerName(playerName) {
+      const clean = String(playerName || '').trim().toLowerCase();
+      if (!clean) return;
+      try {
+        const raw = localStorage.getItem(UNIQUE_PLAYERS_STORAGE_KEY);
+        const list = raw ? JSON.parse(raw) : [];
+        const set = new Set(Array.isArray(list) ? list : []);
+        set.add(clean);
+        profilesStore.profiles.forEach((p) => {
+          if (p?.name) set.add(p.name.trim().toLowerCase());
+        });
+        localStorage.setItem(UNIQUE_PLAYERS_STORAGE_KEY, JSON.stringify(Array.from(set)));
+        updateUniquePlayersUI();
+      } catch (e) {
+        // Ignore
+      }
+    }
+
+    function getLocalUniquePlayersCount() {
+      try {
+        const raw = localStorage.getItem(UNIQUE_PLAYERS_STORAGE_KEY);
+        const list = raw ? JSON.parse(raw) : [];
+        const set = new Set(Array.isArray(list) ? list : []);
+        profilesStore.profiles.forEach((p) => {
+          if (p?.name) set.add(p.name.trim().toLowerCase());
+        });
+        return Math.max(1, set.size);
+      } catch (e) {
+        return Math.max(1, profilesStore.profiles.length);
+      }
+    }
+
+    function updateUniquePlayersUI() {
+      const countEl = document.getElementById('unique-players-count');
+      if (!countEl) return;
+      const localCount = getLocalUniquePlayersCount();
+      const displayCount = globalUniquePlayersCount !== null
+        ? Math.max(localCount, globalUniquePlayersCount)
+        : localCount;
+      countEl.textContent = `${displayCount.toLocaleString('fr-FR')} joueur${displayCount > 1 ? 's' : ''} unique${displayCount > 1 ? 's' : ''}`;
+    }
+
+    async function syncGlobalUniquePlayersCounter() {
+      const uid = getOrCreateDeviceVisitorId();
+      const alreadyCountedKey = `quiz_cg_counted_global_${uid}`;
+      const isNewDevice = !localStorage.getItem(alreadyCountedKey);
+      const endpoint = isNewDevice
+        ? 'https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/unique-players/up'
+        : 'https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/unique-players/';
+      try {
+        const resp = await fetch(endpoint);
+        if (!resp.ok) return;
+        const data = await resp.json();
+        if (typeof data?.count === 'number' && data.count > 0) {
+          globalUniquePlayersCount = data.count;
+          if (isNewDevice) localStorage.setItem(alreadyCountedKey, '1');
+          updateUniquePlayersUI();
+        }
+      } catch (e) {
+        // Mode hors-ligne : on garde le compteur local
       }
     }
 
@@ -2725,6 +2817,21 @@
         return Math.max(0, Number(localStorage.getItem(XP_STORAGE_KEY)) || 0);
       } catch (e) {
         return 0;
+      }
+    }
+
+    function loadLegacyRecentHistory() {
+      try {
+        const raw = localStorage.getItem(HISTORY_STORAGE_KEY);
+        if (!raw) return { ids: [], texts: [], facts: [] };
+        const parsed = JSON.parse(raw);
+        return {
+          ids: Array.isArray(parsed?.ids) ? parsed.ids.slice(-ANTI_REPEAT_WINDOW) : [],
+          texts: Array.isArray(parsed?.texts) ? parsed.texts.slice(-ANTI_REPEAT_WINDOW) : [],
+          facts: Array.isArray(parsed?.facts) ? parsed.facts.slice(-ANTI_REPEAT_WINDOW) : []
+        };
+      } catch (e) {
+        return { ids: [], texts: [], facts: [] };
       }
     }
 
@@ -2819,6 +2926,7 @@
       profilesStore.profiles.push(newProf);
       profilesStore.activeId = newProf.id;
       saveProfilesStore();
+      registerUniquePlayerName(cleanName);
       refreshAllProfileUI();
       showToast(`Profil « ${cleanName} » créé !`, 'success');
     }
@@ -2872,8 +2980,8 @@
       };
     }
 
-    function recordThemeAnswerStat(themeId, isCorrect) {
-      const profile = getActiveProfile();
+    function recordThemeAnswerStat(themeId, isCorrect, targetProfile = null) {
+      const profile = targetProfile || getActiveProfile();
       if (!profile.stats[themeId]) {
         profile.stats[themeId] = { correct: 0, total: 0 };
       }
@@ -2881,6 +2989,20 @@
       if (isCorrect) {
         profile.stats[themeId].correct += 1;
       }
+      saveProfilesStore();
+    }
+
+    function recordFaceToFaceResult(playerProfile, opponentName, outcome) {
+      if (!playerProfile || !opponentName) return;
+      const cleanOpp = String(opponentName).trim();
+      if (!cleanOpp || cleanOpp.toLowerCase() === playerProfile.name.trim().toLowerCase()) return;
+      if (!playerProfile.faceToFace) playerProfile.faceToFace = {};
+      if (!playerProfile.faceToFace[cleanOpp]) {
+        playerProfile.faceToFace[cleanOpp] = { wins: 0, losses: 0, draws: 0 };
+      }
+      if (outcome === 'win') playerProfile.faceToFace[cleanOpp].wins += 1;
+      else if (outcome === 'loss') playerProfile.faceToFace[cleanOpp].losses += 1;
+      else playerProfile.faceToFace[cleanOpp].draws += 1;
       saveProfilesStore();
     }
 
@@ -3046,6 +3168,54 @@
       }
 
       renderThemeRadarSVG(profile);
+      renderFaceToFaceUI(profile);
+    }
+
+    function renderFaceToFaceUI(profile) {
+      const listEl = document.getElementById('h2h-opponents-list');
+      const globalEl = document.getElementById('h2h-global-record');
+      if (!listEl || !globalEl) return;
+
+      const entries = Object.entries(profile.faceToFace || {});
+      let totalW = 0;
+      let totalL = 0;
+      let totalD = 0;
+      entries.forEach(([, rec]) => {
+        totalW += rec.wins || 0;
+        totalL += rec.losses || 0;
+        totalD += rec.draws || 0;
+      });
+
+      globalEl.textContent = `${totalW} V • ${totalL} D${totalD > 0 ? ` • ${totalD} N` : ''}`;
+
+      if (entries.length === 0) {
+        listEl.innerHTML = `<span class="text-slate-500 italic">Aucun duel disputé pour le moment. Lance une Soirée Pièges !</span>`;
+        return;
+      }
+
+      listEl.innerHTML = '';
+      entries
+        .sort((a, b) => (b[1].wins + b[1].losses) - (a[1].wins + a[1].losses))
+        .forEach(([oppName, rec]) => {
+          const badge = document.createElement('div');
+          const ahead = rec.wins > rec.losses;
+          const behind = rec.losses > rec.wins;
+          badge.className = `px-3 py-1.5 rounded-xl border flex items-center gap-2 font-bold ${
+            ahead
+              ? 'bg-emerald-950/50 border-emerald-500/40 text-emerald-200'
+              : behind
+                ? 'bg-rose-950/50 border-rose-500/40 text-rose-200'
+                : 'bg-slate-900 border-slate-700 text-slate-200'
+          }`;
+          badge.innerHTML = `
+            <span>vs <strong class="text-white">${oppName}</strong> :</span>
+            <span class="font-black text-emerald-400">${rec.wins}V</span>
+            <span class="text-slate-500">-</span>
+            <span class="font-black text-rose-400">${rec.losses}D</span>
+            ${rec.draws > 0 ? `<span class="text-slate-400 text-[11px]">(${rec.draws}N)</span>` : ''}
+          `;
+          listEl.appendChild(badge);
+        });
     }
 
     function renderThemeRadarSVG(profile) {
@@ -3155,6 +3325,7 @@
       renderProfilesBar();
       renderGradeAndStatsUI();
       updateAntiRepeatUI();
+      updateUniquePlayersUI();
     }
 
     // ==================== 6. AUDIO SYNTHÉTIQUE (WEB AUDIO API) ====================
@@ -3659,7 +3830,7 @@
       hostConn: null,
       guestConns: new Map(),
       myPeerId: null,
-      players: [], // { id, name, score, isHost }
+      players: [], // { id, name, score, isHost, switchUsed }
       turnOrder: [],
       turnIndex: 0,
       phase: 'lobby', // lobby | pick_trap | verify_self | pass_device | target_answer | round_result | podium
@@ -3670,6 +3841,9 @@
       masterCorrect: false,
       targetAnswers: {}, // { playerId: { choice, isCorrect } }
       lastSummary: '',
+      partyStatsApplied: false,
+      partyThemeEvents: [], // { playerName, themeId, isCorrect }
+      partyXpAwardedMap: {}, // { playerName: xpEarned }
       timerInterval: null,
       timeLeft: 30
     };
@@ -3794,7 +3968,9 @@
         selectedQuestion: partyState.selectedQuestion,
         masterCorrect: partyState.masterCorrect,
         targetAnswers: partyState.targetAnswers,
-        lastSummary: partyState.lastSummary
+        lastSummary: partyState.lastSummary,
+        partyThemeEvents: partyState.partyThemeEvents,
+        partyXpAwardedMap: partyState.partyXpAwardedMap
       };
     }
 
@@ -3824,6 +4000,12 @@
       partyState.masterCorrect = Boolean(msg.masterCorrect);
       partyState.targetAnswers = msg.targetAnswers || {};
       partyState.lastSummary = msg.lastSummary || '';
+      partyState.partyThemeEvents = Array.isArray(msg.partyThemeEvents) ? msg.partyThemeEvents : [];
+      partyState.partyXpAwardedMap = msg.partyXpAwardedMap || {};
+
+      if (partyState.phase === 'podium' && !partyState.partyStatsApplied) {
+        applyPartySharedRewardsLocally();
+      }
 
       if (partyState.phase === 'lobby') {
         document.getElementById('guest-waiting-box').classList.remove('hidden');
@@ -3864,7 +4046,8 @@
       peer.on('open', (id) => {
         partyState.myPeerId = id;
         const activeProf = getActiveProfile();
-        partyState.players = [{ id, name: activeProf.name, score: 0, isHost: true }];
+        registerUniquePlayerName(activeProf.name);
+        partyState.players = [{ id, name: activeProf.name, score: 0, isHost: true, switchUsed: false }];
 
         document.getElementById('host-room-box').classList.remove('hidden');
         document.getElementById('room-code-display').textContent = partyState.roomCode;
@@ -3891,11 +4074,12 @@
             }
             partyState.guestConns.set(conn.peer, conn);
             const cleanName = String(data.name || 'Invité').trim().slice(0, 18) || 'Invité';
+            registerUniquePlayerName(cleanName);
             const existing = partyState.players.find((p) => p.id === conn.peer);
             if (existing) {
               existing.name = cleanName;
             } else {
-              partyState.players.push({ id: conn.peer, name: cleanName, score: 0, isHost: false });
+              partyState.players.push({ id: conn.peer, name: cleanName, score: 0, isHost: false, switchUsed: false });
             }
             updateOnlineLobbyUI();
             broadcastPartyState();
@@ -3936,6 +4120,7 @@
       const rawNick = String(nickInput?.value || '').trim().slice(0, 18);
       const activeProf = getActiveProfile();
       const playerName = rawNick || activeProf.name || 'Invité';
+      registerUniquePlayerName(playerName);
       if (rawNick && activeProf.name !== rawNick) {
         activeProf.name = rawNick;
         saveProfilesStore();
@@ -4030,7 +4215,8 @@
             id: `local_p_${idx}`,
             name: String(inp.value || '').trim() || `Joueur ${idx + 1}`,
             score: 0,
-            isHost: idx === 0
+            isHost: idx === 0,
+            switchUsed: false
           }))
           .filter((p) => p.name.length > 0);
 
@@ -4038,13 +4224,17 @@
           showToast('Il faut au moins 2 joueurs.', 'error');
           return;
         }
+        players.forEach((p) => registerUniquePlayerName(p.name));
         partyState.players = players;
       } else {
         if (partyState.players.length < 2) {
           showToast('Attends qu’au moins un autre joueur rejoigne le salon.', 'error');
           return;
         }
-        partyState.players.forEach((p) => { p.score = 0; });
+        partyState.players.forEach((p) => {
+          p.score = 0;
+          p.switchUsed = false;
+        });
       }
 
       const order = [];
@@ -4055,16 +4245,63 @@
       }
       partyState.turnOrder = order;
       partyState.turnIndex = 0;
+      partyState.partyStatsApplied = false;
+      partyState.partyThemeEvents = [];
+      partyState.partyXpAwardedMap = {};
       prepareNextPartyTurn();
       showView('view-party-game');
       renderPartyGameStage();
       broadcastPartyState();
     }
 
+    function applyPartySharedRewardsLocally() {
+      if (partyState.partyStatsApplied) return;
+      partyState.partyStatsApplied = true;
+
+      const sorted = [...partyState.players].sort((a, b) => b.score - a.score);
+      const topScore = sorted[0]?.score ?? 0;
+
+      // Mettre à jour chaque profil local correspondant aux participants
+      partyState.players.forEach((p) => {
+        const matchingProf = profilesStore.profiles.find(
+          (prof) => prof.name.trim().toLowerCase() === p.name.trim().toLowerCase()
+        );
+        if (!matchingProf) return;
+
+        // 1. Statistiques par thème (radar d'appétences)
+        partyState.partyThemeEvents
+          .filter((ev) => ev.playerName.trim().toLowerCase() === p.name.trim().toLowerCase())
+          .forEach((ev) => recordThemeAnswerStat(ev.themeId, ev.isCorrect, matchingProf));
+
+        // 2. XP gagnée
+        const earnedXp = partyState.partyXpAwardedMap[p.name] ?? (Math.max(20, Math.round(p.score * 0.4)) + (p.score === topScore && topScore > 0 ? 75 : 25));
+        matchingProf.xp += earnedXp;
+
+        // 3. Palmarès Face-à-Face (Victoires / Défaites contre chaque autre joueur)
+        partyState.players.forEach((opp) => {
+          if (opp.id === p.id) return;
+          if (p.score > opp.score) recordFaceToFaceResult(matchingProf, opp.name, 'win');
+          else if (p.score < opp.score) recordFaceToFaceResult(matchingProf, opp.name, 'loss');
+          else recordFaceToFaceResult(matchingProf, opp.name, 'draw');
+        });
+      });
+
+      saveProfilesStore();
+      refreshAllProfileUI();
+    }
+
     function prepareNextPartyTurn() {
       stopPartyTimer();
       if (partyState.turnIndex >= partyState.turnOrder.length) {
         partyState.phase = 'podium';
+        const sorted = [...partyState.players].sort((a, b) => b.score - a.score);
+        const topScore = sorted[0]?.score ?? 0;
+        const xpMap = {};
+        partyState.players.forEach((p) => {
+          xpMap[p.name] = Math.max(20, Math.round(p.score * 0.4)) + (p.score === topScore && topScore > 0 ? 75 : 25);
+        });
+        partyState.partyXpAwardedMap = xpMap;
+        applyPartySharedRewardsLocally();
         return;
       }
       const master = getCurrentPartyMaster();
@@ -4091,6 +4328,13 @@
         if (!partyState.isOnline || senderId === master.id) {
           partyState.doubleOrNothing = !partyState.doubleOrNothing;
         }
+      } else if (action.kind === 'SWITCH_QUESTIONS' && partyState.phase === 'pick_trap') {
+        if ((!partyState.isOnline || senderId === master.id) && !master.switchUsed) {
+          master.switchUsed = true;
+          partyState.candidateQuestions = drawThreeTrapQuestions();
+          playTone('joker');
+          showToast(`🔄 ${master.name} a switché les 3 questions pièges !`, 'info');
+        }
       } else if (action.kind === 'PICK_QUESTION' && partyState.phase === 'pick_trap') {
         if (!partyState.isOnline || senderId === master.id) {
           const chosen = partyState.candidateQuestions[action.index];
@@ -4104,6 +4348,7 @@
           const q = partyState.selectedQuestion;
           const ok = action.choice === q.answer;
           partyState.masterCorrect = ok;
+          partyState.partyThemeEvents.push({ playerName: master.name, themeId: q.themeId, isCorrect: ok });
 
           if (!ok) {
             // Le Maître du Piège ne connaissait pas sa propre question : le piège se retourne contre lui !
@@ -4137,6 +4382,10 @@
 
         const isCorrect = !action.timedOut && action.choice === q.answer;
         partyState.targetAnswers[responderId] = { choice: action.choice, isCorrect };
+        const responderObj = partyState.players.find((p) => p.id === responderId);
+        if (responderObj) {
+          partyState.partyThemeEvents.push({ playerName: responderObj.name, themeId: q.themeId, isCorrect });
+        }
 
         // Vérifier si toutes les cibles ont répondu
         const allAnswered = targets.every((t) => Boolean(partyState.targetAnswers[t.id]));
@@ -4232,16 +4481,21 @@
           return;
         }
 
-        const targetButtonsHtml = others.map((p) => `
-          <button type="button" data-target-id="${p.id}"
-            class="party-target-btn px-3.5 py-2 rounded-xl border text-xs font-extrabold transition-all ${
-              partyState.targetId === p.id
-                ? 'bg-amber-500 text-slate-950 border-amber-300 shadow-md'
-                : 'bg-slate-900 border-slate-700 text-slate-300 hover:border-slate-500'
-            }">
-            🎯 ${p.name}
-          </button>
-        `).join('') + (others.length >= 2 ? `
+        const targetButtonsHtml = others.map((p) => {
+          const activeProf = getActiveProfile();
+          const h2h = activeProf?.faceToFace?.[p.name];
+          const h2hBadge = h2h ? ` <span class="opacity-80 text-[10px]">(${h2h.wins}V-${h2h.losses}D)</span>` : '';
+          return `
+            <button type="button" data-target-id="${p.id}"
+              class="party-target-btn px-3.5 py-2 rounded-xl border text-xs font-extrabold transition-all ${
+                partyState.targetId === p.id
+                  ? 'bg-amber-500 text-slate-950 border-amber-300 shadow-md'
+                  : 'bg-slate-900 border-slate-700 text-slate-300 hover:border-slate-500'
+              }">
+              🎯 ${p.name}${h2hBadge}
+            </button>
+          `;
+        }).join('') + (others.length >= 2 ? `
           <button type="button" data-target-id="ALL"
             class="party-target-btn px-3.5 py-2 rounded-xl border text-xs font-extrabold transition-all ${
               partyState.targetId === 'ALL'
@@ -4278,14 +4532,24 @@
                 <span class="text-xs font-black uppercase text-amber-400">Tour de ${master.name}</span>
                 <h3 class="text-lg sm:text-xl font-black text-white">1. Choisis ta cible et ton piège (parmi 3)</h3>
               </div>
-              <button id="btn-party-toggle-double" type="button"
-                class="px-3.5 py-2 rounded-xl border text-xs font-black transition-all ${
-                  partyState.doubleOrNothing
-                    ? 'bg-rose-600 border-rose-400 text-white shadow-lg shadow-rose-600/25'
-                    : 'bg-slate-900 border-slate-700 text-slate-300 hover:border-rose-400/50'
-                }">
-                ${partyState.doubleOrNothing ? '🔥 Pari Double ou Quitte ACTIVÉ (×2)' : '🎲 Activer Pari Double ou Quitte (×2)'}
-              </button>
+              <div class="flex flex-wrap items-center gap-2">
+                <button id="btn-party-switch-questions" type="button" ${master.switchUsed ? 'disabled' : ''}
+                  class="px-3.5 py-2 rounded-xl border text-xs font-black transition-all ${
+                    master.switchUsed
+                      ? 'bg-slate-900/50 border-slate-800 text-slate-600 cursor-not-allowed'
+                      : 'bg-indigo-600/25 hover:bg-indigo-600/40 border-indigo-400/50 text-indigo-200'
+                  }">
+                  ${master.switchUsed ? '🔄 Joker Switch utilisé' : '🔄 Switcher les 3 questions (1/partie)'}
+                </button>
+                <button id="btn-party-toggle-double" type="button"
+                  class="px-3.5 py-2 rounded-xl border text-xs font-black transition-all ${
+                    partyState.doubleOrNothing
+                      ? 'bg-rose-600 border-rose-400 text-white shadow-lg shadow-rose-600/25'
+                      : 'bg-slate-900 border-slate-700 text-slate-300 hover:border-rose-400/50'
+                  }">
+                  ${partyState.doubleOrNothing ? '🔥 Pari Double ou Quitte ACTIVÉ (×2)' : '🎲 Activer Pari Double ou Quitte (×2)'}
+                </button>
+              </div>
             </div>
 
             <div class="flex flex-wrap items-center gap-2">
@@ -4303,6 +4567,9 @@
           btn.addEventListener('click', () => {
             sendOrDispatchPartyAction({ kind: 'SELECT_TARGET', targetId: btn.dataset.targetId });
           });
+        });
+        document.getElementById('btn-party-switch-questions')?.addEventListener('click', () => {
+          sendOrDispatchPartyAction({ kind: 'SWITCH_QUESTIONS' });
         });
         document.getElementById('btn-party-toggle-double')?.addEventListener('click', () => {
           sendOrDispatchPartyAction({ kind: 'TOGGLE_DOUBLE' });
@@ -4488,20 +4755,29 @@
       if (partyState.phase === 'podium') {
         const sorted = [...partyState.players].sort((a, b) => b.score - a.score);
         const medals = ['🥇', '🥈', '🥉'];
-        const rowsHtml = sorted.map((p, idx) => `
-          <div class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-950/85 border ${idx === 0 ? 'border-amber-400/60' : 'border-slate-800'}">
-            <div class="flex items-center gap-3">
-              <span class="text-xl">${medals[idx] || `#${idx + 1}`}</span>
-              <span class="font-black text-white">${p.name}</span>
+        const rowsHtml = sorted.map((p, idx) => {
+          const xpBonus = partyState.partyXpAwardedMap?.[p.name] || Math.max(20, Math.round(p.score * 0.4));
+          return `
+            <div class="flex items-center justify-between p-3.5 rounded-2xl bg-slate-950/85 border ${idx === 0 ? 'border-amber-400/60' : 'border-slate-800'}">
+              <div class="flex items-center gap-3">
+                <span class="text-xl">${medals[idx] || `#${idx + 1}`}</span>
+                <div>
+                  <div class="font-black text-white">${p.name}</div>
+                  <div class="text-[11px] font-bold text-indigo-300">+${xpBonus} XP • Stats &amp; Radar mis à jour</div>
+                </div>
+              </div>
+              <span class="font-black text-amber-400">${p.score} pts</span>
             </div>
-            <span class="font-black text-amber-400">${p.score} pts</span>
-          </div>
-        `).join('');
+          `;
+        }).join('');
 
         stage.innerHTML = `
           <div class="space-y-5 text-center max-w-lg mx-auto">
             <div class="text-6xl">🏆</div>
-            <h3 class="text-2xl font-black text-white">Victoire de ${sorted[0]?.name || ''} !</h3>
+            <div class="space-y-1">
+              <h3 class="text-2xl font-black text-white">Victoire de ${sorted[0]?.name || ''} !</h3>
+              <p class="text-xs text-slate-400">XP, radar d’appétences et palmarès Face-à-Face enregistrés sur les profils.</p>
+            </div>
             <div class="space-y-2 text-left">${rowsHtml}</div>
             <button id="btn-party-finish-home" type="button"
               class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-black text-white">
@@ -4512,6 +4788,7 @@
 
         document.getElementById('btn-party-finish-home')?.addEventListener('click', () => {
           cleanupPartyNetwork();
+          refreshAllProfileUI();
           showView('view-home');
         });
       }
@@ -4768,12 +5045,14 @@
       buildFullQuestionBank();
       loadCachedOnlineQuestions();
       loadProfilesStore();
+      profilesStore.profiles.forEach((p) => registerUniquePlayerName(p.name));
       renderSoloThemesSelector();
       renderThemesGrid();
       refreshAllProfileUI();
       bindEvents();
       checkUrlRoomInvitation();
       fetchFreeOnlineQuestions();
+      syncGlobalUniquePlayersCounter();
     };
   </script>
 </body>
