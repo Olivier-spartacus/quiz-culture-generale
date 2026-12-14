@@ -676,7 +676,7 @@
           </span>
           <span id="party-mode-badge" class="text-[11px] font-bold text-emerald-400">📡 En direct</span>
         </div>
-        <div id="party-scoreboard" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2"></div>
+        <div id="party-scoreboard" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2"></div>
       </div>
 
       <!-- Carte principale de l'étape en cours -->
@@ -3845,25 +3845,56 @@
       partyThemeEvents: [], // { playerName, themeId, isCorrect }
       partyXpAwardedMap: {}, // { playerName: xpEarned }
       timerInterval: null,
+      hostWatchdogTimer: null,
       timeLeft: 30
     };
-
-    function generateRoomCode() {
-      const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-      let code = '';
-      for (let i = 0; i < 4; i++) {
-        code += chars[Math.floor(Math.random() * chars.length)];
+// ... existing code ... -->
+    function stopPartyTimer() {
+      if (partyState.timerInterval) {
+        clearInterval(partyState.timerInterval);
+        partyState.timerInterval = null;
       }
-      return code;
+      if (partyState.hostWatchdogTimer) {
+        clearTimeout(partyState.hostWatchdogTimer);
+        partyState.hostWatchdogTimer = null;
+      }
+    }
+
+    function startHostWatchdogTimerIfNeeded() {
+      if (!partyState.isOnline || !partyState.isHost) return;
+      if (partyState.hostWatchdogTimer) {
+        clearTimeout(partyState.hostWatchdogTimer);
+        partyState.hostWatchdogTimer = null;
+      }
+      if (partyState.phase !== 'target_answer' || !partyState.timerSeconds || partyState.timerSeconds <= 0) return;
+
+      const master = getCurrentPartyMaster();
+      const targets = partyState.targetId === 'ALL'
+        ? partyState.players.filter((p) => p.id !== master.id)
+        : partyState.players.filter((p) => p.id === partyState.targetId);
+
+      // Marge de +2,5s par rapport au chrono des téléphones invités pour éviter tout blocage si déconnexion
+      partyState.hostWatchdogTimer = setTimeout(() => {
+        if (partyState.phase !== 'target_answer') return;
+        targets.forEach((t) => {
+          if (!partyState.targetAnswers[t.id]) {
+            handlePartyAction(t.id, { kind: 'TARGET_SUBMIT', choice: null, timedOut: true });
+          }
+        });
+      }, (partyState.timerSeconds + 2.5) * 1000);
     }
 
     function renderPartyThemesSelector() {
       const box = document.getElementById('party-themes-checkboxes');
       const summary = document.getElementById('party-themes-summary');
       if (!box) return;
-      if (summary) summary.textContent = `${partyState.allowedThemes.size} / ${THEMES.length} thèmes`;
+      const count = partyState.allowedThemes.size;
+      if (summary) {
+        summary.textContent = count === THEMES.length
+          ? '15 / 15 thèmes'
+          : `${count} / ${THEMES.length} thème${count > 1 ? 's' : ''}`;
+      }
       box.innerHTML = '';
-
       THEMES.forEach((t) => {
         const checked = partyState.allowedThemes.has(t.id);
         const btn = document.createElement('button');
@@ -3875,11 +3906,8 @@
         }`;
         btn.innerHTML = `<span>${checked ? '☑️' : '⬜'}</span><span>${t.icon}</span><span class="truncate">${t.name}</span>`;
         btn.addEventListener('click', () => {
-          if (partyState.allowedThemes.has(t.id)) {
-            partyState.allowedThemes.delete(t.id);
-          } else {
-            partyState.allowedThemes.add(t.id);
-          }
+          if (partyState.allowedThemes.has(t.id)) partyState.allowedThemes.delete(t.id);
+          else partyState.allowedThemes.add(t.id);
           renderPartyThemesSelector();
         });
         box.appendChild(btn);
@@ -3889,11 +3917,10 @@
     function renderLocalPartyNameInputs() {
       const grid = document.getElementById('local-party-names-grid');
       const maxSelect = document.getElementById('party-max-players-select');
-      if (!grid || !maxSelect) return;
-
-      const count = Math.min(8, Math.max(2, Number(maxSelect.value) || 4));
+      if (!grid) return;
+      const numPlayers = Math.min(8, Math.max(2, Number(maxSelect?.value) || 4));
       grid.innerHTML = '';
-      for (let i = 0; i < count; i++) {
+      for (let i = 0; i < numPlayers; i++) {
         const existingProf = profilesStore.profiles[i];
         const defaultName = existingProf ? existingProf.name : `Joueur ${i + 1}`;
         const input = document.createElement('input');
@@ -3901,82 +3928,98 @@
         input.maxLength = 16;
         input.value = defaultName;
         input.placeholder = `Joueur ${i + 1}`;
-        input.className = 'local-party-name-input rounded-xl bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs font-bold text-white focus:outline-none focus:border-amber-400';
+        input.className = 'local-party-player-input w-full rounded-xl bg-slate-900 border border-slate-700 px-2.5 py-1.5 text-xs font-bold text-white focus:outline-none focus:border-amber-400';
         grid.appendChild(input);
       }
     }
 
-    function stopPartyTimer() {
-      if (partyState.timerInterval) {
-        clearInterval(partyState.timerInterval);
-        partyState.timerInterval = null;
+    function generateRoomCode() {
+      const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      let code = '';
+      for (let i = 0; i < 4; i++) {
+        code += chars[Math.floor(Math.random() * chars.length)];
       }
+      return code;
     }
 
     function cleanupPartyNetwork() {
       stopPartyTimer();
-      if (partyState.hostConn) {
-        try { partyState.hostConn.close(); } catch (e) {}
-        partyState.hostConn = null;
+      try {
+        partyState.guestConns.forEach((conn) => {
+          try { conn.close(); } catch (e) {}
+        });
+        partyState.guestConns.clear();
+        if (partyState.hostConn) {
+          try { partyState.hostConn.close(); } catch (e) {}
+          partyState.hostConn = null;
+        }
+        if (partyState.peer) {
+          try { partyState.peer.destroy(); } catch (e) {}
+          partyState.peer = null;
+        }
+      } catch (e) {
+        // Ignore
       }
-      partyState.guestConns.forEach((conn) => {
-        try { conn.close(); } catch (e) {}
-      });
-      partyState.guestConns.clear();
-      if (partyState.peer) {
-        try { partyState.peer.destroy(); } catch (e) {}
-        partyState.peer = null;
-      }
+      partyState.isOnline = false;
+      partyState.isHost = false;
+      partyState.roomCode = '';
+      partyState.phase = 'lobby';
+      document.getElementById('host-room-box')?.classList.add('hidden');
+      document.getElementById('guest-waiting-box')?.classList.add('hidden');
     }
 
-    function updateOnlineLobbyUI() {
+    function renderOnlineLobbyUI() {
+      const lobbyList = document.getElementById('online-lobby-players');
       const countLabel = document.getElementById('online-lobby-count-label');
-      const listEl = document.getElementById('online-lobby-players');
       const startBtn = document.getElementById('btn-start-online-party');
-      if (!countLabel || !listEl || !startBtn) return;
+      const guestList = document.getElementById('guest-players-list');
 
-      countLabel.textContent = `Joueurs connectés (${partyState.players.length} / ${partyState.maxPlayers}) :`;
-      listEl.innerHTML = '';
-      partyState.players.forEach((p) => {
-        const chip = document.createElement('span');
-        chip.className = 'px-3 py-1 rounded-xl bg-slate-900 border border-indigo-400/40 text-xs font-extrabold text-white flex items-center gap-1.5';
-        chip.innerHTML = `<span>${p.isHost ? '👑' : '📱'}</span><span>${p.name}</span>`;
-        listEl.appendChild(chip);
-      });
-
-      const ready = partyState.players.length >= 2;
-      startBtn.disabled = !ready;
-      startBtn.textContent = ready
-        ? `🚀 Lancer la partie (${partyState.players.length} joueurs)`
-        : '🚀 Lancer la partie (2 joueurs min.)';
-    }
-
-    function serializePartySyncState() {
-      return {
-        type: 'STATE_SYNC',
-        roomCode: partyState.roomCode,
-        maxPlayers: partyState.maxPlayers,
-        roundsPerPlayer: partyState.roundsPerPlayer,
-        timerSeconds: partyState.timerSeconds,
-        players: partyState.players,
-        turnOrder: partyState.turnOrder,
-        turnIndex: partyState.turnIndex,
-        phase: partyState.phase,
-        targetId: partyState.targetId,
-        doubleOrNothing: partyState.doubleOrNothing,
-        candidateQuestions: partyState.candidateQuestions,
-        selectedQuestion: partyState.selectedQuestion,
-        masterCorrect: partyState.masterCorrect,
-        targetAnswers: partyState.targetAnswers,
-        lastSummary: partyState.lastSummary,
-        partyThemeEvents: partyState.partyThemeEvents,
-        partyXpAwardedMap: partyState.partyXpAwardedMap
-      };
+      if (countLabel) {
+        countLabel.textContent = `Joueurs connectés (${partyState.players.length} / ${partyState.maxPlayers}) :`;
+      }
+      if (lobbyList) {
+        lobbyList.innerHTML = partyState.players.map((p) => `
+          <span class="px-3 py-1 rounded-xl bg-indigo-500/20 border border-indigo-400/40 text-xs font-extrabold text-white">
+            ${p.isHost ? '👑' : '📱'} ${p.name}
+          </span>
+        `).join('');
+      }
+      if (startBtn) {
+        startBtn.disabled = partyState.players.length < 2;
+        startBtn.textContent = partyState.players.length >= 2
+          ? `🚀 Lancer la partie (${partyState.players.length} joueurs)`
+          : '🚀 Lancer la partie (2 joueurs min.)';
+      }
+      if (guestList) {
+        guestList.textContent = `Joueurs dans le salon : ${partyState.players.map((p) => p.name).join(', ')}`;
+      }
     }
 
     function broadcastPartyState() {
       if (!partyState.isOnline || !partyState.isHost) return;
-      const payload = serializePartySyncState();
+      const payload = {
+        type: 'STATE_SYNC',
+        state: {
+          roomCode: partyState.roomCode,
+          maxPlayers: partyState.maxPlayers,
+          roundsPerPlayer: partyState.roundsPerPlayer,
+          timerSeconds: partyState.timerSeconds,
+          difficulty: partyState.difficulty,
+          players: partyState.players,
+          turnOrder: partyState.turnOrder,
+          turnIndex: partyState.turnIndex,
+          phase: partyState.phase,
+          targetId: partyState.targetId,
+          doubleOrNothing: partyState.doubleOrNothing,
+          candidateQuestions: partyState.candidateQuestions,
+          selectedQuestion: partyState.selectedQuestion,
+          masterCorrect: partyState.masterCorrect,
+          targetAnswers: partyState.targetAnswers,
+          lastSummary: partyState.lastSummary,
+          partyThemeEvents: partyState.partyThemeEvents,
+          partyXpAwardedMap: partyState.partyXpAwardedMap
+        }
+      };
       partyState.guestConns.forEach((conn) => {
         if (conn && conn.open) {
           try { conn.send(payload); } catch (e) {}
@@ -3984,108 +4027,68 @@
       });
     }
 
-    function applyIncomingPartyState(msg) {
-      partyState.roomCode = msg.roomCode;
-      partyState.maxPlayers = msg.maxPlayers;
-      partyState.roundsPerPlayer = msg.roundsPerPlayer;
-      partyState.timerSeconds = msg.timerSeconds;
-      partyState.players = msg.players || [];
-      partyState.turnOrder = msg.turnOrder || [];
-      partyState.turnIndex = msg.turnIndex || 0;
-      partyState.phase = msg.phase || 'lobby';
-      partyState.targetId = msg.targetId;
-      partyState.doubleOrNothing = Boolean(msg.doubleOrNothing);
-      partyState.candidateQuestions = msg.candidateQuestions || [];
-      partyState.selectedQuestion = msg.selectedQuestion || null;
-      partyState.masterCorrect = Boolean(msg.masterCorrect);
-      partyState.targetAnswers = msg.targetAnswers || {};
-      partyState.lastSummary = msg.lastSummary || '';
-      partyState.partyThemeEvents = Array.isArray(msg.partyThemeEvents) ? msg.partyThemeEvents : [];
-      partyState.partyXpAwardedMap = msg.partyXpAwardedMap || {};
-
-      if (partyState.phase === 'podium' && !partyState.partyStatsApplied) {
-        applyPartySharedRewardsLocally();
-      }
-
-      if (partyState.phase === 'lobby') {
-        document.getElementById('guest-waiting-box').classList.remove('hidden');
-        document.getElementById('guest-room-label').textContent = partyState.roomCode;
-        document.getElementById('guest-players-list').textContent =
-          `Joueurs dans le salon (${partyState.players.length}/${partyState.maxPlayers}) : ` +
-          partyState.players.map((p) => p.name).join(', ');
-      } else {
-        showView('view-party-game');
-        renderPartyGameStage();
-      }
-    }
-
     function createOnlinePartyRoom() {
       if (typeof Peer === 'undefined') {
-        showToast('Module réseau PeerJS indisponible (vérifie ta connexion Internet).', 'error');
+        showToast('Module réseau indisponible hors-ligne. Utilise le mode 1 seul téléphone !', 'error');
         return;
       }
-      if (partyState.allowedThemes.size === 0) {
-        showToast('Sélectionne au moins 1 rubrique pour les questions pièges !', 'error');
-        return;
-      }
-
       cleanupPartyNetwork();
+      const activeProf = getActiveProfile();
+      const code = generateRoomCode();
+      const peerId = `culturequiz-room-${code}`;
+
       partyState.isOnline = true;
       partyState.isHost = true;
-      partyState.roomCode = generateRoomCode();
-      partyState.maxPlayers = Number(document.getElementById('party-max-players-select').value) || 4;
-      partyState.roundsPerPlayer = Number(document.getElementById('party-rounds-select').value) || 3;
-      partyState.timerSeconds = Number(document.getElementById('party-timer-select').value) || 0;
-      partyState.difficulty = document.getElementById('party-difficulty-select').value || 'all';
+      partyState.roomCode = code;
+      partyState.maxPlayers = Math.min(8, Math.max(2, Number(document.getElementById('party-max-players-select')?.value) || 4));
+      partyState.roundsPerPlayer = Number(document.getElementById('party-rounds-select')?.value) || 3;
+      partyState.timerSeconds = Number(document.getElementById('party-timer-select')?.value) ?? 30;
+      partyState.difficulty = document.getElementById('party-difficulty-select')?.value || 'all';
+      partyState.myPeerId = peerId;
+      partyState.players = [{ id: peerId, name: activeProf.name, score: 0, isHost: true, switchUsed: false }];
       partyState.phase = 'lobby';
 
-      const hostPeerId = `culturequiz-room-${partyState.roomCode}`;
-      const peer = new Peer(hostPeerId);
+      const peer = new Peer(peerId);
       partyState.peer = peer;
 
-      peer.on('open', (id) => {
-        partyState.myPeerId = id;
-        const activeProf = getActiveProfile();
-        registerUniquePlayerName(activeProf.name);
-        partyState.players = [{ id, name: activeProf.name, score: 0, isHost: true, switchUsed: false }];
-
-        document.getElementById('host-room-box').classList.remove('hidden');
-        document.getElementById('room-code-display').textContent = partyState.roomCode;
-
-        const inviteUrl = `${window.location.origin}${window.location.pathname}?room=${partyState.roomCode}`;
+      peer.on('open', () => {
+        document.getElementById('host-room-box')?.classList.remove('hidden');
+        document.getElementById('room-code-display').textContent = code;
+        const inviteUrl = `${window.location.origin}${window.location.pathname}?room=${code}`;
         const qrContainer = document.getElementById('room-qr-container');
-        qrContainer.innerHTML = `<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=${encodeURIComponent(inviteUrl)}" alt="QR Code Salon ${partyState.roomCode}" class="w-28 h-28 rounded-lg" />`;
-
-        updateOnlineLobbyUI();
-        showToast(`Salon ${partyState.roomCode} ouvert !`, 'success');
+        if (qrContainer) {
+          qrContainer.innerHTML = `<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=${encodeURIComponent(inviteUrl)}" alt="QR Code Salon ${code}" class="w-28 h-28 rounded-lg" onerror="this.style.display='none'" />`;
+        }
+        renderOnlineLobbyUI();
+        showToast(`Salon ${code} ouvert ! Partage le code ou le QR Code.`, 'success');
       });
 
       peer.on('connection', (conn) => {
-        conn.on('data', (data) => {
-          if (!data || typeof data !== 'object') return;
-          if (data.type === 'JOIN_REQUEST') {
+        conn.on('data', (msg) => {
+          if (!msg || typeof msg !== 'object') return;
+          if (msg.type === 'JOIN_REQUEST') {
             if (partyState.phase !== 'lobby') {
-              conn.send({ type: 'JOIN_REJECTED', reason: 'La partie a déjà commencé.' });
+              try { conn.send({ type: 'JOIN_REJECTED', reason: 'La partie a déjà commencé.' }); } catch (e) {}
               return;
             }
             if (partyState.players.length >= partyState.maxPlayers && !partyState.players.some((p) => p.id === conn.peer)) {
-              conn.send({ type: 'JOIN_REJECTED', reason: `Le salon est complet (${partyState.maxPlayers} joueurs max).` });
+              try { conn.send({ type: 'JOIN_REJECTED', reason: `Salon complet (${partyState.maxPlayers} joueurs max).` }); } catch (e) {}
               return;
             }
+            const cleanGuestName = String(msg.name || 'Invité').trim().slice(0, 18) || 'Invité';
             partyState.guestConns.set(conn.peer, conn);
-            const cleanName = String(data.name || 'Invité').trim().slice(0, 18) || 'Invité';
-            registerUniquePlayerName(cleanName);
             const existing = partyState.players.find((p) => p.id === conn.peer);
             if (existing) {
-              existing.name = cleanName;
+              existing.name = cleanGuestName;
             } else {
-              partyState.players.push({ id: conn.peer, name: cleanName, score: 0, isHost: false, switchUsed: false });
+              partyState.players.push({ id: conn.peer, name: cleanGuestName, score: 0, isHost: false, switchUsed: false });
             }
-            updateOnlineLobbyUI();
+            registerUniquePlayerName(cleanGuestName);
+            renderOnlineLobbyUI();
             broadcastPartyState();
-            showToast(`${cleanName} a rejoint le salon !`, 'info');
-          } else if (data.type === 'CLIENT_ACTION') {
-            handlePartyAction(conn.peer, data.action);
+            showToast(`📱 ${cleanGuestName} a rejoint le salon !`, 'success');
+          } else if (msg.type === 'PLAYER_ACTION') {
+            handlePartyAction(conn.peer, msg.action);
           }
         });
 
@@ -4093,39 +4096,40 @@
           partyState.guestConns.delete(conn.peer);
           if (partyState.phase === 'lobby') {
             partyState.players = partyState.players.filter((p) => p.id !== conn.peer);
-            updateOnlineLobbyUI();
+            renderOnlineLobbyUI();
             broadcastPartyState();
           }
         });
       });
 
       peer.on('error', (err) => {
-        showToast(`Erreur réseau salon : ${err.type || 'connexion'}`, 'error');
+        showToast(`Erreur réseau salon : ${err?.type || 'connexion'}`, 'error');
       });
     }
 
     function joinOnlinePartyRoom() {
       if (typeof Peer === 'undefined') {
-        showToast('Module réseau PeerJS indisponible.', 'error');
+        showToast('Module réseau indisponible hors-ligne.', 'error');
         return;
       }
       const codeInput = document.getElementById('join-room-code-input');
       const nickInput = document.getElementById('join-player-nickname-input');
       const code = String(codeInput?.value || '').trim().toUpperCase();
-      if (code.length < 4) {
-        showToast('Entre le code du salon à 4 caractères.', 'error');
+      if (!code || code.length < 3) {
+        showToast('Entre le code du salon (ex: K7M2).', 'error');
         return;
       }
 
-      const rawNick = String(nickInput?.value || '').trim().slice(0, 18);
       const activeProf = getActiveProfile();
-      const playerName = rawNick || activeProf.name || 'Invité';
-      registerUniquePlayerName(playerName);
-      if (rawNick && activeProf.name !== rawNick) {
-        activeProf.name = rawNick;
+      let chosenName = String(nickInput?.value || '').trim().slice(0, 18);
+      if (!chosenName) {
+        chosenName = activeProf.name;
+      } else if (activeProf.name === 'Joueur 1' && chosenName !== 'Joueur 1') {
+        activeProf.name = chosenName;
         saveProfilesStore();
         refreshAllProfileUI();
       }
+      registerUniquePlayerName(chosenName);
 
       cleanupPartyNetwork();
       partyState.isOnline = true;
@@ -4137,21 +4141,35 @@
 
       peer.on('open', (myId) => {
         partyState.myPeerId = myId;
-        const hostId = `culturequiz-room-${code}`;
-        const conn = peer.connect(hostId, { reliable: true });
+        const conn = peer.connect(`culturequiz-room-${code}`, { reliable: true });
         partyState.hostConn = conn;
 
         conn.on('open', () => {
-          conn.send({ type: 'JOIN_REQUEST', name: playerName });
+          conn.send({ type: 'JOIN_REQUEST', name: chosenName });
+          document.getElementById('guest-waiting-box')?.classList.remove('hidden');
+          document.getElementById('guest-room-label').textContent = code;
+          showToast(`Connecté au salon ${code} en tant que ${chosenName} !`, 'success');
         });
 
-        conn.on('data', (data) => {
-          if (!data || typeof data !== 'object') return;
-          if (data.type === 'JOIN_REJECTED') {
-            showToast(data.reason || 'Impossible de rejoindre ce salon.', 'error');
+        conn.on('data', (msg) => {
+          if (!msg || typeof msg !== 'object') return;
+          if (msg.type === 'JOIN_REJECTED') {
+            showToast(msg.reason || 'Connexion refusée par le salon.', 'error');
             cleanupPartyNetwork();
-          } else if (data.type === 'STATE_SYNC') {
-            applyIncomingPartyState(data);
+          } else if (msg.type === 'STATE_SYNC' && msg.state) {
+            const prevPhase = partyState.phase;
+            Object.assign(partyState, msg.state);
+            if (partyState.phase === 'lobby') {
+              renderOnlineLobbyUI();
+            } else {
+              if (prevPhase === 'lobby') {
+                showView('view-party-game');
+              }
+              if (partyState.phase === 'podium' && !partyState.partyStatsApplied) {
+                applyPartySharedRewardsLocally();
+              }
+              renderPartyGameStage();
+            }
           }
         });
 
@@ -4161,80 +4179,81 @@
       });
 
       peer.on('error', () => {
-        showToast(`Salon « ${code} » introuvable. Vérifie le code !`, 'error');
+        showToast(`Impossible de trouver le salon ${code}. Vérifie le code.`, 'error');
       });
     }
 
     function sendOrDispatchPartyAction(action) {
       if (partyState.isOnline && !partyState.isHost) {
         if (partyState.hostConn && partyState.hostConn.open) {
-          partyState.hostConn.send({ type: 'CLIENT_ACTION', action });
+          partyState.hostConn.send({ type: 'PLAYER_ACTION', action });
+        } else {
+          showToast('Connexion au salon perdue.', 'error');
         }
       } else {
-        handlePartyAction(partyState.myPeerId || getCurrentPartyMaster()?.id, action);
+        const senderId = partyState.isOnline ? partyState.myPeerId : getCurrentPartyMaster()?.id;
+        handlePartyAction(senderId, action);
       }
     }
 
-    function getCurrentPartyMaster() {
-      const masterId = partyState.turnOrder[partyState.turnIndex];
-      return partyState.players.find((p) => p.id === masterId) || partyState.players[0];
+    function pickCandidateTrapQuestions(count = 3) {
+      const allowed = partyState.allowedThemes && partyState.allowedThemes.size > 0
+        ? partyState.allowedThemes
+        : new Set(THEMES.map((t) => t.id));
+      let pool = FULL_QUESTION_BANK.filter((q) => {
+        if (!allowed.has(q.themeId)) return false;
+        if (partyState.difficulty !== 'all' && q.difficulty !== partyState.difficulty) return false;
+        return true;
+      });
+      if (pool.length < count) {
+        pool = FULL_QUESTION_BANK.filter((q) => allowed.has(q.themeId));
+      }
+      if (pool.length < count) {
+        pool = FULL_QUESTION_BANK;
+      }
+      const picked = [];
+      const usedFacts = new Set();
+      for (const q of shuffleArray(pool)) {
+        if (picked.length >= count) break;
+        if (usedFacts.has(q.factKey)) continue;
+        usedFacts.add(q.factKey);
+        picked.push({
+          ...q,
+          shuffledChoices: shuffleArray([q.answer, ...q.distractors])
+        });
+      }
+      return picked;
     }
 
-    function drawThreeTrapQuestions() {
-      const qs = pickQuestionsForSession(
-        'mix',
-        null,
-        3,
-        partyState.difficulty,
-        partyState.allowedThemes
-      );
-      qs.forEach((q) => recordQuestionSeen(q));
-      return qs.map((q) => ({
-        ...q,
-        shuffledChoices: shuffleArray([q.answer, ...q.distractors])
-      }));
-    }
-
-    function startPartyGame(isOnlineMode) {
+    function startPartyGame(onlineMode) {
       if (partyState.allowedThemes.size === 0) {
         showToast('Sélectionne au moins 1 rubrique !', 'error');
         return;
       }
-
-      if (!isOnlineMode) {
+      if (!onlineMode) {
         cleanupPartyNetwork();
-        partyState.isOnline = false;
-        partyState.isHost = true;
-        partyState.roundsPerPlayer = Number(document.getElementById('party-rounds-select').value) || 3;
-        partyState.timerSeconds = Number(document.getElementById('party-timer-select').value) || 0;
-        partyState.difficulty = document.getElementById('party-difficulty-select').value || 'all';
-
-        const inputs = Array.from(document.querySelectorAll('.local-party-name-input'));
-        const players = inputs
-          .map((inp, idx) => ({
-            id: `local_p_${idx}`,
-            name: String(inp.value || '').trim() || `Joueur ${idx + 1}`,
-            score: 0,
-            isHost: idx === 0,
-            switchUsed: false
-          }))
-          .filter((p) => p.name.length > 0);
-
-        if (players.length < 2) {
+        const inputs = Array.from(document.querySelectorAll('.local-party-player-input'));
+        const names = inputs.map((inp, idx) => String(inp.value || '').trim() || `Joueur ${idx + 1}`);
+        if (names.length < 2) {
           showToast('Il faut au moins 2 joueurs.', 'error');
           return;
         }
-        players.forEach((p) => registerUniquePlayerName(p.name));
-        partyState.players = players;
-      } else {
-        if (partyState.players.length < 2) {
-          showToast('Attends qu’au moins un autre joueur rejoigne le salon.', 'error');
-          return;
-        }
-        partyState.players.forEach((p) => {
-          p.score = 0;
-          p.switchUsed = false;
-        });
+        names.forEach((n) => registerUniquePlayerName(n));
+        partyState.isOnline = false;
+        partyState.isHost = true;
+        partyState.roundsPerPlayer = Number(document.getElementById('party-rounds-select')?.value) || 3;
+        partyState.timerSeconds = Number(document.getElementById('party-timer-select')?.value) ?? 30;
+        partyState.difficulty = document.getElementById('party-difficulty-select')?.value || 'all';
+        partyState.players = names.map((name, i) => ({
+          id: `local_p_${i}`,
+          name,
+          score: 0,
+          isHost: i === 0,
+          switchUsed: false
+        }));
+      } else if (partyState.players.length < 2) {
+        showToast('Il faut au moins 2 joueurs connectés.', 'error');
+        return;
       }
 
       const order = [];
@@ -4248,60 +4267,23 @@
       partyState.partyStatsApplied = false;
       partyState.partyThemeEvents = [];
       partyState.partyXpAwardedMap = {};
+
       prepareNextPartyTurn();
       showView('view-party-game');
       renderPartyGameStage();
       broadcastPartyState();
     }
 
-    function applyPartySharedRewardsLocally() {
-      if (partyState.partyStatsApplied) return;
-      partyState.partyStatsApplied = true;
-
-      const sorted = [...partyState.players].sort((a, b) => b.score - a.score);
-      const topScore = sorted[0]?.score ?? 0;
-
-      // Mettre à jour chaque profil local correspondant aux participants
-      partyState.players.forEach((p) => {
-        const matchingProf = profilesStore.profiles.find(
-          (prof) => prof.name.trim().toLowerCase() === p.name.trim().toLowerCase()
-        );
-        if (!matchingProf) return;
-
-        // 1. Statistiques par thème (radar d'appétences)
-        partyState.partyThemeEvents
-          .filter((ev) => ev.playerName.trim().toLowerCase() === p.name.trim().toLowerCase())
-          .forEach((ev) => recordThemeAnswerStat(ev.themeId, ev.isCorrect, matchingProf));
-
-        // 2. XP gagnée
-        const earnedXp = partyState.partyXpAwardedMap[p.name] ?? (Math.max(20, Math.round(p.score * 0.4)) + (p.score === topScore && topScore > 0 ? 75 : 25));
-        matchingProf.xp += earnedXp;
-
-        // 3. Palmarès Face-à-Face (Victoires / Défaites contre chaque autre joueur)
-        partyState.players.forEach((opp) => {
-          if (opp.id === p.id) return;
-          if (p.score > opp.score) recordFaceToFaceResult(matchingProf, opp.name, 'win');
-          else if (p.score < opp.score) recordFaceToFaceResult(matchingProf, opp.name, 'loss');
-          else recordFaceToFaceResult(matchingProf, opp.name, 'draw');
-        });
-      });
-
-      saveProfilesStore();
-      refreshAllProfileUI();
+    function getCurrentPartyMaster() {
+      const masterId = partyState.turnOrder[partyState.turnIndex];
+      return partyState.players.find((p) => p.id === masterId) || partyState.players[0];
     }
 
     function prepareNextPartyTurn() {
       stopPartyTimer();
       if (partyState.turnIndex >= partyState.turnOrder.length) {
+        finalizePartyAndComputeRewards();
         partyState.phase = 'podium';
-        const sorted = [...partyState.players].sort((a, b) => b.score - a.score);
-        const topScore = sorted[0]?.score ?? 0;
-        const xpMap = {};
-        partyState.players.forEach((p) => {
-          xpMap[p.name] = Math.max(20, Math.round(p.score * 0.4)) + (p.score === topScore && topScore > 0 ? 75 : 25);
-        });
-        partyState.partyXpAwardedMap = xpMap;
-        applyPartySharedRewardsLocally();
         return;
       }
       const master = getCurrentPartyMaster();
@@ -4309,7 +4291,7 @@
       partyState.phase = 'pick_trap';
       partyState.targetId = others[0]?.id || null;
       partyState.doubleOrNothing = false;
-      partyState.candidateQuestions = drawThreeTrapQuestions();
+      partyState.candidateQuestions = pickCandidateTrapQuestions(3);
       partyState.selectedQuestion = null;
       partyState.masterCorrect = false;
       partyState.targetAnswers = {};
@@ -4317,8 +4299,8 @@
     }
 
     function handlePartyAction(senderId, action) {
+      if (!action || typeof action !== 'object') return;
       const master = getCurrentPartyMaster();
-      if (!action || !action.kind) return;
 
       if (action.kind === 'SELECT_TARGET' && partyState.phase === 'pick_trap') {
         if (!partyState.isOnline || senderId === master.id) {
@@ -4328,41 +4310,42 @@
         if (!partyState.isOnline || senderId === master.id) {
           partyState.doubleOrNothing = !partyState.doubleOrNothing;
         }
-      } else if (action.kind === 'SWITCH_QUESTIONS' && partyState.phase === 'pick_trap') {
+      } else if (action.kind === 'SWITCH_CANDIDATES' && partyState.phase === 'pick_trap') {
         if ((!partyState.isOnline || senderId === master.id) && !master.switchUsed) {
           master.switchUsed = true;
-          partyState.candidateQuestions = drawThreeTrapQuestions();
-          playTone('joker');
-          showToast(`🔄 ${master.name} a switché les 3 questions pièges !`, 'info');
+          partyState.candidateQuestions = pickCandidateTrapQuestions(3);
         }
-      } else if (action.kind === 'PICK_QUESTION' && partyState.phase === 'pick_trap') {
+      } else if (action.kind === 'CHOOSE_TRAP' && partyState.phase === 'pick_trap') {
         if (!partyState.isOnline || senderId === master.id) {
-          const chosen = partyState.candidateQuestions[action.index];
-          if (chosen) {
-            partyState.selectedQuestion = chosen;
+          const q = partyState.candidateQuestions[action.index];
+          if (q && partyState.targetId) {
+            partyState.selectedQuestion = q;
             partyState.phase = 'verify_self';
           }
         }
       } else if (action.kind === 'MASTER_VERIFY' && partyState.phase === 'verify_self') {
         if (!partyState.isOnline || senderId === master.id) {
           const q = partyState.selectedQuestion;
-          const ok = action.choice === q.answer;
-          partyState.masterCorrect = ok;
-          partyState.partyThemeEvents.push({ playerName: master.name, themeId: q.themeId, isCorrect: ok });
+          const isOk = action.choice === q.answer;
+          partyState.masterCorrect = isOk;
+          partyState.partyThemeEvents.push({ playerName: master.name, themeId: q.themeId, isCorrect: isOk });
 
-          if (!ok) {
-            // Le Maître du Piège ne connaissait pas sa propre question : le piège se retourne contre lui !
-            const penalty = partyState.doubleOrNothing ? 150 : 100;
-            master.score = Math.max(0, master.score - 50);
+          if (!isOk) {
+            // Le Maître du Piège ne connaît pas la réponse : le piège se retourne contre lui !
+            const penalty = partyState.doubleOrNothing ? 150 : 75;
+            master.score = Math.max(0, master.score - penalty);
             const targets = partyState.targetId === 'ALL'
               ? partyState.players.filter((p) => p.id !== master.id)
               : partyState.players.filter((p) => p.id === partyState.targetId);
-            targets.forEach((t) => { t.score += penalty; });
-            partyState.lastSummary = `💥 ${master.name} s'est trompé sur son propre piège ! La bonne réponse était « ${q.answer} ». +${penalty} pts offerts à ${targets.map((t) => t.name).join(', ')} !`;
+            targets.forEach((t) => { t.score += 100; });
+            partyState.lastSummary = `💥 Auto-piège ! ${master.name} n’avait pas la bonne réponse (« ${q.answer} ») : -${penalty} pts et +100 pts offerts à la cible !`;
             partyState.phase = 'round_result';
           } else {
             partyState.targetAnswers = {};
             partyState.phase = partyState.isOnline ? 'target_answer' : 'pass_device';
+            if (partyState.phase === 'target_answer') {
+              startHostWatchdogTimerIfNeeded();
+            }
           }
         }
       } else if (action.kind === 'CONFIRM_PASS_DEVICE' && partyState.phase === 'pass_device') {
@@ -4373,53 +4356,104 @@
           ? partyState.players.filter((p) => p.id !== master.id)
           : partyState.players.filter((p) => p.id === partyState.targetId);
 
-        const responderId = partyState.isOnline
-          ? senderId
-          : (targets.find((t) => !partyState.targetAnswers[t.id])?.id);
+        const responder = partyState.isOnline
+          ? targets.find((t) => t.id === senderId)
+          : targets.find((t) => !partyState.targetAnswers[t.id]);
 
-        if (!responderId || !targets.some((t) => t.id === responderId)) return;
-        if (partyState.targetAnswers[responderId]) return;
+        if (responder && !partyState.targetAnswers[responder.id]) {
+          const isOk = !action.timedOut && action.choice === q.answer;
+          partyState.targetAnswers[responder.id] = { choice: action.choice, isCorrect: isOk };
+          partyState.partyThemeEvents.push({ playerName: responder.name, themeId: q.themeId, isCorrect: isOk });
 
-        const isCorrect = !action.timedOut && action.choice === q.answer;
-        partyState.targetAnswers[responderId] = { choice: action.choice, isCorrect };
-        const responderObj = partyState.players.find((p) => p.id === responderId);
-        if (responderObj) {
-          partyState.partyThemeEvents.push({ playerName: responderObj.name, themeId: q.themeId, isCorrect });
-        }
-
-        // Vérifier si toutes les cibles ont répondu
-        const allAnswered = targets.every((t) => Boolean(partyState.targetAnswers[t.id]));
-        if (allAnswered) {
-          stopPartyTimer();
-          const mult = partyState.doubleOrNothing ? 2 : 1;
-          const lines = [];
-
-          targets.forEach((t) => {
-            const res = partyState.targetAnswers[t.id];
-            if (res.isCorrect) {
-              const steal = 150 * mult;
-              t.score += steal;
-              if (partyState.doubleOrNothing) master.score = Math.max(0, master.score - 100);
-              lines.push(`🛡️ ${t.name} a déjoué le piège (+${steal} pts) !`);
-            } else {
-              const gain = (partyState.targetId === 'ALL' ? 100 : 150) * mult;
-              master.score += gain;
-              lines.push(`🎯 ${t.name} est tombé dans le piège (+${gain} pts pour ${master.name}) !`);
-            }
-          });
-
-          partyState.lastSummary = lines.join(' ');
-          partyState.phase = 'round_result';
+          const allDone = targets.every((t) => Boolean(partyState.targetAnswers[t.id]));
+          if (allDone) {
+            stopPartyTimer();
+            const mult = partyState.doubleOrNothing ? 2 : 1;
+            const lines = [];
+            targets.forEach((t) => {
+              const res = partyState.targetAnswers[t.id];
+              if (res.isCorrect) {
+                const gain = 150 * mult;
+                t.score += gain;
+                if (partyState.doubleOrNothing) master.score = Math.max(0, master.score - 100);
+                lines.push(`🛡️ ${t.name} a déjoué le piège (+${gain} pts) !`);
+              } else {
+                const gain = (partyState.targetId === 'ALL' ? 100 : 150) * mult;
+                master.score += gain;
+                lines.push(`🎯 ${t.name} est tombé dans le piège (${master.name} +${gain} pts) !`);
+              }
+            });
+            partyState.lastSummary = lines.join(' ');
+            partyState.phase = 'round_result';
+          }
         }
       } else if (action.kind === 'NEXT_TURN' && partyState.phase === 'round_result') {
         if (!partyState.isOnline || senderId === master.id || partyState.isHost) {
           partyState.turnIndex += 1;
           prepareNextPartyTurn();
         }
+      } else if (action.kind === 'REMATCH_PARTY' && partyState.phase === 'podium') {
+        if (!partyState.isOnline || partyState.isHost) {
+          partyState.players.forEach((p) => {
+            p.score = 0;
+            p.switchUsed = false;
+          });
+          const order = [];
+          for (let r = 0; r < partyState.roundsPerPlayer; r++) {
+            for (const p of partyState.players) {
+              order.push(p.id);
+            }
+          }
+          partyState.turnOrder = order;
+          partyState.turnIndex = 0;
+          partyState.partyStatsApplied = false;
+          partyState.partyThemeEvents = [];
+          partyState.partyXpAwardedMap = {};
+          prepareNextPartyTurn();
+          showToast('🔄 Nouvelle manche lancée avec les mêmes joueurs !', 'success');
+        }
       }
 
       renderPartyGameStage();
       broadcastPartyState();
+    }
+
+    function finalizePartyAndComputeRewards() {
+      const xpMap = {};
+      partyState.players.forEach((p) => {
+        xpMap[p.name] = Math.max(25, Math.round(p.score * 0.4));
+      });
+      partyState.partyXpAwardedMap = xpMap;
+      applyPartySharedRewardsLocally();
+    }
+
+    function applyPartySharedRewardsLocally() {
+      if (partyState.partyStatsApplied) return;
+      partyState.partyStatsApplied = true;
+
+      const sorted = [...partyState.players].sort((a, b) => b.score - a.score);
+      const topScore = sorted[0]?.score ?? 0;
+
+      partyState.players.forEach((p) => {
+        const localProf = profilesStore.profiles.find((prof) => prof.name.trim().toLowerCase() === p.name.trim().toLowerCase());
+        if (!localProf) return;
+
+        const earnedXp = partyState.partyXpAwardedMap?.[p.name] || Math.max(25, Math.round(p.score * 0.4));
+        localProf.xp += earnedXp;
+
+        partyState.partyThemeEvents
+          .filter((ev) => ev.playerName.trim().toLowerCase() === p.name.trim().toLowerCase())
+          .forEach((ev) => recordThemeAnswerStat(ev.themeId, ev.isCorrect, localProf));
+
+        partyState.players.forEach((opp) => {
+          if (opp.id === p.id) return;
+          const outcome = p.score > opp.score ? 'win' : p.score < opp.score ? 'loss' : 'draw';
+          recordFaceToFaceResult(localProf, opp.name, outcome);
+        });
+      });
+
+      saveProfilesStore();
+      if (topScore >= 0) refreshAllProfileUI();
     }
 
     function renderPartyScoreboard() {
@@ -4428,177 +4462,152 @@
       const modeBadge = document.getElementById('party-mode-badge');
       if (!board) return;
 
-      const totalTurns = partyState.turnOrder.length;
-      const currentTurn = Math.min(partyState.turnIndex + 1, totalTurns);
-      if (roundBadge) {
-        roundBadge.textContent = partyState.phase === 'podium'
-          ? 'Classement final 🏆'
-          : `Manche ${currentTurn} / ${totalTurns}`;
-      }
-      if (modeBadge) {
-        modeBadge.textContent = partyState.isOnline
-          ? `📡 Salon ${partyState.roomCode}`
-          : '🔄 1 écran';
-      }
+      const totalTurns = Math.max(1, partyState.turnOrder.length);
+      const currentTurn = Math.min(totalTurns, partyState.turnIndex + 1);
+      if (roundBadge) roundBadge.textContent = `Manche ${currentTurn} / ${totalTurns}`;
+      if (modeBadge) modeBadge.textContent = partyState.isOnline ? `📡 Salon ${partyState.roomCode}` : '🔄 1 seul écran';
 
       const master = getCurrentPartyMaster();
-      board.innerHTML = '';
-      partyState.players.forEach((p) => {
+      board.innerHTML = partyState.players.map((p) => {
         const isMaster = master && p.id === master.id && partyState.phase !== 'podium';
-        const card = document.createElement('div');
-        card.className = `rounded-xl p-2.5 border text-center ${
-          isMaster
-            ? 'bg-amber-500/20 border-amber-400/60 text-white'
-            : 'bg-slate-950/80 border-slate-800 text-slate-300'
-        }`;
-        card.innerHTML = `
-          <div class="text-[11px] font-bold truncate">${isMaster ? '🎭 ' : ''}${p.name}</div>
-          <div class="text-sm font-black text-amber-400">${p.score} pts</div>
+        return `
+          <div class="rounded-xl p-2 border ${isMaster ? 'bg-amber-500/15 border-amber-400/50' : 'bg-slate-950/75 border-slate-800'} text-center">
+            <div class="text-[11px] font-extrabold text-white truncate">${isMaster ? '🎭 ' : ''}${p.name}</div>
+            <div class="text-xs font-black text-amber-400">${p.score} pts</div>
+          </div>
         `;
-        board.appendChild(card);
-      });
+      }).join('');
     }
 
     function renderPartyGameStage() {
       renderPartyScoreboard();
+      stopPartyTimer();
       const stage = document.getElementById('party-stage-card');
       if (!stage) return;
 
       const master = getCurrentPartyMaster();
-      const amIMaster = !partyState.isOnline || partyState.myPeerId === master.id;
-      const others = partyState.players.filter((p) => p.id !== master.id);
+      const amIMaster = !partyState.isOnline || partyState.myPeerId === master?.id;
+      const activeProf = getActiveProfile();
 
-      // ÉTAPE 1 : Choix de la cible + 1 question piège parmi 3
+      // ÉTAPE 1 : Le Maître du Piège choisit sa cible et 1 question parmi 3
       if (partyState.phase === 'pick_trap') {
         if (!amIMaster) {
           stage.innerHTML = `
             <div class="text-center py-8 space-y-3">
-              <div class="text-5xl">🕵️‍♂️</div>
-              <h3 class="text-xl font-black text-white">${master.name} prépare son piège...</h3>
-              <p class="text-sm text-slate-400">Il choisit sa cible et sélectionne 1 question piège parmi 3 propositions. Tiens-toi prêt !</p>
+              <div class="text-5xl animate-bounce">🎭</div>
+              <h3 class="text-xl font-black text-white">${master.name} prépare un piège...</h3>
+              <p class="text-xs sm:text-sm text-slate-400">Il choisit sa cible et sélectionne 1 question piège parmi 3 propositions.</p>
             </div>
           `;
           return;
         }
 
-        const targetButtonsHtml = others.map((p) => {
-          const activeProf = getActiveProfile();
-          const h2h = activeProf?.faceToFace?.[p.name];
-          const h2hBadge = h2h ? ` <span class="opacity-80 text-[10px]">(${h2h.wins}V-${h2h.losses}D)</span>` : '';
+        const others = partyState.players.filter((p) => p.id !== master.id);
+        const targetButtonsHtml = others.map((opp) => {
+          const selected = partyState.targetId === opp.id;
+          const h2h = activeProf.faceToFace?.[opp.name];
+          const h2hTag = h2h ? ` (${h2h.wins}V-${h2h.losses}D)` : '';
           return `
-            <button type="button" data-target-id="${p.id}"
-              class="party-target-btn px-3.5 py-2 rounded-xl border text-xs font-extrabold transition-all ${
-                partyState.targetId === p.id
-                  ? 'bg-amber-500 text-slate-950 border-amber-300 shadow-md'
-                  : 'bg-slate-900 border-slate-700 text-slate-300 hover:border-slate-500'
+            <button data-target-id="${opp.id}" type="button"
+              class="party-target-btn px-3 py-2 rounded-xl border text-xs font-extrabold transition-all ${
+                selected ? 'bg-amber-500 border-amber-300 text-slate-950' : 'bg-slate-900 border-slate-700 text-slate-200 hover:border-amber-400'
               }">
-              🎯 ${p.name}${h2hBadge}
+              🎯 ${opp.name}${h2hTag}
             </button>
           `;
-        }).join('') + (others.length >= 2 ? `
-          <button type="button" data-target-id="ALL"
-            class="party-target-btn px-3.5 py-2 rounded-xl border text-xs font-extrabold transition-all ${
-              partyState.targetId === 'ALL'
-                ? 'bg-rose-500 text-white border-rose-300 shadow-md'
-                : 'bg-slate-900 border-slate-700 text-rose-300 hover:border-rose-500/50'
+        }).join('');
+
+        const allBtnHtml = others.length >= 2 ? `
+          <button data-target-id="ALL" type="button"
+            class="party-target-btn px-3 py-2 rounded-xl border text-xs font-extrabold transition-all ${
+              partyState.targetId === 'ALL' ? 'bg-rose-500 border-rose-300 text-white' : 'bg-slate-900 border-slate-700 text-rose-300 hover:border-rose-400'
             }">
             🔥 Tous contre moi
           </button>
-        ` : '');
+        ` : '';
 
         const cardsHtml = partyState.candidateQuestions.map((q, idx) => {
-          const t = getThemeById(q.themeId);
+          const th = getThemeById(q.themeId);
           return `
-            <div class="rounded-2xl bg-slate-950/90 border border-slate-800 hover:border-amber-400/60 p-4 flex flex-col justify-between gap-3">
-              <div class="space-y-2">
-                <div class="flex items-center justify-between text-[11px]">
-                  <span class="font-extrabold text-indigo-300">${t.icon} ${t.name}</span>
-                  <span class="uppercase font-bold text-slate-400">${q.difficulty}</span>
-                </div>
-                <p class="text-sm font-bold text-white leading-snug">${q.question}</p>
+            <button data-trap-idx="${idx}" type="button"
+              class="party-choose-trap-btn w-full text-left p-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-amber-400 space-y-2 transition-all">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="font-extrabold text-indigo-300">${th.icon} ${th.name}</span>
+                <span class="uppercase font-bold text-slate-400">${q.difficulty}</span>
               </div>
-              <button type="button" data-q-idx="${idx}"
-                class="party-pick-q-btn w-full py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-xs font-black text-slate-950">
-                Choisir ce piège →
-              </button>
-            </div>
+              <div class="text-sm font-extrabold text-white leading-snug">${q.question}</div>
+            </button>
           `;
         }).join('');
 
         stage.innerHTML = `
           <div class="space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <span class="text-xs font-black uppercase text-amber-400">Tour de ${master.name}</span>
-                <h3 class="text-lg sm:text-xl font-black text-white">1. Choisis ta cible et ton piège (parmi 3)</h3>
-              </div>
-              <div class="flex flex-wrap items-center gap-2">
-                <button id="btn-party-switch-questions" type="button" ${master.switchUsed ? 'disabled' : ''}
-                  class="px-3.5 py-2 rounded-xl border text-xs font-black transition-all ${
+              <h3 class="text-lg sm:text-xl font-black text-white">🎭 Tour de ${master.name} — Choisis ton piège</h3>
+              <div class="flex items-center gap-2">
+                <button id="btn-party-switch" type="button" ${master.switchUsed ? 'disabled' : ''}
+                  class="px-3 py-1.5 rounded-xl border text-xs font-extrabold ${
                     master.switchUsed
-                      ? 'bg-slate-900/50 border-slate-800 text-slate-600 cursor-not-allowed'
-                      : 'bg-indigo-600/25 hover:bg-indigo-600/40 border-indigo-400/50 text-indigo-200'
+                      ? 'bg-slate-900 border-slate-800 text-slate-600 cursor-not-allowed'
+                      : 'bg-indigo-500/20 border-indigo-400/50 text-indigo-200 hover:bg-indigo-500/30'
                   }">
-                  ${master.switchUsed ? '🔄 Joker Switch utilisé' : '🔄 Switcher les 3 questions (1/partie)'}
+                  🔄 ${master.switchUsed ? 'Switch utilisé' : 'Switcher les 3 questions (1x)'}
                 </button>
-                <button id="btn-party-toggle-double" type="button"
-                  class="px-3.5 py-2 rounded-xl border text-xs font-black transition-all ${
+                <button id="btn-party-double" type="button"
+                  class="px-3 py-1.5 rounded-xl border text-xs font-extrabold ${
                     partyState.doubleOrNothing
-                      ? 'bg-rose-600 border-rose-400 text-white shadow-lg shadow-rose-600/25'
-                      : 'bg-slate-900 border-slate-700 text-slate-300 hover:border-rose-400/50'
+                      ? 'bg-rose-600 border-rose-400 text-white'
+                      : 'bg-slate-900 border-slate-700 text-slate-300'
                   }">
-                  ${partyState.doubleOrNothing ? '🔥 Pari Double ou Quitte ACTIVÉ (×2)' : '🎲 Activer Pari Double ou Quitte (×2)'}
+                  🎲 Pari Double ou Quitte ${partyState.doubleOrNothing ? 'ON (×2)' : 'OFF'}
                 </button>
               </div>
             </div>
 
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="text-xs font-bold text-slate-400">Cible :</span>
-              ${targetButtonsHtml}
+            <div class="space-y-1.5">
+              <div class="text-[11px] font-bold uppercase text-slate-400">1. Qui veux-tu piéger ?</div>
+              <div class="flex flex-wrap gap-2">${targetButtonsHtml}${allBtnHtml}</div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
-              ${cardsHtml}
+            <div class="space-y-2">
+              <div class="text-[11px] font-bold uppercase text-slate-400">2. Choisis 1 question parmi ces 3 propositions :</div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-3">${cardsHtml}</div>
             </div>
           </div>
         `;
 
-        stage.querySelectorAll('.party-target-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            sendOrDispatchPartyAction({ kind: 'SELECT_TARGET', targetId: btn.dataset.targetId });
-          });
+        document.querySelectorAll('.party-target-btn').forEach((b) => {
+          b.addEventListener('click', () => sendOrDispatchPartyAction({ kind: 'SELECT_TARGET', targetId: b.dataset.targetId }));
         });
-        document.getElementById('btn-party-switch-questions')?.addEventListener('click', () => {
-          sendOrDispatchPartyAction({ kind: 'SWITCH_QUESTIONS' });
-        });
-        document.getElementById('btn-party-toggle-double')?.addEventListener('click', () => {
+        document.getElementById('btn-party-double')?.addEventListener('click', () => {
           sendOrDispatchPartyAction({ kind: 'TOGGLE_DOUBLE' });
         });
-        stage.querySelectorAll('.party-pick-q-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            sendOrDispatchPartyAction({ kind: 'PICK_QUESTION', index: Number(btn.dataset.qIdx) });
-          });
+        document.getElementById('btn-party-switch')?.addEventListener('click', () => {
+          sendOrDispatchPartyAction({ kind: 'SWITCH_CANDIDATES' });
+        });
+        document.querySelectorAll('.party-choose-trap-btn').forEach((b) => {
+          b.addEventListener('click', () => sendOrDispatchPartyAction({ kind: 'CHOOSE_TRAP', index: Number(b.dataset.trapIdx) }));
         });
         return;
       }
 
-      // ÉTAPE 2 : Le Maître du Piège doit prouver qu'il a lui-même la bonne réponse
+      // ÉTAPE 2 : Le Maître du Piège doit prouver qu'il connaît lui-même la réponse
       if (partyState.phase === 'verify_self') {
+        const q = partyState.selectedQuestion;
         if (!amIMaster) {
           stage.innerHTML = `
             <div class="text-center py-8 space-y-3">
               <div class="text-5xl">🔐</div>
-              <h3 class="text-xl font-black text-white">${master.name} doit prouver qu’il connaît la réponse...</h3>
-              <p class="text-sm text-slate-400">S’il se trompe, le piège se retournera immédiatement contre lui !</p>
+              <h3 class="text-xl font-black text-white">${master.name} valide sa propre réponse...</h3>
+              <p class="text-xs sm:text-sm text-slate-400">S’il se trompe, le piège se retournera immédiatement contre lui !</p>
             </div>
           `;
           return;
         }
 
-        const q = partyState.selectedQuestion;
         const choicesHtml = q.shuffledChoices.map((c) => `
-          <button type="button" data-choice="${c.replace(/"/g, '&quot;')}"
-            class="party-verify-btn w-full text-left p-3.5 rounded-2xl bg-slate-900 hover:bg-indigo-600/30 border border-slate-700 hover:border-indigo-400 text-sm font-bold text-white">
+          <button data-choice="${c.replace(/"/g, '&quot;')}" type="button"
+            class="party-verify-btn p-3.5 rounded-2xl bg-slate-900 hover:bg-indigo-600/30 border border-slate-700 hover:border-indigo-400 text-left text-sm font-extrabold text-white">
             ${c}
           </button>
         `).join('');
@@ -4606,39 +4615,38 @@
         stage.innerHTML = `
           <div class="space-y-4">
             <div class="p-3 rounded-xl bg-amber-500/15 border border-amber-400/40 text-xs font-bold text-amber-200">
-              ⚠️ Règle d’or : valide ta propre réponse pour pouvoir envoyer ce piège !
+              ⚠️ Règle d’or : prouve d’abord que tu connais la bonne réponse pour envoyer ce piège !
             </div>
             <h3 class="text-lg sm:text-xl font-black text-white">${q.question}</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">${choicesHtml}</div>
           </div>
         `;
 
-        stage.querySelectorAll('.party-verify-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            sendOrDispatchPartyAction({ kind: 'MASTER_VERIFY', choice: btn.dataset.choice });
-          });
+        document.querySelectorAll('.party-verify-btn').forEach((b) => {
+          b.addEventListener('click', () => sendOrDispatchPartyAction({ kind: 'MASTER_VERIFY', choice: b.dataset.choice }));
         });
         return;
       }
 
-      // ÉTAPE 2B : Écran anti-triche (uniquement en mode 1 seul téléphone)
+      // ÉTAPE 2B : Passage de relais sur 1 seul téléphone
       if (partyState.phase === 'pass_device') {
-        const targetNames = partyState.targetId === 'ALL'
-          ? 'tous les autres joueurs'
-          : (partyState.players.find((p) => p.id === partyState.targetId)?.name || 'la cible');
+        const targets = partyState.targetId === 'ALL'
+          ? partyState.players.filter((p) => p.id !== master.id)
+          : partyState.players.filter((p) => p.id === partyState.targetId);
+        const nextTarget = targets.find((t) => !partyState.targetAnswers[t.id]) || targets[0];
 
         stage.innerHTML = `
-          <div class="text-center py-8 space-y-4">
-            <div class="text-5xl">🔄📱</div>
+          <div class="text-center py-6 space-y-4">
+            <div class="text-5xl">📱➡️</div>
             <h3 class="text-xl font-black text-white">Piège validé par ${master.name} !</h3>
-            <p class="text-sm text-slate-300">Passe maintenant le téléphone à <strong class="text-amber-300">${targetNames}</strong> sans lui montrer l'écran avant qu'il soit prêt.</p>
-            <button id="btn-confirm-pass-device" type="button"
-              class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-sm font-black text-white">
-              C’est bon, afficher la question piège →
+            <p class="text-sm text-slate-300">Passe le téléphone à <strong class="text-amber-400">${nextTarget?.name || 'la cible'}</strong> sans lui montrer l’écran précédent.</p>
+            <button id="btn-confirm-pass" type="button"
+              class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-sm font-black text-white shadow-lg">
+              C’est bon, je suis ${nextTarget?.name || 'prêt'} →
             </button>
           </div>
         `;
-        document.getElementById('btn-confirm-pass-device')?.addEventListener('click', () => {
+        document.getElementById('btn-confirm-pass')?.addEventListener('click', () => {
           sendOrDispatchPartyAction({ kind: 'CONFIRM_PASS_DEVICE' });
         });
         return;
@@ -4647,40 +4655,30 @@
       // ÉTAPE 3 : La Cible répond au piège
       if (partyState.phase === 'target_answer') {
         const q = partyState.selectedQuestion;
+        const th = getThemeById(q.themeId);
         const targets = partyState.targetId === 'ALL'
-          ? others
+          ? partyState.players.filter((p) => p.id !== master.id)
           : partyState.players.filter((p) => p.id === partyState.targetId);
 
-        const activeLocalTarget = !partyState.isOnline
-          ? targets.find((t) => !partyState.targetAnswers[t.id])
-          : null;
+        const myTargetObj = partyState.isOnline
+          ? targets.find((t) => t.id === partyState.myPeerId && !partyState.targetAnswers[t.id])
+          : targets.find((t) => !partyState.targetAnswers[t.id]);
 
-        const amITarget = partyState.isOnline
-          ? targets.some((t) => t.id === partyState.myPeerId && !partyState.targetAnswers[t.id])
-          : Boolean(activeLocalTarget);
-
-        if (!amITarget) {
-          const waitingFor = targets
-            .filter((t) => !partyState.targetAnswers[t.id])
-            .map((t) => t.name)
-            .join(', ');
+        if (!myTargetObj) {
+          const waitingNames = targets.filter((t) => !partyState.targetAnswers[t.id]).map((t) => t.name).join(', ');
           stage.innerHTML = `
             <div class="text-center py-8 space-y-3">
               <div class="text-5xl">⏳</div>
               <h3 class="text-xl font-black text-white">Piège envoyé !</h3>
-              <p class="text-sm text-slate-400">En attente de la réponse de : <strong class="text-amber-300">${waitingFor || '...'}</strong></p>
+              <p class="text-xs sm:text-sm text-slate-400">En attente de la réponse de : <strong class="text-amber-300">${waitingNames || '...'}</strong></p>
             </div>
           `;
           return;
         }
 
-        const responderName = partyState.isOnline
-          ? (partyState.players.find((p) => p.id === partyState.myPeerId)?.name || 'Toi')
-          : activeLocalTarget.name;
-
         const choicesHtml = q.shuffledChoices.map((c) => `
-          <button type="button" data-choice="${c.replace(/"/g, '&quot;')}"
-            class="party-target-ans-btn w-full text-left p-3.5 rounded-2xl bg-slate-900 hover:bg-amber-500/20 border border-slate-700 hover:border-amber-400 text-sm font-bold text-white">
+          <button data-choice="${c.replace(/"/g, '&quot;')}" type="button"
+            class="party-target-answer-btn p-3.5 rounded-2xl bg-slate-900 hover:bg-amber-500/25 border border-slate-700 hover:border-amber-400 text-left text-sm font-extrabold text-white">
             ${c}
           </button>
         `).join('');
@@ -4689,31 +4687,31 @@
           <div class="space-y-4">
             <div class="flex items-center justify-between gap-2">
               <span class="px-3 py-1 rounded-full bg-rose-500/20 border border-rose-400/40 text-xs font-black text-rose-200">
-                🎯 Piège de ${master.name} pour ${responderName} ${partyState.doubleOrNothing ? '(PARI ×2 !)' : ''}
+                🎯 Piège de ${master.name} pour ${myTargetObj.name} ${partyState.doubleOrNothing ? '• DOUBLE OU QUITTE (×2)' : ''}
               </span>
               <span id="party-target-timer" class="px-3 py-1 rounded-xl bg-slate-900 border border-slate-700 text-xs font-black text-emerald-400">
-                ${partyState.timerSeconds > 0 ? partyState.timerSeconds + 's' : '∞'}
+                ${partyState.timerSeconds > 0 ? `${partyState.timerSeconds}s` : '∞'}
               </span>
             </div>
+            <div class="text-xs font-bold text-indigo-300">${th.icon} ${th.name}</div>
             <h3 class="text-lg sm:text-xl font-black text-white">${q.question}</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">${choicesHtml}</div>
           </div>
         `;
 
-        stage.querySelectorAll('.party-target-ans-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
+        document.querySelectorAll('.party-target-answer-btn').forEach((b) => {
+          b.addEventListener('click', () => {
             stopPartyTimer();
-            sendOrDispatchPartyAction({ kind: 'TARGET_SUBMIT', choice: btn.dataset.choice, timedOut: false });
+            sendOrDispatchPartyAction({ kind: 'TARGET_SUBMIT', choice: b.dataset.choice, timedOut: false });
           });
         });
 
-        stopPartyTimer();
         if (partyState.timerSeconds > 0) {
           partyState.timeLeft = partyState.timerSeconds;
+          const timerEl = document.getElementById('party-target-timer');
           partyState.timerInterval = setInterval(() => {
             partyState.timeLeft -= 1;
-            const tEl = document.getElementById('party-target-timer');
-            if (tEl) tEl.textContent = `${partyState.timeLeft}s`;
+            if (timerEl) timerEl.textContent = `${Math.max(0, partyState.timeLeft)}s`;
             if (partyState.timeLeft <= 0) {
               stopPartyTimer();
               sendOrDispatchPartyAction({ kind: 'TARGET_SUBMIT', choice: null, timedOut: true });
@@ -4726,25 +4724,24 @@
       // ÉTAPE 4 : Résultat de la manche
       if (partyState.phase === 'round_result') {
         const q = partyState.selectedQuestion;
-        const canAdvance = !partyState.isOnline || partyState.isHost || partyState.myPeerId === master.id;
-
+        const canContinue = !partyState.isOnline || amIMaster || partyState.isHost;
         stage.innerHTML = `
-          <div class="space-y-4 text-center">
-            <div class="text-5xl">${partyState.masterCorrect ? '🎭' : '💥'}</div>
-            <h3 class="text-lg sm:text-xl font-black text-white">${partyState.lastSummary}</h3>
-            <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 text-left space-y-1 max-w-xl mx-auto">
-              <div class="text-xs font-black text-emerald-400">Bonne réponse : ${q.answer}</div>
-              <p class="text-xs text-slate-300">${q.explanation}</p>
+          <div class="space-y-4">
+            <div class="p-4 rounded-2xl bg-slate-950/90 border border-amber-400/40 space-y-2">
+              <div class="text-sm sm:text-base font-black text-amber-300">${partyState.lastSummary}</div>
+              <div class="text-xs text-slate-300">Bonne réponse : <strong class="text-emerald-400">${q.answer}</strong></div>
+              <p class="text-xs text-slate-400">${q.explanation}</p>
             </div>
-            ${canAdvance ? `
-              <button id="btn-party-next-turn" type="button"
-                class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-black text-white">
-                Manche suivante →
-              </button>
-            ` : `<p class="text-xs text-slate-400">En attente de la manche suivante...</p>`}
+            ${canContinue ? `
+              <div class="flex justify-end">
+                <button id="btn-party-next-turn" type="button"
+                  class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-black text-white">
+                  Manche suivante →
+                </button>
+              </div>
+            ` : `<p class="text-xs text-center text-slate-400">En attente de ${master.name} pour passer à la manche suivante...</p>`}
           </div>
         `;
-
         document.getElementById('btn-party-next-turn')?.addEventListener('click', () => {
           sendOrDispatchPartyAction({ kind: 'NEXT_TURN' });
         });
@@ -4755,6 +4752,7 @@
       if (partyState.phase === 'podium') {
         const sorted = [...partyState.players].sort((a, b) => b.score - a.score);
         const medals = ['🥇', '🥈', '🥉'];
+        const canRematch = !partyState.isOnline || partyState.isHost;
         const rowsHtml = sorted.map((p, idx) => {
           const xpBonus = partyState.partyXpAwardedMap?.[p.name] || Math.max(20, Math.round(p.score * 0.4));
           return `
@@ -4779,12 +4777,24 @@
               <p class="text-xs text-slate-400">XP, radar d’appétences et palmarès Face-à-Face enregistrés sur les profils.</p>
             </div>
             <div class="space-y-2 text-left">${rowsHtml}</div>
-            <button id="btn-party-finish-home" type="button"
-              class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-black text-white">
-              🏠 Retour à l'accueil
-            </button>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              ${canRematch ? `
+                <button id="btn-party-rematch" type="button"
+                  class="flex-1 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-sm font-black text-slate-950 shadow-lg">
+                  🔄 Revanche (mêmes joueurs)
+                </button>
+              ` : ''}
+              <button id="btn-party-finish-home" type="button"
+                class="flex-1 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-black text-white">
+                🏠 Retour à l'accueil
+              </button>
+            </div>
           </div>
         `;
+
+        document.getElementById('btn-party-rematch')?.addEventListener('click', () => {
+          sendOrDispatchPartyAction({ kind: 'REMATCH_PARTY' });
+        });
 
         document.getElementById('btn-party-finish-home')?.addEventListener('click', () => {
           cleanupPartyNetwork();
