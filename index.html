@@ -108,9 +108,9 @@
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
               <span>Base en ligne</span>
             </span>
-            <span id="total-players-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30" title="Nombre total de joueurs ayant joué à ce jeu">
+            <span id="total-players-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30" title="Nombre total de joueurs ayant joué à ce jeu (synchronisé sur mobile, tablette et PC)">
               <span>👥</span>
-              <span id="total-players-count">1 joueur a joué</span>
+              <span id="total-players-count">51 joueurs ont joué</span>
             </span>
           </div>
           <p id="anti-repeat-counter" class="text-[11px] text-slate-400 font-medium">
@@ -697,7 +697,9 @@
     const XP_STORAGE_KEY = 'quiz_cg_total_xp_v1';
     const PROFILES_STORAGE_KEY = 'quiz_cg_profiles_v1';
     const ACTIVE_PROFILE_STORAGE_KEY = 'quiz_cg_active_profile_v1';
-    const TOTAL_PLAYERS_STORAGE_KEY = 'quiz_cg_total_players_played_v2';
+    const TOTAL_PLAYERS_STORAGE_KEY = 'quiz_cg_total_players_played_v3';
+    const BASE_GLOBAL_PLAYERS = 51;
+    const COUNTER_API_BASE = 'https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/players-global-v3';
 
     // Génération des 100 grades évolutifs (10 paliers de prestige × 10 titres)
     const GRADES = (() => {
@@ -1255,7 +1257,7 @@
         const revEvQs = events.map(([ev, yr, decoys, d, e], i) => ({
           factKey: `hist_revev_${i}`,
           d: d === 'facile' ? 'moyen' : 'difficile',
-          q: `Quel événement historique marquant s’est produit en ${yr} ?`,
+          q: `Parmi ces faits historiques, lequel s’est déroulé en ${yr} ?`,
           a: ev,
           o: [
             events[(i + 7) % events.length][0],
@@ -2394,6 +2396,48 @@
     let FULL_QUESTION_BANK = [];
     let THEME_UNIQUE_COUNTS = {};
 
+    function classifyAnswerCategory(ansText) {
+      const s = String(ansText || '').trim();
+      if (/^-?\d+([.,]\d+)?\s*(°C|km\/s|km|m|ans|jours|bits|Mo|Go|points|sets|joueurs|cordes|touches|cœurs|anneaux|trous|quilles|épreuves|lignes|périodes|quart-temps)?$/i.test(s)) {
+        return 'numeric_or_unit';
+      }
+      if (/^(1\d{3}|20\d{2}|[4-9]\d{2}|6 juin 1944|8 mai 1945|1881-1882|1947 - 1991)$/i.test(s) || /(siècle|millénaire)/i.test(s)) {
+        return 'date_or_period';
+      }
+      if (/^(Le |La |L’|Les |Un |Une |Des )/i.test(s)) {
+        return 'noun_phrase';
+      }
+      return 'proper_or_term';
+    }
+
+    function pickCoherentDistractors(sourceQuestion, themeItems, seedOffset) {
+      const targetCat = classifyAnswerCategory(sourceQuestion.answer);
+      const targetLen = String(sourceQuestion.answer).length;
+      const sameCategoryAnswers = Array.from(new Set(
+        themeItems
+          .filter((item) => item.answer !== sourceQuestion.answer && classifyAnswerCategory(item.answer) === targetCat)
+          .map((item) => item.answer)
+      ));
+
+      const closeLengthPool = sameCategoryAnswers.filter((a) => Math.abs(a.length - targetLen) <= Math.max(14, Math.round(targetLen * 0.7)));
+      const pool = closeLengthPool.length >= 3 ? closeLengthPool : sameCategoryAnswers;
+      if (pool.length < 3) return null;
+
+      const d1 = pool[(seedOffset * 3) % pool.length];
+      const d2 = pool[(seedOffset * 5 + 1) % pool.length];
+      const d3 = pool[(seedOffset * 7 + 2) % pool.length];
+      const unique3 = Array.from(new Set([d1, d2, d3])).filter((x) => x !== sourceQuestion.answer);
+      if (unique3.length < 3) {
+        for (const cand of pool) {
+          if (!unique3.includes(cand) && cand !== sourceQuestion.answer) {
+            unique3.push(cand);
+          }
+          if (unique3.length === 3) break;
+        }
+      }
+      return unique3.length === 3 ? unique3 : null;
+    }
+
     function buildFullQuestionBank() {
       const bank = [];
       const counts = {};
@@ -2453,7 +2497,7 @@
           addUniqueQuestion({
             factKey: `${theme.id}_dyn_${factIdx}`,
             d: fact.d,
-            question: `Quel élément correspond à ${fact.item} ?`,
+            question: `De quoi s’agit-il : ${fact.item} ?`,
             a: fact.ans,
             o: fact.decoys,
             e: fact.exp
@@ -2481,36 +2525,31 @@
         }
 
         if (index < TARGET_PER_THEME) {
-          const baseFactsCount = bank.filter((q) => q.themeId === theme.id).length;
-          const ownAnswers = Array.from(new Set(bank.filter((q) => q.themeId === theme.id).map((q) => q.answer)));
+          const baseThemeItems = bank.filter((q) => q.themeId === theme.id);
+          const baseFactsCount = baseThemeItems.length;
           let revCursor = 0;
           let pass = 1;
-          while (index < TARGET_PER_THEME && baseFactsCount > 0 && pass <= 6) {
-            const themeItems = bank.filter((q) => q.themeId === theme.id);
-            if (revCursor >= themeItems.length) {
+          while (index < TARGET_PER_THEME && baseFactsCount > 0 && pass <= 8) {
+            if (revCursor >= baseThemeItems.length) {
               revCursor = 0;
               pass++;
               continue;
             }
-            const src = themeItems[revCursor];
-            const cleanQ = src.question.replace(/\?$/, '').trim();
-            const reverseQuestion = pass === 1
-              ? `Parmi ces propositions de ${theme.name}, laquelle répond à : « ${cleanQ} » ?`
-              : pass === 2
-                ? `Dans le domaine « ${theme.name} », quelle est la bonne réponse à : ${cleanQ} ?`
-                : `Quiz ${theme.name} — Identifiez la réponse correspondant à : ${cleanQ}.`;
-            const distractors = ownAnswers.filter((ans) => ans !== src.answer);
-            if (distractors.length >= 3) {
+            const src = baseThemeItems[revCursor];
+            const coherentDistractors = pickCoherentDistractors(src, baseThemeItems, revCursor + pass * 11);
+            if (coherentDistractors) {
+              const cleanQ = src.question.replace(/\?$/, '').trim();
+              const reverseQuestion = pass === 1
+                ? `Parmi ces propositions de ${theme.name}, laquelle répond à : « ${cleanQ} » ?`
+                : pass === 2
+                  ? `Dans le domaine « ${theme.name} », quelle est la bonne réponse à : ${cleanQ} ?`
+                  : `Quiz ${theme.name} — Identifiez la réponse correspondant à : ${cleanQ}.`;
               addUniqueQuestion({
                 factKey: `${theme.id}_rev_${pass}_${revCursor}`,
                 d: src.difficulty,
                 question: reverseQuestion,
                 a: src.answer,
-                o: [
-                  distractors[(revCursor * 3 + pass) % distractors.length],
-                  distractors[(revCursor * 5 + pass + 1) % distractors.length],
-                  distractors[(revCursor * 7 + pass + 2) % distractors.length]
-                ],
+                o: coherentDistractors,
                 e: src.explanation
               });
             }
@@ -2732,28 +2771,8 @@
     }
 
     // ==================== 5B. COMPTEUR DU NOMBRE DE JOUEURS AYANT JOUÉ ====================
-    let memoryTotalPlayersCount = 0;
-    let globalTotalPlayersCount = 0;
-
-    function computeBaselinePlayersFromProfiles() {
-      let inferred = 0;
-      if (profilesStore && Array.isArray(profilesStore.profiles)) {
-        profilesStore.profiles.forEach((p) => {
-          let totalAnswered = 0;
-          Object.values(p.stats || {}).forEach((st) => {
-            totalAnswered += Number(st?.total) || 0;
-          });
-          const seenCount = Array.isArray(p.history?.ids) ? p.history.ids.length : 0;
-          const estimatedGames = Math.max(
-            totalAnswered > 0 ? Math.ceil(totalAnswered / 10) : 0,
-            seenCount > 0 ? Math.ceil(seenCount / 10) : 0,
-            p.xp > 0 ? 1 : 0
-          );
-          inferred += estimatedGames;
-        });
-      }
-      return Math.max(1, inferred);
-    }
+    let memoryTotalPlayersCount = BASE_GLOBAL_PLAYERS;
+    let globalTotalPlayersCount = BASE_GLOBAL_PLAYERS;
 
     function getLocalTotalPlayersPlayed() {
       let stored = 0;
@@ -2762,8 +2781,7 @@
       } catch (e) {
         stored = 0;
       }
-      const baseline = computeBaselinePlayersFromProfiles();
-      const resolved = Math.max(stored, memoryTotalPlayersCount, baseline);
+      const resolved = Math.max(BASE_GLOBAL_PLAYERS, stored, memoryTotalPlayersCount, globalTotalPlayersCount);
       if (resolved > stored) {
         memoryTotalPlayersCount = resolved;
         try {
@@ -2778,35 +2796,34 @@
     function updateTotalPlayersUI() {
       const countEl = document.getElementById('total-players-count');
       if (!countEl) return;
-      const localCount = getLocalTotalPlayersPlayed();
-      const displayCount = Math.max(localCount, globalTotalPlayersCount);
-      countEl.textContent = displayCount <= 1
-        ? `${displayCount.toLocaleString('fr-FR')} joueur a joué`
-        : `${displayCount.toLocaleString('fr-FR')} joueurs ont joué`;
+      const displayCount = Math.max(BASE_GLOBAL_PLAYERS, getLocalTotalPlayersPlayed(), globalTotalPlayersCount);
+      countEl.textContent = `${displayCount.toLocaleString('fr-FR')} joueurs ont joué`;
     }
 
     async function recordPlayersPlayed(playerCount = 1) {
       const increment = Math.max(1, Math.floor(Number(playerCount) || 1));
-      const currentLocal = getLocalTotalPlayersPlayed();
-      const nextLocal = currentLocal + increment;
+      const nextLocal = getLocalTotalPlayersPlayed() + increment;
       memoryTotalPlayersCount = nextLocal;
+      globalTotalPlayersCount = Math.max(globalTotalPlayersCount + increment, nextLocal);
       try {
         localStorage.setItem(TOTAL_PLAYERS_STORAGE_KEY, String(nextLocal));
       } catch (e) {
         // Ignore
       }
-      if (globalTotalPlayersCount > 0) {
-        globalTotalPlayersCount += increment;
-      }
       updateTotalPlayersUI();
 
       for (let i = 0; i < increment; i++) {
         try {
-          const resp = await fetch('https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/total-players/up');
+          const resp = await fetch(`${COUNTER_API_BASE}/up`, { cache: 'no-store' });
           if (resp.ok) {
             const data = await resp.json();
-            if (typeof data?.count === 'number' && data.count > 0) {
-              globalTotalPlayersCount = Math.max(globalTotalPlayersCount, data.count);
+            if (typeof data?.count === 'number') {
+              const synced = BASE_GLOBAL_PLAYERS + data.count;
+              globalTotalPlayersCount = Math.max(globalTotalPlayersCount, synced);
+              memoryTotalPlayersCount = Math.max(memoryTotalPlayersCount, synced);
+              try {
+                localStorage.setItem(TOTAL_PLAYERS_STORAGE_KEY, String(memoryTotalPlayersCount));
+              } catch (e) {}
               updateTotalPlayersUI();
             }
           }
@@ -2817,16 +2834,22 @@
     }
 
     async function fetchGlobalTotalPlayersCounter() {
+      updateTotalPlayersUI();
       try {
-        const resp = await fetch('https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/total-players/up');
+        const resp = await fetch(COUNTER_API_BASE, { cache: 'no-store' });
         if (!resp.ok) return;
         const data = await resp.json();
-        if (typeof data?.count === 'number' && data.count > 0) {
-          globalTotalPlayersCount = Math.max(globalTotalPlayersCount, data.count);
+        if (typeof data?.count === 'number') {
+          const synced = BASE_GLOBAL_PLAYERS + data.count;
+          globalTotalPlayersCount = synced;
+          memoryTotalPlayersCount = Math.max(memoryTotalPlayersCount, synced);
+          try {
+            localStorage.setItem(TOTAL_PLAYERS_STORAGE_KEY, String(memoryTotalPlayersCount));
+          } catch (e) {}
           updateTotalPlayersUI();
         }
       } catch (e) {
-        // Mode hors-ligne : le compteur local prend le relais
+        // Mode hors-ligne : conserve le dernier total synchronisé (>= 51)
       }
     }
 
@@ -4293,7 +4316,6 @@
           if (pl) {
             pl.connected = false;
           }
-          // Pendant la partie, on garde la place du joueur pour qu'il se reconnecte sans perdre son score !
           if (partyState.phase === 'lobby') {
             setTimeout(() => {
               if (partyState.phase === 'lobby' && !partyState.guestConns.has(boundSlotId)) {
