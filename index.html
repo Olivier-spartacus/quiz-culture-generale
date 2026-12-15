@@ -99,7 +99,7 @@
           🧠
         </div>
         <div>
-          <div class="flex items-center gap-2">
+          <div class="flex items-center gap-2 flex-wrap">
             <span class="font-black text-base sm:text-lg tracking-tight text-white">Culture Quiz</span>
             <span id="header-total-badge" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
               4 500 Q uniques
@@ -110,7 +110,7 @@
             </span>
             <span id="total-players-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30" title="Nombre total de joueurs ayant joué à ce jeu">
               <span>👥</span>
-              <span id="total-players-count">0 joueur a joué</span>
+              <span id="total-players-count">1 joueur a joué</span>
             </span>
           </div>
           <p id="anti-repeat-counter" class="text-[11px] text-slate-400 font-medium">
@@ -697,7 +697,7 @@
     const XP_STORAGE_KEY = 'quiz_cg_total_xp_v1';
     const PROFILES_STORAGE_KEY = 'quiz_cg_profiles_v1';
     const ACTIVE_PROFILE_STORAGE_KEY = 'quiz_cg_active_profile_v1';
-    const TOTAL_PLAYERS_STORAGE_KEY = 'quiz_cg_total_players_played_v1';
+    const TOTAL_PLAYERS_STORAGE_KEY = 'quiz_cg_total_players_played_v2';
 
     // Génération des 100 grades évolutifs (10 paliers de prestige × 10 titres)
     const GRADES = (() => {
@@ -2480,7 +2480,6 @@
           structFill.forEach((stObj) => addUniqueQuestion(stObj));
         }
 
-        // Complément croisé thématique pour garantir 300 questions distinctes par rubrique
         if (index < TARGET_PER_THEME) {
           const baseFactsCount = bank.filter((q) => q.themeId === theme.id).length;
           const ownAnswers = Array.from(new Set(bank.filter((q) => q.themeId === theme.id).map((q) => q.answer)));
@@ -2733,23 +2732,54 @@
     }
 
     // ==================== 5B. COMPTEUR DU NOMBRE DE JOUEURS AYANT JOUÉ ====================
-    let globalTotalPlayersCount = null;
+    let memoryTotalPlayersCount = 0;
+    let globalTotalPlayersCount = 0;
+
+    function computeBaselinePlayersFromProfiles() {
+      let inferred = 0;
+      if (profilesStore && Array.isArray(profilesStore.profiles)) {
+        profilesStore.profiles.forEach((p) => {
+          let totalAnswered = 0;
+          Object.values(p.stats || {}).forEach((st) => {
+            totalAnswered += Number(st?.total) || 0;
+          });
+          const seenCount = Array.isArray(p.history?.ids) ? p.history.ids.length : 0;
+          const estimatedGames = Math.max(
+            totalAnswered > 0 ? Math.ceil(totalAnswered / 10) : 0,
+            seenCount > 0 ? Math.ceil(seenCount / 10) : 0,
+            p.xp > 0 ? 1 : 0
+          );
+          inferred += estimatedGames;
+        });
+      }
+      return Math.max(1, inferred);
+    }
 
     function getLocalTotalPlayersPlayed() {
+      let stored = 0;
       try {
-        return Math.max(0, Number(localStorage.getItem(TOTAL_PLAYERS_STORAGE_KEY)) || 0);
+        stored = Math.max(0, Number(localStorage.getItem(TOTAL_PLAYERS_STORAGE_KEY)) || 0);
       } catch (e) {
-        return 0;
+        stored = 0;
       }
+      const baseline = computeBaselinePlayersFromProfiles();
+      const resolved = Math.max(stored, memoryTotalPlayersCount, baseline);
+      if (resolved > stored) {
+        memoryTotalPlayersCount = resolved;
+        try {
+          localStorage.setItem(TOTAL_PLAYERS_STORAGE_KEY, String(resolved));
+        } catch (e) {
+          // Ignore
+        }
+      }
+      return resolved;
     }
 
     function updateTotalPlayersUI() {
       const countEl = document.getElementById('total-players-count');
       if (!countEl) return;
       const localCount = getLocalTotalPlayersPlayed();
-      const displayCount = globalTotalPlayersCount !== null
-        ? Math.max(localCount, globalTotalPlayersCount)
-        : localCount;
+      const displayCount = Math.max(localCount, globalTotalPlayersCount);
       countEl.textContent = displayCount <= 1
         ? `${displayCount.toLocaleString('fr-FR')} joueur a joué`
         : `${displayCount.toLocaleString('fr-FR')} joueurs ont joué`;
@@ -2757,30 +2787,30 @@
 
     async function recordPlayersPlayed(playerCount = 1) {
       const increment = Math.max(1, Math.floor(Number(playerCount) || 1));
-      const nextLocal = getLocalTotalPlayersPlayed() + increment;
+      const currentLocal = getLocalTotalPlayersPlayed();
+      const nextLocal = currentLocal + increment;
+      memoryTotalPlayersCount = nextLocal;
       try {
         localStorage.setItem(TOTAL_PLAYERS_STORAGE_KEY, String(nextLocal));
       } catch (e) {
         // Ignore
       }
-      if (globalTotalPlayersCount !== null) {
+      if (globalTotalPlayersCount > 0) {
         globalTotalPlayersCount += increment;
       }
       updateTotalPlayersUI();
 
-      // Synchronisation avec le compteur global en ligne (1 appel /up par joueur participant)
       for (let i = 0; i < increment; i++) {
         try {
           const resp = await fetch('https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/total-players/up');
           if (resp.ok) {
             const data = await resp.json();
             if (typeof data?.count === 'number' && data.count > 0) {
-              globalTotalPlayersCount = Math.max(globalTotalPlayersCount || 0, data.count);
+              globalTotalPlayersCount = Math.max(globalTotalPlayersCount, data.count);
               updateTotalPlayersUI();
             }
           }
         } catch (e) {
-          // Mode hors-ligne : le compteur local conserve le décompte
           break;
         }
       }
@@ -2788,15 +2818,15 @@
 
     async function fetchGlobalTotalPlayersCounter() {
       try {
-        const resp = await fetch('https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/total-players/');
+        const resp = await fetch('https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/total-players/up');
         if (!resp.ok) return;
         const data = await resp.json();
-        if (typeof data?.count === 'number' && data.count >= 0) {
-          globalTotalPlayersCount = data.count;
+        if (typeof data?.count === 'number' && data.count > 0) {
+          globalTotalPlayersCount = Math.max(globalTotalPlayersCount, data.count);
           updateTotalPlayersUI();
         }
       } catch (e) {
-        // Mode hors-ligne : on garde le compteur local
+        // Mode hors-ligne : le compteur local prend le relais
       }
     }
 
@@ -3541,7 +3571,6 @@
         return selected.slice(0, count);
       }
 
-      // Priorité stricte aux questions originales non encore vues
       const originalUnseen = shuffleArray(pool.filter((q) => !String(q.factKey).includes('_rev_') && !seenIds.has(q.id) && !seenFacts.has(q.factKey)));
       const crossUnseen = shuffleArray(pool.filter((q) => String(q.factKey).includes('_rev_') && !seenIds.has(q.id) && !seenFacts.has(q.factKey)));
       const fallbackSeen = shuffleArray(pool.filter((q) => seenIds.has(q.id) || seenFacts.has(q.factKey)));
@@ -3576,7 +3605,6 @@
         return;
       }
 
-      // Réservation immédiate dans l'historique pour éviter toute répétition sur la partie suivante
       questions.forEach((q) => recordQuestionSeen(q));
       recordPlayersPlayed(1);
 
@@ -3805,6 +3833,18 @@
     }
 
     // ==================== 9. MODE MULTIJOUEUR « SOIRÉE PIÈGES » (CHACUN SON TÉLÉPHONE & LOCAL) ====================
+    const PEER_CONFIG = {
+      debug: 0,
+      config: {
+        iceServers: [
+          { urls: 'stun:stun.l.google.com:19302' },
+          { urls: 'stun:stun1.l.google.com:19302' },
+          { urls: 'stun:stun2.l.google.com:19302' },
+          { urls: 'stun:stun.cloudflare.com:3478' }
+        ]
+      }
+    };
+
     const partyState = {
       isOnline: false,
       isHost: false,
@@ -3818,24 +3858,133 @@
       hostConn: null,
       guestConns: new Map(),
       myPeerId: null,
-      players: [], // { id, name, score, isHost, switchUsed }
+      mySlotId: null,
+      guestChosenName: '',
+      pendingGuestActions: [],
+      heartbeatInterval: null,
+      reconnectTimer: null,
+      wakeLockSentinel: null,
+      players: [],
       turnOrder: [],
       turnIndex: 0,
-      phase: 'lobby', // lobby | pick_trap | verify_self | pass_device | target_answer | round_result | podium
-      targetId: null, // id d'un joueur ou 'ALL'
+      phase: 'lobby',
+      targetId: null,
       doubleOrNothing: false,
       candidateQuestions: [],
       selectedQuestion: null,
       masterCorrect: false,
-      targetAnswers: {}, // { playerId: { choice, isCorrect } }
+      targetAnswers: {},
       lastSummary: '',
       partyStatsApplied: false,
-      partyThemeEvents: [], // { playerName, themeId, isCorrect }
-      partyXpAwardedMap: {}, // { playerName: xpEarned }
+      partyThemeEvents: [],
+      partyXpAwardedMap: {},
       timerInterval: null,
       hostWatchdogTimer: null,
       timeLeft: 30
     };
+
+    function getStableDeviceSlotId() {
+      const key = 'quiz_cg_device_slot_id_v1';
+      try {
+        let existing = sessionStorage.getItem(key) || localStorage.getItem(key);
+        if (!existing) {
+          existing = `slot_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;
+        }
+        sessionStorage.setItem(key, existing);
+        localStorage.setItem(key, existing);
+        return existing;
+      } catch (e) {
+        if (!partyState.mySlotId) {
+          partyState.mySlotId = `slot_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 8)}`;
+        }
+        return partyState.mySlotId;
+      }
+    }
+
+    async function requestScreenWakeLock() {
+      try {
+        if ('wakeLock' in navigator && !partyState.wakeLockSentinel) {
+          partyState.wakeLockSentinel = await navigator.wakeLock.request('screen');
+          partyState.wakeLockSentinel.addEventListener('release', () => {
+            partyState.wakeLockSentinel = null;
+          });
+        }
+      } catch (e) {
+        // Ignoré si non supporté par le navigateur mobile
+      }
+    }
+
+    function releaseScreenWakeLock() {
+      try {
+        if (partyState.wakeLockSentinel) {
+          partyState.wakeLockSentinel.release();
+          partyState.wakeLockSentinel = null;
+        }
+      } catch (e) {}
+    }
+
+    function stopPartyHeartbeat() {
+      if (partyState.heartbeatInterval) {
+        clearInterval(partyState.heartbeatInterval);
+        partyState.heartbeatInterval = null;
+      }
+      if (partyState.reconnectTimer) {
+        clearTimeout(partyState.reconnectTimer);
+        partyState.reconnectTimer = null;
+      }
+    }
+
+    function startHostHeartbeat() {
+      stopPartyHeartbeat();
+      partyState.heartbeatInterval = setInterval(() => {
+        if (!partyState.isOnline || !partyState.isHost) return;
+        const now = Date.now();
+        partyState.guestConns.forEach((conn, slotId) => {
+          const player = partyState.players.find((p) => p.id === slotId);
+          if (conn && conn.open) {
+            try { conn.send({ type: 'PING', ts: now }); } catch (e) {}
+            if (player) player.connected = true;
+          } else if (player) {
+            player.connected = false;
+          }
+        });
+        if (partyState.phase === 'lobby') {
+          renderOnlineLobbyUI();
+        } else {
+          renderPartyScoreboard();
+        }
+      }, 3500);
+    }
+
+    function startGuestHeartbeat() {
+      stopPartyHeartbeat();
+      partyState.heartbeatInterval = setInterval(() => {
+        if (!partyState.isOnline || partyState.isHost) return;
+        if (partyState.hostConn && partyState.hostConn.open) {
+          try {
+            partyState.hostConn.send({ type: 'PING', slotId: partyState.mySlotId, ts: Date.now() });
+          } catch (e) {
+            scheduleGuestReconnect();
+          }
+        } else {
+          scheduleGuestReconnect();
+        }
+      }, 3500);
+    }
+
+    function scheduleGuestReconnect() {
+      if (!partyState.isOnline || partyState.isHost || !partyState.roomCode) return;
+      if (partyState.reconnectTimer) return;
+
+      const modeBadge = document.getElementById('party-mode-badge');
+      if (modeBadge) modeBadge.textContent = '🔄 Reconnexion...';
+
+      partyState.reconnectTimer = setTimeout(() => {
+        partyState.reconnectTimer = null;
+        if (!partyState.isOnline || partyState.isHost || !partyState.roomCode) return;
+        connectGuestToHostRoom(partyState.roomCode, partyState.guestChosenName, true);
+      }, 1500);
+    }
 
     function stopPartyTimer() {
       if (partyState.timerInterval) {
@@ -3861,7 +4010,6 @@
         ? partyState.players.filter((p) => p.id !== master.id)
         : partyState.players.filter((p) => p.id === partyState.targetId);
 
-      // Marge de +2,5s par rapport au chrono des téléphones invités pour éviter tout blocage si déconnexion
       partyState.hostWatchdogTimer = setTimeout(() => {
         if (partyState.phase !== 'target_answer') return;
         targets.forEach((t) => {
@@ -3932,6 +4080,8 @@
 
     function cleanupPartyNetwork() {
       stopPartyTimer();
+      stopPartyHeartbeat();
+      releaseScreenWakeLock();
       try {
         partyState.guestConns.forEach((conn) => {
           try { conn.close(); } catch (e) {}
@@ -3951,6 +4101,7 @@
       partyState.isOnline = false;
       partyState.isHost = false;
       partyState.roomCode = '';
+      partyState.pendingGuestActions = [];
       partyState.phase = 'lobby';
       document.getElementById('host-room-box')?.classList.add('hidden');
       document.getElementById('guest-waiting-box')?.classList.add('hidden');
@@ -3967,8 +4118,10 @@
       }
       if (lobbyList) {
         lobbyList.innerHTML = partyState.players.map((p) => `
-          <span class="px-3 py-1 rounded-xl bg-indigo-500/20 border border-indigo-400/40 text-xs font-extrabold text-white">
-            ${p.isHost ? '👑' : '📱'} ${p.name}
+          <span class="px-3 py-1 rounded-xl bg-indigo-500/20 border border-indigo-400/40 text-xs font-extrabold text-white inline-flex items-center gap-1.5">
+            <span>${p.isHost ? '👑' : '📱'}</span>
+            <span>${p.name}</span>
+            <span class="w-2 h-2 rounded-full ${p.connected === false ? 'bg-amber-400 animate-pulse' : 'bg-emerald-400'}" title="${p.connected === false ? 'Reconnexion...' : 'Connecté'}"></span>
           </span>
         `).join('');
       }
@@ -3983,7 +4136,7 @@
       }
     }
 
-    function broadcastPartyState() {
+    function broadcastPartyState(singleConn = null) {
       if (!partyState.isOnline || !partyState.isHost) return;
       const payload = {
         type: 'STATE_SYNC',
@@ -4008,6 +4161,10 @@
           partyXpAwardedMap: partyState.partyXpAwardedMap
         }
       };
+      if (singleConn && singleConn.open) {
+        try { singleConn.send(payload); } catch (e) {}
+        return;
+      }
       partyState.guestConns.forEach((conn) => {
         if (conn && conn.open) {
           try { conn.send(payload); } catch (e) {}
@@ -4021,6 +4178,7 @@
         return;
       }
       cleanupPartyNetwork();
+      requestScreenWakeLock();
       const activeProf = getActiveProfile();
       const code = generateRoomCode();
       const peerId = `culturequiz-room-${code}`;
@@ -4033,10 +4191,11 @@
       partyState.timerSeconds = Number(document.getElementById('party-timer-select')?.value) ?? 30;
       partyState.difficulty = document.getElementById('party-difficulty-select')?.value || 'all';
       partyState.myPeerId = peerId;
-      partyState.players = [{ id: peerId, name: activeProf.name, score: 0, isHost: true, switchUsed: false }];
+      partyState.mySlotId = peerId;
+      partyState.players = [{ id: peerId, name: activeProf.name, score: 0, isHost: true, switchUsed: false, connected: true }];
       partyState.phase = 'lobby';
 
-      const peer = new Peer(peerId);
+      const peer = new Peer(peerId, PEER_CONFIG);
       partyState.peer = peer;
 
       peer.on('open', () => {
@@ -4047,50 +4206,206 @@
         if (qrContainer) {
           qrContainer.innerHTML = `<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=${encodeURIComponent(inviteUrl)}" alt="QR Code Salon ${code}" class="w-28 h-28 rounded-lg" onerror="this.style.display='none'" />`;
         }
+        startHostHeartbeat();
         renderOnlineLobbyUI();
         showToast(`Salon ${code} ouvert ! Partage le code ou le QR Code.`, 'success');
       });
 
+      peer.on('disconnected', () => {
+        if (partyState.isOnline && partyState.isHost && partyState.peer && !partyState.peer.destroyed) {
+          try { partyState.peer.reconnect(); } catch (e) {}
+        }
+      });
+
       peer.on('connection', (conn) => {
+        let boundSlotId = conn.peer;
+
         conn.on('data', (msg) => {
           if (!msg || typeof msg !== 'object') return;
+          if (msg.type === 'PING') {
+            if (msg.slotId) {
+              boundSlotId = msg.slotId;
+              partyState.guestConns.set(boundSlotId, conn);
+              const pl = partyState.players.find((p) => p.id === boundSlotId);
+              if (pl) pl.connected = true;
+            }
+            try { conn.send({ type: 'PONG', ts: msg.ts }); } catch (e) {}
+            return;
+          }
+
           if (msg.type === 'JOIN_REQUEST') {
+            const slotId = String(msg.slotId || conn.peer);
+            boundSlotId = slotId;
+            const cleanGuestName = String(msg.name || 'Invité').trim().slice(0, 18) || 'Invité';
+
+            const existingBySlot = partyState.players.find((p) => p.id === slotId);
+            const existingByName = partyState.players.find(
+              (p) => !p.isHost && p.name.trim().toLowerCase() === cleanGuestName.toLowerCase()
+            );
+
+            if (existingBySlot) {
+              existingBySlot.name = cleanGuestName;
+              existingBySlot.connected = true;
+              partyState.guestConns.set(slotId, conn);
+              if (partyState.phase === 'lobby') renderOnlineLobbyUI();
+              else renderPartyGameStage();
+              broadcastPartyState();
+              return;
+            }
+
+            if (existingByName && partyState.phase !== 'lobby') {
+              existingByName.id = slotId;
+              existingByName.connected = true;
+              partyState.guestConns.set(slotId, conn);
+              renderPartyGameStage();
+              broadcastPartyState();
+              showToast(`🔄 ${cleanGuestName} est reconnecté !`, 'info');
+              return;
+            }
+
             if (partyState.phase !== 'lobby') {
               try { conn.send({ type: 'JOIN_REJECTED', reason: 'La partie a déjà commencé.' }); } catch (e) {}
               return;
             }
-            if (partyState.players.length >= partyState.maxPlayers && !partyState.players.some((p) => p.id === conn.peer)) {
+            if (partyState.players.length >= partyState.maxPlayers) {
               try { conn.send({ type: 'JOIN_REJECTED', reason: `Salon complet (${partyState.maxPlayers} joueurs max).` }); } catch (e) {}
               return;
             }
-            const cleanGuestName = String(msg.name || 'Invité').trim().slice(0, 18) || 'Invité';
-            partyState.guestConns.set(conn.peer, conn);
-            const existing = partyState.players.find((p) => p.id === conn.peer);
-            if (existing) {
-              existing.name = cleanGuestName;
-            } else {
-              partyState.players.push({ id: conn.peer, name: cleanGuestName, score: 0, isHost: false, switchUsed: false });
-            }
+
+            partyState.guestConns.set(slotId, conn);
+            partyState.players.push({ id: slotId, name: cleanGuestName, score: 0, isHost: false, switchUsed: false, connected: true });
             renderOnlineLobbyUI();
             broadcastPartyState();
             showToast(`📱 ${cleanGuestName} a rejoint le salon !`, 'success');
           } else if (msg.type === 'PLAYER_ACTION') {
-            handlePartyAction(conn.peer, msg.action);
+            const actorId = String(msg.slotId || boundSlotId);
+            const pl = partyState.players.find((p) => p.id === actorId);
+            if (pl) pl.connected = true;
+            handlePartyAction(actorId, msg.action);
           }
         });
 
         conn.on('close', () => {
-          partyState.guestConns.delete(conn.peer);
+          if (partyState.guestConns.get(boundSlotId) === conn) {
+            partyState.guestConns.delete(boundSlotId);
+          }
+          const pl = partyState.players.find((p) => p.id === boundSlotId);
+          if (pl) {
+            pl.connected = false;
+          }
+          // Pendant la partie, on garde la place du joueur pour qu'il se reconnecte sans perdre son score !
           if (partyState.phase === 'lobby') {
-            partyState.players = partyState.players.filter((p) => p.id !== conn.peer);
+            setTimeout(() => {
+              if (partyState.phase === 'lobby' && !partyState.guestConns.has(boundSlotId)) {
+                partyState.players = partyState.players.filter((p) => p.id !== boundSlotId);
+                renderOnlineLobbyUI();
+                broadcastPartyState();
+              }
+            }, 6000);
             renderOnlineLobbyUI();
-            broadcastPartyState();
+          } else {
+            renderPartyScoreboard();
           }
         });
       });
 
       peer.on('error', (err) => {
         showToast(`Erreur réseau salon : ${err?.type || 'connexion'}`, 'error');
+      });
+    }
+
+    function connectGuestToHostRoom(code, chosenName, isAutoReconnect = false) {
+      const slotId = getStableDeviceSlotId();
+      partyState.mySlotId = slotId;
+      partyState.guestChosenName = chosenName;
+
+      if (partyState.hostConn) {
+        try { partyState.hostConn.close(); } catch (e) {}
+        partyState.hostConn = null;
+      }
+      if (partyState.peer) {
+        try { partyState.peer.destroy(); } catch (e) {}
+        partyState.peer = null;
+      }
+
+      const peer = new Peer(PEER_CONFIG);
+      partyState.peer = peer;
+
+      peer.on('open', (myId) => {
+        partyState.myPeerId = slotId;
+        const conn = peer.connect(`culturequiz-room-${code}`, { reliable: true });
+        partyState.hostConn = conn;
+
+        conn.on('open', () => {
+          conn.send({ type: 'JOIN_REQUEST', slotId, peerId: myId, name: chosenName });
+          while (partyState.pendingGuestActions.length > 0) {
+            const queued = partyState.pendingGuestActions.shift();
+            try { conn.send({ type: 'PLAYER_ACTION', slotId, action: queued }); } catch (e) {}
+          }
+          document.getElementById('guest-waiting-box')?.classList.remove('hidden');
+          document.getElementById('guest-room-label').textContent = code;
+          startGuestHeartbeat();
+          if (isAutoReconnect) {
+            showToast(`✅ Connexion rétablie au salon ${code} !`, 'success');
+          } else {
+            showToast(`Connecté au salon ${code} en tant que ${chosenName} !`, 'success');
+          }
+        });
+
+        conn.on('data', (msg) => {
+          if (!msg || typeof msg !== 'object') return;
+          if (msg.type === 'PING') {
+            try { conn.send({ type: 'PONG', slotId, ts: msg.ts }); } catch (e) {}
+            return;
+          }
+          if (msg.type === 'PONG') return;
+
+          if (msg.type === 'JOIN_REJECTED') {
+            showToast(msg.reason || 'Connexion refusée par le salon.', 'error');
+            cleanupPartyNetwork();
+          } else if (msg.type === 'STATE_SYNC' && msg.state) {
+            const prevPhase = partyState.phase;
+            Object.assign(partyState, msg.state);
+            partyState.myPeerId = slotId;
+            if (partyState.phase === 'lobby') {
+              renderOnlineLobbyUI();
+            } else {
+              if (prevPhase === 'lobby' || document.getElementById('view-party-game')?.classList.contains('hidden')) {
+                showView('view-party-game');
+              }
+              if (partyState.phase === 'podium' && !partyState.partyStatsApplied) {
+                applyPartySharedRewardsLocally();
+              }
+              renderPartyGameStage();
+            }
+          }
+        });
+
+        conn.on('close', () => {
+          if (partyState.isOnline && !partyState.isHost) {
+            scheduleGuestReconnect();
+          }
+        });
+
+        conn.on('error', () => {
+          if (partyState.isOnline && !partyState.isHost) {
+            scheduleGuestReconnect();
+          }
+        });
+      });
+
+      peer.on('disconnected', () => {
+        if (partyState.isOnline && !partyState.isHost) {
+          scheduleGuestReconnect();
+        }
+      });
+
+      peer.on('error', () => {
+        if (isAutoReconnect) {
+          scheduleGuestReconnect();
+        } else {
+          showToast(`Impossible de trouver le salon ${code}. Vérifie le code.`, 'error');
+        }
       });
     }
 
@@ -4118,66 +4433,30 @@
       }
 
       cleanupPartyNetwork();
+      requestScreenWakeLock();
       partyState.isOnline = true;
       partyState.isHost = false;
       partyState.roomCode = code;
 
-      const peer = new Peer();
-      partyState.peer = peer;
-
-      peer.on('open', (myId) => {
-        partyState.myPeerId = myId;
-        const conn = peer.connect(`culturequiz-room-${code}`, { reliable: true });
-        partyState.hostConn = conn;
-
-        conn.on('open', () => {
-          conn.send({ type: 'JOIN_REQUEST', name: chosenName });
-          document.getElementById('guest-waiting-box')?.classList.remove('hidden');
-          document.getElementById('guest-room-label').textContent = code;
-          showToast(`Connecté au salon ${code} en tant que ${chosenName} !`, 'success');
-        });
-
-        conn.on('data', (msg) => {
-          if (!msg || typeof msg !== 'object') return;
-          if (msg.type === 'JOIN_REJECTED') {
-            showToast(msg.reason || 'Connexion refusée par le salon.', 'error');
-            cleanupPartyNetwork();
-          } else if (msg.type === 'STATE_SYNC' && msg.state) {
-            const prevPhase = partyState.phase;
-            Object.assign(partyState, msg.state);
-            if (partyState.phase === 'lobby') {
-              renderOnlineLobbyUI();
-            } else {
-              if (prevPhase === 'lobby') {
-                showView('view-party-game');
-              }
-              if (partyState.phase === 'podium' && !partyState.partyStatsApplied) {
-                applyPartySharedRewardsLocally();
-              }
-              renderPartyGameStage();
-            }
-          }
-        });
-
-        conn.on('close', () => {
-          showToast('Déconnecté du salon hôte.', 'error');
-        });
-      });
-
-      peer.on('error', () => {
-        showToast(`Impossible de trouver le salon ${code}. Vérifie le code.`, 'error');
-      });
+      connectGuestToHostRoom(code, chosenName, false);
     }
 
     function sendOrDispatchPartyAction(action) {
       if (partyState.isOnline && !partyState.isHost) {
+        const slotId = partyState.mySlotId || getStableDeviceSlotId();
         if (partyState.hostConn && partyState.hostConn.open) {
-          partyState.hostConn.send({ type: 'PLAYER_ACTION', action });
+          try {
+            partyState.hostConn.send({ type: 'PLAYER_ACTION', slotId, action });
+          } catch (e) {
+            partyState.pendingGuestActions.push(action);
+            scheduleGuestReconnect();
+          }
         } else {
-          showToast('Connexion au salon perdue.', 'error');
+          partyState.pendingGuestActions.push(action);
+          scheduleGuestReconnect();
         }
       } else {
-        const senderId = partyState.isOnline ? partyState.myPeerId : getCurrentPartyMaster()?.id;
+        const senderId = partyState.isOnline ? (partyState.mySlotId || partyState.myPeerId) : getCurrentPartyMaster()?.id;
         handlePartyAction(senderId, action);
       }
     }
@@ -4318,7 +4597,6 @@
           partyState.partyThemeEvents.push({ playerName: master.name, themeId: q.themeId, isCorrect: isOk });
 
           if (!isOk) {
-            // Le Maître du Piège ne connaît pas la réponse : le piège se retourne contre lui !
             const penalty = partyState.doubleOrNothing ? 150 : 75;
             master.score = Math.max(0, master.score - penalty);
             const targets = partyState.targetId === 'ALL'
@@ -4458,9 +4736,12 @@
       const master = getCurrentPartyMaster();
       board.innerHTML = partyState.players.map((p) => {
         const isMaster = master && p.id === master.id && partyState.phase !== 'podium';
+        const offlineDot = partyState.isOnline && p.connected === false
+          ? '<span class="inline-block w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse ml-1" title="Reconnexion en cours"></span>'
+          : '';
         return `
           <div class="rounded-xl p-2 border ${isMaster ? 'bg-amber-500/15 border-amber-400/50' : 'bg-slate-950/75 border-slate-800'} text-center">
-            <div class="text-[11px] font-extrabold text-white truncate">${isMaster ? '🎭 ' : ''}${p.name}</div>
+            <div class="text-[11px] font-extrabold text-white truncate">${isMaster ? '🎭 ' : ''}${p.name}${offlineDot}</div>
             <div class="text-xs font-black text-amber-400">${p.score} pts</div>
           </div>
         `;
@@ -4474,10 +4755,10 @@
       if (!stage) return;
 
       const master = getCurrentPartyMaster();
-      const amIMaster = !partyState.isOnline || partyState.myPeerId === master?.id;
+      const myActorId = partyState.mySlotId || partyState.myPeerId;
+      const amIMaster = !partyState.isOnline || myActorId === master?.id;
       const activeProf = getActiveProfile();
 
-      // ÉTAPE 1 : Le Maître du Piège choisit sa cible et 1 question parmi 3
       if (partyState.phase === 'pick_trap') {
         if (!amIMaster) {
           stage.innerHTML = `
@@ -4579,7 +4860,6 @@
         return;
       }
 
-      // ÉTAPE 2 : Le Maître du Piège doit prouver qu'il connaît lui-même la réponse
       if (partyState.phase === 'verify_self') {
         const q = partyState.selectedQuestion;
         if (!amIMaster) {
@@ -4616,7 +4896,6 @@
         return;
       }
 
-      // ÉTAPE 2B : Passage de relais sur 1 seul téléphone
       if (partyState.phase === 'pass_device') {
         const targets = partyState.targetId === 'ALL'
           ? partyState.players.filter((p) => p.id !== master.id)
@@ -4640,7 +4919,6 @@
         return;
       }
 
-      // ÉTAPE 3 : La Cible répond au piège
       if (partyState.phase === 'target_answer') {
         const q = partyState.selectedQuestion;
         const th = getThemeById(q.themeId);
@@ -4649,7 +4927,7 @@
           : partyState.players.filter((p) => p.id === partyState.targetId);
 
         const myTargetObj = partyState.isOnline
-          ? targets.find((t) => t.id === partyState.myPeerId && !partyState.targetAnswers[t.id])
+          ? targets.find((t) => t.id === myActorId && !partyState.targetAnswers[t.id])
           : targets.find((t) => !partyState.targetAnswers[t.id]);
 
         if (!myTargetObj) {
@@ -4709,7 +4987,6 @@
         return;
       }
 
-      // ÉTAPE 4 : Résultat de la manche
       if (partyState.phase === 'round_result') {
         const q = partyState.selectedQuestion;
         const canContinue = !partyState.isOnline || amIMaster || partyState.isHost;
@@ -4736,7 +5013,6 @@
         return;
       }
 
-      // ÉTAPE 5 : Podium final
       if (partyState.phase === 'podium') {
         const sorted = [...partyState.players].sort((a, b) => b.score - a.score);
         const medals = ['🥇', '🥈', '🥉'];
@@ -4794,7 +5070,6 @@
 
     // ==================== 10. LIAISON DES ÉVÉNEMENTS & INITIALISATION ====================
     function bindEvents() {
-      // Logo -> Accueil
       document.getElementById('btn-home-logo')?.addEventListener('click', () => {
         stopQuestionTimer();
         cleanupPartyNetwork();
@@ -4803,17 +5078,14 @@
         showView('view-home');
       });
 
-      // Réinitialiser mémoire 1500
       document.getElementById('btn-reset-history')?.addEventListener('click', resetActiveProfileHistory);
 
-      // Son On/Off
       document.getElementById('btn-sound-toggle')?.addEventListener('click', (e) => {
         soundEnabled = !soundEnabled;
         e.currentTarget.textContent = soundEnabled ? '🔊' : '🔇';
         showToast(soundEnabled ? 'Effets sonores activés' : 'Effets sonores coupés', 'info');
       });
 
-      // Gestion des profils joueurs
       const newProfForm = document.getElementById('new-profile-form');
       const newProfInput = document.getElementById('new-profile-input');
       document.getElementById('btn-open-new-profile')?.addEventListener('click', () => {
@@ -4831,13 +5103,11 @@
         newProfForm.classList.add('hidden');
       });
 
-      // Bouton déplier/replier le détail des 15 thèmes sur mobile
       document.getElementById('btn-toggle-theme-stats')?.addEventListener('click', () => {
         const panel = document.getElementById('theme-stats-panel');
         if (panel) panel.classList.toggle('hidden');
       });
 
-      // Difficulté Solo
       document.querySelectorAll('.diff-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
           state.difficulty = btn.dataset.diff;
@@ -4849,7 +5119,6 @@
         });
       });
 
-      // Nombre de questions Solo
       document.querySelectorAll('.count-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
           state.questionCount = Number(btn.dataset.count) || 10;
@@ -4861,7 +5130,6 @@
         });
       });
 
-      // Chronomètre Solo (Off, 30s, 60s)
       document.querySelectorAll('.timer-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
           state.timerSeconds = Number(btn.dataset.timer) || 0;
@@ -4873,7 +5141,6 @@
         });
       });
 
-      // Filtre des rubriques du Mode Mixte Solo
       document.getElementById('btn-toggle-solo-themes')?.addEventListener('click', () => {
         const box = document.getElementById('solo-themes-selector-box');
         const chev = document.getElementById('solo-themes-chevron');
@@ -4890,11 +5157,9 @@
         renderSoloThemesSelector();
       });
 
-      // Boutons de lancement Solo
       document.getElementById('btn-start-mix')?.addEventListener('click', () => startQuizSession('mix'));
       document.getElementById('btn-start-marathon')?.addEventListener('click', () => startQuizSession('marathon'));
 
-      // Contrôles pendant le quiz Solo
       document.getElementById('btn-quit-game')?.addEventListener('click', () => {
         stopQuestionTimer();
         applyThemeAtmosphere(null);
@@ -4911,7 +5176,6 @@
         }
       });
 
-      // Jokers tactiques
       document.getElementById('joker-5050')?.addEventListener('click', () => {
         if (!state.jokers.fiftyFifty || state.answered) return;
         state.jokers.fiftyFifty = false;
@@ -4949,7 +5213,6 @@
         updateJokersUI();
       });
 
-      // Écran Résultats Solo
       document.getElementById('btn-replay-same')?.addEventListener('click', () => {
         startQuizSession(state.sessionMode, state.selectedThemeId);
       });
@@ -4958,7 +5221,6 @@
         showView('view-home');
       });
 
-      // Configuration Multijoueur Soirée Pièges
       document.getElementById('btn-open-party-setup')?.addEventListener('click', () => {
         const activeProf = getActiveProfile();
         const nickInput = document.getElementById('join-player-nickname-input');
@@ -5013,6 +5275,26 @@
         cleanupPartyNetwork();
         showView('view-home');
       });
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible' && partyState.isOnline) {
+          requestScreenWakeLock();
+          if (partyState.isHost) {
+            if (partyState.peer && partyState.peer.disconnected && !partyState.peer.destroyed) {
+              try { partyState.peer.reconnect(); } catch (e) {}
+            }
+            broadcastPartyState();
+          } else if (!partyState.hostConn || !partyState.hostConn.open) {
+            scheduleGuestReconnect();
+          } else {
+            try {
+              partyState.hostConn.send({ type: 'PING', slotId: partyState.mySlotId, ts: Date.now() });
+            } catch (e) {
+              scheduleGuestReconnect();
+            }
+          }
+        }
+      });
     }
 
     function checkUrlRoomInvitation() {
@@ -5039,7 +5321,7 @@
       }
     }
 
-    window.onload = function () {
+    function initApp() {
       buildFullQuestionBank();
       loadCachedOnlineQuestions();
       loadProfilesStore();
@@ -5050,7 +5332,13 @@
       checkUrlRoomInvitation();
       fetchFreeOnlineQuestions();
       fetchGlobalTotalPlayersCounter();
-    };
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
   </script>
 </body>
 </html>
