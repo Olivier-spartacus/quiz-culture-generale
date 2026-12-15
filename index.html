@@ -5361,6 +5361,265 @@
     } else {
       initApp();
     }
+    // === CONFIGURATION TOP 10 PARTAGÉ ===
+// Remplace l'URL ci-dessous par l'URL de ta Firebase Realtime Database (sans slash final)
+const FIREBASE_DB_URL = "https://console.firebase.google.com/project/culture-quiz-top10/database/culture-quiz-top10-default-rtdb/data/~2F";
+const LOCAL_LEADERBOARD_KEY = "cq_global_leaderboard_cache_v1";
+const FORBIDDEN_GENERIC_NAMES = ["joueur", "joueur 1", "joueur 2", "invité", "invite", "guest", "player", "anonyme"];
+
+// 1. Validation stricte du pseudo obligatoire
+function validateMandatoryPseudo(rawName) {
+  const cleaned = String(rawName || "").trim().replace(/\s+/g, " ");
+  if (cleaned.length < 2 || cleaned.length > 20) {
+    return { valid: false, reason: "Le pseudo doit contenir entre 2 et 20 caractères." };
+  }
+  if (FORBIDDEN_GENERIC_NAMES.includes(cleaned.toLowerCase())) {
+    return { valid: false, reason: "Choisis un pseudo personnel (pas de nom générique)." };
+  }
+  return { valid: true, pseudo: cleaned };
+}
+
+// 2. Normalisation de l'identifiant unique d'un joueur
+function getOrCreatePlayerId(profileObj) {
+  if (profileObj && profileObj.playerId) return profileObj.playerId;
+  const base = (profileObj?.name || "player").toLowerCase().replace(/[^a-z0-9]/g, "");
+  return "plr_" + base + "_" + Math.random().toString(36).substring(2, 8);
+}
+
+// 3. Calcul du taux de réussite global (%) depuis les stats par thème
+function computePlayerAccuracy(profileObj) {
+  if (!profileObj || !profileObj.themeStats) return Number(profileObj?.accuracy || 0);
+  let totalAnswered = 0;
+  let totalCorrect = 0;
+  Object.values(profileObj.themeStats).forEach(st => {
+    totalAnswered += Number(st.total || st.answered || 0);
+    totalCorrect += Number(st.correct || st.wins || 0);
+  });
+  if (totalAnswered === 0) return Number(profileObj?.accuracy || 0);
+  return Math.round((totalCorrect / totalAnswered) * 1000) / 10; // ex: 78.4%
+}
+
+// 4. Récupération des pseudos déjà existants dans le localStorage pour amorcer le classement
+function extractExistingPlayersFromStorage() {
+  const recovered = new Map();
+  const now = Date.now();
+
+  try {
+    // Parcours de toutes les clés localStorage pour retrouver les profils et historiques existants
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      const rawVal = localStorage.getItem(key);
+      if (!rawVal || (rawVal[0] !== "{" && rawVal[0] !== "[")) continue;
+
+      const parsed = JSON.parse(rawVal);
+
+      // Cas A : Objet contenant une map ou un tableau de profils
+      const candidateProfiles = Array.isArray(parsed)
+        ? parsed
+        : parsed?.profiles
+          ? Object.values(parsed.profiles)
+          : parsed?.name || parsed?.pseudo
+            ? [parsed]
+            : [];
+
+      candidateProfiles.forEach((p, idx) => {
+        if (!p || typeof p !== "object") return;
+        const check = validateMandatoryPseudo(p.pseudo || p.name);
+        if (!check.valid) return;
+
+        const xp = Math.max(0, Number(p.xp || p.totalXp || 0));
+        const gradeInfo = typeof getGradeInfo === "function" ? getGradeInfo(xp) : { rank: Math.min(100, Math.floor(xp / 150) + 1), title: "" };
+        const accuracy = computePlayerAccuracy(p);
+        const createdAt = Number(p.createdAt || (now - (candidateProfiles.length - idx) * 60000));
+        const playerId = getOrCreatePlayerId(p);
+
+        // Sauvegarde le playerId dans l'objet d'origine si manquant
+        p.playerId = playerId;
+        p.createdAt = createdAt;
+
+        const normKey = check.pseudo.toLowerCase();
+        const existing = recovered.get(normKey);
+        if (!existing || xp > existing.xp) {
+          recovered.set(normKey, {
+            playerId,
+            pseudo: check.pseudo,
+            xp,
+            grade: Number(gradeInfo.rank || gradeInfo.level || 1),
+            gradeTitle: gradeInfo.title || "",
+            accuracy,
+            createdAt,
+            updatedAt: now
+          });
+        }
+
+        // Cas B : Récupération des anciens adversaires dans le palmarès Face-à-Face
+        if (p.faceToFace && typeof p.faceToFace === "object") {
+          Object.entries(p.faceToFace).forEach(([oppName, record]) => {
+            const oppCheck = validateMandatoryPseudo(oppName);
+            if (!oppCheck.valid) return;
+            const oppNorm = oppCheck.pseudo.toLowerCase();
+            if (!recovered.has(oppNorm)) {
+              const estWins = Number(record?.losses || 0); // Nos défaites = ses victoires
+              recovered.set(oppNorm, {
+                playerId: "legacy_" + oppNorm.replace(/[^a-z0-9]/g, "_"),
+                pseudo: oppCheck.pseudo,
+                xp: estWins * 120,
+                grade: Math.min(100, Math.max(1, estWins + 1)),
+                gradeTitle: "",
+                accuracy: 0,
+                createdAt: now - 1000,
+                updatedAt: now
+              });
+            }
+          });
+        }
+      });
+    }
+  } catch (e) {
+    console.warn("Migration des anciens pseudos partielle :", e);
+  }
+
+  return Array.from(recovered.values());
+}
+
+// 5. Règle de tri officielle : XP (Grade) -> Taux de réussite -> Ancienneté
+function sortLeaderboardPlayers(players) {
+  return [...players].sort((a, b) => {
+    if (b.xp !== a.xp) return b.xp - a.xp;                       // 1. XP totale décroissante
+    if (b.accuracy !== a.accuracy) return b.accuracy - a.accuracy; // 2. Taux de réussite décroissant
+    if (a.createdAt !== b.createdAt) return a.createdAt - b.createdAt; // 3. Plus ancien en premier
+    return a.pseudo.localeCompare(b.pseudo, "fr");                 // 4. Ordre alphabétique stable
+  });
+}
+
+// 6. Publication et lecture du Top 10 partagé
+async function syncAndRenderTop10(currentProfile = null) {
+  const statusEl = document.getElementById("top10-sync-status");
+  let localEntries = [];
+
+  try {
+    localEntries = JSON.parse(localStorage.getItem(LOCAL_LEADERBOARD_KEY) || "[]");
+  } catch (_) {}
+
+  // Fusion avec les profils récupérés sur l'appareil
+  const migrated = extractExistingPlayersFromStorage();
+  const mergedMap = new Map();
+  [...localEntries, ...migrated].forEach(entry => {
+    const key = entry.pseudo.toLowerCase();
+    const prev = mergedMap.get(key);
+    if (!prev || entry.xp >= prev.xp) {
+      mergedMap.set(key, entry);
+    }
+  });
+
+  // Mise à jour du joueur actif s'il vient de finir une partie
+  if (currentProfile) {
+    const check = validateMandatoryPseudo(currentProfile.pseudo || currentProfile.name);
+    if (check.valid) {
+      const xp = Math.max(0, Number(currentProfile.xp || 0));
+      const gradeInfo = typeof getGradeInfo === "function" ? getGradeInfo(xp) : { rank: 1, title: "" };
+      const playerEntry = {
+        playerId: getOrCreatePlayerId(currentProfile),
+        pseudo: check.pseudo,
+        xp,
+        grade: Number(gradeInfo.rank || 1),
+        gradeTitle: gradeInfo.title || "",
+        accuracy: computePlayerAccuracy(currentProfile),
+        createdAt: Number(currentProfile.createdAt || Date.now()),
+        updatedAt: Date.now()
+      };
+      mergedMap.set(check.pseudo.toLowerCase(), playerEntry);
+
+      // Envoi vers Firebase si configuré
+      if (FIREBASE_DB_URL.startsWith("https://") && !FIREBASE_DB_URL.includes("TON-PROJET")) {
+        fetch(`${FIREBASE_DB_URL}/leaderboard/${encodeURIComponent(playerEntry.playerId)}.json`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(playerEntry)
+        }).catch(() => {});
+      }
+    }
+  }
+
+  // Lecture globale depuis Firebase si configuré
+  if (FIREBASE_DB_URL.startsWith("https://") && !FIREBASE_DB_URL.includes("TON-PROJET")) {
+    try {
+      // Publie aussi les profils locaux récupérés la première fois
+      for (const entry of migrated) {
+        await fetch(`${FIREBASE_DB_URL}/leaderboard/${encodeURIComponent(entry.playerId)}.json`, {
+          method: "PATCH",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(entry)
+        });
+      }
+
+      const res = await fetch(`${FIREBASE_DB_URL}/leaderboard.json`);
+      if (res.ok) {
+        const cloudData = await res.json();
+        if (cloudData && typeof cloudData === "object") {
+          Object.values(cloudData).forEach(entry => {
+            if (!entry || !entry.pseudo) return;
+            const key = entry.pseudo.toLowerCase();
+            const prev = mergedMap.get(key);
+            if (!prev || Number(entry.xp || 0) >= prev.xp) {
+              mergedMap.set(key, entry);
+            }
+          });
+        }
+        if (statusEl) statusEl.textContent = "🌐 En direct (tous appareils)";
+      }
+    } catch (_) {
+      if (statusEl) statusEl.textContent = "📱 Mode hors-ligne";
+    }
+  } else if (statusEl) {
+    statusEl.textContent = "📱 Classement local (connecte Firebase pour le mondial)";
+  }
+
+  const sortedTop10 = sortLeaderboardPlayers(Array.from(mergedMap.values())).slice(0, 10);
+  localStorage.setItem(LOCAL_LEADERBOARD_KEY, JSON.stringify(sortedTop10));
+  renderTop10List(sortedTop10);
+}
+
+// 7. Rendu visuel du Top 10
+function renderTop10List(top10) {
+  const container = document.getElementById("top10-list");
+  if (!container) return;
+
+  if (!top10.length) {
+    container.innerHTML = `<p class="text-slate-400 text-xs italic">Aucun joueur classé pour le moment. Renseigne ton pseudo et lance une partie !</p>`;
+    return;
+  }
+
+  const medals = ["🥇", "🥈", "🥉"];
+  container.innerHTML = top10.map((p, index) => {
+    const rankBadge = medals[index] || `<span class="font-bold text-slate-400">#${index + 1}</span>`;
+    const isPodium = index < 3;
+    return `
+      <div class="flex items-center justify-between px-3 py-2 rounded-xl ${isPodium ? "bg-amber-500/10 border border-amber-400/30" : "bg-slate-800/70 border border-slate-700/50"}">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="w-6 text-center shrink-0">${rankBadge}</span>
+          <div class="truncate">
+            <div class="font-bold text-white truncate">${p.pseudo}</div>
+            <div class="text-[11px] text-slate-400">Grade ${p.grade}/100 • ${p.accuracy}% réussite</div>
+          </div>
+        </div>
+        <div class="text-right shrink-0 ml-2">
+          <span class="font-extrabold text-amber-300">${Number(p.xp).toLocaleString("fr-FR")} XP</span>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+// 8. Garde-fou à appeler avant création de profil, démarrage Solo ou entrée en salon Multi
+function requireValidPseudoOrAlert(inputValue) {
+  const res = validateMandatoryPseudo(inputValue);
+  if (!res.valid) {
+    alert(res.reason);
+    return null;
+  }
+  return res.pseudo;
+}
   </script>
   <section id="global-top10-card" class="mt-6 rounded-2xl bg-slate-900/80 border border-amber-500/30 p-4 shadow-xl">
   <div class="flex items-center justify-between mb-3">
