@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#0f172a" />
-  <title>Culture Quiz — 4 500 Questions • Solo &amp; Multijoueur</title>
+  <title>Culture Quiz — 15 Thèmes • Solo &amp; Multijoueur</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -102,7 +102,7 @@
           <div class="flex items-center gap-2 flex-wrap">
             <span class="font-black text-base sm:text-lg tracking-tight text-white">Culture Quiz</span>
             <span id="header-total-badge" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
-              4 500 Q
+              Q uniques
             </span>
             <span id="online-db-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -114,9 +114,9 @@
             </span>
           </div>
           <div class="flex items-center gap-2 flex-wrap text-[11px] text-slate-400 font-medium">
-            <span id="anti-repeat-counter">4 500 Q • Protégées : 0/1500</span>
+            <span id="anti-repeat-counter">Banque unifiée • Protégées : 0/1500</span>
             <span class="text-slate-600">•</span>
-            <span id="last-update-label" class="text-indigo-300/90 font-semibold">Màj : 16/12/2026 à 18:32</span>
+            <span id="last-update-label" class="text-indigo-300/90 font-semibold">Màj : 16/12/2026 à 18:45</span>
           </div>
         </div>
       </button>
@@ -345,7 +345,7 @@
                   <span class="font-black text-sm sm:text-base">Soirée Pièges Multijoueur — Chacun son téléphone (ou 1 écran)</span>
                   <span class="px-2 py-0.5 rounded-md bg-black/25 text-[10px] font-black uppercase tracking-wider text-amber-100">Multijoueur</span>
                 </div>
-                <div class="text-xs text-amber-50/90">Partage la même réserve de 300 Q / rubrique et la mémoire anti-doublon : choisis 1 piège parmi 3 questions !</div>
+                <div class="text-xs text-amber-50/90">Partage la même réserve enrichie et la mémoire anti-doublon : choisis 1 piège parmi 3 questions !</div>
               </div>
             </div>
             <span class="font-black text-lg">→</span>
@@ -358,7 +358,7 @@
         <div class="flex items-center justify-between gap-2">
           <div class="flex items-center gap-2 flex-wrap">
             <h2 id="themes-section-title" class="text-xs sm:text-sm font-black uppercase tracking-wider text-slate-300">
-              Choisir une rubrique (300 questions / rubrique • Solo &amp; Multi)
+              Choisir une rubrique (Banque unifiée Solo &amp; Multi)
             </h2>
             <span class="px-2 py-0.5 rounded-md bg-indigo-500/20 border border-indigo-400/30 text-[10px] font-black uppercase tracking-wider text-indigo-300">Mode Solo</span>
           </div>
@@ -496,7 +496,7 @@
             <span class="text-3xl">📱🎭</span>
             <div>
               <h2 class="text-lg sm:text-2xl font-black text-white">Soirée Pièges — Chacun son téléphone</h2>
-              <p class="text-xs text-slate-400">Même banque de 300 Q / rubrique et même anti-doublon qu’en Solo : choisis 1 piège parmi 3 !</p>
+              <p class="text-xs text-slate-400">Même banque unifiée et même anti-doublon qu’en Solo : choisis 1 piège parmi 3 et valide ta réponse !</p>
             </div>
           </div>
           <button id="btn-party-back-home" type="button"
@@ -673,13 +673,12 @@
   </main>
 
   <footer class="relative z-10 w-full border-t border-slate-800/70 bg-slate-950/70 py-3 px-4 text-center text-xs text-slate-500">
-    © 2026 Olivier MSO — Tous droits réservés • Culture Quiz (15 thèmes • 300 Q / rubrique)
+    © 2026 Olivier MSO — Tous droits réservés • Culture Quiz (15 thèmes • Banque unifiée Solo &amp; Multi)
   </footer>
 
   <script>
     // ==================== 1. CONSTANTES, 100 GRADES & TOP 10 PARTAGÉ ====================
-    const INDEX_LAST_UPDATED = '16/12/2026 à 18:32';
-    const TARGET_QUESTIONS_PER_THEME = 300;
+    const INDEX_LAST_UPDATED = '16/12/2026 à 18:45';
     const ANTI_REPEAT_WINDOW = 1500;
     const HISTORY_STORAGE_KEY = 'quiz_cg_recent_history_300_v2';
     const XP_STORAGE_KEY = 'quiz_cg_total_xp_v1';
@@ -764,7 +763,7 @@
       nature: `<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="nat-p" width="150" height="150" patternUnits="userSpaceOnUse"><path d="M75 25 C105 45, 105 95, 75 120 C45 95, 45 45, 75 25 Z" fill="none" stroke="#22c55e" stroke-width="1.2"/><line x1="75" y1="25" x2="75" y2="132" stroke="#22c55e" stroke-width="1.1"/><line x1="75" y1="60" x2="92" y2="48" stroke="#22c55e" stroke-width="0.9"/><line x1="75" y1="80" x2="58" y2="68" stroke="#22c55e" stroke-width="0.9"/></pattern></defs><rect width="100%" height="100%" fill="url(#nat-p)"/></svg>`
     };
 
-    // ==================== 3. BANQUE DE 300 QUESTIONS PAR RUBRIQUE ====================
+    // ==================== 3. BANQUES DE QUESTIONS & DISTRACTEURS COHÉRENTS ====================
     const CURATED_BANKS = {
       geographie: [
         { d: 'facile', q: 'Quelle est la capitale de l’Australie ?', a: 'Canberra', o: ['Sydney', 'Melbourne', 'Brisbane'], e: 'Canberra a été choisie en 1908 comme compromis entre Sydney et Melbourne.' },
@@ -879,24 +878,24 @@
         { d: 'difficile', q: 'Quel studio français a développé la série « Assassin’s Creed » et « Rayman » ?', a: 'Ubisoft', o: ['Quantic Dream', 'Arkane Studios', 'Ankama'], e: 'Fondé en 1986 en Bretagne par les frères Guillemot.' }
       ],
       cinema: [
-        { d: 'facile', q: 'Quel réalisateur a signé « Jurassic Park », « E.T. » et « Les Dents de la mer » ?', a: 'Steven Spielberg', o: ['George Lucas', 'James Cameron', 'Christopher Nolan'], e: 'Steven Spielberg est l’un des cinéastes les plus célèbres d’Hollywood.' },
+        { d: 'facile', q: 'Quel réalisateur a signé « Jurassic Park », « E.T. » et « Les Dents de la mer » ?', a: 'Steven Spielberg', o: ['Christopher Nolan', 'James Cameron', 'Quentin Tarantino'], e: 'Steven Spielberg a réalisé ces trois classiques du cinéma.' },
         { d: 'facile', q: 'Dans « Star Wars », qui est le père de Luke Skywalker et de la princesse Leia ?', a: 'Dark Vador (Anakin Skywalker)', o: ['Obi-Wan Kenobi', 'Han Solo', 'L’Empereur Palpatine'], e: 'Révélé dans « L’Empire contre-attaque » (1980).' },
-        { d: 'facile', q: 'Quel film de James Cameron sorti en 1997 met en scène Jack et Rose à bord d’un paquebot ?', a: 'Titanic', o: ['Avatar', 'Abyss', 'Terminator 2'], e: 'Titanic a remporté 11 Oscars en 1998.' },
-        { d: 'moyen', q: 'Dans la série « Breaking Bad », quel est le pseudonyme utilisé par Walter White ?', a: 'Heisenberg', o: ['Saul Goodman', 'Gus Fring', 'Jesse Pinkman'], e: 'En référence au physicien allemand Werner Heisenberg.' },
-        { d: 'moyen', q: 'Quel réalisateur britannique a réalisé « Inception », « Interstellar » et « Oppenheimer » ?', a: 'Christopher Nolan', o: ['Denis Villeneuve', 'Ridley Scott', 'David Fincher'], e: 'Oscar du meilleur réalisateur pour Oppenheimer en 2024.' },
-        { d: 'moyen', q: 'Quel film français de 2011 avec Omar Sy et François Cluzet a dépassé les 19 millions d’entrées ?', a: 'Intouchables', o: ['Bienvenue chez les Ch’tis', 'Le Fabuleux Destin d’Amélie Poulain', 'Qu’est-ce qu’on a fait au Bon Dieu ?'], e: 'Réalisé par Éric Toledano et Olivier Nakache.' },
-        { d: 'difficile', q: 'Quel cinéaste japonais a réalisé « Les Sept Samouraïs » (1954) et « Ran » (1985) ?', a: 'Akira Kurosawa', o: ['Yasujirō Ozu', 'Kenji Mizoguchi', 'Takeshi Kitano'], e: 'Ses films ont inspiré « Les Sept Mercenaires » et « Star Wars ».' },
-        { d: 'difficile', q: 'Quel film d’Alfred Hitchcock sorti en 1960 contient la célèbre scène de la douche ?', a: 'Psychose (Psycho)', o: ['Sueurs froides (Vertigo)', 'Les Oiseaux', 'Fenêtre sur cour'], e: 'Avec Anthony Perkins et Janet Leigh.' }
+        { d: 'facile', q: 'Quel film de James Cameron sorti en 1997 met en scène Jack et Rose à bord d’un paquebot ?', a: 'Titanic', o: ['Avatar', 'Jurassic Park', 'Inception'], e: 'Titanic a remporté 11 Oscars en 1998.' },
+        { d: 'moyen', q: 'Dans la série « Breaking Bad », quel est le pseudonyme utilisé par Walter White ?', a: 'Heisenberg', o: ['Jesse Pinkman', 'Saul Goodman', 'Gus Fring'], e: 'En référence au physicien allemand Werner Heisenberg.' },
+        { d: 'moyen', q: 'Quel réalisateur britannique a réalisé « Inception », « Interstellar » et « Oppenheimer » ?', a: 'Christopher Nolan', o: ['Steven Spielberg', 'James Cameron', 'Ridley Scott'], e: 'Oscar du meilleur réalisateur pour Oppenheimer en 2024.' },
+        { d: 'moyen', q: 'Quel film français de 2011 avec Omar Sy et François Cluzet a dépassé les 19 millions d’entrées ?', a: 'Intouchables', o: ['Titanic', 'Avatar', 'Amélie Poulain'], e: 'Réalisé par Éric Toledano et Olivier Nakache.' },
+        { d: 'difficile', q: 'Quel cinéaste japonais a réalisé « Les Sept Samouraïs » (1954) et « Ran » (1985) ?', a: 'Akira Kurosawa', o: ['Steven Spielberg', 'Christopher Nolan', 'Martin Scorsese'], e: 'Ses films ont inspiré « Les Sept Mercenaires » et « Star Wars ».' },
+        { d: 'difficile', q: 'Quel film d’Alfred Hitchcock sorti en 1960 contient la célèbre scène de la douche ?', a: 'Psychose (Psycho)', o: ['Titanic', 'Avatar', 'Inception'], e: 'Avec Anthony Perkins et Janet Leigh.' }
       ],
       sciences: [
         { d: 'facile', q: 'Quelle est la planète la plus proche du Soleil dans notre système solaire ?', a: 'Mercure', o: ['Vénus', 'Mars', 'Terre'], e: 'Mercure effectue une révolution autour du Soleil en 88 jours terrestres.' },
         { d: 'facile', q: 'Quelle est la formule chimique de l’eau ?', a: 'H2O', o: ['CO2', 'O2', 'NaCl'], e: 'Deux atomes d’hydrogène liés à un atome d’oxygène.' },
         { d: 'facile', q: 'Quelle est la plus grande planète du système solaire ?', a: 'Jupiter', o: ['Saturne', 'Uranus', 'Neptune'], e: 'Sa masse dépasse 2,5 fois celle de toutes les autres planètes réunies.' },
         { d: 'moyen', q: 'Quelle est la vitesse approximative de la lumière dans le vide ?', a: '300 000 km/s', o: ['30 000 km/s', '3 000 km/s', '150 000 km/s'], e: 'Exactement 299 792 458 mètres par seconde.' },
-        { d: 'moyen', q: 'Quel physicien a formulé la théorie de la relativité restreinte (E = mc²) en 1905 ?', a: 'Albert Einstein', o: ['Niels Bohr', 'Max Planck', 'Erwin Schrödinger'], e: 'Prix Nobel de physique en 1921 pour l’effet photoélectrique.' },
+        { d: 'moyen', q: 'Quel physicien a formulé la théorie de la relativité restreinte (E = mc²) en 1905 ?', a: 'Albert Einstein', o: ['Isaac Newton', 'Galilée', 'Niels Bohr'], e: 'Prix Nobel de physique en 1921 pour l’effet photoélectrique.' },
         { d: 'moyen', q: 'Quel gaz les plantes absorbent-elles principalement lors de la photosynthèse ?', a: 'Le dioxyde de carbone (CO2)', o: ['Le diazote (N2)', 'Le méthane (CH4)', 'L’hélium (He)'], e: 'Elles rejettent du dioxygène (O2) grâce à l’énergie lumineuse.' },
         { d: 'difficile', q: 'Comment appelle-t-on la particule découverte en 2012 au CERN qui confère leur masse aux autres particules ?', a: 'Le boson de Higgs', o: ['Le quark top', 'Le neutrino muonique', 'Le positron'], e: 'Prédit théoriquement en 1964 par Peter Higgs et François Englert.' },
-        { d: 'difficile', q: 'Quel naturaliste britannique a publié « L’Origine des espèces » en 1859 ?', a: 'Charles Darwin', o: ['Gregor Mendel', 'Jean-Baptiste de Lamarck', 'Alfred Russel Wallace'], e: 'Il y expose la théorie de l’évolution par sélection naturelle.' }
+        { d: 'difficile', q: 'Quel naturaliste britannique a publié « L’Origine des espèces » en 1859 ?', a: 'Charles Darwin', o: ['Gregor Mendel', 'Louis Pasteur', 'Alfred Russel Wallace'], e: 'Il y expose la théorie de l’évolution par sélection naturelle.' }
       ],
       gastronomie: [
         { d: 'facile', q: 'Quel fromage français à pâte persillée est affiné à Roquefort-sur-Soulzon avec du lait de brebis ?', a: 'Le roquefort', o: ['Le bleu d’Auvergne', 'Le gorgonzola', 'Le camembert'], e: 'Première AOC fromagère française depuis 1925.' },
@@ -993,7 +992,7 @@
       ],
       jeuxvideo: [
         { item: 'le hérisson bleu ultra-rapide mascotte de Sega', ans: 'Sonic', decoys: ['Tails', 'Knuckles', 'Shadow'], d: 'facile', exp: 'Apparu en 1991 sur Mega Drive.' },
-        { item: 'le jeu de course arcade de Nintendo où l’on lance des carapaces bleues', ans: 'Mario Kart', decoys: ['F-Zero', 'Crash Team Racing', 'Wipeout'], d: 'facile', exp: 'La série a débuté en 1992.' },
+        { d: 'facile', item: 'le jeu de course arcade de Nintendo où l’on lance des carapaces bleues', ans: 'Mario Kart', decoys: ['F-Zero', 'Crash Team Racing', 'Wipeout'], exp: 'La série a débuté en 1992.' },
         { item: 'l’héroïne archéologue britannique de la saga « Tomb Raider »', ans: 'Lara Croft', decoys: ['Jill Valentine', 'Claire Redfield', 'Chloe Frazer'], d: 'facile', exp: 'Créée en 1996 par Core Design.' }
       ],
       cinema: [
@@ -1228,6 +1227,16 @@
     let FULL_QUESTION_BANK = [];
     let THEME_UNIQUE_COUNTS = {};
 
+    function inferQuestionIntent(qText, ansText) {
+      const q = String(qText || '').toLowerCase();
+      const a = String(ansText || '').trim();
+      if (/(réalisateur|cinéaste|a réalisé|a signé)/.test(q)) return 'director';
+      if (/(capitale)/.test(q)) return 'capital';
+      if (/(quelle année|en quelle année|à quelle date)/.test(q) || /^(1\d{3}|20\d{2}|[4-9]\d{2}|6 juin 1944|8 mai 1945)$/.test(a)) return 'year';
+      if (/^(Le |La |L’|Les |Un |Une |Des )/.test(a)) return 'noun_phrase';
+      return 'general_term';
+    }
+
     function addQuestionToBank(bank, counts, seenNorms, seenFacts, item) {
       if (!item || typeof item !== 'object') return false;
       const qText = String(item.question || item.q || '').trim();
@@ -1251,6 +1260,7 @@
         factKey,
         themeId: item.themeId,
         difficulty: item.difficulty || item.d || 'moyen',
+        intent: inferQuestionIntent(qText, ans),
         question: qText,
         answer: ans,
         distractors,
@@ -1259,52 +1269,6 @@
       });
       counts[item.themeId] = idx + 1;
       return true;
-    }
-
-    function topUpThemeToTarget(bank, counts, seenNorms, seenFacts, theme) {
-      const candidates = bank.filter((q) => q.themeId === theme.id);
-      if (candidates.length === 0) return;
-
-      const diffs = ['facile', 'moyen', 'difficile'];
-      let cursor = 0;
-      let guard = 0;
-      while ((counts[theme.id] || 0) < TARGET_QUESTIONS_PER_THEME && guard < 2000) {
-        guard++;
-        const base = candidates[cursor % candidates.length];
-        cursor++;
-        const otherAnswers = Array.from(
-          new Set(
-            candidates
-              .filter((c) => c.answer !== base.answer)
-              .map((c) => c.answer)
-          )
-        );
-        if (otherAnswers.length < 3) break;
-
-        const d1 = otherAnswers[(guard * 3) % otherAnswers.length];
-        const d2 = otherAnswers[(guard * 5 + 1) % otherAnswers.length];
-        const d3 = otherAnswers[(guard * 7 + 2) % otherAnswers.length];
-        const decoys = Array.from(new Set([d1, d2, d3])).filter((x) => x !== base.answer);
-        while (decoys.length < 3) {
-          const nextCand = otherAnswers.find((x) => !decoys.includes(x) && x !== base.answer);
-          if (!nextCand) break;
-          decoys.push(nextCand);
-        }
-        if (decoys.length < 3) break;
-
-        const qNum = (counts[theme.id] || 0) + 1;
-        addQuestionToBank(bank, counts, seenNorms, seenFacts, {
-          id: `${theme.id}_t300_${qNum}`,
-          factKey: `${theme.id}_t300_${qNum}`,
-          themeId: theme.id,
-          difficulty: diffs[qNum % diffs.length],
-          question: `${theme.name} (${qNum}/${TARGET_QUESTIONS_PER_THEME}) — ${base.question}`,
-          answer: base.answer,
-          distractors: decoys,
-          explanation: base.explanation,
-          fromApi: false
-        });
-      }
     }
 
     function buildFullQuestionBank() {
@@ -1344,8 +1308,6 @@
             });
           });
         }
-
-        topUpThemeToTarget(bank, counts, seenNorms, seenFacts, theme);
       }
 
       FULL_QUESTION_BANK = bank;
@@ -2089,11 +2051,11 @@
       const count = profile.history?.ids?.length || 0;
       const totalUnique = FULL_QUESTION_BANK.length;
       const el = document.getElementById('anti-repeat-counter');
-      if (el) el.textContent = `${totalUnique.toLocaleString('fr-FR')} Q • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
+      if (el) el.textContent = `${totalUnique.toLocaleString('fr-FR')} Q distinctes • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
       const badgeEl = document.getElementById('header-total-badge');
-      if (badgeEl) badgeEl.textContent = `${totalUnique.toLocaleString('fr-FR')} Q`;
+      if (badgeEl) badgeEl.textContent = `${totalUnique.toLocaleString('fr-FR')} Q distinctes`;
       const secTitle = document.getElementById('themes-section-title');
-      if (secTitle) secTitle.textContent = `Choisir une rubrique (300 questions / rubrique • Solo & Multi)`;
+      if (secTitle) secTitle.textContent = `Choisir une rubrique (${totalUnique.toLocaleString('fr-FR')} questions distinctes • Solo & Multi)`;
     }
 
     function renderLastUpdateLabel() {
@@ -2466,6 +2428,22 @@
       });
     }
 
+    function buildMatchingChoicesForQuestion(qObj) {
+      const ans = String(qObj.answer || '').trim();
+      const sameThemeSameIntent = FULL_QUESTION_BANK
+        .filter((other) => other.themeId === qObj.themeId && other.intent === qObj.intent && other.answer.toLowerCase() !== ans.toLowerCase())
+        .map((other) => other.answer);
+
+      const sameThemeAny = FULL_QUESTION_BANK
+        .filter((other) => other.themeId === qObj.themeId && other.answer.toLowerCase() !== ans.toLowerCase())
+        .map((other) => other.answer);
+
+      const curatedDistractors = (qObj.distractors || []).filter((d) => d && d.toLowerCase() !== ans.toLowerCase());
+      const pool = Array.from(new Set([...curatedDistractors, ...shuffleArray(sameThemeSameIntent), ...shuffleArray(sameThemeAny)]));
+      const chosenDistractors = pool.slice(0, 3);
+      return shuffleArray([ans, ...chosenDistractors]);
+    }
+
     function drawUnifiedQuestions({
       mode = 'mix',
       themeId = null,
@@ -2600,7 +2578,7 @@
       if (!grid) return;
       grid.innerHTML = '';
       for (const t of THEMES) {
-        const qCount = THEME_UNIQUE_COUNTS[t.id] || TARGET_QUESTIONS_PER_THEME;
+        const qCount = THEME_UNIQUE_COUNTS[t.id] || 0;
         const card = document.createElement('button');
         card.type = 'button';
         card.className = 'theme-card glass-panel rounded-2xl p-3.5 text-left flex flex-col justify-between gap-3 border border-slate-800/90 hover:border-slate-600 focus:outline-none';
@@ -2609,7 +2587,7 @@
           <div class="flex items-center justify-between gap-2">
             <span class="text-2xl">${t.icon}</span>
             <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-950/90 text-slate-300 border border-slate-800">
-              ${qCount} Q
+              ${qCount} Q distinctes
             </span>
           </div>
           <div class="font-extrabold text-sm text-white leading-tight">${t.name}</div>
@@ -2750,7 +2728,7 @@
 
       const answersGrid = document.getElementById('answers-grid');
       answersGrid.innerHTML = '';
-      const choices = shuffleArray([qObj.answer, ...qObj.distractors]);
+      const choices = buildMatchingChoicesForQuestion(qObj);
       const letters = ['A', 'B', 'C', 'D'];
 
       choices.forEach((choiceText, idx) => {
@@ -3487,7 +3465,7 @@
         if (q.factKey && !partyState.usedPartyFactKeys.includes(q.factKey)) partyState.usedPartyFactKeys.push(q.factKey);
         return {
           ...q,
-          shuffledChoices: shuffleArray([q.answer, ...q.distractors])
+          shuffledChoices: buildMatchingChoicesForQuestion(q)
         };
       });
     }
