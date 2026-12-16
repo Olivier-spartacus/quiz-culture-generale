@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quel chanteur français est l’auteur et interprète de « La Bohème », « Emmenez-moi » et « Les Comédiens » ?",
+    "a": "Charles Aznavour",
+    "o": [
+      "Jacques Brel",
+      "Léo Ferré",
+      "Georges Brassens"
+    ],
+    "e": "Charles Aznavour a composé plus de 1 200 chansons dans plusieurs langues."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse française emblématique est surnommée « la Môme » et interprète « La Vie en rose » et « Non, je ne regrette rien » ?",
+    "a": "Édith Piaf",
+    "o": [
+      "Dalida",
+      "Barbara",
+      "France Gall"
+    ],
+    "e": "Édith Piaf (Édith Gassion) reste l’une des voix les plus célèbres de la chanson française."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur et poète sétois accompagnait ses chansons à la guitare sèche (« Les Copains d’abord », « Le Gorille », « Mourir pour des idées ») ?",
+    "a": "Georges Brassens",
+    "o": [
+      "Jacques Brel",
+      "Serge Gainsbourg",
+      "Yves Montand"
+    ],
+    "e": "Georges Brassens a mis en musique de nombreux poèmes (Victor Hugo, Paul Fort, Louis Aragon...)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur belge francophone est célèbre pour ses chansons intenses « Ne me quitte pas », « Amsterdam » et « Ces gens-là » ?",
+    "a": "Jacques Brel",
+    "o": [
+      "Charles Aznavour",
+      "Gilbert Bécaud",
+      "Julien Clerc"
+    ],
+    "e": "Jacques Brel a également joué au cinéma et réalisé des films."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français à la voix grave et provocante a écrit « La Javanaise », « L’Eau à la bouche » et « Aux armes et cætera » ?",
+    "a": "Serge Gainsbourg",
+    "o": [
+      "Michel Berger",
+      "Alain Bashung",
+      "Daniel Balavoine"
+    ],
+    "e": "Il a aussi écrit de nombreux tubes pour d’autres artistes (France Gall, Jane Birkin, Vanessa Paradis...)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel compositeur et chanteur français a écrit et produit « Résiste », « Si maman si » et « La Groupie du pianiste » pour France Gall ?",
+    "a": "Michel Berger",
+    "o": [
+      "Jean-Jacques Goldman",
+      "Laurent Voulzy",
+      "Pascal Obispo"
+    ],
+    "e": "Michel Berger a également collaboré étroitement avec Véronique Sanson et Johnny Hallyday."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur et auteur-compositeur français a écrit « Je marche seul », « Là-bas », « Envole-moi » et « Pour que tu m’aimes encore » (pour Céline Dion) ?",
+    "a": "Jean-Jacques Goldman",
+    "o": [
+      "Francis Cabrel",
+      "Patrick Bruel",
+      "Calogero"
+    ],
+    "e": "Il a été élu de nombreuses fois personnalité préférée des Français."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur du Sud-Ouest (Astaffort) est l’auteur de « L’Encre de tes yeux », « C’est écrit », « Je l’aime à mourir » et « Sarbacane » ?",
+    "a": "Francis Cabrel",
+    "o": [
+      "Alain Souchon",
+      "Hubert-Félix Thiéfaine",
+      "Étienne Daho"
+    ],
+    "e": "Francis Cabrel a fondé les Rencontres d’Astaffort pour soutenir les jeunes auteurs-compositeurs."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français est célèbre pour « Allô maman bobo », « Foule sentimentale », « Y’a d’la joie » et « La Ballade de Jim » ?",
+    "a": "Alain Souchon",
+    "o": [
+      "Laurent Voulzy",
+      "Renaud",
+      "Étienne Daho"
+    ],
+    "e": "Il a formé un duo complice d’écriture avec Laurent Voulzy."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français au blouson en cuir et bandana rouge a chanté « Mistral gagnant », « Morgane de toi » et « Manhattan-Kaboul » ?",
+    "a": "Renaud",
+    "o": [
+      "Daniel Balavoine",
+      "Hubert-Félix Thiéfaine",
+      "Gérard Manset"
+    ],
+    "e": "Ses chansons mêlent souvent tendresse, argot populaire et engagement social."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français disparu tragiquement dans un accident d’hélicoptère lors du Paris-Dakar 1986 a chanté « SOS d’un terrien en détresse » et « L’Aziza » ?",
+    "a": "Daniel Balavoine",
+    "o": [
+      "Claude François",
+      "Michel Berger",
+      "Jean-Luc Lahaye"
+    ],
+    "e": "Sa voix puissante et ses engagements humanitaires ont marqué les années 1980."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français célèbre pour ses costumes à paillettes et ses Clodettes a créé « Comme d’habitude » (devenue « My Way ») et « Alexandrie Alexandra » ?",
+    "a": "Claude François",
+    "o": [
+      "Mike Brant",
+      "Joe Dassin",
+      "Michel Sardou"
+    ],
+    "e": "Claude François est décédé en mars 1978 à Paris."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur franco-américain a interprété « Les Champs-Élysées », « L’Été indien » et « Aux Champs-Élysées » ?",
+    "a": "Joe Dassin",
+    "o": [
+      "Julien Clerc",
+      "Michel Fugain",
+      "Gérard Lenorman"
+    ],
+    "e": "Ses chansons restent parmi les grands classiques de la variété francophone."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur rock français surnommé « l’Idole des jeunes » a rempli le Stade de France et le Palais des sports pendant plus de cinq décennies ?",
+    "a": "Johnny Hallyday",
+    "o": [
+      "Eddy Mitchell",
+      "Jacques Dutronc",
+      "Dick Rivers"
+    ],
+    "e": "Il a vendu plus de 100 millions de disques au cours de sa carrière."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse française née en Égypte a interprété « Bambino », « Gigi l’Amoroso » et « Mourir sur scène » ?",
+    "a": "Dalida",
+    "o": [
+      "Mylène Farmer",
+      "Patricia Kaas",
+      "Édith Piaf"
+    ],
+    "e": "Elle a reçu de nombreux disques de platine et de diamant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse française à la voix sensible et aux textes souvent mélancoliques a chanté « Ma plus belle histoire d’amour », « Quand on n’a que l’amour » (repris) ou « Göttingen » et « Dis, quand reviendras-tu ? » ?",
+    "a": "Barbara",
+    "o": [
+      "Françoise Hardy",
+      "Brigitte Fontaine",
+      "Catherine Lara"
+    ],
+    "e": "Barbara (Monique Serf) est une figure majeure de la chanson poétique française."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et acteur français a chanté « Il est cinq heures, Paris s’éveille », « Les Cactus » et « Et moi, et moi, et moi » ?",
+    "a": "Jacques Dutronc",
+    "o": [
+      "Serge Gainsbourg",
+      "Nino Ferrer",
+      "Antoine"
+    ],
+    "e": "Il a également mené une grande carrière d’acteur au cinéma."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français atypique et poétique a composé « Mirza », « Le Sud » et « Gaston y’a l’téléphon’ qui son’ » ?",
+    "a": "Nino Ferrer",
+    "o": [
+      "Georges Moustaki",
+      "Julien Clerc",
+      "Maxime Le Forestier"
+    ],
+    "e": "Il aimait brouiller les genres entre chanson française, blues, jazz et pop."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et auteur-compositeur d’origine grecque naturalisé français a écrit « Le Métèque » et « Ma liberté » ?",
+    "a": "Georges Moustaki",
+    "o": [
+      "Charles Aznavour",
+      "Enrico Macias",
+      "Salvatore Adamo"
+    ],
+    "e": "Il a aussi écrit de nombreuses chansons pour Édith Piaf, Barbara et Juliette Gréco."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et poète anarchiste français a mis en musique des textes d’Aragon, Verlaine et Baudelaire et chanté « Avec le temps » ?",
+    "a": "Léo Ferré",
+    "o": [
+      "Georges Brassens",
+      "Jacques Brel",
+      "Boris Vian"
+    ],
+    "e": "« Avec le temps » est l’une de ses chansons les plus célèbres."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse française iconique de la période yéyé et de la chanson pop a chanté « Tous les garçons et les filles » et « Comment te dire adieu » ?",
+    "a": "Françoise Hardy",
+    "o": [
+      "Sylvie Vartan",
+      "Sheila",
+      "France Gall"
+    ],
+    "e": "Également icône de mode des années 1960, elle a marqué plusieurs générations."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse à l’univers mystérieux et aux clips cinématographiques a chanté « Libertine », « Désenchantée » et « Sans contrefaçon » ?",
+    "a": "Mylène Farmer",
+    "o": [
+      "Zazie",
+      "Vanessa Paradis",
+      "Alizée"
+    ],
+    "e": "La plupart de ses chansons sont composées par Laurent Boutonnat."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur rock français au timbre rauque et poétique a chanté « Vesoul », « Caroline » et « Tombé pour la France » ?",
+    "a": "Étienne Daho (ou Alain Bashung pour « Vertige de l’amour » / « Ma petite entreprise »)",
+    "o": [
+      "Stephan Eicher",
+      "Jean-Louis Aubert",
+      "Christophe"
+    ],
+    "e": "Alain Bashung a reçu de nombreuses Victoires de la musique pour l’ensemble de son œuvre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français célèbre pour « Les Mots bleus » et « Aline » a marqué la chanson française des années 1970-2000 ?",
+    "a": "Christophe (Daniel Bevilacqua)",
+    "o": [
+      "Michel Polnareff",
+      "Gérard Lenorman",
+      "Dave"
+    ],
+    "e": "« Les Mots bleus » a été écrite avec Jean-Michel Jarre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français excentrique aux lunettes blanches a chanté « Lettre à France », « Goodbye Marylou » et « On ira tous au paradis » ?",
+    "a": "Michel Polnareff",
+    "o": [
+      "Julien Clerc",
+      "Gérard Blanc",
+      "Herbert Léonard"
+    ],
+    "e": "Il a composé de nombreux tubes dans les années 1960 et 1970."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe rock français emmené par Jean-Louis Aubert a chanté « Ça (c’est vraiment toi) », « Ce que je sais » et « Un autre monde » ?",
+    "a": "Téléphone",
+    "o": [
+      "Indochine",
+      "Noir Désir",
+      "Louise Attaque"
+    ],
+    "e": "Formé en 1976, Téléphone est l’un des groupes les plus populaires du rock français."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe français mené par Nicola Sirkis a chanté « L’Aventurier », « Trois Nuits par semaine » et « J’ai demandé à la lune » ?",
+    "a": "Indochine",
+    "o": [
+      "Téléphone",
+      "Trust",
+      "Rita Mitsouko"
+    ],
+    "e": "Actif depuis 1981, Indochine remplit régulièrement les plus grands stades et arenas."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel duo pop-rock français des années 1980 formé par Catherine Ringer et Fred Chichin a chanté « Marcia Baïla » et « Les Histoires d’A » ?",
+    "a": "Les Rita Mitsouko",
+    "o": [
+      "Niagara",
+      "Taxi Girl",
+      "Partenaire Particulier"
+    ],
+    "e": "Leur style mêlait énergie punk, humour et mélodies accrocheuses."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et auteur-compositeur français est l’auteur de « San Francisco », « Fontenay-aux-Roses » et « Né quelque part » ?",
+    "a": "Maxime Le Forestier",
+    "o": [
+      "Yves Duteil",
+      "Francis Cabrel",
+      "Hugues Aufray"
+    ],
+    "e": "Il s’est fait connaître au début des années 1970 avec sa guitare acoustique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a interprété « Le Lundi au soleil », « Les Lacs du Connemara » et « Être une femme » ?",
+    "a": "Michel Sardou",
+    "o": [
+      "Claude François",
+      "Johnny Hallyday",
+      "Henri Salvador"
+    ],
+    "e": "Michel Sardou a traversé plusieurs décennies de chanson populaire en France."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chanteur, trompettiste et humoriste antillais-français a chanté « Le Lion est mort ce soir » (adaptation), « Syracuse » et « Jardin d’hiver » ?",
+    "a": "Henri Salvador",
+    "o": [
+      "Nino Ferrer",
+      "Sacha Distel",
+      "Dick Rivers"
+    ],
+    "e": "« Jardin d’hiver » a été écrite pour lui par Keren Ann et Benjamin Biolay à l’aube de ses 84 ans."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel auteur-compositeur et chanteur français très discret, auteur de « Il voyage en solitaire » et « Comme un fils », a marqué la chanson d’auteur ?",
+    "a": "Gérard Manset",
+    "o": [
+      "Hubert-Félix Thiéfaine",
+      "Bernard Lavilliers",
+      "Dominique A"
+    ],
+    "e": "Il cultive une grande discrétion médiatique tout en étant admiré par de nombreux artistes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chanteur français à l’univers poétique, rock et symboliste a écrit « La Fille du coupeur de joints », « Syphilis » et « Lorelei sébastocha » ?",
+    "a": "Hubert-Félix Thiéfaine",
+    "o": [
+      "Alain Bashung",
+      "Gainsbourg",
+      "Étienne Daho"
+    ],
+    "e": "Il remplit les plus grandes salles françaises depuis des décennies."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chanteur et auteur-compositeur stéphanois a chanté « Les Mains d’or » et « Noir et blanc » ?",
+    "a": "Bernard Lavilliers",
+    "o": [
+      "Maxime Le Forestier",
+      "Renaud",
+      "Louis Chédid"
+    ],
+    "e": "Influencé par le rock, le reggae, la salsa et les musiques du monde."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chanteur et compositeur français a écrit « Belle-Île-en-Mer, Marie-Galante » et « Rockollection » ?",
+    "a": "Laurent Voulzy",
+    "o": [
+      "Alain Souchon",
+      "Jean-Jacques Goldman",
+      "Michel Jonasz"
+    ],
+    "e": "Connu pour ses arrangements riches, ses chœurs soignés et ses mélodies lumineuses."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a chanté « Les Boîtes », « La Boîte de jazz » et « Joueurs de blues » ?",
+    "a": "Michel Jonasz",
+    "o": [
+      "Julien Clerc",
+      "Francis Cabrel",
+      "Calogero"
+    ],
+    "e": "Il a souvent mêlé chanson française et influences soul/blues."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français a chanté « Ma préférence », « Utile » et « Ceux qui s’aiment » ?",
+    "a": "Julien Clerc",
+    "o": [
+      "Michel Sardou",
+      "Alain Souchon",
+      "Gérard Lenorman"
+    ],
+    "e": "Il a débuté à la fin des années 1960 avec la comédie musicale « Hair »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et compositeur français a écrit « En apesanteur », « Face à la mer » et « Si seulement je pouvais lui manquer » ?",
+    "a": "Calogero",
+    "o": [
+      "Gérald de Palmas",
+      "Bénabar",
+      "Pascal Obispo"
+    ],
+    "e": "Ancien membre du groupe Les Charts."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse et autrice-compositrice française a chanté « Zen », « Rue de la Paix » et « Je suis un homme » ?",
+    "a": "Zazie",
+    "o": [
+      "Vanessa Paradis",
+      "Mylène Farmer",
+      "Camille"
+    ],
+    "e": "Réputée pour ses jeux de mots et l’écriture de ses propres textes."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse et actrice française s’est fait connaître dès l’adolescence en 1987 avec « Joe le taxi » ?",
+    "a": "Vanessa Paradis",
+    "o": [
+      "Alizée",
+      "Charlotte Gainsbourg",
+      "Louane"
+    ],
+    "e": "Elle a ensuite collaboré avec Serge Gainsbourg, Lenny Kravitz ou Matthieu Chedid (-M-)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et guitariste français surnommé « -M- » porte une coiffure en forme de « M » et a composé « Machistador » et « Qui de nous deux » ?",
+    "a": "Matthieu Chedid (-M-)",
+    "o": [
+      "Benoît Dorémus",
+      "Arthur H",
+      "Thomas Dutronc"
+    ],
+    "e": "Fils de Louis Chedid, c’est l’un des performeurs scéniques les plus inventifs de sa génération."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et auteur-compositeur belge a chanté « Formidable », « Tous les mêmes » et « Santé » ?",
+    "a": "Stromae",
+    "o": [
+      "Damso",
+      "Angèle",
+      "Jacques Brel"
+    ],
+    "e": "Il a connu un succès mondial dès 2013 avec l’album « Racine carrée »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse et autrice-compositrice belge a chanté « Balance ton quoi », « Tout oublier » et « Bruxelles je t’aime » ?",
+    "a": "Angèle",
+    "o": [
+      "Christine and the Queens",
+      "Aya Nakamura",
+      "Clara Luciani"
+    ],
+    "e": "Elle a remporté plusieurs Victoires de la musique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse franco-malienne est l’artiste francophone la plus écoutée dans le monde avec des titres comme « Djadja » et « Pookie » ?",
+    "a": "Aya Nakamura",
+    "o": [
+      "Vitaa",
+      "Amel Bent",
+      "Yseult"
+    ],
+    "e": "Elle s’est produite lors de la cérémonie d’ouverture des JO de Paris 2024."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse française a sorti les albums « Sainte-Victoire » et « Cœur » avec des titres comme « La Grenade » ?",
+    "a": "Clara Luciani",
+    "o": [
+      "Juliette Armanet",
+      "Pomme",
+      "Zaho de Sagazan"
+    ],
+    "e": "Elle a remporté plusieurs Victoires de la musique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse française révélée avec « Symphonie des éclairs » a remporté plusieurs Victoires de la musique en 2024 ?",
+    "a": "Zaho de Sagazan",
+    "o": [
+      "Pomme",
+      "Juliette Armanet",
+      "Barbara Pravi"
+    ],
+    "e": "Elle a également chanté « Sous le ciel de Paris » à la clôture des JO de Paris 2024."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel écrivain, musicien de jazz et trompettiste français a écrit « L’Écume des jours » et la chanson satirique « Le Déserteur » en 1954 ?",
+    "a": "Boris Vian",
+    "o": [
+      "Léo Ferré",
+      "Serge Gainsbourg",
+      "Jacques Prévert"
+    ],
+    "e": "« Le Déserteur » a suscité de vives polémiques à sa sortie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel parolier français a écrit de nombreux textes pour Serge Reggiani, Barbara, Juliette Gréco et Yves Montand, comme « Les Loups sont entrés dans Paris » ?",
+    "a": "Albert Vidalie (ou Pierre Delanoë / Claude Lemesle / Jean-Loup Dabadie)",
+    "o": [
+      "Michel Audiard",
+      "Jacques Prévert",
+      "Paul Verlaine"
+    ],
+    "e": "De grands paroliers ont façonné l’âge d’or de la chanson française."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français a interprété « Petite Marie », « Je t’aimais, je t’aime, je t’aimerai » et « Quand j’étais chanteur » ?",
+    "a": "Francis Cabrel",
+    "o": [
+      "Michel Delpech",
+      "Gérard Lenorman",
+      "Laurent Voulzy"
+    ],
+    "e": "« Petite Marie » figure sur l’album « Fragile » (1994)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a chanté « Pour un flirt », « Wight is Wight » et « Chez Laurette » ?",
+    "a": "Michel Delpech",
+    "o": [
+      "Hugues Aufray",
+      "Dave",
+      "Gérard Lenorman"
+    ],
+    "e": "Il a connu de grands succès dans les années 1960 et 1970."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a adapté les chansons de Bob Dylan en français et chanté « Céline » et « Santiano » ?",
+    "a": "Hugues Aufray",
+    "o": [
+      "Graeme Allwright",
+      "Maxime Le Forestier",
+      "Jean-Patrick Capdevielle"
+    ],
+    "e": "« Santiano » est l’un des chants de marins les plus repris en France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a interprété « Les Démons de minuit » avec le groupe Images ?",
+    "a": "Émile (et Mario / Images)",
+    "o": [
+      "Partenaire Particulier",
+      "Gold",
+      "Debut de Soirée"
+    ],
+    "e": "Sorti en 1986, « Les Démons de minuit » est un tube incontournable des années 1980."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe français des années 1980 est célèbre pour « Capitaine abandonné » et « Plus près des étoiles » ?",
+    "a": "Gold",
+    "o": [
+      "Images",
+      "Indochine",
+      "Téléphone"
+    ],
+    "e": "Formé à Toulouse."
+  },
+  {
+    "d": "facile",
+    "q": "Quel duo français des années 1980 est célèbre pour « Nuit de folie » ?",
+    "a": "Début de Soirée",
+    "o": [
+      "Niagara",
+      "Gold",
+      "Les Rita Mitsouko"
+    ],
+    "e": "Sorti en 1988, le titre a dominé le Top 50."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe pop-rock français des années 1980 mené par Muriel Moreno a chanté « L’Amour à la plage » et « Soleil d’hiver » ?",
+    "a": "Niagara",
+    "o": [
+      "Les Rita Mitsouko",
+      "Indochine",
+      "Trust"
+    ],
+    "e": "Formé à Rennes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe hard-rock français des années 1980 a composé l’hymne « Antisocial » ?",
+    "a": "Trust",
+    "o": [
+      "Téléphone",
+      "Noir Désir",
+      "Mass Hysteria"
+    ],
+    "e": "Avec Bernie Bonvoisin et Norbert Krief (Nono)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe rock français mené par Bertrand Cantat a chanté « L’Homme pressé » et « Le Vent nous portera » ?",
+    "a": "Noir Désir",
+    "o": [
+      "Téléphone",
+      "Louise Attaque",
+      "Shaka Ponk"
+    ],
+    "e": "Formé à Bordeaux à la fin des années 1980."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe rock acoustique français des années 1990 emmené par Gaëtan Roussel a connu un immense succès avec « Je t’emmène au vent » ?",
+    "a": "Louise Attaque",
+    "o": [
+      "Têtes Raides",
+      "Noir Désir",
+      "Dionysos"
+    ],
+    "e": "Leur premier album éponyme (1997) s’est vendu à plus de 2,5 millions d’exemplaires."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chanteur français a écrit et interprété « Les Corons » en hommage aux mineurs du Nord-Pas-de-Calais ?",
+    "a": "Pierre Bachelet",
+    "o": [
+      "Michel Sardou",
+      "Daniel Guichard",
+      "Serge Lama"
+    ],
+    "e": "Sorti en 1982, « Les Corons » est devenu un hymne populaire dans le Nord."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur américain surnommé le « King of Rock and Roll » est célèbre pour « Jailhouse Rock », « Hound Dog » et « Suspicious Minds » ?",
+    "a": "Elvis Presley",
+    "o": [
+      "Chuck Berry",
+      "Buddy Holly",
+      "Johnny Cash"
+    ],
+    "e": "Il a marqué l’histoire de la musique populaire à partir des années 1950 à Memphis."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur américain surnommé le « King of Pop » a interprété « Billie Jean », « Beat It » et « Smooth Criminal » ?",
+    "a": "Michael Jackson",
+    "o": [
+      "Prince",
+      "Stevie Wonder",
+      "Lionel Richie"
+    ],
+    "e": "Michael Jackson a vendu des centaines de millions de disques dans le monde."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe britannique formé à Londres en 1962 est mené par Mick Jagger et Keith Richards ?",
+    "a": "The Rolling Stones",
+    "o": [
+      "The Beatles",
+      "Pink Floyd",
+      "Led Zeppelin"
+    ],
+    "e": "Célèbre pour des titres comme « (I Can’t Get No) Satisfaction », « Paint It, Black » et « Gimme Shelter »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe de rock britannique légendaire des années 1970 est l’auteur des albums « The Dark Side of the Moon » et « Wish You Were Here » ?",
+    "a": "Pink Floyd",
+    "o": [
+      "Queen",
+      "Deep Purple",
+      "The Who"
+    ],
+    "e": "Avec notamment Roger Waters, David Gilmour, Richard Wright et Nick Mason."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur et pianiste britannique à lunettes colorées est célèbre pour « Your Song », « Rocket Man », « I’m Still Standing » et « Candle in the Wind » ?",
+    "a": "Elton John",
+    "o": [
+      "David Bowie",
+      "Phil Collins",
+      "Rod Stewart"
+    ],
+    "e": "Il a souvent écrit ses chansons avec son parolier Bernie Taupin."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur britannique caméléon, créateur de Ziggy Stardust, a interprété « Space Oddity », « Heroes » et « Let’s Dance » ?",
+    "a": "David Bowie",
+    "o": [
+      "Freddie Mercury",
+      "Elton John",
+      "Peter Gabriel"
+    ],
+    "e": "Il a marqué la musique, la mode et le cinéma pendant plus de quatre décennies."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur jamaïcain est la figure emblématique du reggae avec « No Woman, No Cry », « Redemption Song » et « One Love » ?",
+    "a": "Bob Marley",
+    "o": [
+      "Jimmy Cliff",
+      "Peter Tosh",
+      "Burning Spear"
+    ],
+    "e": "Il a fait rayonner le reggae jamaïcain à l’échelle mondiale dans les années 1970."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse américaine pop a connu un immense succès dès les années 1980 avec « Like a Virgin », « Vogue » et « Hung Up » ?",
+    "a": "Madonna",
+    "o": [
+      "Cyndi Lauper",
+      "Whitney Houston",
+      "Janet Jackson"
+    ],
+    "e": "Surnommée la « Reine de la pop »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse américaine a interprété l’hymne « I Will Always Love You » et « Greatest Love of All » ?",
+    "a": "Whitney Houston",
+    "o": [
+      "Mariah Carey",
+      "Aretha Franklin",
+      "Tina Turner"
+    ],
+    "e": "Elle a reçu de nombreux Grammy Awards au cours de sa carrière."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse américaine surnommée la « Queen of Soul » est célèbre pour « Respect » et « Natural Woman » ?",
+    "a": "Aretha Franklin",
+    "o": [
+      "Diana Ross",
+      "Nina Simone",
+      "Etta James"
+    ],
+    "e": "Première femme intronisée au Rock and Roll Hall of Fame en 1987."
+  },
+  {
+    "d": "facile",
+    "q": "Quel auteur-compositeur-interprète américain de folk et de rock a reçu le prix Nobel de littérature en 2016 (« Blowin’ in the Wind », « Like a Rolling Stone ») ?",
+    "a": "Bob Dylan",
+    "o": [
+      "Bruce Springsteen",
+      "Neil Young",
+      "Leonard Cohen"
+    ],
+    "e": "Il est l’une des plumes les plus influentes de l’histoire de la musique populaire."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur et guitariste américain surnommé « The Boss » est célèbre pour « Born in the U.S.A. » et « Thunder Road » ?",
+    "a": "Bruce Springsteen",
+    "o": [
+      "Tom Petty",
+      "John Mellencamp",
+      "Bon Jovi"
+    ],
+    "e": "Souvent accompagné de son fidèle E Street Band."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe de rock américain des années 1990 mené par Kurt Cobain a popularisé le mouvement grunge avec « Smells Like Teen Spirit » ?",
+    "a": "Nirvana",
+    "o": [
+      "Pearl Jam",
+      "Soundgarden",
+      "Alice in Chains"
+    ],
+    "e": "L’album « Nevermind » est sorti en 1991."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe de rock irlandais mené par Bono a chanté « With or Without You », « One » et « Sunday Bloody Sunday » ?",
+    "a": "U2",
+    "o": [
+      "Coldplay",
+      "Oasis",
+      "Radiohead"
+    ],
+    "e": "Formé à Dublin en 1976."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe de rock britannique mené par Chris Martin a chanté « Yellow », « Viva La Vida » et « Fix You » ?",
+    "a": "Coldplay",
+    "o": [
+      "Muse",
+      "Blur",
+      "Keane"
+    ],
+    "e": "Formé à Londres à la fin des années 1990."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur, multi-instrumentiste et producteur américain de Minneapolis a composé « Purple Rain », « Kiss » et « Sign o’ the Times » ?",
+    "a": "Prince",
+    "o": [
+      "Michael Jackson",
+      "Stevie Wonder",
+      "Rick James"
+    ],
+    "e": "Réputé pour sa virtuosité à la guitare et sur scène."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et pianiste américain aveugle de naissance est célèbre pour « Superstition », « Sir Duke » et « Isn’t She Lovely » ?",
+    "a": "Stevie Wonder",
+    "o": [
+      "Ray Charles",
+      "Marvin Gaye",
+      "Al Green"
+    ],
+    "e": "Il a signé de nombreux chefs-d’œuvre de la soul et du funk chez Motown."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur américain de soul a interprété « What’s Going On » et « Let’s Get It On » ?",
+    "a": "Marvin Gaye",
+    "o": [
+      "Otis Redding",
+      "Sam Cooke",
+      "Stevie Wonder"
+    ],
+    "e": "Figure majeure du label Motown dans les années 1960 et 1970."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe de rock britannique des années 1970 mené par Robert Plant et Jimmy Page est célèbre pour « Stairway to Heaven » ?",
+    "a": "Led Zeppelin",
+    "o": [
+      "Deep Purple",
+      "Black Sabbath",
+      "Cream"
+    ],
+    "e": "Considéré comme l’un des groupes fondateurs du hard rock et du heavy metal."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe de rock britannique mené par Thom Yorke est l’auteur des albums « OK Computer » et « Kid A » ?",
+    "a": "Radiohead",
+    "o": [
+      "Blur",
+      "Oasis",
+      "Pulp"
+    ],
+    "e": "Formé à Oxford en 1985."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique formé à Londres en 2001 mené par Matt Bellamy est célèbre pour « Uprising », « Starlight » et « Hysteria » ?",
+    "a": "Muse",
+    "o": [
+      "Coldplay",
+      "Arctic Monkeys",
+      "Franz Ferdinand"
+    ],
+    "e": "Réputé pour ses concerts grandioses et son mélange de rock, électronique et influences classiques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse britannique à la voix puissante a chanté « Rolling in the Deep », « Someone Like You » et « Skyfall » ?",
+    "a": "Adele",
+    "o": [
+      "Amy Winehouse",
+      "Duffy",
+      "Florence Welch"
+    ],
+    "e": "Elle a remporté de nombreux Grammy Awards et un Oscar pour « Skyfall »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse britannique à la voix soul et au chignon rétro a chanté « Rehab » et « Back to Black » ?",
+    "a": "Amy Winehouse",
+    "o": [
+      "Adele",
+      "Joss Stone",
+      "Lily Allen"
+    ],
+    "e": "Disparue en 2011 à 27 ans."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et auteur-compositeur canadien est l’auteur de « Hallelujah », « Suzanne » et « So Long, Marianne » ?",
+    "a": "Leonard Cohen",
+    "o": [
+      "Neil Young",
+      "Bryan Adams",
+      "Gordon Lightfoot"
+    ],
+    "e": "Poète et romancier avant d’être chanteur, sa voix grave est devenue légendaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse canadienne célèbre pour « My Heart Will Go On » et « Pour que tu m’aimes encore » est originaire du Québec ?",
+    "a": "Céline Dion",
+    "o": [
+      "Lara Fabian",
+      "Natasha St-Pier",
+      "Isabelle Boulay"
+    ],
+    "e": "Née à Charlemagne au Québec, elle a remporté l’Eurovision en 1988 pour la Suisse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur américain de country et rock à la voix grave et aux vêtements sombres est célèbre pour « Ring of Fire » et « Walk the Line » ?",
+    "a": "Johnny Cash",
+    "o": [
+      "Willie Nelson",
+      "Hank Williams",
+      "Dolly Parton"
+    ],
+    "e": "Surnommé « the Man in Black »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur britannique des années 1980 est célèbre pour « Every Breath You Take » et « Message in a Bottle » avec le groupe The Police ?",
+    "a": "Sting (Gordon Sumner)",
+    "o": [
+      "Phil Collins",
+      "Peter Gabriel",
+      "Mark Knopfler"
+    ],
+    "e": "Il a ensuite mené une brillante carrière solo."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique mené par Mark Knopfler a chanté « Sultans of Swing » et « Money for Nothing » ?",
+    "a": "Dire Straits",
+    "o": [
+      "Supertramp",
+      "Genesis",
+      "Tears for Fears"
+    ],
+    "e": "Mark Knopfler est célèbre pour son jeu de guitare aux doigts (fingerpicking) sans médiator."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique des années 1970 est célèbre pour « The Logical Song », « Breakfast in America » et « Goodbye Stranger » ?",
+    "a": "Supertramp",
+    "o": [
+      "Pink Floyd",
+      "Queen",
+      "10cc"
+    ],
+    "e": "Leur album « Breakfast in America » (1979) a connu un immense succès mondial."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe australien de hard rock mené par les frères Angus et Malcolm Young est célèbre pour « Highway to Hell » et « Back in Black » ?",
+    "a": "AC/DC",
+    "o": [
+      "INXS",
+      "Midnight Oil",
+      "Airbourne"
+    ],
+    "e": "Angus Young est reconnaissable à son uniforme d’écolier et sa casquette."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe américain des années 1980 mené par Axl Rose et Slash est célèbre pour « Sweet Child o’ Mine » et « November Rain » ?",
+    "a": "Guns N’ Roses",
+    "o": [
+      "Bon Jovi",
+      "Mötley Crüe",
+      "Def Leppard"
+    ],
+    "e": "L’album « Appetite for Destruction » (1987) est l’un des premiers albums les plus vendus de l’histoire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel guitariste et chanteur américain de rock psychédélique et blues est célèbre pour « Purple Haze », « Hey Joe » et « All Along the Watchtower » ?",
+    "a": "Jimi Hendrix",
+    "o": [
+      "Eric Clapton",
+      "Carlos Santana",
+      "Jeff Beck"
+    ],
+    "e": "Considéré comme l’un des plus grands guitaristes électriques de l’histoire du rock."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel guitariste britannique surnommé « Slowhand » a joué dans Cream et Yardbirds et interprété « Layla » et « Tears in Heaven » ?",
+    "a": "Eric Clapton",
+    "o": [
+      "Jimmy Page",
+      "Jeff Beck",
+      "Pete Townshend"
+    ],
+    "e": "Il est le seul artiste intronisé trois fois au Rock and Roll Hall of Fame (avec The Yardbirds, Cream et en solo)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe de rock américain des années 1960 formé à Los Angeles et mené par Jim Morrison a chanté « Light My Fire » et « Riders on the Storm » ?",
+    "a": "The Doors",
+    "o": [
+      "The Beach Boys",
+      "Creedence Clearwater Revival",
+      "Jefferson Airplane"
+    ],
+    "e": "Jim Morrison est décédé à Paris en 1971 à 27 ans."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe californien mené par Brian Wilson est célèbre pour « Good Vibrations », « California Girls » et l’album « Pet Sounds » ?",
+    "a": "The Beach Boys",
+    "o": [
+      "The Byrds",
+      "The Mamas & the Papas",
+      "Buffalo Springfield"
+    ],
+    "e": "Ils ont popularisé le son surf rock et les harmonies vocales complexes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur et multi-instrumentiste britannique a composé l’album instrumental « Tubular Bells » (1973), dont le thème principal a marqué le film « L’Exorciste » ?",
+    "a": "Mike Oldfield",
+    "o": [
+      "Brian Eno",
+      "Vangelis",
+      "Jean-Michel Jarre"
+    ],
+    "e": "Il a joué la quasi-totalité des instruments sur le premier album."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur grec de musique électronique et de synthétiseurs a signé les bandes originales des « Chariots de feu » et de « Blade Runner » ?",
+    "a": "Vangelis (Evángelos Odysséas Papathanassíou)",
+    "o": [
+      "Giorgio Moroder",
+      "Jean-Michel Jarre",
+      "Klaus Schulze"
+    ],
+    "e": "Il a reçu l’Oscar de la meilleure musique de film en 1982 pour « Les Chariots de feu »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français pionnier de la musique électronique est célèbre pour les albums « Oxygène » (1976) et « Équinoxe » (1978) ?",
+    "a": "Jean-Michel Jarre",
+    "o": [
+      "Laurent Garnier",
+      "Air",
+      "Daft Punk"
+    ],
+    "e": "Ses concerts en plein air ont réuni des foules gigantesques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel groupe américain de rock alternatif et expérimental des années 1980-1990 mené par Michael Stipe a chanté « Losing My Religion » et « Everybody Hurts » ?",
+    "a": "R.E.M.",
+    "o": [
+      "Pixies",
+      "Sonic Youth",
+      "Pavement"
+    ],
+    "e": "Formé à Athens en Géorgie en 1980."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel groupe britannique de rock alternatif de la fin des années 1980 mené par Robert Smith est célèbre pour « Just Like Heaven », « Boys Don’t Cry » et « Friday I’m in Love » ?",
+    "a": "The Cure",
+    "o": [
+      "Depeche Mode",
+      "New Order",
+      "Siouxsie and the Banshees"
+    ],
+    "e": "Figure majeure du post-punk et du rock alternatif."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel groupe britannique de synth-pop et rock électronique formé en 1980 est célèbre pour « Personal Jesus », « Enjoy the Silence » et « Just Can’t Get Enough » ?",
+    "a": "Depeche Mode",
+    "o": [
+      "Pet Shop Boys",
+      "Duran Duran",
+      "OMD"
+    ],
+    "e": "Avec notamment Dave Gahan et Martin Gore."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel duo britannique formé par Neil Tennant et Chris Lowe est célèbre pour ses titres synth-pop comme « West End Girls » et « It’s a Sin » ?",
+    "a": "Pet Shop Boys",
+    "o": [
+      "Tears for Fears",
+      "Soft Cell",
+      "Erasure"
+    ],
+    "e": "L’un des duos pop les plus prolifiques du Royaume-Uni."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel groupe britannique mené par Roland Orzabal et Curt Smith a chanté « Everybody Wants to Rule the World » et « Shout » ?",
+    "a": "Tears for Fears",
+    "o": [
+      "Spandau Ballet",
+      "A-ha",
+      "Simple Minds"
+    ],
+    "e": "Originaire de Bath en Angleterre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel groupe norvégien des années 1980 est célèbre pour le tube « Take On Me » et son clip mêlant prises de vues réelles et dessin au crayon ?",
+    "a": "A-ha",
+    "o": [
+      "Roxette",
+      "Europe",
+      "Modern Talking"
+    ],
+    "e": "Sorti en 1985, « Take On Me » est devenu un classique planétaire."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel quatuor pop suédois des années 1970-1980 (Agnetha, Björn, Benny, Anni-Frid) a remporté l’Eurovision en 1974 avec « Waterloo » ?",
+    "a": "ABBA",
+    "o": [
+      "Ace of Base",
+      "Roxette",
+      "The Cardigans"
+    ],
+    "e": "Auteur de tubes comme « Dancing Queen », « Gimme! Gimme! Gimme! » et « Mamma Mia »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse américaine a connu un succès planétaire avec des titres comme « Shake It Off », « Blank Space » et « Anti-Hero » ?",
+    "a": "Taylor Swift",
+    "o": [
+      "Billie Eilish",
+      "Ariana Grande",
+      "Dua Lipa"
+    ],
+    "e": "Elle a remporté de nombreux Grammy Awards dans plusieurs catégories."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse américaine révélée dès l’adolescence avec son frère Finneas a chanté « Bad Guy » et « What Was I Made For? » ?",
+    "a": "Billie Eilish",
+    "o": [
+      "Olivia Rodrigo",
+      "Sabrina Carpenter",
+      "Lorde"
+    ],
+    "e": "Elle a remporté deux Oscars de la meilleure chanson originale pour James Bond et Barbie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse britannique d’origine albanaise et kosovare a chanté « Levitating », « Don’t Start Now » et « Houdini » ?",
+    "a": "Dua Lipa",
+    "o": [
+      "Charli XCX",
+      "Jessie Ware",
+      "Rita Ora"
+    ],
+    "e": "Elle a remporté plusieurs Grammy Awards et Brit Awards."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et auteur-compositeur britannique roux a connu un succès mondial avec « Shape of You », « Perfect » et « Thinking Out Loud » ?",
+    "a": "Ed Sheeran",
+    "o": [
+      "Sam Smith",
+      "Lewis Capaldi",
+      "Harry Styles"
+    ],
+    "e": "Souvent sur scène seul avec sa guitare acoustique et un looper."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur canadien de R&B et pop a chanté « Blinding Lights », « Starboy » et « Can’t Feel My Face » ?",
+    "a": "The Weeknd (Abel Tesfaye)",
+    "o": [
+      "Drake",
+      "Justin Bieber",
+      "Shawn Mendes"
+    ],
+    "e": "« Blinding Lights » est l’un des titres les plus écoutés de l’histoire du streaming."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe américain de pop-rock a chanté « Counting Stars » et « Apologize » ?",
+    "a": "OneRepublic",
+    "o": [
+      "Imagine Dragons",
+      "Maroon 5",
+      "Train"
+    ],
+    "e": "Mené par Ryan Tedder."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe américain de rock alternatif a chanté « Radioactive », « Believer » et « Thunder » ?",
+    "a": "Imagine Dragons",
+    "o": [
+      "Fall Out Boy",
+      "Panic! at the Disco",
+      "Twenty One Pilots"
+    ],
+    "e": "Formé à Las Vegas."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et acteur américain a chanté « Can’t Stop the Feeling! » et a fait partie du groupe NSYNC ?",
+    "a": "Justin Timberlake",
+    "o": [
+      "Bruno Mars",
+      " Usher",
+      "Pharrell Williams"
+    ],
+    "e": "Il a remporté plusieurs Grammy Awards et Emmy Awards."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur américain de funk, pop et soul est célèbre pour « Uptown Funk », « Locked Out of Heaven » et « 24K Magic » ?",
+    "a": "Bruno Mars",
+    "o": [
+      "The Weeknd",
+      "Anderson .Paak",
+      "John Legend"
+    ],
+    "e": "Réputé pour ses shows scéniques très rythmés et ses influences funk/soul."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur, producteur et créateur de mode américain est célèbre pour « Happy » et sa collaboration avec Daft Punk sur « Get Lucky » ?",
+    "a": "Pharrell Williams",
+    "o": [
+      "Timbaland",
+      "Will.i.am",
+      "Calvin Harris"
+    ],
+    "e": "Il a également co-fondé le groupe N.E.R.D et The Neptunes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chanteur et compositeur américain surnommé « the High Priestess of Soul » a interprété « Feeling Good », « My Baby Just Cares for Me » et « Sinnerman » ?",
+    "a": "Nina Simone",
+    "o": [
+      "Billie Holiday",
+      "Ella Fitzgerald",
+      "Sarah Vaughan"
+    ],
+    "e": "Pianiste classique de formation, elle a marqué l’histoire du jazz et de la soul engagée."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle chanteuse américaine de jazz surnommée « the First Lady of Song » est célèbre pour son scat et ses albums « Songbooks » ?",
+    "a": "Ella Fitzgerald",
+    "o": [
+      "Billie Holiday",
+      "Nina Simone",
+      "Dinah Washington"
+    ],
+    "e": "Elle a remporté treize Grammy Awards au cours de sa carrière."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle chanteuse américaine de jazz et blues est célèbre pour « Strange Fruit » et « God Bless the Child » ?",
+    "a": "Billie Holiday",
+    "o": [
+      "Ella Fitzgerald",
+      "Bessie Smith",
+      "Carmen McRae"
+    ],
+    "e": "Surnommée « Lady Day »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique de rock progressif et pop des années 1970-1980 mené par Phil Collins et Peter Gabriel est célèbre pour « Invisible Touch » et « Sussudio » (solo) ?",
+    "a": "Genesis",
+    "o": [
+      "Yes",
+      "King Crimson",
+      "Jethro Tull"
+    ],
+    "e": "Phil Collins a également eu une immense carrière solo."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe pop américain des années 1970-1980 est célèbre pour « Y.M.C.A. » et « Macho Man » ?",
+    "a": "Village People",
+    "o": [
+      "Kool & the Gang",
+      "Earth, Wind & Fire",
+      "Chic"
+    ],
+    "e": "Un hymne festif connu dans le monde entier."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe américain de funk et soul des années 1970 est célèbre pour « September » et « Boogie Wonderland » ?",
+    "a": "Earth, Wind & Fire",
+    "o": [
+      "Parliament",
+      "Sly and the Family Stone",
+      "Ohio Players"
+    ],
+    "e": "Formé à Chicago par Maurice White."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe américain de funk et disco des années 1970 mené par Nile Rodgers et Bernard Edwards est célèbre pour « Le Freak » et « Good Times » ?",
+    "a": "Chic",
+    "o": [
+      "Kool & the Gang",
+      "Sister Sledge",
+      "Rose Royce"
+    ],
+    "e": "Nile Rodgers a également produit de nombreux albums mythiques (Daft Punk, Madonna, David Bowie)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique de pop/rock des années 1990 mené par les frères Liam et Noel Gallagher a chanté « Wonderwall » et « Don’t Look Back in Anger » ?",
+    "a": "Oasis",
+    "o": [
+      "Blur",
+      "Suede",
+      "Pulp"
+    ],
+    "e": "L’un des groupes phares de la Britpop à Manchester."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique rival d’Oasis dans la Britpop des années 1990 mené par Damon Albarn a chanté « Song 2 » et « Girls & Boys » ?",
+    "a": "Blur",
+    "o": [
+      "Radiohead",
+      "Oasis",
+      "Placebo"
+    ],
+    "e": "Damon Albarn est aussi le co-créateur du projet virtuel Gorillaz."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel projet musical virtuel animé créé par Damon Albarn et Jamie Hewlett est célèbre pour « Feel Good Inc. » et « Clint Eastwood » ?",
+    "a": "Gorillaz",
+    "o": [
+      "Daft Punk",
+      "Chemical Brothers",
+      "Massive Attack"
+    ],
+    "e": "Les personnages animés (2-D, Murdoc, Noodle, Russel) incarnent le groupe."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel duo britannique de trip-hop originaire de Bristol a sorti l’album emblématique « Mezzanine » (avec « Teardrop ») en 1998 ?",
+    "a": "Massive Attack",
+    "o": [
+      "Portishead",
+      "Morcheeba",
+      "Tricky"
+    ],
+    "e": "Bristol est le berceau du trip-hop dans les années 1990."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel duo britannique de musique électronique formé par Tom Rowlands et Ed Simons a marqué le big beat et l’électro avec « Hey Boy Hey Girl » et « Galvanize » ?",
+    "a": "The Chemical Brothers",
+    "o": [
+      "The Prodigy",
+      "Underworld",
+      "Faithless"
+    ],
+    "e": "Formé à Manchester au début des années 1990."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel DJ et producteur français est célèbre pour ses tubes mondiaux comme « Titanium », « Hey Brother » (avec Avicii) ou « Sexy Bitch » ?",
+    "a": "David Guetta",
+    "o": [
+      "Martin Solveig",
+      "Bob Sinclar",
+      "DJ Snake"
+    ],
+    "e": "L’un des producteurs électro les plus influents de la scène mondiale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel DJ et producteur suédois tragiquement disparu en 2018 a marqué l’électro mondiale avec « Levels » et « Wake Me Up » ?",
+    "a": "Avicii (Tim Bergling)",
+    "o": [
+      "Swedish House Mafia",
+      "Alesso",
+      "Eric Prydz"
+    ],
+    "e": "Il a contribué à rapprocher la musique électronique de la pop et de la folk/country."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur et producteur italien a révolutionné la musique disco et électronique dans les années 1970-1980 en collaborant notamment avec Donna Summer ?",
+    "a": "Giorgio Moroder",
+    "o": [
+      "Vangelis",
+      "Jean-Michel Jarre",
+      "Brian Eno"
+    ],
+    "e": "Il a aussi composé des musiques de films célèbres comme « Flashdance » ou « Midnight Express »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à clavier et cordes frappées est souvent accompagné d’une pédale forte (de résonance) et d’une pédale douce ?",
+    "a": "Le piano",
+    "o": [
+      "Le clavecin",
+      "L’orgue",
+      "L’accordéon"
+    ],
+    "e": "Sur un piano, les cordes sont frappées par de petits marteaux recouverts de feutre."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à cordes frottées se joue généralement avec un archet et possède quatre cordes accordées en quintes (Sol-Ré-La-Mi) ?",
+    "a": "Le violon",
+    "o": [
+      "La guitare classique",
+      "La harpe",
+      "Le banjo"
+    ],
+    "e": "L’alto, le violoncelle et la contrebasse font également partie des instruments à cordes frottées."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à cordes frottées plus grand que le violon se joue assis, coincé entre les genoux, avec une pique posée au sol ?",
+    "a": "Le violoncelle",
+    "o": [
+      "L’alto",
+      "Le hautbois",
+      "Le basson"
+    ],
+    "e": "Sa tessiture grave et chaleureuse est très expressive."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à vent en cuivre muni d’une coulisse télescopique permet de faire varier la hauteur des notes ?",
+    "a": "Le trombone",
+    "o": [
+      "La trompette",
+      "Le tuba",
+      "Le cor d’harmonie"
+    ],
+    "e": "Le trombone à coulisse est très présent dans le jazz, le classique et les fanfares."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à vent en cuivre compact, brillant et aigu possède généralement trois pistons ?",
+    "a": "La trompette",
+    "o": [
+      "Le tuba",
+      "Le basson",
+      "La flûte traversière"
+    ],
+    "e": "Très utilisée dans le jazz, le classique, la salsa et la pop."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à vent en bois ou métal (souvent en argent ou maillechort) se joue transversalement en soufflant sur un biseau ?",
+    "a": "La flûte traversière",
+    "o": [
+      "La clarinette",
+      "Le hautbois",
+      "Le saxophone"
+    ],
+    "e": "Contrairement à la clarinette ou au saxophone, elle n’a pas d’anche."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à vent à anche simple et corps cylindrique (souvent en bois d’ébène) est très présent dans le jazz et la musique classique ?",
+    "a": "La clarinette",
+    "o": [
+      "Le hautbois",
+      "La flûte à bec",
+      "Le tuba"
+    ],
+    "e": "« Petite Fleur » de Sidney Bechet est jouée à la clarinette soprano (et au saxophone soprano)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à vent inventé par Adolphe Sax au XIXe siècle combine une anche simple et un corps conique en laiton ?",
+    "a": "Le saxophone",
+    "o": [
+      "La clarinette",
+      "Le cor anglais",
+      "Le bugle"
+    ],
+    "e": "Il existe plusieurs tailles de saxophones (soprano, alto, ténor, baryton...)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument de percussion à clavier composé de lames en bois frappées avec des mailloches produit un son clair et percussif ?",
+    "a": "Le xylophone (ou le marimba)",
+    "o": [
+      "Le triangle",
+      "Le tambourin",
+      "Le gong"
+    ],
+    "e": "Le marimba a généralement des lames plus larges et un timbre plus grave et chaud que le xylophone."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit instrument de percussion métallique triangulaire se frappe avec une petite tige métallique pour produire un tintement cristallin ?",
+    "a": "Le triangle",
+    "o": [
+      "Les cymbales",
+      "La caisse claire",
+      "Le tambourin"
+    ],
+    "e": "Fréquent dans l’orchestre symphonique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à cordes pincées triangulaire est doté de dizaines de cordes tendues sur un cadre ?",
+    "a": "La harpe",
+    "o": [
+      "La mandoline",
+      "Le luth",
+      "La cithare"
+    ],
+    "e": "La harpe de concert possède des pédales permettant de modifier l’accord des cordes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument de musique portable à soufflet, touches ou boutons et anches libres est très associé au bal musette, au tango ou au folk ?",
+    "a": "L’accordéon",
+    "o": [
+      "L’harmonica",
+      "Le clavecin",
+      "Le synthétiseur"
+    ],
+    "e": "L’accordéon diatonique et l’accordéon chromatique sont les deux grandes familles."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit instrument à vent à anches libres se tient directement à la bouche et se joue en soufflant ou en aspirant ?",
+    "a": "L’harmonica",
+    "o": [
+      "L’ocarina",
+      "La flûte de Pan",
+      "Le basson"
+    ],
+    "e": "Très présent dans le blues, le folk et le rock."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on les sept notes de base de la gamme diatonique en solfège français ?",
+    "a": "Do, Ré, Mi, Fa, Sol, La, Si",
+    "o": [
+      "La, Si, Do, Ré, Mi, Fa, Sol... uniquement",
+      "Ut, Ré, Mi, Fa, Sol, La, Si seulement en allemand",
+      "Do, Re, Mi, Fa, Sol, La, Ti en espagnol"
+    ],
+    "e": "Introduit notamment par Guido d’Arezzo (à partir d’un hymne médiéval) et perfectionné au fil des siècles."
+  },
+  {
+    "d": "facile",
+    "q": "Quel signe placé devant une note abaisse sa hauteur d’un demi-ton ?",
+    "a": "Le bémol (♭)",
+    "o": [
+      "Le dièse (♯)",
+      "Le bécarre (♮)",
+      "La clé de sol"
+    ],
+    "e": "Le dièse (♯) hausse la note d’un demi-ton, et le bécarre (♮) annule un dièse ou un bémol précédent."
+  },
+  {
+    "d": "facile",
+    "q": "Quel signe placé devant une note hausse sa hauteur d’un demi-ton ?",
+    "a": "Le dièse (♯)",
+    "o": [
+      "Le bémol (♭)",
+      "Le bécarre (♮)",
+      "Le point d’orgue"
+    ],
+    "e": "Par exemple, Do dièse (Do♯) est un demi-ton au-dessus de Do."
+  },
+  {
+    "d": "facile",
+    "q": "Quel symbole annule l’effet d’un dièse ou d’un bémol et ramène une note à sa hauteur naturelle ?",
+    "a": "Le bécarre (♮)",
+    "o": [
+      "Le dièse",
+      "Le bémol",
+      "La liaison"
+    ],
+    "e": "Indispensable en solfège dès qu’une altération est modifiée dans une mesure."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à vent en bois à anche double (deux lamelles de roseau ligaturées ensemble) a un timbre nasal et expressif et donne souvent le « La » à l’orchestre ?",
+    "a": "Le hautbois",
+    "o": [
+      "La clarinette",
+      "La flûte traversière",
+      "Le tuba"
+    ],
+    "e": "L’orchestre symphonique s’accorde traditionnellement sur le La donné par le hautbois."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand instrument à vent en bois à anche double et long tube replié joue souvent les parties graves de l’orchestre ?",
+    "a": "Le basson",
+    "o": [
+      "Le saxophone baryton",
+      "Le tuba",
+      "Le cor anglais"
+    ],
+    "e": "Son cousin plus grave encore s’appelle le contrebasson."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à cordes frottées est légèrement plus grand que le violon et accordé une quinte plus bas (Do-Sol-Ré-La) ?",
+    "a": "L’alto",
+    "o": [
+      "Le violoncelle",
+      "La contrebasse",
+      "La viole de gambe"
+    ],
+    "e": "Sa sonorité est plus sombre et plus douce que celle du violon."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand et le plus grave des instruments à cordes frottées de l’orchestre symphonique ?",
+    "a": "La contrebasse",
+    "o": [
+      "Le violoncelle",
+      "L’alto",
+      "Le violon"
+    ],
+    "e": "Très utilisée également dans le jazz (souvent jouée pizzicato, en pinçant les cordes avec les doigts)."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le jeu d’un instrument à cordes frottées en pinçant les cordes avec les doigts plutôt qu’en utilisant l’archet ?",
+    "a": "Le pizzicato",
+    "o": [
+      "Le vibrato",
+      "Le legato",
+      "Le staccato"
+    ],
+    "e": "« Pizzicato » vient de l’italien."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme musical indique qu’il faut jouer les notes de manière détachée, sèche et courte ?",
+    "a": "Staccato",
+    "o": [
+      "Legato",
+      "Cantabile",
+      "Dolce"
+    ],
+    "e": "« Legato » indique au contraire de lier les notes de façon fluide et continue."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme musical indique d’augmenter progressivement l’intensité sonore (le volume) ?",
+    "a": "Crescendo",
+    "o": [
+      "Decrescendo (ou diminuendo)",
+      "Rallentando",
+      "Smorzando"
+    ],
+    "e": "« Decrescendo » ou « diminuendo » indique de diminuer progressivement le volume."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme musical indique de ralentir progressivement le tempo ?",
+    "a": "Rallentando (ou ritardando)",
+    "o": [
+      "Accelerando",
+      "Crescendo",
+      "Allegro"
+    ],
+    "e": "« Accelerando » indique d’accélérer progressivement le tempo."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de temps vaut une ronde dans une mesure à 4/4 (quatre temps) ?",
+    "a": "4 temps",
+    "o": [
+      "1 temps",
+      "2 temps",
+      "3 temps"
+    ],
+    "e": "Une blanche vaut 2 temps, une noire 1 temps, une croche 1/2 temps et une double croche 1/4 de temps."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de temps vaut une blanche dans une mesure à 4/4 ?",
+    "a": "2 temps",
+    "o": [
+      "1 temps",
+      "3 temps",
+      "4 temps"
+    ],
+    "e": "Deux blanches valent une ronde (4 temps)."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de temps vaut une noire dans une mesure à 4/4 ?",
+    "a": "1 temps",
+    "o": [
+      "1/2 temps",
+      "2 temps",
+      "4 temps"
+    ],
+    "e": "Quatre noires forment une mesure à 4/4."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de croches forment un temps dans une mesure à 4/4 ?",
+    "a": "2 croches (chacune valant 1/2 temps)",
+    "o": [
+      "1 croche",
+      "3 croches",
+      "4 croches"
+    ],
+    "e": "Quatre doubles croches valent également 1 temps."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à clavier ancien à cordes pincées (et non frappées comme le piano) a dominé la musique baroque ?",
+    "a": "Le clavecin",
+    "o": [
+      "Le piano-forte",
+      "L’accordéon",
+      "Le célesta"
+    ],
+    "e": "Sur un clavecin, les cordes sont pincées par de petits becs (plumes ou plectres), ce qui ne permet pas de nuancer le volume uniquement par la force de frappe du doigt."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à vent à tuyaux alimentés en air, souvent présent dans les églises et salles de concert, est actionné par un ou plusieurs claviers et un pédalier ?",
+    "a": "L’orgue (orgue à tuyaux)",
+    "o": [
+      "Le clavecin",
+      "Le vibraphone",
+      "L’accordéon"
+    ],
+    "e": "Surnommé parfois le « roi des instruments »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument de percussion à clavier métallique doté de résonateurs et d’un moteur actionnant des ailettes produit un son chatoyant et vibrant ?",
+    "a": "Le vibraphone",
+    "o": [
+      "Le xylophone",
+      "Le triangle",
+      "La caisse claire"
+    ],
+    "e": "Très utilisé dans le jazz et la musique contemporaine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à vent en cuivre à pavillon évasé et tubes enroulés a un timbre doux et rond, très présent dans l’orchestre symphonique ?",
+    "a": "Le cor (cor d’harmonie)",
+    "o": [
+      "La trompette",
+      "Le trombone",
+      "Le saxophone alto"
+    ],
+    "e": "La main droite est souvent placée à l’intérieur du pavillon pour moduler le son."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à vent en cuivre grave et imposant assure souvent la basse des orchestres d’harmonie et fanfares ?",
+    "a": "Le tuba",
+    "o": [
+      "La trompette",
+      "Le cor",
+      "Le hautbois"
+    ],
+    "e": "L’un des plus grands instruments à vent de l’orchestre."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on un accord de trois sons composé d’une fondamentale, d’une tierce majeure et d’une quinte juste (comme Do-Mi-Sol) ?",
+    "a": "Un accord majeur (parfait majeur)",
+    "o": [
+      "Un accord mineur diminué",
+      "Un intervalle de septième",
+      "Une gamme pentatonique"
+    ],
+    "e": "L’accord de Do mineur comporte une tierce mineure (Do-Mi♭-Sol)."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce qu’une gamme pentatonique ?",
+    "a": "Une gamme composée de cinq notes par octave",
+    "o": [
+      "Une gamme à douze demi-tons",
+      "Une mesure à cinq temps obligatoires",
+      "Un accord de cinq notes"
+    ],
+    "e": "Très présente dans la musique traditionnelle de nombreuses cultures, le blues, le rock et la pop."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel intervalle sépare une note de la note de même nom située à l’octave supérieure (par exemple du Do3 au Do4) ?",
+    "a": "Une octave (rapport de fréquence de 2 pour 1 dans une gamme juste)",
+    "o": [
+      "Une quinte juste",
+      "Une tierce majeure",
+      "Un demi-ton"
+    ],
+    "e": "La fréquence de la note à l’octave supérieure est le double de celle de la note de départ."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne l’exécution vocale ou instrumentale sans aucun accompagnement instrumental ?",
+    "a": "A cappella",
+    "o": [
+      "Pizzicato",
+      "Glissando",
+      "Vibrato"
+    ],
+    "e": "Expression italienne signifiant « à la manière de la chapelle »."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on le fait de glisser continûment d’une hauteur de son à une autre (sur un trombone, un violon, un piano ou une voix) ?",
+    "a": "Un glissando",
+    "o": [
+      "Un trille",
+      "Un mordant",
+      "Une syncope"
+    ],
+    "e": "Le glissando couvre de manière continue les hauteurs intermédiaires."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce qu’une syncope en rythme musical ?",
+    "a": "Un accent ou une attaque de note placée sur un temps faible ou une contre-partie de temps, créant un décalage rythmique",
+    "o": [
+      "Un silence complet de deux mesures",
+      "Un changement de clé en cours de morceau",
+      "Un accord joué très lentement"
+    ],
+    "e": "Essentielle dans le jazz, le funk, la musique latine et de nombreux styles modernes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel appareil mécanique ou électronique bat la mesure à un tempo régulier (en battements par minute, BPM) pour aider les musiciens ?",
+    "a": "Un métronome",
+    "o": [
+      "Un accordeur chromatique",
+      "Un diapason",
+      "Un pupitre"
+    ],
+    "e": "Le diapason donne quant à lui une fréquence de référence fixe (souvent le La3 à 440 Hz)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la fréquence de référence standard du diapason moderne pour la note « La » ?",
+    "a": "440 Hz",
+    "o": [
+      "220 Hz",
+      "523 Hz",
+      "100 Hz"
+    ],
+    "e": "Le La de référence moderne est fixé à 440 hertz."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on un groupe de trois chanteurs ou musiciens ?",
+    "a": "Un trio",
+    "o": [
+      "Un duo",
+      "Un quatuor",
+      "Un sextette"
+    ],
+    "e": "Un quintette compte 5 musiciens, un sextette 6, un septuor 7 et un octuor 8."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à cordes pincées d’origine sud-américaine (notamment des Andes) est traditionnellement petit et possède souvent dix cordes groupées par paires ?",
+    "a": "Le charango",
+    "o": [
+      "Le sitar",
+      "Le koto",
+      "Le banjo"
+    ],
+    "e": "Fabriqué historiquement avec une carapace de tatou ou du bois sculpté."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel instrument à cordes pincées traditionnel de l’Inde classique possède de nombreuses cordes sympathiques résonnant par vibration ?",
+    "a": "Le sitar",
+    "o": [
+      "Le koto",
+      "L’oud",
+      "La balalaïka"
+    ],
+    "e": "Popularisé en Occident notamment grâce à Ravi Shankar."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel instrument à cordes pincées à manche court et caisse bombée est très présent dans la musique arabe et méditerranéenne ?",
+    "a": "L’oud",
+    "o": [
+      "La harpe celtique",
+      "Le clavecin",
+      "Le banjo"
+    ],
+    "e": "L’oud est un ancêtre direct du luth européen."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à percussion brésilien à fût cylindrique produit un son grave et profond dans les batteries de samba ?",
+    "a": "Le surdo",
+    "o": [
+      "Le triangle",
+      "Le vibraphone",
+      "La flûte à bec"
+    ],
+    "e": "Il donne la pulsation grave et puissante de la samba."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à vent en bois s’est beaucoup répandu dans l’apprentissage musical à l’école ?",
+    "a": "La flûte à bec",
+    "o": [
+      "Le hautbois",
+      "Le basson",
+      "Le cor anglais"
+    ],
+    "e": "Elle se tient verticalement et possède un bec et des trous à boucher avec les doigts."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel ensemble instrumental regroupe généralement des cordes, des bois, des cuivres et des percussions sous la direction d’un chef d’orchestre ?",
+    "a": "Un orchestre symphonique (ou philharmonique)",
+    "o": [
+      "Un quatuor à cordes uniquement",
+      "Un big band de jazz uniquement",
+      "Une chorale a cappella uniquement"
+    ],
+    "e": "Le chef d’orchestre coordonne le tempo, les nuances et les entrées des pupitres."
+  },
+  {
+    "d": "facile",
+    "q": "Quel terme désigne l’ensemble des chanteurs réunis pour chanter ensemble à plusieurs voix ?",
+    "a": "Une chorale (ou chœur)",
+    "o": [
+      "Un orchestre de chambre",
+      "Un quintette à vent",
+      "Une fanfare sans voix"
+    ],
+    "e": "Les voix sont souvent classées en soprano, alto, ténor et basse."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans le chant lyrique et choral, quel registre désigne une voix féminine aiguë ?",
+    "a": "Soprano",
+    "o": [
+      "Basse",
+      "Baryton",
+      "Contrebasse"
+    ],
+    "e": "Chez les hommes, on distingue notamment ténor (aigu/médium), baryton (intermédiaire) et basse (grave)."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans le chant lyrique, quel registre désigne une voix masculine grave ?",
+    "a": "Basse",
+    "o": [
+      "Soprano",
+      "Mezzo-soprano",
+      "Alto"
+    ],
+    "e": "La voix basse apporte profondeur et gravité dans les opéras et chœurs."
+  },
+  {
+    "d": "facile",
+    "q": "Quel accessoire en bois ou fibre de carbone muni de crins permet de faire vibrer les cordes d’un violon, d’un alto, d’un violoncelle ou d’une contrebasse ?",
+    "a": "L’archet",
+    "o": [
+      "Le médiator",
+      "Le capodastre",
+      "Le diapason"
+    ],
+    "e": "Les crins proviennent traditionnellement de queue de cheval."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit accessoire plat en plastique, nylon ou métal permet de pincer les cordes d’une guitare ou d’une basse ?",
+    "a": "Un médiator (ou plectre)",
+    "o": [
+      "Un archet",
+      "Un métronome",
+      "Une sourdine"
+    ],
+    "e": "Permet d’obtenir une attaque franche et précise."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel dispositif posé sur le chevalet d’un instrument à cordes (comme un violon, violoncelle ou trompette) atténue le volume et modifie le timbre ?",
+    "a": "Une sourdine",
+    "o": [
+      "Un capodastre",
+      "Un métronome",
+      "Un pupitre"
+    ],
+    "e": "En musique classique, une sourdine sur le violon donne un son doux et voilé."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel accessoire placé en travers du manche d’une guitare permet de rehausser la tonalité de toutes les cordes à vide ?",
+    "a": "Un capodastre",
+    "o": [
+      "Une sourdine",
+      "Un archet",
+      "Un diapason"
+    ],
+    "e": "Très pratique pour adapter la tonalité d’un morceau à la voix du chanteur."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne la vitesse d’exécution d’un morceau de musique, souvent indiquée en battements par minute (BPM) ou par des termes italiens ?",
+    "a": "Le tempo",
+    "o": [
+      "La nuance",
+      "La tonalité",
+      "L’armure"
+    ],
+    "e": "Exemples de termes de tempo : largo, adagio, andante, allegro, presto."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on l’ensemble des dièses ou bémols placés à la clé au début de la portée pour indiquer la tonalité d’un morceau ?",
+    "a": "L’armure (ou armure à la clé)",
+    "o": [
+      "La barre de mesure",
+      "Le point d’orgue",
+      "La reprise"
+    ],
+    "e": "Elle évite de réécrire l’altération devant chaque note concernée tout au long du morceau."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on une suite de sons organisés dans le temps qui forme une ligne chantante mémorable ?",
+    "a": "Une mélodie",
+    "o": [
+      "Un tempo",
+      "Une mesure",
+      "Une portée"
+    ],
+    "e": "La mélodie est l’un des éléments les plus immédiatement reconnaissables d’une chanson."
+  },
+  {
+    "d": "facile",
+    "q": "Quel terme désigne la régularité des pulsations dans une musique (ce sur quoi on tape du pied ou on danse) ?",
+    "a": "Le rythme",
+    "o": [
+      "La tonalité",
+      "L’harmonie",
+      "La clé"
+    ],
+    "e": "Il organise la durée des sons et des silences."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français est l’auteur et interprète de « La Bohème » ?",
+    "a": "Charles Aznavour",
+    "o": [
+      "Jacques Brel",
+      "Georges Brassens",
+      "Yves Montand"
+    ],
+    "e": "« La Bohème » est sortie en 1965 et évoque la jeunesse à Montmartre."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanson emblématique d’Édith Piaf affirme avec force : « Non, rien de rien, non, je ne regrette rien » ?",
+    "a": "« Non, je ne regrette rien »",
+    "o": [
+      "« La Foule »",
+      "« Milord »",
+      "« L’Hymne à l’amour »"
+    ],
+    "e": "Composée par Charles Dumont sur des paroles de Michel Vaucaire en 1960."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français a chanté « Les Copains d’abord » et « La Mauvaise Réputation » ?",
+    "a": "Georges Brassens",
+    "o": [
+      "Léo Ferré",
+      "Jacques Brel",
+      "Serge Gainsbourg"
+    ],
+    "e": "« Les Copains d’abord » a été écrite en 1964 pour le film « Les Copains » d’Yves Robert."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur belge a écrit « Ne me quitte pas » en 1959 ?",
+    "a": "Jacques Brel",
+    "o": [
+      "Salvatore Adamo",
+      "Stromae",
+      "Toots Thielemans"
+    ],
+    "e": "« Ne me quitte pas » a été reprise dans le monde entier."
+  },
+  {
+    "d": "facile",
+    "q": "Quel groupe britannique légendaire a sorti l’album « Abbey Road » en 1969 avec le passage piéton célèbre sur la pochette ?",
+    "a": "The Beatles",
+    "o": [
+      "The Rolling Stones",
+      "Pink Floyd",
+      "Queen"
+    ],
+    "e": "Les Beatles se sont séparés en 1970."
+  },
+  {
+    "d": "facile",
+    "q": "Quel album de Queen sorti en 1975 contient la chanson opératique « Bohemian Rhapsody » ?",
+    "a": "« A Night at the Opera »",
+    "o": [
+      "« Sheer Heart Attack »",
+      "« The Game »",
+      "« News of the World »"
+    ],
+    "e": "« Bohemian Rhapsody » mêle ballade, opéra et hard rock."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur britannique est célèbre pour « Tiny Dancer », « Bennie and the Jets » et « Candle in the Wind » ?",
+    "a": "Elton John",
+    "o": [
+      "David Bowie",
+      "Rod Stewart",
+      "Phil Collins"
+    ],
+    "e": "Pianiste et compositeur majeur de la pop britannique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur jamaïcain a popularisé le reggae dans le monde entier avec l’album « Exodus » ?",
+    "a": "Bob Marley",
+    "o": [
+      "Jimmy Cliff",
+      "Alpha Blondy",
+      "Toots Hibbert"
+    ],
+    "e": "Figure majeure de la culture musicale de Jamaïque."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur américain a sorti l’album « Bad » en 1987 après « Thriller » en 1982 ?",
+    "a": "Michael Jackson",
+    "o": [
+      "Prince",
+      "Stevie Wonder",
+      "Lionel Richie"
+    ],
+    "e": "« Bad » contient plusieurs tubes mondiaux dont « Smooth Criminal » et « Man in the Mirror »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse américaine est célèbre pour les titres « Like a Prayer », « Material Girl » et « Frozen » ?",
+    "a": "Madonna",
+    "o": [
+      "Cher",
+      "Cyndi Lauper",
+      "Britney Spears"
+    ],
+    "e": "Elle a traversé plusieurs décennies de musique pop et dance."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel compositeur français a écrit « Tous les cris les SOS » et « Ma préférence » ?",
+    "a": "Julien Clerc",
+    "o": [
+      "Michel Sardou",
+      "Gérard Lenorman",
+      "Laurent Voulzy"
+    ],
+    "e": "« Ma préférence » est sortie en 1978."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a chanté « Le Sud » et « Mirza » ?",
+    "a": "Nino Ferrer",
+    "o": [
+      "Georges Moustaki",
+      "Serge Gainsbourg",
+      "Julien Clerc"
+    ],
+    "e": "« Le Sud » est sorti en 1975."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse française a interprété « Dis, quand reviendras-tu ? » et « L’Aigle noir » ?",
+    "a": "Barbara",
+    "o": [
+      "Françoise Hardy",
+      "Édith Piaf",
+      "Dalida"
+    ],
+    "e": "« L’Aigle noir » est sortie en 1970."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a interprété « Les Mots bleus » ?",
+    "a": "Christophe",
+    "o": [
+      "Michel Polnareff",
+      "Alain Souchon",
+      "Étienne Daho"
+    ],
+    "e": "Sortie en 1974."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe français des années 1980 a chanté « La Bombe humaine » et « Cendrillon » ?",
+    "a": "Téléphone",
+    "o": [
+      "Indochine",
+      "Trust",
+      "Noir Désir"
+    ],
+    "e": "« La Bombe humaine » est l’un des titres phares du groupe."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe français mené par Nicola Sirkis a chanté « L’Aventurier » ?",
+    "a": "Indochine",
+    "o": [
+      "Téléphone",
+      "Louise Attaque",
+      "Noir Désir"
+    ],
+    "e": "« L’Aventurier » est sortie en 1982."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel duo français a chanté « Marcia Baïla » en 1985 ?",
+    "a": "Les Rita Mitsouko",
+    "o": [
+      "Niagara",
+      "Daft Punk",
+      "Air"
+    ],
+    "e": "Catherine Ringer et Fred Chichin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et auteur-compositeur français a chanté « Né quelque part » ?",
+    "a": "Maxime Le Forestier",
+    "o": [
+      "Francis Cabrel",
+      "Jean-Jacques Goldman",
+      "Alain Souchon"
+    ],
+    "e": "Sortie en 1988."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a interprété « Quand on n’a que l’amour » (créée par Jacques Brel) ou « Les Lacs du Connemara » ?",
+    "a": "Michel Sardou",
+    "o": [
+      "Claude François",
+      "Johnny Hallyday",
+      "Julien Clerc"
+    ],
+    "e": "« Les Lacs du Connemara » est sortie en 1981."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a chanté « Le Coup de soleil » en 1978 ?",
+    "a": "Richard Cocciante",
+    "o": [
+      "Michel Berger",
+      "Julien Clerc",
+      "Gérard Lenorman"
+    ],
+    "e": "Chanteur et compositeur d’origine italienne, célèbre aussi pour la comédie musicale « Notre-Dame de Paris »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle comédie musicale française à succès de la fin des années 1990 est portée par « Belle » et « Le Temps des cathédrales » ?",
+    "a": "« Notre-Dame de Paris »",
+    "o": [
+      "« Starmania »",
+      "« Le Roi Soleil »",
+      "« Mozart, l’opéra rock »"
+    ],
+    "e": "Musique de Richard Cocciante et livret/paroles de Luc Plamondon."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel opéra-rock francophone créé en 1978 par Michel Berger et Luc Plamondon contient « Le Blues du businessman » et « SOS d’un terrien en détresse » ?",
+    "a": "« Starmania »",
+    "o": [
+      "« Notre-Dame de Paris »",
+      "« Les Dix Commandements »",
+      "« Roméo et Juliette »"
+    ],
+    "e": "Un spectacle marquant de la chanson et du théâtre musical francophone."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe de rock britannique a sorti l’album « The Dark Side of the Moon » en 1973 ?",
+    "a": "Pink Floyd",
+    "o": [
+      "Led Zeppelin",
+      "Queen",
+      "The Who"
+    ],
+    "e": "Un album majeur de l’histoire du rock progressif."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique a sorti l’album « Led Zeppelin IV » (1971) contenant « Stairway to Heaven » ?",
+    "a": "Led Zeppelin",
+    "o": [
+      "Pink Floyd",
+      "Deep Purple",
+      "Black Sabbath"
+    ],
+    "e": "Avec Jimmy Page, Robert Plant, John Paul Jones et John Bonham."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique mené par Thom Yorke a sorti « Creep » en 1992 ?",
+    "a": "Radiohead",
+    "o": [
+      "Coldplay",
+      "Oasis",
+      "Blur"
+    ],
+    "e": "Premier grand succès international du groupe."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique a sorti l’album « Parachutes » (2000) avec « Yellow » ?",
+    "a": "Coldplay",
+    "o": [
+      "Muse",
+      "Radiohead",
+      "Keane"
+    ],
+    "e": "Premier album de Coldplay."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chanteuse britannique a sorti l’album « 21 » (2011) avec « Rolling in the Deep » et « Someone Like You » ?",
+    "a": "Adele",
+    "o": [
+      "Amy Winehouse",
+      "Dua Lipa",
+      "Florence + The Machine"
+    ],
+    "e": "L’album « 21 » a connu un succès commercial mondial considérable."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et auteur-compositeur canadien a écrit « Hallelujah » ?",
+    "a": "Leonard Cohen",
+    "o": [
+      "Neil Young",
+      "Bryan Adams",
+      "Gordon Lightfoot"
+    ],
+    "e": "« Hallelujah » a été reprise par des centaines d’artistes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur américain est célèbre pour « Like a Rolling Stone » et « Knockin’ on Heaven’s Door » ?",
+    "a": "Bob Dylan",
+    "o": [
+      "Bruce Springsteen",
+      "Neil Young",
+      "Tom Petty"
+    ],
+    "e": "Figure majeure de la chanson folk et rock américaine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur américain a chanté « Born in the U.S.A. » en 1984 ?",
+    "a": "Bruce Springsteen",
+    "o": [
+      "Bob Dylan",
+      "John Mellencamp",
+      "Tom Petty"
+    ],
+    "e": "Titre phare de l’album du même nom."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur allemand a écrit la « Symphonie n° 9 » (« Ode à la joie ») ?",
+    "a": "Ludwig van Beethoven",
+    "o": [
+      "Wolfgang Amadeus Mozart",
+      "Johannes Brahms",
+      "Franz Schubert"
+    ],
+    "e": "Achevé en 1824, intégrant un final choral sur un texte de Friedrich Schiller."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur autrichien a écrit l’opéra « La Flûte enchantée » en 1791 ?",
+    "a": "Wolfgang Amadeus Mozart",
+    "o": [
+      "Ludwig van Beethoven",
+      "Joseph Haydn",
+      "Christoph Willibald Gluck"
+    ],
+    "e": "Créé à Vienne quelques mois avant la mort de Mozart."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur allemand a composé les six « Concertos brandebourgeois » ?",
+    "a": "Jean-Sébastien Bach",
+    "o": [
+      "Georg Friedrich Haendel",
+      "Antonio Vivaldi",
+      "Jean-Philippe Rameau"
+    ],
+    "e": "Dédiés au margrave de Brandebourg en 1721."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur polonais a composé les « Nocturnes » et les « Ballades » pour piano ?",
+    "a": "Frédéric Chopin",
+    "o": [
+      "Franz Liszt",
+      "Robert Schumann",
+      "Claude Debussy"
+    ],
+    "e": "Œuvres majeures du répertoire pianistique romantique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur russe a composé le ballet « Casse-Noisette » en 1892 ?",
+    "a": "Piotr Ilitch Tchaïkovski",
+    "o": [
+      "Igor Stravinsky",
+      "Sergueï Prokofiev",
+      "Nikolaï Rimski-Korsakov"
+    ],
+    "e": "Célèbre notamment pour la « Danse de la fée Dragée » et la « Valse des fleurs »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur italien a composé l’opéra « La Traviata » en 1853 ?",
+    "a": "Giuseppe Verdi",
+    "o": [
+      "Giacomo Puccini",
+      "Gioachino Rossini",
+      "Gaetano Donizetti"
+    ],
+    "e": "Inspiré du roman « La Dame aux camélias » d’Alexandre Dumas fils."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français a composé l’opéra « Carmen » en 1875 ?",
+    "a": "Georges Bizet",
+    "o": [
+      "Camille Saint-Saëns",
+      "Gabriel Fauré",
+      "Jules Massenet"
+    ],
+    "e": "Célèbre pour l’« Habanera » et la « Marche des toréadors »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français a écrit le « Boléro » en 1928 ?",
+    "a": "Maurice Ravel",
+    "o": [
+      "Claude Debussy",
+      "Erik Satie",
+      "Francis Poulenc"
+    ],
+    "e": "Commandé à l’origine comme musique de ballet par Ida Rubinstein."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français a écrit les « Gymnopédies » (1888) ?",
+    "a": "Erik Satie",
+    "o": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Gabriel Fauré"
+    ],
+    "e": "Trois courtes pièces pour piano à la douceur épurée."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur italien a écrit « Les Quatre Saisons » au début du XVIIIe siècle ?",
+    "a": "Antonio Vivaldi",
+    "o": [
+      "Tomaso Albinoni",
+      "Arcangelo Corelli",
+      "Claudio Monteverdi"
+    ],
+    "e": "Quatre concertos illustrant le printemps, l’été, l’automne et l’hiver."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français a écrit « Prélude à l’après-midi d’un faune » (1894) ?",
+    "a": "Claude Debussy",
+    "o": [
+      "Maurice Ravel",
+      "Camille Saint-Saëns",
+      "Hector Berlioz"
+    ],
+    "e": "Inspiré du poème de Stéphane Mallarmé."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français a écrit « Le Carnaval des animaux » (1886) ?",
+    "a": "Camille Saint-Saëns",
+    "o": [
+      "Gabriel Fauré",
+      "Georges Bizet",
+      "César Franck"
+    ],
+    "e": "Une suite humoristique en quatorze tableaux."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur romantique français a écrit la « Symphonie fantastique » en 1830 ?",
+    "a": "Hector Berlioz",
+    "o": [
+      "Camille Saint-Saëns",
+      "Georges Bizet",
+      "Charles Gounod"
+    ],
+    "e": "Sous-titrée « Épisode de la vie d’un artiste… »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur russe a composé le ballet « Le Sacre du printemps » en 1913 ?",
+    "a": "Igor Stravinsky",
+    "o": [
+      "Piotr Ilitch Tchaïkovski",
+      "Sergueï Prokofiev",
+      "Dmitri Chostakovitch"
+    ],
+    "e": "Œuvre marquante du modernisme musical du XXe siècle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur allemand a écrit l’oratorio « Le Messie » en 1741 ?",
+    "a": "Georg Friedrich Haendel",
+    "o": [
+      "Jean-Sébastien Bach",
+      "Joseph Haydn",
+      "Wolfgang Amadeus Mozart"
+    ],
+    "e": "Créé à Dublin en 1742."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur autrichien a écrit la symphonie n° 94 dite « La Surprise » ?",
+    "a": "Joseph Haydn",
+    "o": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Franz Schubert"
+    ],
+    "e": "Célèbre pour un accord inattendu fortissimo au deuxième mouvement."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur allemand a composé la tétralogie d’opéras « L’Anneau du Nibelung » ?",
+    "a": "Richard Wagner",
+    "o": [
+      "Johannes Brahms",
+      "Richard Strauss",
+      "Carl Maria von Weber"
+    ],
+    "e": "Quatre opéras : L’Or du Rhin, La Walkyrie, Siegfried et Le Crépuscule des dieux."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur italien a écrit l’opéra « La Bohème » en 1896 ?",
+    "a": "Giacomo Puccini",
+    "o": [
+      "Giuseppe Verdi",
+      "Gioachino Rossini",
+      "Pietro Mascagni"
+    ],
+    "e": "L’action se déroule dans le milieu bohème de Paris au XIXe siècle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur italien a écrit l’opéra bouffe « Le Barbier de Séville » en 1816 ?",
+    "a": "Gioachino Rossini",
+    "o": [
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Vincenzo Bellini"
+    ],
+    "e": "Composé en quelques semaines à Rome."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français a écrit l’opéra « Faust » en 1859 ?",
+    "a": "Charles Gounod",
+    "o": [
+      "Georges Bizet",
+      "Jules Massenet",
+      "Camille Saint-Saëns"
+    ],
+    "e": "L’un des opéras français les plus joués au XIXe siècle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur norvégien a écrit la musique de scène pour la pièce « Peer Gynt » d’Henrik Ibsen ?",
+    "a": "Edvard Grieg",
+    "o": [
+      "Jean Sibelius",
+      "Carl Nielsen",
+      "Christian Sinding"
+    ],
+    "e": "Contient notamment « Le Matin » et « Dans l’antre du roi de la montagne »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français a interprété « C’est extra » et « Le Pénitencier » (adaptation de « The House of the Rising Sun ») ?",
+    "a": "Johnny Hallyday",
+    "o": [
+      "Eddy Mitchell",
+      "Dick Rivers",
+      "Jacques Dutronc"
+    ],
+    "e": "« Le Pénitencier » est un grand classique du rock français de 1964."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur et acteur français a chanté « Couleur café », « Sur la route de Memphis » et « La Dernière Séance » ?",
+    "a": "Eddy Mitchell",
+    "o": [
+      "Johnny Hallyday",
+      "Dick Rivers",
+      "Nino Ferrer"
+    ],
+    "e": "Ancien leader des Chaussettes Noires."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français est célèbre pour « Les Ballons », « L’Aigle noir »... ou « Femme libérée » (avec Cookie Dingler) ?",
+    "a": "Cookie Dingler",
+    "o": [
+      "Elsa",
+      "Jeanne Mas",
+      "Désirless"
+    ],
+    "e": "« Femme libérée » est sortie en 1984."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse française des années 1980 est célèbre pour « Voyage, voyage » ?",
+    "a": "Desireless",
+    "o": [
+      "Mylène Farmer",
+      "Jeanne Mas",
+      "Patricia Kaas"
+    ],
+    "e": "Sorti en 1986, « Voyage, voyage » a connu un immense succès en France et en Europe."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse française des années 1980 est célèbre pour « En rouge et noir » et « Johnny, Johnny » ?",
+    "a": "Jeanne Mas",
+    "o": [
+      "Desireless",
+      "Patricia Kaas",
+      "Zazie"
+    ],
+    "e": "« En rouge et noir » est sortie en 1986."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse française à la voix grave s’est fait connaître avec « Mademoiselle chante le blues » en 1987 ?",
+    "a": "Patricia Kaas",
+    "o": [
+      "Zazie",
+      "Vanessa Paradis",
+      "Véronique Sanson"
+    ],
+    "e": "Elle a vendu plus de 17 millions d’albums dans le monde."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chanteuse et pianiste française est célèbre pour « Besoin de personne », « Vancouver » et « Ma révérence » ?",
+    "a": "Véronique Sanson",
+    "o": [
+      "Françoise Hardy",
+      "Barbara",
+      "Catherine Lara"
+    ],
+    "e": "Elle a marqué la chanson française dès le début des années 1970."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français a chanté « J’ai oublié de vivre » en 1970 ?",
+    "a": "Johnny Hallyday",
+    "o": [
+      "Michel Sardou",
+      "Julien Clerc",
+      "Francis Cabrel"
+    ],
+    "e": "« J’ai oublié de vivre » est une chanson emblématique de Johnny Hallyday (1970)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur français a chanté « La Ballade des gens heureux » en 1975 ?",
+    "a": "Gérard Lenorman",
+    "o": [
+      "Michel Delpech",
+      "Joe Dassin",
+      "Hugues Aufray"
+    ],
+    "e": "Écrite par Pierre Delanoë et composée par Christian Bruhn."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et compositeur français surnommé « Monsieur 100 000 volts » a interprété « Nathalie », « Et maintenant » et « L’Orange » ?",
+    "a": "Gilbert Bécaud",
+    "o": [
+      "Charles Aznavour",
+      "Jacques Brel",
+      "Léo Ferré"
+    ],
+    "e": "« Et maintenant » (1961) a été adaptée en anglais sous le titre « What Now My Love »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et acteur français d’origine italienne a interprété « Les Feuilles mortes » et « Barcelona »... non, « Les Feuilles mortes » ?",
+    "a": "Yves Montand",
+    "o": [
+      "Charles Aznavour",
+      "Georges Brassens",
+      "Jean Gabin"
+    ],
+    "e": "« Les Feuilles mortes » est mise en musique par Joseph Kosma sur un poème de Jacques Prévert."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur franco-belge a chanté « Tombe la neige » et « Vous permettez, Monsieur » ?",
+    "a": "Salvatore Adamo",
+    "o": [
+      "Jacques Brel",
+      "Joe Dassin",
+      "Enrico Macias"
+    ],
+    "e": "« Tombe la neige » est l’un de ses plus grands succès internationaux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français est célèbre pour « Les Enfants de l’avenir » et « Fais comme l’oiseau » ?",
+    "a": "Michel Fugain",
+    "o": [
+      "Julien Clerc",
+      "Gérard Lenorman",
+      "Dave"
+    ],
+    "e": "Il a fondé le Big Bazar dans les années 1970."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et guitariste français est célèbre pour « Je marche seul » et « Quand la musique est bonne » ?",
+    "a": "Jean-Jacques Goldman",
+    "o": [
+      "Francis Cabrel",
+      "Alain Souchon",
+      "Calogero"
+    ],
+    "e": "« Quand la musique est bonne » est sortie en 1982."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a composé et chanté « Mistral gagnant » en 1985 ?",
+    "a": "Renaud",
+    "o": [
+      "Francis Cabrel",
+      "Alain Souchon",
+      "Daniel Balavoine"
+    ],
+    "e": "« Mistral gagnant » figure sur l’album « Mistral gagnant »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur français a chanté « Le Chanteur » en 1978 ?",
+    "a": "Daniel Balavoine",
+    "o": [
+      "Michel Berger",
+      "Jean-Jacques Goldman",
+      "Renaud"
+    ],
+    "e": "Un titre majeur de sa discographie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe français a chanté « Un autre monde » en 1986 ?",
+    "a": "Téléphone",
+    "o": [
+      "Indochine",
+      "Noir Désir",
+      "Trust"
+    ],
+    "e": "Dernier album studio du groupe Téléphone."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et guitariste français a chanté « Les Nuits sans sommeil » et « L’Envie » ?",
+    "a": "Johnny Hallyday",
+    "o": [
+      "Eddy Mitchell",
+      "Jean-Louis Aubert",
+      "Alain Bashung"
+    ],
+    "e": "« L’Envie » (1986) a été écrite par Jean-Jacques Goldman."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe rock britannique a chanté « Under Pressure » en collaboration avec David Bowie en 1981 ?",
+    "a": "Queen",
+    "o": [
+      "The Rolling Stones",
+      "Pink Floyd",
+      "U2"
+    ],
+    "e": "Freddie Mercury, Brian May, Roger Taylor, John Deacon et David Bowie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe rock britannique a chanté « Another Brick in the Wall (Part 2) » en 1979 ?",
+    "a": "Pink Floyd",
+    "o": [
+      "Led Zeppelin",
+      "Queen",
+      "The Who"
+    ],
+    "e": "Extrait de l’album-concept « The Wall »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur britannique a chanté « Ashes to Ashes » et « China Girl » ?",
+    "a": "David Bowie",
+    "o": [
+      "Elton John",
+      "Freddie Mercury",
+      "Phil Collins"
+    ],
+    "e": "Artiste majeur de la pop et du rock."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et batteur britannique a chanté « In the Air Tonight » et « Against All Odds » ?",
+    "a": "Phil Collins",
+    "o": [
+      "Peter Gabriel",
+      "Sting",
+      "Rod Stewart"
+    ],
+    "e": "Batteur et chanteur de Genesis avant sa carrière solo."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur britannique a chanté « Sledgehammer » et « Solsbury Hill » ?",
+    "a": "Peter Gabriel",
+    "o": [
+      "Phil Collins",
+      "Sting",
+      "David Bowie"
+    ],
+    "e": "Ancien chanteur de Genesis."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe rock américain a chanté « Hotel California » en 1976 ?",
+    "a": "Eagles",
+    "o": [
+      "Fleetwood Mac",
+      "Creedence Clearwater Revival",
+      "Lynyrd Skynyrd"
+    ],
+    "e": "Extrait de l’album « Hotel California »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel groupe britannique-américain des années 1970 est célèbre pour « Dreams » et « Go Your Own Way » ?",
+    "a": "Fleetwood Mac",
+    "o": [
+      "Eagles",
+      "Abba",
+      "Heart"
+    ],
+    "e": "L’album « Rumours » (1977) est l’un des plus vendus de l’histoire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et guitariste américain a chanté « Proud Mary » et « Have You Ever Seen the Rain? » avec Creedence Clearwater Revival ?",
+    "a": "John Fogerty",
+    "o": [
+      "Neil Young",
+      "Bruce Springsteen",
+      "Tom Petty"
+    ],
+    "e": "Figure majeure du rock américain des années 1960-1970."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et compositeur américain est célèbre pour « Piano Man » ?",
+    "a": "Billy Joel",
+    "o": [
+      "Elton John",
+      "Bruce Springsteen",
+      "Barry Manilow"
+    ],
+    "e": "Sortie en 1973."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chanteur et pianiste américain est célèbre pour « Imagine » et « Jealous Guy » après l’aventure des Beatles ?",
+    "a": "John Lennon",
+    "o": [
+      "Paul McCartney",
+      "George Harrison",
+      "Ringo Starr"
+    ],
+    "e": "« Imagine » est sortie en 1971."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel ancien membre des Beatles a fondé le groupe Wings et chanté « Band on the Run » et « Live and Let Die » ?",
+    "a": "Paul McCartney",
+    "o": [
+      "John Lennon",
+      "George Harrison",
+      "Ringo Starr"
+    ],
+    "e": "L’un des auteurs-compositeurs les plus prolifiques de l’histoire de la pop."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel guitariste des Beatles a composé « Something » et « Here Comes the Sun » ?",
+    "a": "George Harrison",
+    "o": [
+      "John Lennon",
+      "Paul McCartney",
+      "Ringo Starr"
+    ],
+    "e": "« Here Comes the Sun » figure sur l’album « Abbey Road » (1969)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel batteur des Beatles a chanté « With a Little Help from My Friends » (version studio) et « Octopus’s Garden » ?",
+    "a": "Ringo Starr",
+    "o": [
+      "John Lennon",
+      "Paul McCartney",
+      "George Harrison"
+    ],
+    "e": "Il a également mené une carrière solo et joué au cinéma."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français du XXe siècle a écrit « Trois Petites Liturgies de la Présence » et le « Quatuor pour la fin du temps » ?",
+    "a": "Olivier Messiaen",
+    "o": [
+      "Pierre Boulez",
+      "Henri Dutilleux",
+      "Maurice Duruflé"
+    ],
+    "e": "Compositeur, organiste et ornithologue français majeur du XXe siècle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français du XXe siècle est célèbre pour son « Concerto pour la main gauche » (pour le pianiste Paul Wittgenstein) ?",
+    "a": "Maurice Ravel",
+    "o": [
+      "Claude Debussy",
+      "Camille Saint-Saëns",
+      "Francis Poulenc"
+    ],
+    "e": "Composé entre 1929 et 1931 après que Wittgenstein eut perdu le bras droit durant la Première Guerre mondiale."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur espagnol du début du XXe siècle a écrit « Nuits dans les jardins d’Espagne » et le ballet « L’Amour sorcier » ?",
+    "a": "Manuel de Falla",
+    "o": [
+      "Isaac Albéniz",
+      "Enrique Granados",
+      "Joaquín Rodrigo"
+    ],
+    "e": "Figure majeure de la musique classique espagnole."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur russe du XIXe siècle a composé le poème symphonique « Shéhérazade » ?",
+    "a": "Nikolaï Rimski-Korsakov",
+    "o": [
+      "Piotr Ilitch Tchaïkovski",
+      "Modeste Moussorgski",
+      "Alexandre Borodine"
+    ],
+    "e": "Inspiré des « Mille et Une Nuits »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur russe du XIXe siècle, également chimiste, a écrit l’opéra « Le Prince Igor » et des quatuors à cordes ?",
+    "a": "Alexandre Borodine",
+    "o": [
+      "Nikolaï Rimski-Korsakov",
+      "Mili Balakirev",
+      "César Cui"
+    ],
+    "e": "Membre du « Groupe des Cinq »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur français du XIXe siècle est l’auteur de la célèbre « Danse macabre » ?",
+    "a": "Camille Saint-Saëns",
+    "o": [
+      "Hector Berlioz",
+      "César Franck",
+      "Gabriel Fauré"
+    ],
+    "e": "Composée en 1874, mettant en vedette l’accordé ou le violon solo avec sourdine."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur allemand du XIXe siècle est l’auteur des « Danses hongroises » n° 1 à 21 ?",
+    "a": "Johannes Brahms",
+    "o": [
+      "Franz Liszt",
+      "Robert Schumann",
+      "Ludwig van Beethoven"
+    ],
+    "e": "La n° 5 en fa dièse mineur est particulièrement célèbre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel compositeur allemand de la période romantique (1810-1856) a écrit « Scènes d’enfants » (« Kinderszenen ») avec la pièce « Rêverie » (« Träumerei ») ?",
+    "a": "Robert Schumann",
+    "o": [
+      "Frédéric Chopin",
+      "Johannes Brahms",
+      "Franz Liszt"
+    ],
+    "e": "Époux de la pianiste et compositrice Clara Schumann."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à vent en bois à anche double et au timbre mélancolique est plus grand et plus grave que le hautbois ?",
+    "a": "Le cor anglais",
+    "o": [
+      "La flûte traversière",
+      "La clarinette basse",
+      "Le piccolo"
+    ],
+    "e": "Malgré son nom, il n’est ni un cor ni anglais."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle petite flûte traversière sonne une octave plus haut que la flûte traversière standard dans l’orchestre ?",
+    "a": "Le piccolo (petite flûte)",
+    "o": [
+      "Le basson",
+      "Le tuba",
+      "L’alto"
+    ],
+    "e": "Son timbre perçant ressort aisément au sommet de l’orchestre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à cordes pincées d’origine hawaïenne possède généralement quatre cordes et un petit format ?",
+    "a": "Le ukulélé",
+    "o": [
+      "La guitare électrique",
+      "Le clavecin",
+      "La contrebasse"
+    ],
+    "e": "Originaire d’Hawaï à la fin du XIXe siècle à partir d’instruments portugais."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à cordes pincées très présent dans la musique country et bluegrass possède souvent une peau tendue sur un cadre circulaire ?",
+    "a": "Le banjo",
+    "o": [
+      "Le violoncelle",
+      "La harpe",
+      "Le xylophone"
+    ],
+    "e": "Souvent joué en picking (arpèges rapides)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument à clavier à cordes pincées ou frappées ressemble à un petit piano droit mais produit un son cristallin grâce à des lames métalliques (comme dans « La Danse de la fée Dragée ») ?",
+    "a": "Le célesta",
+    "o": [
+      "L’accordéon",
+      "L’harmonica",
+      "Le tuba"
+    ],
+    "e": "Inventé par Auguste Mustel à Paris en 1886."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument à percussion de batterie se frappe avec les baguettes et est doté d’un timbre métallique tendu sous sa peau inférieure ?",
+    "a": "La caisse claire",
+    "o": [
+      "Le triangle",
+      "Le xylophone",
+      "Le diapason"
+    ],
+    "e": "Elle produit un son sec et claquant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel élément de la batterie est frappé avec une pédale au pied pour produire un son grave et puissant ?",
+    "a": "La grosse caisse",
+    "o": [
+      "La caisse claire",
+      "Le charleston",
+      "La cymbale ride"
+    ],
+    "e": "Elle marque souvent les temps forts avec la caisse claire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel ensemble de deux cymbales actionnées par une pédale au pied est indispensable dans une batterie moderne ?",
+    "a": "Le charleston (hi-hat)",
+    "o": [
+      "Le gong",
+      "Le marimba",
+      "Le glockenspiel"
+    ],
+    "e": "Permet de jouer fermé, ouvert ou en le faisant claquer au pied."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument de percussion idiophone composé de lames métalliques (souvent en acier) produit un son clair et brillant ?",
+    "a": "Le glockenspiel (ou métallophone)",
+    "o": [
+      "Le timbale",
+      "La caisse claire",
+      "Le basson"
+    ],
+    "e": "Les lames sont généralement en métal, contrairement au xylophone en bois."
+  },
+  {
+    "d": "difficile",
+    "q": "Quels instruments de percussion accordables à peau (souvent en cuivre) sont joués par paires ou en groupe dans l’orchestre symphonique ?",
+    "a": "Les timbales (d’orchestre)",
+    "o": [
+      "Les maracas",
+      "Les castagnettes",
+      "Les claves"
+    ],
+    "e": "Elles peuvent être accordées sur des notes précises."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne en musique une section de deux mesures ou l’indication chiffrée au début d’une portée (ex. 3/4 ou 4/4) ?",
+    "a": "La mesure (ou chiffrage de mesure)",
+    "o": [
+      "La nuance",
+      "La portée",
+      "L’archet"
+    ],
+    "e": "Le chiffre du haut indique le nombre de temps par mesure et celui du bas la figure de note qui sert d’unité."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on l’ensemble des cinq lignes et quatre interlignes sur lesquels on écrit les notes de musique ?",
+    "a": "La portée",
+    "o": [
+      "La clé",
+      "La mesure",
+      "La nuance"
+    ],
+    "e": "La hauteur d’une note dépend de sa position sur la portée et de la clé utilisée."
+  },
+  {
+    "d": "facile",
+    "q": "Quel symbole placé au début de la portée indique notamment la position de la note Sol ?",
+    "a": "La clé de sol",
+    "o": [
+      "Le bécarre",
+      "Le point d’orgue",
+      "La liaison"
+    ],
+    "e": "La clé de fa indique quant à elle la position de la note Fa."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel symbole placé au début de la portée indique la position de la note Fa (souvent utilisé pour la main gauche au piano ou le violoncelle) ?",
+    "a": "La clé de fa",
+    "o": [
+      "La clé de sol",
+      "Le dièse",
+      "Le bémol"
+    ],
+    "e": "Permet d’éviter de nombreuses lignes supplémentaires pour les notes graves."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme musical désigne le niveau d’intensité sonore (fort ou doux), comme « piano » (doux) ou « forte » (fort) ?",
+    "a": "La nuance",
+    "o": [
+      "Le tempo",
+      "L’armure",
+      "La mesure"
+    ],
+    "e": "« Pianissimo » (pp) signifie très doux et « fortissimo » (ff) très fort."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie l’indication italienne « piano » (p) lorsqu’elle désigne une nuance d’intensité et non l’instrument ?",
+    "a": "Doucement (faible intensité sonore)",
+    "o": [
+      "Très vite",
+      "En piquant les cordes",
+      "À pleine voix"
+    ],
+    "e": "À l’origine, l’instrument s’appelait « pianoforte » car il pouvait jouer « piano » (doux) et « forte » (fort)."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie l’indication italienne « forte » (f) lorsqu’elle désigne une nuance d’intensité ?",
+    "a": "Fort (forte intensité sonore)",
+    "o": [
+      "Doucement",
+      "Lentement",
+      "Sans accompagnement"
+    ],
+    "e": "Souvent notée « f » sur la partition."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre festival français de musiques actuelles et de découverte se tient chaque printemps dans le Cher ?",
+    "a": "Le Printemps de Bourges",
+    "o": [
+      "Les Vieilles Charrues",
+      "Rock en Seine",
+      "Jazz in Marciac"
+    ],
+    "e": "Créé en 1977."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre festival français de jazz se tient chaque été dans le Gers ?",
+    "a": "Jazz in Marciac",
+    "o": [
+      "Les Francofolies",
+      "Le Hellfest",
+      "Les Eurockéennes"
+    ],
+    "e": "Il a accueilli de grands noms du jazz international."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre festival français de découvertes musicales émergentes se tient chaque automne en Bretagne ?",
+    "a": "Les Trans Musicales (Rennes)",
+    "o": [
+      "Le Printemps de Bourges",
+      "Les Chorégies d’Orange",
+      "Rock en Seine"
+    ],
+    "e": "Créé en 1979 à Rennes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chanteur et pianiste américain est célèbre pour la chanson « Georgia on My Mind » ?",
+    "a": "Ray Charles",
+    "o": [
+      "Stevie Wonder",
+      "Louis Armstrong",
+      "Elton John"
+    ],
+    "e": "« Georgia on My Mind » est devenue la chanson officielle de l’État de Géorgie en 1979."
+  }
+]
