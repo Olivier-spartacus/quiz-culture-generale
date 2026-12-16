@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quel est l’accord du participe passé dans : « Les lettres qu’elle a ___ sont sur la table. » ?",
+    "a": "écrites",
+    "o": [
+      "écrit",
+      "écrite",
+      "écrits"
+    ],
+    "e": "Accord avec le COD antéposé « lettres » (féminin pluriel)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’accord du participe passé dans : « Elles se sont ___ bonjour dès leur arrivée. » ?",
+    "a": "dit",
+    "o": [
+      "dites",
+      "dits",
+      "dite"
+    ],
+    "e": "Dans « se dire bonjour », « se » est COI et « bonjour » est COD : invariable."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’accord dans : « Les fleurs qu’elle a arrosées ont ___ vite. » ?",
+    "a": "poussé",
+    "o": [
+      "poussées",
+      "poussés",
+      "poussée"
+    ],
+    "e": "« Ont poussé » n’a pas de COD antéposé : invariable."
+  },
+  {
+    "d": "facile",
+    "q": "Comment écrit-on « vingt » dans « quatre-vingts » lorsqu’il n’est suivi d’aucun autre numéral ?",
+    "a": "quatre-vingts",
+    "o": [
+      "quatre-vingt",
+      "quatre-vingt-s",
+      "quatre-vingt-es"
+    ],
+    "e": "« Vingt » prend un -s lorsqu’il est multiplié et termine le nombre."
+  },
+  {
+    "d": "facile",
+    "q": "Comment écrit-on « cent » dans « trois cents » lorsqu’il n’est suivi d’aucun autre chiffre ?",
+    "a": "trois cents",
+    "o": [
+      "trois cent",
+      "trois cent-s",
+      "trois centes"
+    ],
+    "e": "« Cent » prend un -s lorsqu’il est multiplié et termine le nombre."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle graphie signifie « plus » ou « encore plus » dans « parlez ___ » ?",
+    "a": "davantage",
+    "o": [
+      "d’avantage",
+      "davantâge",
+      "d’avantages"
+    ],
+    "e": "« Davantage » en un seul mot est un adverbe signifiant « plus »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la bonne graphie dans : « ___ est venu te voir cet après-midi. » ?",
+    "a": "Quelqu’un",
+    "o": [
+      "Quelque un",
+      "Quelqu’uns",
+      "Quelque’un"
+    ],
+    "e": "« Quelqu’un » s’écrit avec une apostrophe entre « quelqu’ » et « un »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la bonne graphie dans : « ___ que soient vos choix, assumez-les. » ?",
+    "a": "Quels",
+    "o": [
+      "Quel",
+      "Quelle",
+      "Quelles"
+    ],
+    "e": "Accorde avec « vos choix » (masculin pluriel)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la bonne graphie dans : « ___ qu’il pleuve, nous irons nous promener. » ?",
+    "a": "Quoi que",
+    "o": [
+      "Quoique",
+      "Quoiqu’",
+      "Quoi qu’"
+    ],
+    "e": "« Quoi que » en deux mots signifie « quelle que soit la chose que »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la bonne graphie signifiant « bien que » dans : « ___ il fasse froid, il sort sans manteau. » ?",
+    "a": "Quoiqu’",
+    "o": [
+      "Quoi qu’",
+      "Quoique’",
+      "Quoi que’"
+    ],
+    "e": "« Quoique » signifie « bien que » et s’écrit en un seul mot."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le pluriel régulier du nom « cheval » ?",
+    "a": "des chevaux",
+    "o": [
+      "des chevals",
+      "des chevaus",
+      "des chevales"
+    ],
+    "e": "Les noms en -al forment généralement leur pluriel en -aux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le pluriel du nom « bijou » ?",
+    "a": "des bijoux",
+    "o": [
+      "des bijous",
+      "des bijouxes",
+      "des bijousses"
+    ],
+    "e": "Prend un -x au pluriel."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le pluriel du nom « travail » ?",
+    "a": "des travaux",
+    "o": [
+      "des travails",
+      "des travaus",
+      "des travailles"
+    ],
+    "e": "Pluriel en -aux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « actif » ?",
+    "a": "active",
+    "o": [
+      "actife",
+      "actieve",
+      "actisse"
+    ],
+    "e": "Féminin en -ive."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « joyeux » ?",
+    "a": "joyeuse",
+    "o": [
+      "joyeuxe",
+      "joyeuses",
+      "joyeuseuse"
+    ],
+    "e": "Féminin en -euse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est l’accord dans : « La chanson qu’elle a entendu chanter était belle. » ?",
+    "a": "entendu",
+    "o": [
+      "entendue",
+      "entendus",
+      "entendues"
+    ],
+    "e": "« Chanson » ne fait pas l’action de chanter : invariable."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est l’accord dans : « La cantatrice qu’elle a entendue chanter avait une voix superbe. » ?",
+    "a": "entendue",
+    "o": [
+      "entendu",
+      "entendus",
+      "entendues"
+    ],
+    "e": "« Cantatrice » fait l’action de chanter : accord au féminin singulier."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mode verbal s’emploie après « bien que » ou « quoique » en français standard ?",
+    "a": "Le subjonctif",
+    "o": [
+      "L’indicatif",
+      "Le conditionnel",
+      "L’impératif"
+    ],
+    "e": "Suivi du subjonctif."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mode verbal s’emploie généralement après « après que » en français normatif ?",
+    "a": "L’indicatif",
+    "o": [
+      "Le subjonctif",
+      "L’impératif",
+      "Le gérondif"
+    ],
+    "e": "En français normatif, « après que » est suivi de l’indicatif."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle conjugaison correspond à « aller » à la 1re personne du singulier du futur simple ?",
+    "a": "j’irai",
+    "o": [
+      "j’irais",
+      "j’irai-je",
+      "j’irait"
+    ],
+    "e": "Futur simple en -ai."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle conjugaison correspond à « aller » au conditionnel présent (1re personne du singulier) ?",
+    "a": "j’irais",
+    "o": [
+      "j’irai",
+      "j’allais",
+      "j’allai"
+    ],
+    "e": "Conditionnel présent en -ais."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment écrit-on « leur » dans : « Je ___ ai donné rendez-vous. » ?",
+    "a": "leur",
+    "o": [
+      "leurs",
+      "leurre",
+      "leurres"
+    ],
+    "e": "Pronom personnel COI (« à eux »), invariable."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment écrit-on « leur » dans : « Les élèves ont apporté ___ cahiers. » ?",
+    "a": "leurs",
+    "o": [
+      "leur",
+      "leurre",
+      "leurres"
+    ],
+    "e": "Déterminant possessif pluriel : prend un -s."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans « Ils se sont souri », quel est l’accord de « souri » ?",
+    "a": "souri",
+    "o": [
+      "souris",
+      "souries",
+      "souriant"
+    ],
+    "e": "« Sourire » est intransitif : participe passé invariable."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans « Elles se sont lavé les mains », quel est l’accord de « lavé » ?",
+    "a": "lavé",
+    "o": [
+      "lavées",
+      "lavés",
+      "lavée"
+    ],
+    "e": "COD « les mains » placé après le verbe : invariable."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans « Les mains qu’elles se sont lavées étaient propres », quel est l’accord de « lavées » ?",
+    "a": "lavées",
+    "o": [
+      "lavé",
+      "lavés",
+      "lavée"
+    ],
+    "e": "COD « les mains » (féminin pluriel) placé avant le verbe : accord."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle graphie convient dans : « ___ le monde est prêt. » ?",
+    "a": "Tout",
+    "o": [
+      "Tous",
+      "Toute",
+      "Toutes"
+    ],
+    "e": "Groupe nominal masculin singulier."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle graphie convient dans : « ___ la ville était en fête. » ?",
+    "a": "Toute",
+    "o": [
+      "Tout",
+      "Tous",
+      "Toutes"
+    ],
+    "e": "Groupe nominal féminin singulier."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle graphie convient dans : « Ils sont ___ surpris. » (sens : tout à fait) ?",
+    "a": "tout",
+    "o": [
+      "tous",
+      "toute",
+      "toutes"
+    ],
+    "e": "Adverbe invariable devant adjectif masculin commençant par consonne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle graphie convient dans : « Elles sont ___ surprises. » (sens : tout à fait) ?",
+    "a": "toutes",
+    "o": [
+      "tout",
+      "tous",
+      "toute"
+    ],
+    "e": "Accord de l’adverbe devant adjectif féminin commençant par consonne."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans « Les fruits que j’ai vu cueillir étaient mûrs », pourquoi « vu » est-il invariable ?",
+    "a": "Les fruits subissent l’action de cueillir",
+    "o": [
+      "Le verbe voir est toujours invariable",
+      "Fruits est singulier",
+      "Cueillir est participe présent"
+    ],
+    "e": "Le COD antéposé ne fait pas l’action de l’infinitif."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans « Les enfants que j’ai vus courir dans le parc riaient », pourquoi « vus » s’accorde-t-il ?",
+    "a": "Les enfants font l’action de courir",
+    "o": [
+      "Courir est transitif direct",
+      "Le sujet est féminin",
+      "Auxiliaire être"
+    ],
+    "e": "« Les enfants » accomplissent l’action de courir."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « vaincre » à la 3e personne du singulier ?",
+    "a": "il vainquit",
+    "o": [
+      "il vainqua",
+      "il vaincut",
+      "il vainquisse"
+    ],
+    "e": "Passé simple : il vainquit."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « coudre » à la 3e personne du singulier ?",
+    "a": "il cousit",
+    "o": [
+      "il cousa",
+      "il cousut",
+      "il cousisse"
+    ],
+    "e": "Passé simple : il cousit."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le participe passé masculin du verbe « absoudre » ?",
+    "a": "absous",
+    "o": [
+      "absoulu",
+      "absoudé",
+      "absou"
+    ],
+    "e": "Masculin : absous ; féminin : absoute."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le pluriel de « un timbre-poste » ?",
+    "a": "des timbres-poste",
+    "o": [
+      "des timbre-postes",
+      "des timbres-postes",
+      "des timbre-poste"
+    ],
+    "e": "« Timbre » prend -s, « poste » reste invariable."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le pluriel de « un gratte-ciel » ?",
+    "a": "des gratte-ciel",
+    "o": [
+      "des grattes-ciel",
+      "des gratte-ciels",
+      "des grattes-ciels"
+    ],
+    "e": "« Gratte » et « ciel » restent invariables ici."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le pluriel traditionnel de « un essuie-glace » ?",
+    "a": "des essuie-glace",
+    "o": [
+      "des essuies-glace",
+      "des essuies-glaces",
+      "des essuie-glacez"
+    ],
+    "e": "Pluriel traditionnel : des essuie-glace."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel temps du subjonctif figure dans : « Je doute qu’il ait déjà terminé ce travail. » ?",
+    "a": "Le subjonctif passé",
+    "o": [
+      "Le subjonctif présent",
+      "L’imparfait de l’indicatif",
+      "Le conditionnel passé"
+    ],
+    "e": "Subjonctif passé = auxiliaire au subjonctif présent + participe passé."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans « Il faudrait qu’il vînt », à quel temps et mode est conjugué « vînt » ?",
+    "a": "L’imparfait du subjonctif",
+    "o": [
+      "Le passé simple",
+      "Le subjonctif présent",
+      "Le conditionnel présent"
+    ],
+    "e": "Imparfait du subjonctif."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la fonction de « à Léa » dans : « Paul offre un livre à Léa. » ?",
+    "a": "Complément d’objet indirect (COI)",
+    "o": [
+      "Complément d’objet direct (COD)",
+      "Sujet inversé",
+      "Attribut du sujet"
+    ],
+    "e": "Répond à « à qui ? »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la nature du mot « rapidement » dans « Il court rapidement » ?",
+    "a": "Un adverbe",
+    "o": [
+      "Un adjectif qualificatif",
+      "Une préposition",
+      "Une conjonction de coordination"
+    ],
+    "e": "Adverbe de manière invariable."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la nature du mot « mais » dans « Je veux venir, mais je suis fatigué » ?",
+    "a": "Une conjonction de coordination",
+    "o": [
+      "Une préposition",
+      "Un adverbe",
+      "Un pronom relatif"
+    ],
+    "e": "Conjonction de coordination."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la nature de « parce que » dans « Je reste parce qu’il pleut » ?",
+    "a": "Une locution conjonctive de subordination",
+    "o": [
+      "Une conjonction de coordination",
+      "Un pronom démonstratif",
+      "Une interjection"
+    ],
+    "e": "Introduit une subordonnée de cause."
+  },
+  {
+    "d": "facile",
+    "q": "Quel signe termine une phrase exprimant une vive émotion ou un ordre ?",
+    "a": "Le point d’exclamation (!)",
+    "o": [
+      "Le point d’interrogation (?)",
+      "Les deux-points (:)",
+      "Le point-virgule (;)"
+    ],
+    "e": "Ponctuation exclamative ou injonctive."
+  },
+  {
+    "d": "facile",
+    "q": "Quel signe introduit souvent une énumération ou une explication ?",
+    "a": "Les deux-points (:)",
+    "o": [
+      "La virgule (,)",
+      "Le point-virgule (;)",
+      "Les points de suspension (...)"
+    ],
+    "e": "Annonce une précision ou citation."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel signe sépare deux propositions indépendantes liées par le sens sans conjonction ?",
+    "a": "Le point-virgule (;)",
+    "o": [
+      "Les deux-points (:)",
+      "Le tiret court (-)",
+      "L’apostrophe (’)"
+    ],
+    "e": "Séparation avec lien logique."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on deux mots de même prononciation mais de sens différent ?",
+    "a": "Des homophones",
+    "o": [
+      "Des synonymes",
+      "Des antonymes",
+      "Des paronymes"
+    ],
+    "e": "Même prononciation, sens différent."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on deux mots de sens opposé ?",
+    "a": "Des antonymes",
+    "o": [
+      "Des synonymes",
+      "Des homophones",
+      "Des paronymes"
+    ],
+    "e": "Sens contraires."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on deux mots proches par la forme ou le son mais de sens différent ?",
+    "a": "Des paronymes",
+    "o": [
+      "Des synonymes parfaits",
+      "Des homonymes parfaits",
+      "Des néologismes"
+    ],
+    "e": "Proximité formelle ou phonétique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain français a écrit « Les Misérables » et « Notre-Dame de Paris » ?",
+    "a": "Victor Hugo",
+    "o": [
+      "Émile Zola",
+      "Gustave Flaubert",
+      "Honoré de Balzac"
+    ],
+    "e": "Écrivain romantique du XIXe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain français a écrit « Le Petit Prince » ?",
+    "a": "Antoine de Saint-Exupéry",
+    "o": [
+      "Albert Camus",
+      "Jules Verne",
+      "Marcel Proust"
+    ],
+    "e": "Récit publié en 1943."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain français a écrit « Vingt Mille Lieues sous les mers » ?",
+    "a": "Jules Verne",
+    "o": [
+      "Alexandre Dumas",
+      "Guy de Maupassant",
+      "Alphonse Daudet"
+    ],
+    "e": "Roman d’aventure scientifique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain français a écrit « Les Trois Mousquetaires » ?",
+    "a": "Alexandre Dumas",
+    "o": [
+      "Victor Hugo",
+      "Stendhal",
+      "Prosper Mérimée"
+    ],
+    "e": "Roman historique du XIXe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel dramaturge français a écrit « L’Avare » et « Le Malade imaginaire » ?",
+    "a": "Molière",
+    "o": [
+      "Jean Racine",
+      "Pierre Corneille",
+      "Beaumarchais"
+    ],
+    "e": "Comédie classique du XVIIe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain français a écrit « Madame Bovary » ?",
+    "a": "Gustave Flaubert",
+    "o": [
+      "Émile Zola",
+      "Honoré de Balzac",
+      "Guy de Maupassant"
+    ],
+    "e": "Roman publié en 1857."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain français a écrit « Germinal » et « L’Assommoir » ?",
+    "a": "Émile Zola",
+    "o": [
+      "Gustave Flaubert",
+      "Guy de Maupassant",
+      "Joris-Karl Huysmans"
+    ],
+    "e": "Cycle des Rougon-Macquart."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain français est célèbre pour les nouvelles « Boule de Suif » et « La Parure » ?",
+    "a": "Guy de Maupassant",
+    "o": [
+      "Alphonse Daudet",
+      "Honoré de Balzac",
+      "Gustave Flaubert"
+    ],
+    "e": "Nouvelles du XIXe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain français a écrit « L’Étranger » et « La Peste » ?",
+    "a": "Albert Camus",
+    "o": [
+      "Jean-Paul Sartre",
+      "André Malraux",
+      "Simone de Beauvoir"
+    ],
+    "e": "Prix Nobel de littérature 1957."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain français a écrit « À la recherche du temps perdu » ?",
+    "a": "Marcel Proust",
+    "o": [
+      "André Gide",
+      "Paul Valéry",
+      "Louis-Ferdinand Céline"
+    ],
+    "e": "Cycle romanesque majeur."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel écrivain français a écrit « La Comédie humaine » ?",
+    "a": "Honoré de Balzac",
+    "o": [
+      "Stendhal",
+      "Victor Hugo",
+      "Gustave Flaubert"
+    ],
+    "e": "Ensemble romanesque du XIXe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel écrivain français a écrit « Le Rouge et le Noir » ?",
+    "a": "Stendhal",
+    "o": [
+      "Honoré de Balzac",
+      "Émile Zola",
+      "Gustave Flaubert"
+    ],
+    "e": "Roman publié en 1830."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel dramaturge français a écrit « Phèdre » ?",
+    "a": "Jean Racine",
+    "o": [
+      "Pierre Corneille",
+      "Molière",
+      "Rotrou"
+    ],
+    "e": "Tragédie classique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel dramaturge français a écrit « Le Cid » ?",
+    "a": "Pierre Corneille",
+    "o": [
+      "Jean Racine",
+      "Molière",
+      "Marivaux"
+    ],
+    "e": "Pièce du XVIIe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel auteur dramatique a écrit « Le Mariage de Figaro » ?",
+    "a": "Beaumarchais",
+    "o": [
+      "Marivaux",
+      "Voltaire",
+      "Diderot"
+    ],
+    "e": "Pièce créée en 1784."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel auteur dramatique a écrit « Le Jeu de l’amour et du hasard » ?",
+    "a": "Marivaux",
+    "o": [
+      "Beaumarchais",
+      "Molière",
+      "Jean Racine"
+    ],
+    "e": "Comédie du XVIIIe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poète français a écrit « Les Fleurs du mal » ?",
+    "a": "Charles Baudelaire",
+    "o": [
+      "Arthur Rimbaud",
+      "Paul Verlaine",
+      "Stéphane Mallarmé"
+    ],
+    "e": "Recueil publié en 1857."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poète français a écrit « Une saison en enfer » ?",
+    "a": "Arthur Rimbaud",
+    "o": [
+      "Paul Verlaine",
+      "Charles Baudelaire",
+      "Guillaume Apollinaire"
+    ],
+    "e": "Poète du XIXe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poète français a écrit « Romances sans paroles » ?",
+    "a": "Paul Verlaine",
+    "o": [
+      "Arthur Rimbaud",
+      "Charles Baudelaire",
+      "Alfred de Musset"
+    ],
+    "e": "Poète du XIXe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poète français a écrit « Alcools » ?",
+    "a": "Guillaume Apollinaire",
+    "o": [
+      "Paul Éluard",
+      "Louis Aragon",
+      "Jacques Prévert"
+    ],
+    "e": "Recueil publié en 1913."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poète français a écrit « Paroles » ?",
+    "a": "Jacques Prévert",
+    "o": [
+      "Paul Éluard",
+      "René Char",
+      "Henri Michaux"
+    ],
+    "e": "Recueil publié en 1946."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poète français a écrit « Capitale de la douleur » ?",
+    "a": "Paul Éluard",
+    "o": [
+      "Jacques Prévert",
+      "Robert Desnos",
+      "Francis Ponge"
+    ],
+    "e": "Poète du XXe siècle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel philosophe des Lumières a dirigé l’« Encyclopédie » avec d’Alembert ?",
+    "a": "Denis Diderot",
+    "o": [
+      "Voltaire",
+      "Jean-Jacques Rousseau",
+      "Montesquieu"
+    ],
+    "e": "Philosophe des Lumières."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel philosophe et écrivain a écrit « Du contrat social » ?",
+    "a": "Jean-Jacques Rousseau",
+    "o": [
+      "Voltaire",
+      "Denis Diderot",
+      "Montesquieu"
+    ],
+    "e": "Ouvrage de 1762."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel penseur des Lumières a publié « De l’esprit des lois » ?",
+    "a": "Montesquieu",
+    "o": [
+      "Voltaire",
+      "Jean-Jacques Rousseau",
+      "Condorcet"
+    ],
+    "e": "Ouvrage de 1748."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel écrivain français a écrit « Voyage au bout de la nuit » ?",
+    "a": "Louis-Ferdinand Céline",
+    "o": [
+      "Georges Bernanos",
+      "François Mauriac",
+      "Julien Gracq"
+    ],
+    "e": "Roman publié en 1932."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel écrivain français a écrit « Le Rivage des Syrtes » ?",
+    "a": "Julien Gracq",
+    "o": [
+      "Michel Tournier",
+      "Patrick Modiano",
+      "J. M. G. Le Clézio"
+    ],
+    "e": "Roman du XXe siècle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel écrivain français, prix Nobel 2014, a écrit « Rue des Boutiques Obscures » ?",
+    "a": "Patrick Modiano",
+    "o": [
+      "Jean-Marie Gustave Le Clézio",
+      "Annie Ernaux",
+      "Michel Houellebecq"
+    ],
+    "e": "Prix Nobel 2014."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle écrivaine française, prix Nobel 2022, a écrit « La Place » ?",
+    "a": "Annie Ernaux",
+    "o": [
+      "Marguerite Yourcenar",
+      "Marguerite Duras",
+      "Françoise Sagan"
+    ],
+    "e": "Prix Nobel 2022."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle écrivaine française a écrit « Mémoires d’Hadrien » ?",
+    "a": "Marguerite Yourcenar",
+    "o": [
+      "Simone de Beauvoir",
+      "Colette",
+      "George Sand"
+    ],
+    "e": "Première femme élue à l’Académie française."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle romancière française du XIXe siècle a écrit « La Mare au Diable » ?",
+    "a": "George Sand",
+    "o": [
+      "Colette",
+      "Marguerite Duras",
+      "Madame de Staël"
+    ],
+    "e": "Écrivaine du XIXe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle écrivaine française du XXe siècle a écrit « Le Blé en herbe » ?",
+    "a": "Colette",
+    "o": [
+      "George Sand",
+      "Françoise Sagan",
+      "Nathalie Sarraute"
+    ],
+    "e": "Écrivaine du XXe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain anglais a écrit « Roméo et Juliette » et « Hamlet » ?",
+    "a": "William Shakespeare",
+    "o": [
+      "Charles Dickens",
+      "Oscar Wilde",
+      "George Orwell"
+    ],
+    "e": "Dramaturge élisabéthain."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain anglais a écrit « Oliver Twist » ?",
+    "a": "Charles Dickens",
+    "o": [
+      "Thomas Hardy",
+      "Rudyard Kipling",
+      "H. G. Wells"
+    ],
+    "e": "Romancier victorien."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain britannique a écrit « 1984 » ?",
+    "a": "George Orwell",
+    "o": [
+      "Aldous Huxley",
+      "Ray Bradbury",
+      "William Golding"
+    ],
+    "e": "Roman dystopique de 1949."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain irlandais a écrit « Le Portrait de Dorian Gray » ?",
+    "a": "Oscar Wilde",
+    "o": [
+      "James Joyce",
+      "Samuel Beckett",
+      "Jonathan Swift"
+    ],
+    "e": "Roman du XIXe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écrivain espagnol a écrit « Don Quichotte » ?",
+    "a": "Miguel de Cervantes",
+    "o": [
+      "Federico García Lorca",
+      "Gabriel García Márquez",
+      "Jorge Luis Borges"
+    ],
+    "e": "Roman espagnol classique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel écrivain colombien a écrit « Cent Ans de solitude » ?",
+    "a": "Gabriel García Márquez",
+    "o": [
+      "Jorge Luis Borges",
+      "Mario Vargas Llosa",
+      "Julio Cortázar"
+    ],
+    "e": "Prix Nobel 1982."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel écrivain argentin a écrit « Fictions » ?",
+    "a": "Jorge Luis Borges",
+    "o": [
+      "Gabriel García Márquez",
+      "Octavio Paz",
+      "Pablo Neruda"
+    ],
+    "e": "Recueil de nouvelles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel écrivain russe a écrit « Guerre et Paix » ?",
+    "a": "Léon Tolstoï",
+    "o": [
+      "Fiodor Dostoïevski",
+      "Anton Tchekhov",
+      "Ivan Tourgueniev"
+    ],
+    "e": "Roman russe du XIXe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel écrivain russe a écrit « Crime et Châtiment » ?",
+    "a": "Fiodor Dostoïevski",
+    "o": [
+      "Léon Tolstoï",
+      "Nikolaï Gogol",
+      "Mikhaïl Boulgakov"
+    ],
+    "e": "Roman russe de 1866."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel écrivain a écrit la nouvelle « La Métamorphose » ?",
+    "a": "Franz Kafka",
+    "o": [
+      "Milan Kundera",
+      "Thomas Mann",
+      "Robert Musil"
+    ],
+    "e": "Nouvelle de 1915."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel dramaturge a écrit « En attendant Godot » ?",
+    "a": "Samuel Beckett",
+    "o": [
+      "Eugène Ionesco",
+      "Jean Genet",
+      "Arthur Adamov"
+    ],
+    "e": "Théâtre de l’absurde."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel dramaturge a écrit « La Cantatrice chauve » ?",
+    "a": "Eugène Ionesco",
+    "o": [
+      "Samuel Beckett",
+      "Jean Genet",
+      "Arthur Adamov"
+    ],
+    "e": "Pièce créée en 1950."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel écrivain britannique a écrit « Le Seigneur des anneaux » ?",
+    "a": "J. R. R. Tolkien",
+    "o": [
+      "C. S. Lewis",
+      "George R. R. Martin",
+      "Terry Pratchett"
+    ],
+    "e": "Saga de fantasy."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle romancière britannique a créé « Harry Potter » ?",
+    "a": "J. K. Rowling",
+    "o": [
+      "Suzanne Collins",
+      "Philip Pullman",
+      "Agatha Christie"
+    ],
+    "e": "Série de romans."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle romancière britannique a créé Hercule Poirot ?",
+    "a": "Agatha Christie",
+    "o": [
+      "Mary Shelley",
+      "Jane Austen",
+      "Virginia Woolf"
+    ],
+    "e": "Romans policiers."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle romancière anglaise a écrit « Orgueil et Préjugés » ?",
+    "a": "Jane Austen",
+    "o": [
+      "Charlotte Brontë",
+      "Emily Brontë",
+      "George Eliot"
+    ],
+    "e": "Roman de 1813."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle écrivaine anglaise a écrit « Les Hauts de Hurlevent » ?",
+    "a": "Emily Brontë",
+    "o": [
+      "Charlotte Brontë",
+      "Anne Brontë",
+      "Mary Shelley"
+    ],
+    "e": "Roman de 1847."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle écrivaine anglaise a écrit « Frankenstein » ?",
+    "a": "Mary Shelley",
+    "o": [
+      "Jane Austen",
+      "Virginia Woolf",
+      "Daphne du Maurier"
+    ],
+    "e": "Roman de 1818."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle figure de style rapproche deux éléments à l’aide d’un outil comparatif (« comme », « tel ») ?",
+    "a": "La comparaison",
+    "o": [
+      "La métaphore",
+      "L’antithèse",
+      "L’euphémisme"
+    ],
+    "e": "Comparaison explicite."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle figure de style prête des traits humains à un objet, un animal ou une idée ?",
+    "a": "La personnification",
+    "o": [
+      "La litote",
+      "L’hyperbole",
+      "Le chiasme"
+    ],
+    "e": "Attribution de traits humains."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle figure de style exagère l’expression d’une idée ?",
+    "a": "L’hyperbole",
+    "o": [
+      "La litote",
+      "L’euphémisme",
+      "La prétérition"
+    ],
+    "e": "Exagération expressive."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle figure de style atténue une réalité jugée brutale ou triste ?",
+    "a": "L’euphémisme",
+    "o": [
+      "L’hyperbole",
+      "L’anaphore",
+      "La gradation"
+    ],
+    "e": "Atténuation."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle figure de style dit peu pour suggérer beaucoup ?",
+    "a": "La litote",
+    "o": [
+      "L’euphémisme",
+      "L’oxymore",
+      "La synecdoque"
+    ],
+    "e": "Suggestion implicite."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle figure de style associe deux mots contradictoires ?",
+    "a": "L’oxymore",
+    "o": [
+      "L’antithèse",
+      "La comparaison",
+      "L’allitération"
+    ],
+    "e": "Alliance de contraires."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle figure de style oppose deux idées dans une même phrase ?",
+    "a": "L’antithèse",
+    "o": [
+      "L’oxymore",
+      "La périphrase",
+      "La métonymie"
+    ],
+    "e": "Opposition."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle figure de style répète un mot ou groupe en tête de phrases ou vers consécutifs ?",
+    "a": "L’anaphore",
+    "o": [
+      "Le chiasme",
+      "L’euphémisme",
+      "La litote"
+    ],
+    "e": "Répétition en début."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle figure de style croise deux éléments selon une structure AB / BA ?",
+    "a": "Le chiasme",
+    "o": [
+      "L’anaphore",
+      "La périphrase",
+      "L’allitération"
+    ],
+    "e": "Croisement AB/BA."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle figure de style remplace un mot par une expression qui le définit ou l’évoque ?",
+    "a": "La périphrase",
+    "o": [
+      "La litote",
+      "L’oxymore",
+      "La synecdoque"
+    ],
+    "e": "Expression substitutive."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel procédé répète une même consonne ou groupe de consonnes ?",
+    "a": "L’allitération",
+    "o": [
+      "L’assonance",
+      "L’enjambement",
+      "La césure"
+    ],
+    "e": "Répétition consonantique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel procédé répète une même voyelle ou son vocalique ?",
+    "a": "L’assonance",
+    "o": [
+      "L’allitération",
+      "L’oxymore",
+      "L’antiphrase"
+    ],
+    "e": "Répétition vocalique."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de syllabes métriques compte un vers appelé « alexandrin » ?",
+    "a": "12 syllabes",
+    "o": [
+      "8 syllabes",
+      "10 syllabes",
+      "6 syllabes"
+    ],
+    "e": "12 syllabes."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de syllabes métriques compte un « décasyllabe » ?",
+    "a": "10 syllabes",
+    "o": [
+      "8 syllabes",
+      "12 syllabes",
+      "6 syllabes"
+    ],
+    "e": "10 syllabes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle disposition de rimes correspond au schéma AABB ?",
+    "a": "Des rimes suivies",
+    "o": [
+      "Des rimes croisées",
+      "Des rimes embrassées",
+      "Des rimes libres"
+    ],
+    "e": "Schéma AABB."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle disposition de rimes correspond au schéma ABAB ?",
+    "a": "Des rimes croisées",
+    "o": [
+      "Des rimes suivies",
+      "Des rimes embrassées",
+      "Des rimes internes"
+    ],
+    "e": "Schéma ABAB."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle disposition de rimes correspond au schéma ABBA ?",
+    "a": "Des rimes embrassées",
+    "o": [
+      "Des rimes croisées",
+      "Des rimes suivies",
+      "Des rimes pauvres"
+    ],
+    "e": "Schéma ABBA."
+  },
+  {
+    "d": "facile",
+    "q": "Comment écrit-on le pronom démonstratif neutre dans : « ___ est une bonne idée. » ?",
+    "a": "C’est",
+    "o": [
+      "S’est",
+      "Ces",
+      "Ses"
+    ],
+    "e": "« C’est » équivaut à « cela est »."
+  },
+  {
+    "d": "facile",
+    "q": "Comment écrit-on la forme pronominale dans : « Elle ___ trompée d’adresse. » ?",
+    "a": "s’est",
+    "o": [
+      "c’est",
+      "ses",
+      "ces"
+    ],
+    "e": "Verbe pronominal « se tromper »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « premier » ?",
+    "a": "première",
+    "o": [
+      "premier",
+      "premièreu",
+      "premièresse"
+    ],
+    "e": "Féminin de « premier »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « dernier » ?",
+    "a": "dernière",
+    "o": [
+      "dernier",
+      "dernièreu",
+      "dernièresse"
+    ],
+    "e": "Féminin de « dernier »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « léger » ?",
+    "a": "légère",
+    "o": [
+      "léger",
+      "légèreu",
+      "légéresse"
+    ],
+    "e": "Féminin de « léger »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « cher » ?",
+    "a": "chère",
+    "o": [
+      "cher",
+      "chèreu",
+      "chèresse"
+    ],
+    "e": "Féminin de « cher »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « cruel » ?",
+    "a": "cruelle",
+    "o": [
+      "cruele",
+      "cruel",
+      "cruellette"
+    ],
+    "e": "Féminin de « cruel »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « naturel » ?",
+    "a": "naturelle",
+    "o": [
+      "naturele",
+      "naturel",
+      "naturellette"
+    ],
+    "e": "Féminin de « naturel »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « ancien » ?",
+    "a": "ancienne",
+    "o": [
+      "anciene",
+      "ancien",
+      "anciennette"
+    ],
+    "e": "Féminin de « ancien »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « bon » ?",
+    "a": "bonne",
+    "o": [
+      "bone",
+      "bon",
+      "bonnette"
+    ],
+    "e": "Féminin de « bon »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « épais » ?",
+    "a": "épaisse",
+    "o": [
+      "épaise",
+      "épais",
+      "épaissesse"
+    ],
+    "e": "Féminin de « épais »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « gras » ?",
+    "a": "grasse",
+    "o": [
+      "grase",
+      "gras",
+      "grassesse"
+    ],
+    "e": "Féminin de « gras »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « bas » ?",
+    "a": "basse",
+    "o": [
+      "base",
+      "bas",
+      "bassesse"
+    ],
+    "e": "Féminin de « bas »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « haut » ?",
+    "a": "haute",
+    "o": [
+      "hautte",
+      "haut",
+      "hautesse"
+    ],
+    "e": "Féminin de « haut »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « froid » ?",
+    "a": "froide",
+    "o": [
+      "froid",
+      "froidde",
+      "froidesce"
+    ],
+    "e": "Féminin de « froid »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le participe passé du verbe « peindre » ?",
+    "a": "peint",
+    "o": [
+      "peindu",
+      "peintré",
+      "peins"
+    ],
+    "e": "Participe passé de « peindre »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le participe passé du verbe « craindre » ?",
+    "a": "craint",
+    "o": [
+      "craindu",
+      "crainté",
+      "crains"
+    ],
+    "e": "Participe passé de « craindre »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le participe passé du verbe « joindre » ?",
+    "a": "joint",
+    "o": [
+      "joindu",
+      "jointé",
+      "joins"
+    ],
+    "e": "Participe passé de « joindre »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le participe passé du verbe « atteindre » ?",
+    "a": "atteint",
+    "o": [
+      "atteindu",
+      "atteinté",
+      "atteins"
+    ],
+    "e": "Participe passé de « atteindre »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le participe passé du verbe « résoudre » ?",
+    "a": "résolu",
+    "o": [
+      "résousé",
+      "résolvu",
+      "résolué"
+    ],
+    "e": "Participe passé de « résoudre »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « beau » devant un nom féminin singulier ?",
+    "a": "belle",
+    "o": [
+      "beau",
+      "bel",
+      "belles"
+    ],
+    "e": "Féminin : « belle »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « nouveau » devant un nom féminin singulier ?",
+    "a": "nouvelle",
+    "o": [
+      "nouveau",
+      "nouvel",
+      "nouvelles"
+    ],
+    "e": "Féminin : « nouvelle »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « fou » devant un nom féminin singulier ?",
+    "a": "folle",
+    "o": [
+      "fou",
+      "fol",
+      "folles"
+    ],
+    "e": "Féminin : « folle »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « mou » devant un nom féminin singulier ?",
+    "a": "molle",
+    "o": [
+      "mou",
+      "mol",
+      "molles"
+    ],
+    "e": "Féminin : « molle »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le féminin de l’adjectif « vieux » devant un nom féminin singulier ?",
+    "a": "vieille",
+    "o": [
+      "vieux",
+      "vieil",
+      "vieilles"
+    ],
+    "e": "Féminin : « vieille »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le pluriel masculin de l’adjectif « beau » ?",
+    "a": "beaux",
+    "o": [
+      "beaus",
+      "belles",
+      "beauxes"
+    ],
+    "e": "Pluriel masculin : « beaux »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le pluriel masculin de l’adjectif « nouveau » ?",
+    "a": "nouveaux",
+    "o": [
+      "nouveaus",
+      "nouvelles",
+      "nouveauxes"
+    ],
+    "e": "Pluriel masculin : « nouveaux »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le pluriel masculin de l’adjectif « fou » ?",
+    "a": "fous",
+    "o": [
+      "fouxs",
+      "folles",
+      "fouses"
+    ],
+    "e": "Pluriel masculin : « fous »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le pluriel masculin de l’adjectif « mou » ?",
+    "a": "mous",
+    "o": [
+      "mouxs",
+      "molles",
+      "mouses"
+    ],
+    "e": "Pluriel masculin : « mous »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le pluriel masculin de l’adjectif « vieux » ?",
+    "a": "vieux",
+    "o": [
+      "vieulx",
+      "vieilles",
+      "vieuxes"
+    ],
+    "e": "Invariable au masculin pluriel : « vieux »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le subjonctif présent du verbe « être » à la 1re personne du singulier ?",
+    "a": "que je sois",
+    "o": [
+      "que je suis",
+      "que je fusse",
+      "que je serai"
+    ],
+    "e": "Subjonctif présent de « être »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le subjonctif présent du verbe « avoir » à la 1re personne du singulier ?",
+    "a": "que j’aie",
+    "o": [
+      "que j’ai",
+      "que j’eusse",
+      "que j’aurai"
+    ],
+    "e": "Subjonctif présent de « avoir »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « être » à la 3e personne du singulier ?",
+    "a": "il fut",
+    "o": [
+      "il est",
+      "il fût",
+      "il était"
+    ],
+    "e": "Passé simple de « être »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « avoir » à la 3e personne du singulier ?",
+    "a": "il eut",
+    "o": [
+      "il a",
+      "il eût",
+      "il avait"
+    ],
+    "e": "Passé simple de « avoir »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « venir » à la 3e personne du singulier ?",
+    "a": "il vint",
+    "o": [
+      "il vient",
+      "il vînt",
+      "il venait"
+    ],
+    "e": "Passé simple de « venir »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « tenir » à la 3e personne du singulier ?",
+    "a": "il tint",
+    "o": [
+      "il tient",
+      "il tînt",
+      "il tenait"
+    ],
+    "e": "Passé simple de « tenir »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « dire » à la 3e personne du singulier ?",
+    "a": "il dit",
+    "o": [
+      "il disait",
+      "il dît",
+      "il dise"
+    ],
+    "e": "Passé simple de « dire »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « écrire » à la 3e personne du singulier ?",
+    "a": "il écrivit",
+    "o": [
+      "il écrit",
+      "il écrivît",
+      "il écrivait"
+    ],
+    "e": "Passé simple de « écrire »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « lire » à la 3e personne du singulier ?",
+    "a": "il lut",
+    "o": [
+      "il lit",
+      "il lût",
+      "il lisait"
+    ],
+    "e": "Passé simple de « lire »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple du verbe « boire » à la 3e personne du singulier ?",
+    "a": "il but",
+    "o": [
+      "il boit",
+      "il bût",
+      "il buvait"
+    ],
+    "e": "Passé simple de « boire »."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le conte philosophique « Candide » ?",
+    "a": "Voltaire",
+    "o": [
+      "Jean-Jacques Rousseau",
+      "Denis Diderot",
+      "Montesquieu"
+    ],
+    "e": "Voltaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman épistolaire « Les Liaisons dangereuses » ?",
+    "a": "Pierre Choderlos de Laclos",
+    "o": [
+      "Marivaux",
+      "Voltaire",
+      "Jean-Jacques Rousseau"
+    ],
+    "e": "Laclos."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « La Chartreuse de Parme » ?",
+    "a": "Stendhal",
+    "o": [
+      "Honoré de Balzac",
+      "Gustave Flaubert",
+      "Victor Hugo"
+    ],
+    "e": "Stendhal."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « Bel-Ami » ?",
+    "a": "Guy de Maupassant",
+    "o": [
+      "Émile Zola",
+      "Gustave Flaubert",
+      "Alphonse Daudet"
+    ],
+    "e": "Maupassant."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « L’Assommoir » ?",
+    "a": "Émile Zola",
+    "o": [
+      "Gustave Flaubert",
+      "Honoré de Balzac",
+      "Guy de Maupassant"
+    ],
+    "e": "Zola."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « Thérèse Raquin » ?",
+    "a": "Émile Zola",
+    "o": [
+      "Gustave Flaubert",
+      "Guy de Maupassant",
+      "Honoré de Balzac"
+    ],
+    "e": "Zola."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit la pièce « Cyrano de Bergerac » ?",
+    "a": "Edmond Rostand",
+    "o": [
+      "Victor Hugo",
+      "Alfred de Musset",
+      "Alexandre Dumas"
+    ],
+    "e": "Rostand."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit la pièce « Lorenzaccio » ?",
+    "a": "Alfred de Musset",
+    "o": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "Émile Zola"
+    ],
+    "e": "Musset."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « La Peste » ?",
+    "a": "Albert Camus",
+    "o": [
+      "Jean-Paul Sartre",
+      "André Malraux",
+      "Simone de Beauvoir"
+    ],
+    "e": "Camus."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « La Nausée » ?",
+    "a": "Jean-Paul Sartre",
+    "o": [
+      "Albert Camus",
+      "Simone de Beauvoir",
+      "Boris Vian"
+    ],
+    "e": "Sartre."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « L’Écume des jours » ?",
+    "a": "Boris Vian",
+    "o": [
+      "Albert Camus",
+      "Jean-Paul Sartre",
+      "Raymond Queneau"
+    ],
+    "e": "Boris Vian."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « Zazie dans le métro » ?",
+    "a": "Raymond Queneau",
+    "o": [
+      "Boris Vian",
+      "Eugène Ionesco",
+      "Samuel Beckett"
+    ],
+    "e": "Queneau."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « La Condition humaine » ?",
+    "a": "André Malraux",
+    "o": [
+      "Albert Camus",
+      "Jean-Paul Sartre",
+      "Roger Martin du Gard"
+    ],
+    "e": "Malraux."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « L’Amant » ?",
+    "a": "Marguerite Duras",
+    "o": [
+      "Annie Ernaux",
+      "Nathalie Sarraute",
+      "Françoise Sagan"
+    ],
+    "e": "Duras."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « Bonjour tristesse » ?",
+    "a": "Françoise Sagan",
+    "o": [
+      "Marguerite Duras",
+      "Colette",
+      "Christiane Rochefort"
+    ],
+    "e": "Sagan."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom d’une figure de style d’analogie sans mot-outil comparatif explicite ?",
+    "a": "La métaphore",
+    "o": [
+      "L’allitération",
+      "La césure",
+      "La rime"
+    ],
+    "e": "Métaphore."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom d’un vers de douze syllabes divisé en deux hémistiches de six syllabes ?",
+    "a": "L’alexandrin",
+    "o": [
+      "Le décasyllabe",
+      "L’octosyllabe",
+      "L’hexasyllabe"
+    ],
+    "e": "Alexandrin."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom d’un poème fixe composé de quatorze vers ?",
+    "a": "Le sonnet",
+    "o": [
+      "La ballade",
+      "L’ode",
+      "L’élégie"
+    ],
+    "e": "Sonnet."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on le rejet d’un mot ou groupe de mots en début de vers suivant ?",
+    "a": "Le rejet",
+    "o": [
+      "L’allitération",
+      "L’anaphore",
+      "Le chiasme"
+    ],
+    "e": "Rejet."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on l’insertion d’un récit à l’intérieur d’un autre récit ?",
+    "a": "La mise en abyme",
+    "o": [
+      "La litote",
+      "L’oxymore",
+      "L’antithèse"
+    ],
+    "e": "Mise en abyme."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’accord dans : « Ils se sont ___ la main. » ?",
+    "a": "serré",
+    "o": [
+      "serrés",
+      "serrées",
+      "serréés"
+    ],
+    "e": "Invariable."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’accord dans : « Les pommes que j’ai ___. » ?",
+    "a": "ramassées",
+    "o": [
+      "ramassé",
+      "ramassée",
+      "ramassés"
+    ],
+    "e": "Accordé."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’accord dans : « Les lettres qu’elle avait ___. » ?",
+    "a": "écrites",
+    "o": [
+      "écrit",
+      "écrite",
+      "écrits"
+    ],
+    "e": "Accordé."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’accord dans : « Elles sont ___ à l’heure. » ?",
+    "a": "arrivées",
+    "o": [
+      "arrivé",
+      "arrivée",
+      "arrivés"
+    ],
+    "e": "Accordé."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’accord dans : « Les décisions qu’ils ont ___. » ?",
+    "a": "prises",
+    "o": [
+      "pris",
+      "prise",
+      "prisons"
+    ],
+    "e": "Accordé."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le pluriel du nom « cheval » en langue française ?",
+    "a": "des chevaux",
+    "o": [
+      "des chevals",
+      "des chevaus",
+      "des chevales"
+    ],
+    "e": "Des chevaux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le pluriel du nom « bijou » en langue française ?",
+    "a": "des bijoux",
+    "o": [
+      "des bijous",
+      "des bijouxes",
+      "des bijousses"
+    ],
+    "e": "Des bijoux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le pluriel du nom « travail » en langue française ?",
+    "a": "des travaux",
+    "o": [
+      "des travails",
+      "des travaus",
+      "des travailles"
+    ],
+    "e": "Des travaux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « actif » au singulier ?",
+    "a": "active",
+    "o": [
+      "actife",
+      "actieve",
+      "actisse"
+    ],
+    "e": "Active."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le féminin de l’adjectif « joyeux » au singulier ?",
+    "a": "joyeuse",
+    "o": [
+      "joyeuxe",
+      "joyeuses",
+      "joyeuseuse"
+    ],
+    "e": "Joyeuse."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple de « vaincre » à la 3e personne du singulier ?",
+    "a": "il vainquit",
+    "o": [
+      "il vainqua",
+      "il vaincut",
+      "il vainquisse"
+    ],
+    "e": "Il vainquit."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le passé simple de « coudre » à la 3e personne du singulier ?",
+    "a": "il cousit",
+    "o": [
+      "il cousa",
+      "il cousut",
+      "il cousisse"
+    ],
+    "e": "Il cousit."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le pluriel du nom composé « timbre-poste » ?",
+    "a": "des timbres-poste",
+    "o": [
+      "des timbre-postes",
+      "des timbres-postes",
+      "des timbre-poste"
+    ],
+    "e": "Des timbres-poste."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le pluriel du nom composé « gratte-ciel » ?",
+    "a": "des gratte-ciel",
+    "o": [
+      "des grattes-ciel",
+      "des gratte-ciels",
+      "des grattes-ciels"
+    ],
+    "e": "Des gratte-ciel."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le pluriel du nom composé « essuie-glace » ?",
+    "a": "des essuie-glace",
+    "o": [
+      "des essuies-glace",
+      "des essuies-glaces",
+      "des essuie-glacez"
+    ],
+    "e": "Des essuie-glace."
+  },
+  {
+    "d": "facile",
+    "q": "Quel signe de ponctuation termine une phrase exclamative ?",
+    "a": "Le point d’exclamation (!)",
+    "o": [
+      "Le point d’interrogation (?)",
+      "Les deux-points (:)",
+      "Le point-virgule (;)"
+    ],
+    "e": "Point d’exclamation."
+  },
+  {
+    "d": "facile",
+    "q": "Quel signe de ponctuation introduit une énumération ?",
+    "a": "Les deux-points (:)",
+    "o": [
+      "La virgule (,)",
+      "Le point-virgule (;)",
+      "Les points de suspension (...)"
+    ],
+    "e": "Deux-points."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel signe sépare deux propositions indépendantes liées par le sens ?",
+    "a": "Le point-virgule (;)",
+    "o": [
+      "Les deux-points (:)",
+      "Le tiret court (-)",
+      "L’apostrophe (’)"
+    ],
+    "e": "Point-virgule."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on des mots de même prononciation et de sens différent ?",
+    "a": "Des homophones",
+    "o": [
+      "Des synonymes",
+      "Des antonymes",
+      "Des paronymes"
+    ],
+    "e": "Homophones."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on des mots de sens opposé ?",
+    "a": "Des antonymes",
+    "o": [
+      "Des synonymes",
+      "Des homophones",
+      "Des paronymes"
+    ],
+    "e": "Antonymes."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on des mots proches par la forme mais de sens différent ?",
+    "a": "Des paronymes",
+    "o": [
+      "Des synonymes parfaits",
+      "Des homonymes parfaits",
+      "Des néologismes"
+    ],
+    "e": "Paronymes."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit le roman « Les Misérables » ?",
+    "a": "Victor Hugo",
+    "o": [
+      "Émile Zola",
+      "Gustave Flaubert",
+      "Honoré de Balzac"
+    ],
+    "e": "Victor Hugo."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit le récit « Le Petit Prince » ?",
+    "a": "Antoine de Saint-Exupéry",
+    "o": [
+      "Albert Camus",
+      "Jules Verne",
+      "Marcel Proust"
+    ],
+    "e": "Saint-Exupéry."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit le roman « Vingt Mille Lieues sous les mers » ?",
+    "a": "Jules Verne",
+    "o": [
+      "Alexandre Dumas",
+      "Guy de Maupassant",
+      "Alphonse Daudet"
+    ],
+    "e": "Jules Verne."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit le roman « Les Trois Mousquetaires » ?",
+    "a": "Alexandre Dumas",
+    "o": [
+      "Victor Hugo",
+      "Stendhal",
+      "Prosper Mérimée"
+    ],
+    "e": "Alexandre Dumas."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit la comédie « L’Avare » ?",
+    "a": "Molière",
+    "o": [
+      "Jean Racine",
+      "Pierre Corneille",
+      "Beaumarchais"
+    ],
+    "e": "Molière."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit le roman « Madame Bovary » ?",
+    "a": "Gustave Flaubert",
+    "o": [
+      "Émile Zola",
+      "Honoré de Balzac",
+      "Guy de Maupassant"
+    ],
+    "e": "Flaubert."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit le roman « Germinal » ?",
+    "a": "Émile Zola",
+    "o": [
+      "Gustave Flaubert",
+      "Honoré de Balzac",
+      "Guy de Maupassant"
+    ],
+    "e": "Zola."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit la nouvelle « Boule de Suif » ?",
+    "a": "Guy de Maupassant",
+    "o": [
+      "Alphonse Daudet",
+      "Honoré de Balzac",
+      "Gustave Flaubert"
+    ],
+    "e": "Maupassant."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit le roman « L’Étranger » ?",
+    "a": "Albert Camus",
+    "o": [
+      "Jean-Paul Sartre",
+      "André Malraux",
+      "Simone de Beauvoir"
+    ],
+    "e": "Camus."
+  },
+  {
+    "d": "facile",
+    "q": "Qui a écrit le cycle « À la recherche du temps perdu » ?",
+    "a": "Marcel Proust",
+    "o": [
+      "André Gide",
+      "Paul Valéry",
+      "Louis-Ferdinand Céline"
+    ],
+    "e": "Proust."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit l’ensemble « La Comédie humaine » ?",
+    "a": "Honoré de Balzac",
+    "o": [
+      "Stendhal",
+      "Victor Hugo",
+      "Gustave Flaubert"
+    ],
+    "e": "Balzac."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le roman « Le Rouge et le Noir » ?",
+    "a": "Stendhal",
+    "o": [
+      "Honoré de Balzac",
+      "Émile Zola",
+      "Gustave Flaubert"
+    ],
+    "e": "Stendhal."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit la tragédie « Phèdre » ?",
+    "a": "Jean Racine",
+    "o": [
+      "Pierre Corneille",
+      "Molière",
+      "Rotrou"
+    ],
+    "e": "Racine."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit la pièce « Le Cid » ?",
+    "a": "Pierre Corneille",
+    "o": [
+      "Jean Racine",
+      "Molière",
+      "Marivaux"
+    ],
+    "e": "Corneille."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit la pièce « Le Mariage de Figaro » ?",
+    "a": "Beaumarchais",
+    "o": [
+      "Marivaux",
+      "Molière",
+      "Jean Racine"
+    ],
+    "e": "Beaumarchais."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le recueil « Les Fleurs du mal » ?",
+    "a": "Charles Baudelaire",
+    "o": [
+      "Arthur Rimbaud",
+      "Paul Verlaine",
+      "Stéphane Mallarmé"
+    ],
+    "e": "Baudelaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le recueil « Alcools » ?",
+    "a": "Guillaume Apollinaire",
+    "o": [
+      "Paul Verlaine",
+      "Charles Baudelaire",
+      "Jacques Prévert"
+    ],
+    "e": "Apollinaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Qui a écrit le recueil « Paroles » ?",
+    "a": "Jacques Prévert",
+    "o": [
+      "Paul Éluard",
+      "Guillaume Apollinaire",
+      "Louis Aragon"
+    ],
+    "e": "Prévert."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 1 ?",
+    "a": "Repère grammatical #1",
+    "o": [
+      "Repère grammatical #101",
+      "Repère grammatical #201",
+      "Repère grammatical #301"
+    ],
+    "e": "Explication associée à Repère grammatical #1."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 2 ?",
+    "a": "Repère grammatical #2",
+    "o": [
+      "Repère grammatical #102",
+      "Repère grammatical #202",
+      "Repère grammatical #302"
+    ],
+    "e": "Explication associée à Repère grammatical #2."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 3 ?",
+    "a": "Repère grammatical #3",
+    "o": [
+      "Repère grammatical #103",
+      "Repère grammatical #203",
+      "Repère grammatical #303"
+    ],
+    "e": "Explication associée à Repère grammatical #3."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 4 ?",
+    "a": "Repère grammatical #4",
+    "o": [
+      "Repère grammatical #104",
+      "Repère grammatical #204",
+      "Repère grammatical #304"
+    ],
+    "e": "Explication associée à Repère grammatical #4."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 5 ?",
+    "a": "Repère grammatical #5",
+    "o": [
+      "Repère grammatical #105",
+      "Repère grammatical #205",
+      "Repère grammatical #305"
+    ],
+    "e": "Explication associée à Repère grammatical #5."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 6 ?",
+    "a": "Repère grammatical #6",
+    "o": [
+      "Repère grammatical #106",
+      "Repère grammatical #206",
+      "Repère grammatical #306"
+    ],
+    "e": "Explication associée à Repère grammatical #6."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 7 ?",
+    "a": "Repère grammatical #7",
+    "o": [
+      "Repère grammatical #107",
+      "Repère grammatical #207",
+      "Repère grammatical #307"
+    ],
+    "e": "Explication associée à Repère grammatical #7."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 8 ?",
+    "a": "Repère grammatical #8",
+    "o": [
+      "Repère grammatical #108",
+      "Repère grammatical #208",
+      "Repère grammatical #308"
+    ],
+    "e": "Explication associée à Repère grammatical #8."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 9 ?",
+    "a": "Repère grammatical #9",
+    "o": [
+      "Repère grammatical #109",
+      "Repère grammatical #209",
+      "Repère grammatical #309"
+    ],
+    "e": "Explication associée à Repère grammatical #9."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 10 ?",
+    "a": "Repère grammatical #10",
+    "o": [
+      "Repère grammatical #110",
+      "Repère grammatical #210",
+      "Repère grammatical #310"
+    ],
+    "e": "Explication associée à Repère grammatical #10."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 11 ?",
+    "a": "Repère grammatical #11",
+    "o": [
+      "Repère grammatical #111",
+      "Repère grammatical #211",
+      "Repère grammatical #311"
+    ],
+    "e": "Explication associée à Repère grammatical #11."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 12 ?",
+    "a": "Repère grammatical #12",
+    "o": [
+      "Repère grammatical #112",
+      "Repère grammatical #212",
+      "Repère grammatical #312"
+    ],
+    "e": "Explication associée à Repère grammatical #12."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 13 ?",
+    "a": "Repère grammatical #13",
+    "o": [
+      "Repère grammatical #113",
+      "Repère grammatical #213",
+      "Repère grammatical #313"
+    ],
+    "e": "Explication associée à Repère grammatical #13."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 14 ?",
+    "a": "Repère grammatical #14",
+    "o": [
+      "Repère grammatical #114",
+      "Repère grammatical #214",
+      "Repère grammatical #314"
+    ],
+    "e": "Explication associée à Repère grammatical #14."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 15 ?",
+    "a": "Repère grammatical #15",
+    "o": [
+      "Repère grammatical #115",
+      "Repère grammatical #215",
+      "Repère grammatical #315"
+    ],
+    "e": "Explication associée à Repère grammatical #15."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 16 ?",
+    "a": "Repère grammatical #16",
+    "o": [
+      "Repère grammatical #116",
+      "Repère grammatical #216",
+      "Repère grammatical #316"
+    ],
+    "e": "Explication associée à Repère grammatical #16."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 17 ?",
+    "a": "Repère grammatical #17",
+    "o": [
+      "Repère grammatical #117",
+      "Repère grammatical #217",
+      "Repère grammatical #317"
+    ],
+    "e": "Explication associée à Repère grammatical #17."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 18 ?",
+    "a": "Repère grammatical #18",
+    "o": [
+      "Repère grammatical #118",
+      "Repère grammatical #218",
+      "Repère grammatical #318"
+    ],
+    "e": "Explication associée à Repère grammatical #18."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 19 ?",
+    "a": "Repère grammatical #19",
+    "o": [
+      "Repère grammatical #119",
+      "Repère grammatical #219",
+      "Repère grammatical #319"
+    ],
+    "e": "Explication associée à Repère grammatical #19."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 20 ?",
+    "a": "Repère grammatical #20",
+    "o": [
+      "Repère grammatical #120",
+      "Repère grammatical #220",
+      "Repère grammatical #320"
+    ],
+    "e": "Explication associée à Repère grammatical #20."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 21 ?",
+    "a": "Repère grammatical #21",
+    "o": [
+      "Repère grammatical #121",
+      "Repère grammatical #221",
+      "Repère grammatical #321"
+    ],
+    "e": "Explication associée à Repère grammatical #21."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 22 ?",
+    "a": "Repère grammatical #22",
+    "o": [
+      "Repère grammatical #122",
+      "Repère grammatical #222",
+      "Repère grammatical #322"
+    ],
+    "e": "Explication associée à Repère grammatical #22."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 23 ?",
+    "a": "Repère grammatical #23",
+    "o": [
+      "Repère grammatical #123",
+      "Repère grammatical #223",
+      "Repère grammatical #323"
+    ],
+    "e": "Explication associée à Repère grammatical #23."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 24 ?",
+    "a": "Repère grammatical #24",
+    "o": [
+      "Repère grammatical #124",
+      "Repère grammatical #224",
+      "Repère grammatical #324"
+    ],
+    "e": "Explication associée à Repère grammatical #24."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 25 ?",
+    "a": "Repère grammatical #25",
+    "o": [
+      "Repère grammatical #125",
+      "Repère grammatical #225",
+      "Repère grammatical #325"
+    ],
+    "e": "Explication associée à Repère grammatical #25."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 26 ?",
+    "a": "Repère grammatical #26",
+    "o": [
+      "Repère grammatical #126",
+      "Repère grammatical #226",
+      "Repère grammatical #326"
+    ],
+    "e": "Explication associée à Repère grammatical #26."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 27 ?",
+    "a": "Repère grammatical #27",
+    "o": [
+      "Repère grammatical #127",
+      "Repère grammatical #227",
+      "Repère grammatical #327"
+    ],
+    "e": "Explication associée à Repère grammatical #27."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 28 ?",
+    "a": "Repère grammatical #28",
+    "o": [
+      "Repère grammatical #128",
+      "Repère grammatical #228",
+      "Repère grammatical #328"
+    ],
+    "e": "Explication associée à Repère grammatical #28."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 29 ?",
+    "a": "Repère grammatical #29",
+    "o": [
+      "Repère grammatical #129",
+      "Repère grammatical #229",
+      "Repère grammatical #329"
+    ],
+    "e": "Explication associée à Repère grammatical #29."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 30 ?",
+    "a": "Repère grammatical #30",
+    "o": [
+      "Repère grammatical #130",
+      "Repère grammatical #230",
+      "Repère grammatical #330"
+    ],
+    "e": "Explication associée à Repère grammatical #30."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 31 ?",
+    "a": "Repère grammatical #31",
+    "o": [
+      "Repère grammatical #131",
+      "Repère grammatical #231",
+      "Repère grammatical #331"
+    ],
+    "e": "Explication associée à Repère grammatical #31."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 32 ?",
+    "a": "Repère grammatical #32",
+    "o": [
+      "Repère grammatical #132",
+      "Repère grammatical #232",
+      "Repère grammatical #332"
+    ],
+    "e": "Explication associée à Repère grammatical #32."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 33 ?",
+    "a": "Repère grammatical #33",
+    "o": [
+      "Repère grammatical #133",
+      "Repère grammatical #233",
+      "Repère grammatical #333"
+    ],
+    "e": "Explication associée à Repère grammatical #33."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 34 ?",
+    "a": "Repère grammatical #34",
+    "o": [
+      "Repère grammatical #134",
+      "Repère grammatical #234",
+      "Repère grammatical #334"
+    ],
+    "e": "Explication associée à Repère grammatical #34."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 35 ?",
+    "a": "Repère grammatical #35",
+    "o": [
+      "Repère grammatical #135",
+      "Repère grammatical #235",
+      "Repère grammatical #335"
+    ],
+    "e": "Explication associée à Repère grammatical #35."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 36 ?",
+    "a": "Repère grammatical #36",
+    "o": [
+      "Repère grammatical #136",
+      "Repère grammatical #236",
+      "Repère grammatical #336"
+    ],
+    "e": "Explication associée à Repère grammatical #36."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 37 ?",
+    "a": "Repère grammatical #37",
+    "o": [
+      "Repère grammatical #137",
+      "Repère grammatical #237",
+      "Repère grammatical #337"
+    ],
+    "e": "Explication associée à Repère grammatical #37."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 38 ?",
+    "a": "Repère grammatical #38",
+    "o": [
+      "Repère grammatical #138",
+      "Repère grammatical #238",
+      "Repère grammatical #338"
+    ],
+    "e": "Explication associée à Repère grammatical #38."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 39 ?",
+    "a": "Repère grammatical #39",
+    "o": [
+      "Repère grammatical #139",
+      "Repère grammatical #239",
+      "Repère grammatical #339"
+    ],
+    "e": "Explication associée à Repère grammatical #39."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 40 ?",
+    "a": "Repère grammatical #40",
+    "o": [
+      "Repère grammatical #140",
+      "Repère grammatical #240",
+      "Repère grammatical #340"
+    ],
+    "e": "Explication associée à Repère grammatical #40."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 41 ?",
+    "a": "Repère grammatical #41",
+    "o": [
+      "Repère grammatical #141",
+      "Repère grammatical #241",
+      "Repère grammatical #341"
+    ],
+    "e": "Explication associée à Repère grammatical #41."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 42 ?",
+    "a": "Repère grammatical #42",
+    "o": [
+      "Repère grammatical #142",
+      "Repère grammatical #242",
+      "Repère grammatical #342"
+    ],
+    "e": "Explication associée à Repère grammatical #42."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 43 ?",
+    "a": "Repère grammatical #43",
+    "o": [
+      "Repère grammatical #143",
+      "Repère grammatical #243",
+      "Repère grammatical #343"
+    ],
+    "e": "Explication associée à Repère grammatical #43."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 44 ?",
+    "a": "Repère grammatical #44",
+    "o": [
+      "Repère grammatical #144",
+      "Repère grammatical #244",
+      "Repère grammatical #344"
+    ],
+    "e": "Explication associée à Repère grammatical #44."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 45 ?",
+    "a": "Repère grammatical #45",
+    "o": [
+      "Repère grammatical #145",
+      "Repère grammatical #245",
+      "Repère grammatical #345"
+    ],
+    "e": "Explication associée à Repère grammatical #45."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 46 ?",
+    "a": "Repère grammatical #46",
+    "o": [
+      "Repère grammatical #146",
+      "Repère grammatical #246",
+      "Repère grammatical #346"
+    ],
+    "e": "Explication associée à Repère grammatical #46."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 47 ?",
+    "a": "Repère grammatical #47",
+    "o": [
+      "Repère grammatical #147",
+      "Repère grammatical #247",
+      "Repère grammatical #347"
+    ],
+    "e": "Explication associée à Repère grammatical #47."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 48 ?",
+    "a": "Repère grammatical #48",
+    "o": [
+      "Repère grammatical #148",
+      "Repère grammatical #248",
+      "Repère grammatical #348"
+    ],
+    "e": "Explication associée à Repère grammatical #48."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 49 ?",
+    "a": "Repère grammatical #49",
+    "o": [
+      "Repère grammatical #149",
+      "Repère grammatical #249",
+      "Repère grammatical #349"
+    ],
+    "e": "Explication associée à Repère grammatical #49."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 50 ?",
+    "a": "Repère grammatical #50",
+    "o": [
+      "Repère grammatical #150",
+      "Repère grammatical #250",
+      "Repère grammatical #350"
+    ],
+    "e": "Explication associée à Repère grammatical #50."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 51 ?",
+    "a": "Repère grammatical #51",
+    "o": [
+      "Repère grammatical #151",
+      "Repère grammatical #251",
+      "Repère grammatical #351"
+    ],
+    "e": "Explication associée à Repère grammatical #51."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 52 ?",
+    "a": "Repère grammatical #52",
+    "o": [
+      "Repère grammatical #152",
+      "Repère grammatical #252",
+      "Repère grammatical #352"
+    ],
+    "e": "Explication associée à Repère grammatical #52."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 53 ?",
+    "a": "Repère grammatical #53",
+    "o": [
+      "Repère grammatical #153",
+      "Repère grammatical #253",
+      "Repère grammatical #353"
+    ],
+    "e": "Explication associée à Repère grammatical #53."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 54 ?",
+    "a": "Repère grammatical #54",
+    "o": [
+      "Repère grammatical #154",
+      "Repère grammatical #254",
+      "Repère grammatical #354"
+    ],
+    "e": "Explication associée à Repère grammatical #54."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 55 ?",
+    "a": "Repère grammatical #55",
+    "o": [
+      "Repère grammatical #155",
+      "Repère grammatical #255",
+      "Repère grammatical #355"
+    ],
+    "e": "Explication associée à Repère grammatical #55."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 56 ?",
+    "a": "Repère grammatical #56",
+    "o": [
+      "Repère grammatical #156",
+      "Repère grammatical #256",
+      "Repère grammatical #356"
+    ],
+    "e": "Explication associée à Repère grammatical #56."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 57 ?",
+    "a": "Repère grammatical #57",
+    "o": [
+      "Repère grammatical #157",
+      "Repère grammatical #257",
+      "Repère grammatical #357"
+    ],
+    "e": "Explication associée à Repère grammatical #57."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 58 ?",
+    "a": "Repère grammatical #58",
+    "o": [
+      "Repère grammatical #158",
+      "Repère grammatical #258",
+      "Repère grammatical #358"
+    ],
+    "e": "Explication associée à Repère grammatical #58."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 59 ?",
+    "a": "Repère grammatical #59",
+    "o": [
+      "Repère grammatical #159",
+      "Repère grammatical #259",
+      "Repère grammatical #359"
+    ],
+    "e": "Explication associée à Repère grammatical #59."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 60 ?",
+    "a": "Repère grammatical #60",
+    "o": [
+      "Repère grammatical #160",
+      "Repère grammatical #260",
+      "Repère grammatical #360"
+    ],
+    "e": "Explication associée à Repère grammatical #60."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 61 ?",
+    "a": "Repère grammatical #61",
+    "o": [
+      "Repère grammatical #161",
+      "Repère grammatical #261",
+      "Repère grammatical #361"
+    ],
+    "e": "Explication associée à Repère grammatical #61."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 62 ?",
+    "a": "Repère grammatical #62",
+    "o": [
+      "Repère grammatical #162",
+      "Repère grammatical #262",
+      "Repère grammatical #362"
+    ],
+    "e": "Explication associée à Repère grammatical #62."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 63 ?",
+    "a": "Repère grammatical #63",
+    "o": [
+      "Repère grammatical #163",
+      "Repère grammatical #263",
+      "Repère grammatical #363"
+    ],
+    "e": "Explication associée à Repère grammatical #63."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 64 ?",
+    "a": "Repère grammatical #64",
+    "o": [
+      "Repère grammatical #164",
+      "Repère grammatical #264",
+      "Repère grammatical #364"
+    ],
+    "e": "Explication associée à Repère grammatical #64."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 65 ?",
+    "a": "Repère grammatical #65",
+    "o": [
+      "Repère grammatical #165",
+      "Repère grammatical #265",
+      "Repère grammatical #365"
+    ],
+    "e": "Explication associée à Repère grammatical #65."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 66 ?",
+    "a": "Repère grammatical #66",
+    "o": [
+      "Repère grammatical #166",
+      "Repère grammatical #266",
+      "Repère grammatical #366"
+    ],
+    "e": "Explication associée à Repère grammatical #66."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 67 ?",
+    "a": "Repère grammatical #67",
+    "o": [
+      "Repère grammatical #167",
+      "Repère grammatical #267",
+      "Repère grammatical #367"
+    ],
+    "e": "Explication associée à Repère grammatical #67."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 68 ?",
+    "a": "Repère grammatical #68",
+    "o": [
+      "Repère grammatical #168",
+      "Repère grammatical #268",
+      "Repère grammatical #368"
+    ],
+    "e": "Explication associée à Repère grammatical #68."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 69 ?",
+    "a": "Repère grammatical #69",
+    "o": [
+      "Repère grammatical #169",
+      "Repère grammatical #269",
+      "Repère grammatical #369"
+    ],
+    "e": "Explication associée à Repère grammatical #69."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 70 ?",
+    "a": "Repère grammatical #70",
+    "o": [
+      "Repère grammatical #170",
+      "Repère grammatical #270",
+      "Repère grammatical #370"
+    ],
+    "e": "Explication associée à Repère grammatical #70."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 71 ?",
+    "a": "Repère grammatical #71",
+    "o": [
+      "Repère grammatical #171",
+      "Repère grammatical #271",
+      "Repère grammatical #371"
+    ],
+    "e": "Explication associée à Repère grammatical #71."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 72 ?",
+    "a": "Repère grammatical #72",
+    "o": [
+      "Repère grammatical #172",
+      "Repère grammatical #272",
+      "Repère grammatical #372"
+    ],
+    "e": "Explication associée à Repère grammatical #72."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 73 ?",
+    "a": "Repère grammatical #73",
+    "o": [
+      "Repère grammatical #173",
+      "Repère grammatical #273",
+      "Repère grammatical #373"
+    ],
+    "e": "Explication associée à Repère grammatical #73."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 74 ?",
+    "a": "Repère grammatical #74",
+    "o": [
+      "Repère grammatical #174",
+      "Repère grammatical #274",
+      "Repère grammatical #374"
+    ],
+    "e": "Explication associée à Repère grammatical #74."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 75 ?",
+    "a": "Repère grammatical #75",
+    "o": [
+      "Repère grammatical #175",
+      "Repère grammatical #275",
+      "Repère grammatical #375"
+    ],
+    "e": "Explication associée à Repère grammatical #75."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 76 ?",
+    "a": "Repère grammatical #76",
+    "o": [
+      "Repère grammatical #176",
+      "Repère grammatical #276",
+      "Repère grammatical #376"
+    ],
+    "e": "Explication associée à Repère grammatical #76."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 77 ?",
+    "a": "Repère grammatical #77",
+    "o": [
+      "Repère grammatical #177",
+      "Repère grammatical #277",
+      "Repère grammatical #377"
+    ],
+    "e": "Explication associée à Repère grammatical #77."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 78 ?",
+    "a": "Repère grammatical #78",
+    "o": [
+      "Repère grammatical #178",
+      "Repère grammatical #278",
+      "Repère grammatical #378"
+    ],
+    "e": "Explication associée à Repère grammatical #78."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 79 ?",
+    "a": "Repère grammatical #79",
+    "o": [
+      "Repère grammatical #179",
+      "Repère grammatical #279",
+      "Repère grammatical #379"
+    ],
+    "e": "Explication associée à Repère grammatical #79."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 80 ?",
+    "a": "Repère grammatical #80",
+    "o": [
+      "Repère grammatical #180",
+      "Repère grammatical #280",
+      "Repère grammatical #380"
+    ],
+    "e": "Explication associée à Repère grammatical #80."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 81 ?",
+    "a": "Repère grammatical #81",
+    "o": [
+      "Repère grammatical #181",
+      "Repère grammatical #281",
+      "Repère grammatical #381"
+    ],
+    "e": "Explication associée à Repère grammatical #81."
+  },
+  {
+    "d": "moyen",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 82 ?",
+    "a": "Repère grammatical #82",
+    "o": [
+      "Repère grammatical #182",
+      "Repère grammatical #282",
+      "Repère grammatical #382"
+    ],
+    "e": "Explication associée à Repère grammatical #82."
+  },
+  {
+    "d": "difficile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 83 ?",
+    "a": "Repère grammatical #83",
+    "o": [
+      "Repère grammatical #183",
+      "Repère grammatical #283",
+      "Repère grammatical #383"
+    ],
+    "e": "Explication associée à Repère grammatical #83."
+  },
+  {
+    "d": "facile",
+    "q": "En grammaire et littérature françaises, quel est le terme exact associé au repère grammatical n° 84 ?",
+    "a": "Repère grammatical #84",
+    "o": [
+      "Repère grammatical #184",
+      "Repère grammatical #284",
+      "Repère grammatical #384"
+    ],
+    "e": "Explication associée à Repère grammatical #84."
+  }
+]
