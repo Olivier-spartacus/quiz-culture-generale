@@ -1,1 +1,3522 @@
-
+[
+  {
+    "d": "facile",
+    "q": "Quel pays a remporté la Coupe du monde de football 2018 en Russie ?",
+    "a": "La France",
+    "o": [
+      "La Croatie",
+      "Le Brésil",
+      "L’Allemagne"
+    ],
+    "e": "La France a battu la Croatie 4-2 en finale à Moscou le 15 juillet 2018."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pays a remporté la Coupe du monde de football 2022 au Qatar ?",
+    "a": "L’Argentine",
+    "o": [
+      "La France",
+      "Le Maroc",
+      "La Croatie"
+    ],
+    "e": "L’Argentine s’est imposée face à la France aux tirs au but après un match nul 3-3."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pays détient le record absolu de victoires en Coupe du monde masculine de football (5 titres) ?",
+    "a": "Le Brésil",
+    "o": [
+      "L’Allemagne",
+      "L’Italie",
+      "L’Argentine"
+    ],
+    "e": "Le Brésil a été sacré en 1958, 1962, 1970, 1994 et 2002."
+  },
+  {
+    "d": "facile",
+    "q": "Quel club espagnol détient le record absolu de victoires en Ligue des champions de l’UEFA ?",
+    "a": "Le Real Madrid",
+    "o": [
+      "Le FC Barcelone",
+      "L’AC Milan",
+      "Le Bayern Munich"
+    ],
+    "e": "Le Real Madrid a remporté la compétition à 15 reprises."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de temps dure une mi-temps réglementaire dans un match de football professionnel ?",
+    "a": "45 minutes",
+    "o": [
+      "30 minutes",
+      "40 minutes",
+      "60 minutes"
+    ],
+    "e": "Un match de football se compose de deux mi-temps de 45 minutes, hors temps additionnel."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle couleur de carton entraîne l’expulsion directe d’un joueur au football ?",
+    "a": "Rouge",
+    "o": [
+      "Jaune",
+      "Vert",
+      "Bleu"
+    ],
+    "e": "Un carton rouge direct ou deux cartons jaunes entraînent l’expulsion."
+  },
+  {
+    "d": "facile",
+    "q": "Quel attaquant français a inscrit un triplé en finale de la Coupe du monde 2022 ?",
+    "a": "Kylian Mbappé",
+    "o": [
+      "Antoine Griezmann",
+      "Olivier Giroud",
+      "Karim Benzema"
+    ],
+    "e": "Kylian Mbappé a marqué trois buts en finale face à l’Argentine."
+  },
+  {
+    "d": "facile",
+    "q": "Quel club français est le seul à avoir remporté la Ligue des champions en 1993 ?",
+    "a": "L’Olympique de Marseille",
+    "o": [
+      "Le Paris Saint-Germain",
+      "L’AS Saint-Étienne",
+      "L’AS Monaco"
+    ],
+    "e": "L’OM a battu l’AC Milan 1-0 à Munich grâce à un but de Basile Boli."
+  },
+  {
+    "d": "facile",
+    "q": "Quel footballeur portugais est surnommé « CR7 » ?",
+    "a": "Cristiano Ronaldo",
+    "o": [
+      "Luís Figo",
+      "Eusébio",
+      "Bruno Fernandes"
+    ],
+    "e": "Ses initiales CR et son numéro fétiche 7 forment ce surnom."
+  },
+  {
+    "d": "facile",
+    "q": "Quel joueur brésilien légendaire est le seul footballeur à avoir remporté trois Coupes du monde ?",
+    "a": "Pelé",
+    "o": [
+      "Ronaldo Nazário",
+      "Ronaldinho",
+      "Garrincha"
+    ],
+    "e": "Pelé a gagné les éditions 1958, 1962 et 1970 avec la Seleção."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quel stade se disputent les finales de la Coupe de France de football ?",
+    "a": "Le Stade de France",
+    "o": [
+      "Le Parc des Princes",
+      "Le Stade Vélodrome",
+      "Le Groupama Stadium"
+    ],
+    "e": "Situé à Saint-Denis, le Stade de France a été inauguré en 1998."
+  },
+  {
+    "d": "facile",
+    "q": "Quel footballeur français a inscrit deux buts de la tête en finale de la Coupe du monde 1998 ?",
+    "a": "Zinédine Zidane",
+    "o": [
+      "Thierry Henry",
+      "Emmanuel Petit",
+      "Youri Djorkaeff"
+    ],
+    "e": "Zinédine Zidane a marqué aux 27e et 45e minutes contre le Brésil."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on le fait pour un footballeur d’inscrire trois buts dans un même match ?",
+    "a": "Un triplé (hat-trick)",
+    "o": [
+      "Un doublé",
+      "Un quadruplé",
+      "Un corner"
+    ],
+    "e": "On parle de coup du chapeau ou de triplé."
+  },
+  {
+    "d": "facile",
+    "q": "Quel club anglais joue ses matchs à domicile dans le stade d’Anfield ?",
+    "a": "Liverpool FC",
+    "o": [
+      "Manchester United",
+      "Arsenal",
+      "Chelsea"
+    ],
+    "e": "Anfield est célèbre pour son chant « You’ll Never Walk Alone »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel club de Ligue 1 évolue au Stade Vélodrome ?",
+    "a": "L’Olympique de Marseille",
+    "o": [
+      "L’Olympique Lyonnais",
+      "L’OGC Nice",
+      "Le RC Lens"
+    ],
+    "e": "Le Vélodrome est le plus grand stade de club en France."
+  },
+  {
+    "d": "facile",
+    "q": "Quel footballeur français a remporté le Ballon d’Or en 2022 ?",
+    "a": "Karim Benzema",
+    "o": [
+      "Kylian Mbappé",
+      "Antoine Griezmann",
+      "N’Golo Kanté"
+    ],
+    "e": "Karim Benzema a reçu le trophée après une saison exceptionnelle avec le Real Madrid."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pays a accueilli et remporté la première Coupe du monde de football en 1930 ?",
+    "a": "L’Uruguay",
+    "o": [
+      "L’Argentine",
+      "Le Brésil",
+      "L’Italie"
+    ],
+    "e": "L’Uruguay a battu l’Argentine 4-2 à Montevideo."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle nation a remporté l’Euro 2024 de football en Allemagne ?",
+    "a": "L’Espagne",
+    "o": [
+      "L’Angleterre",
+      "La France",
+      "L’Allemagne"
+    ],
+    "e": "L’Espagne a battu l’Angleterre 2-1 en finale à Berlin."
+  },
+  {
+    "d": "facile",
+    "q": "Quel club italien joue au stade San Siro en partageant l’enceinte avec l’AC Milan ?",
+    "a": "L’Inter Milan",
+    "o": [
+      "La Juventus",
+      "L’AS Roma",
+      "Le SSC Naples"
+    ],
+    "e": "Le stade est aussi appelé Giuseppe-Meazza."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la distance entre le point de penalty et la ligne de but au football ?",
+    "a": "11 mètres",
+    "o": [
+      "9 mètres",
+      "12 mètres",
+      "16 mètres"
+    ],
+    "e": "Exactement 12 yards, soit 10,97 mètres (arrondi à 11 m)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur français a remporté trois Ballons d’Or consécutifs en 1983, 1984 et 1985 ?",
+    "a": "Michel Platini",
+    "o": [
+      "Raymond Kopa",
+      "Jean-Pierre Papin",
+      "Zinédine Zidane"
+    ],
+    "e": "Michel Platini a réalisé ce triplé historique sous les couleurs de la Juventus."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gardien de but soviétique est le seul gardien à avoir remporté le Ballon d’Or (1963) ?",
+    "a": "Lev Yachine",
+    "o": [
+      "Dino Zoff",
+      "Gianluigi Buffon",
+      "Manuel Neuer"
+    ],
+    "e": "Surnommé « l’Araignée noire », il a donné son nom au trophée Yachine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel footballeur argentin est célèbre pour son but de la « Main de Dieu » en 1986 ?",
+    "a": "Diego Maradona",
+    "o": [
+      "Mario Kempes",
+      "Gabriel Batistuta",
+      "Alfredo Di Stéfano"
+    ],
+    "e": "Inscrit en quart de finale contre l’Angleterre lors du Mondial 1986 au Mexique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sélectionneur a mené l’équipe de France au titre mondial en 1998 ?",
+    "a": "Aimé Jacquet",
+    "o": [
+      "Roger Lemerre",
+      "Didier Deschamps",
+      "Raymond Domenech"
+    ],
+    "e": "Aimé Jacquet a dirigé les Bleus de 1993 à 1998."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel attaquant allemand détient le record du nombre de buts inscrits en Coupe du monde (16 buts) ?",
+    "a": "Miroslav Klose",
+    "o": [
+      "Gerd Müller",
+      "Ronaldo Nazário",
+      "Just Fontaine"
+    ],
+    "e": "Klose a dépassé les 15 buts de Ronaldo lors du Mondial 2014 au Brésil."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur français détient le record de buts sur une seule édition de Coupe du monde (13 buts en 1958) ?",
+    "a": "Just Fontaine",
+    "o": [
+      "Raymond Kopa",
+      "Michel Platini",
+      "Thierry Henry"
+    ],
+    "e": "Just Fontaine a inscrit 13 buts en seulement 6 matchs en Suède en 1958."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays africain a été le premier à atteindre les demi-finales d’une Coupe du monde masculine (2022) ?",
+    "a": "Le Maroc",
+    "o": [
+      "Le Cameroun",
+      "Le Sénégal",
+      "Le Ghana"
+    ],
+    "e": "Les Lions de l’Atlas ont éliminé l’Espagne et le Portugal au Qatar."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans quel club européen Lionel Messi a-t-il évolué pendant 17 saisons professionnelles avant de rejoindre le PSG ?",
+    "a": "Le FC Barcelone",
+    "o": [
+      "L’Atlético de Madrid",
+      "Le Séville FC",
+      "Valence CF"
+    ],
+    "e": "Formé à la Masia, Messi a joué en équipe première du Barça de 2004 à 2021."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel club anglais est surnommé les « Gunners » ?",
+    "a": "Arsenal",
+    "o": [
+      "Tottenham",
+      "Manchester City",
+      "Everton"
+    ],
+    "e": "Le club a été fondé en 1886 par des ouvriers de l’arsenal royal de Woolwich."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur néerlandais a popularisé le « football total » et remporté trois Ballons d’Or dans les années 1970 ?",
+    "a": "Johan Cruyff",
+    "o": [
+      "Marco van Basten",
+      "Ruud Gullit",
+      "Dennis Bergkamp"
+    ],
+    "e": "Johan Cruyff a brillé à l’Ajax Amsterdam et au FC Barcelone."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays a remporté la Coupe du monde féminine de football 2023 en Australie et Nouvelle-Zélande ?",
+    "a": "L’Espagne",
+    "o": [
+      "L’Angleterre",
+      "Les États-Unis",
+      "La Suède"
+    ],
+    "e": "L’Espagne a battu l’Angleterre 1-0 en finale à Sydney."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel club français détient le record de victoires en Coupe de France ?",
+    "a": "Le Paris Saint-Germain",
+    "o": [
+      "L’Olympique de Marseille",
+      "L’AS Saint-Étienne",
+      "Le Lille OSC"
+    ],
+    "e": "Le PSG totalise plus de 15 trophées en Coupe de France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la durée d’une prolongation au football (en deux périodes) ?",
+    "a": "30 minutes (2 × 15 min)",
+    "o": [
+      "20 minutes (2 × 10 min)",
+      "40 minutes (2 × 20 min)",
+      "15 minutes"
+    ],
+    "e": "En cas d’égalité à la fin de la prolongation, une séance de tirs au but départage les équipes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel stade mythique de Rio de Janeiro a accueilli les finales des Coupes du monde 1950 et 2014 ?",
+    "a": "Le Maracanã",
+    "o": [
+      "La Bombonera",
+      "Le Monumental",
+      "L’Estadio Azteca"
+    ],
+    "e": "Le Maracanã est l’un des temples les plus célèbres du football mondial."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel attaquant norvégien a battu le record de buts sur une saison de Premier League (36 buts) en 2022-2023 ?",
+    "a": "Erling Haaland",
+    "o": [
+      "Martin Ødegaard",
+      "Harry Kane",
+      "Mohamed Salah"
+    ],
+    "e": "Haaland a réalisé cet exploit dès sa première saison à Manchester City."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur espagnol a remporté le Ballon d’Or masculin 2024 ?",
+    "a": "Rodri",
+    "o": [
+      "Vinícius Júnior",
+      "Jude Bellingham",
+      "Lamine Yamal"
+    ],
+    "e": "Le milieu de Manchester City a notamment remporté l’Euro 2024 avec l’Espagne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle joueuse espagnole a remporté le Ballon d’Or féminin en 2023 et 2024 ?",
+    "a": "Aitana Bonmatí",
+    "o": [
+      "Alexia Putellas",
+      "Sam Kerr",
+      "Megan Rapinoe"
+    ],
+    "e": "Aitana Bonmatí évolue au FC Barcelone."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays a remporté l’Euro 2004 de football à la surprise générale au Portugal ?",
+    "a": "La Grèce",
+    "o": [
+      "Le Danemark",
+      "La République tchèque",
+      "La Croatie"
+    ],
+    "e": "Entraînée par Otto Rehhagel, la Grèce a battu le Portugal 1-0 en finale."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel club anglais entraîné par Brian Clough a remporté deux Coupes d’Europe des clubs champions consécutives en 1979 et 1980 ?",
+    "a": "Nottingham Forest",
+    "o": [
+      "Aston Villa",
+      "Leeds United",
+      "Newcastle United"
+    ],
+    "e": "Nottingham Forest a remporté plus de Coupes d’Europe que de championnats d’Angleterre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel footballeur libérien est le seul joueur africain à avoir remporté le Ballon d’Or (1995) ?",
+    "a": "George Weah",
+    "o": [
+      "Didier Drogba",
+      "Samuel Eto’o",
+      "Roger Milla"
+    ],
+    "e": "George Weah est ensuite devenu président du Liberia en 2018."
+  },
+  {
+    "d": "difficile",
+    "q": "En quelle année la règle de la passe en retrait au gardien (interdiction de prendre le ballon à la main) a-t-elle été introduite au football ?",
+    "a": "1992",
+    "o": [
+      "1986",
+      "1998",
+      "2002"
+    ],
+    "e": "Adoptée par l’IFAB en 1992 pour dynamiser le jeu."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel club roumain a remporté la Coupe d’Europe des clubs champions en 1986 face au FC Barcelone ?",
+    "a": "Le Steaua Bucarest",
+    "o": [
+      "Le Dinamo Bucarest",
+      "L’Étoile rouge de Belgrade",
+      "Le Dynamo Kiev"
+    ],
+    "e": "Le gardien Helmuth Duckadam a arrêté quatre tirs au but en finale."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel joueur a inscrit le « but du siècle » lors du quart de finale Argentine–Angleterre en 1986 en dribblant cinq adversaires ?",
+    "a": "Diego Maradona",
+    "o": [
+      "Jorge Valdano",
+      "Jorge Burruchaga",
+      "Gary Lineker"
+    ],
+    "e": "Marqué quatre minutes seulement après la « Main de Dieu »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays a remporté l’Euro 1992 après avoir été repêché à la dernière minute à la place de la Yougoslavie ?",
+    "a": "Le Danemark",
+    "o": [
+      "La Suède",
+      "Les Pays-Bas",
+      "L’Écosse"
+    ],
+    "e": "Le Danemark a battu l’Allemagne 2-0 en finale à Göteborg."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel joueur français a marqué le but en or qui a offert l’Euro 2000 à la France face à l’Italie ?",
+    "a": "David Trezeguet",
+    "o": [
+      "Sylvain Wiltord",
+      "Thierry Henry",
+      "Robert Pirès"
+    ],
+    "e": "Sylvain Wiltord a égalisé dans le temps additionnel avant la reprise de volée de Trezeguet."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel club allemand a remporté la Bundesliga 2023-2024 en restant invaincu toute la saison ?",
+    "a": "Le Bayer Leverkusen",
+    "o": [
+      "Le Borussia Dortmund",
+      "Le RB Leipzig",
+      "Le VfB Stuttgart"
+    ],
+    "e": "Entraîné par Xabi Alonso, le Bayer Leverkusen a décroché son premier titre national."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel joueur détient le record absolu de sélections en équipe de France masculine (145 sélections) ?",
+    "a": "Hugo Lloris",
+    "o": [
+      "Lilian Thuram",
+      "Thierry Henry",
+      "Olivier Giroud"
+    ],
+    "e": "Hugo Lloris a dépassé les 142 sélections de Lilian Thuram lors du Mondial 2022."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le surnom de l’équipe nationale masculine de football de Côte d’Ivoire ?",
+    "a": "Les Éléphants",
+    "o": [
+      "Les Lions Indomptables",
+      "Les Fennecs",
+      "Les Super Eagles"
+    ],
+    "e": "Les Éléphants ont remporté la CAN 2024 à domicile."
+  },
+  {
+    "d": "difficile",
+    "q": "En quelle année la VAR (assistance vidéo à l’arbitrage) a-t-elle été utilisée pour la première fois en Coupe du monde ?",
+    "a": "2018",
+    "o": [
+      "2014",
+      "2022",
+      "2010"
+    ],
+    "e": "La VAR a fait ses débuts en Coupe du monde en Russie en 2018."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel club écossais a été le premier club britannique à remporter la Coupe d’Europe des clubs champions en 1967 ?",
+    "a": "Le Celtic Glasgow",
+    "o": [
+      "Les Glasgow Rangers",
+      "Manchester United",
+      "Liverpool FC"
+    ],
+    "e": "Les « Lisbon Lions » étaient tous nés dans un rayon de 50 km autour de Glasgow."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel club français a remporté 7 titres consécutifs de champion de France entre 2002 et 2008 ?",
+    "a": "L’Olympique Lyonnais",
+    "o": [
+      "Le Paris Saint-Germain",
+      "L’AS Saint-Étienne",
+      "L’Olympique de Marseille"
+    ],
+    "e": "L’OL a dominé la Ligue 1 durant toute cette période."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel attaquant français est devenu le meilleur buteur de l’histoire de l’équipe de France en 2022 devant Thierry Henry ?",
+    "a": "Olivier Giroud",
+    "o": [
+      "Antoine Griezmann",
+      "Kylian Mbappé",
+      "Michel Platini"
+    ],
+    "e": "Olivier Giroud a atteint 57 buts en sélection."
+  },
+  {
+    "d": "facile",
+    "q": "Quel trophée récompense chaque année le meilleur footballeur du monde depuis 1956 ?",
+    "a": "Le Ballon d’Or",
+    "o": [
+      "Le Soulier d’Or",
+      "La Coupe Jules-Rimet",
+      "Le Gant d’Or"
+    ],
+    "e": "Créé par le magazine France Football en 1956."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du stade mythique du FC Barcelone ?",
+    "a": "Le Camp Nou",
+    "o": [
+      "Le Santiago-Bernabéu",
+      "Le Metropolitano",
+      "Mestalla"
+    ],
+    "e": "Inauguré en 1957, c’est le plus grand stade d’Europe."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel footballeur hongrois des années 1950 a donné son nom au prix FIFA récompensant le plus beau but de l’année ?",
+    "a": "Ferenc Puskás",
+    "o": [
+      "Sándor Kocsis",
+      "Nándor Hidegkuti",
+      "László Kubala"
+    ],
+    "e": "Ferenc Puskás a inscrit 84 buts en 85 sélections avec la Hongrie."
+  },
+  {
+    "d": "facile",
+    "q": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+    "a": "Gazon",
+    "o": [
+      "Terre battue",
+      "Dur",
+      "Moquette"
+    ],
+    "e": "Wimbledon est le seul tournoi du Grand Chelem disputé sur gazon."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle ville américaine se déroule l’US Open de tennis ?",
+    "a": "New York",
+    "o": [
+      "Miami",
+      "Los Angeles",
+      "Chicago"
+    ],
+    "e": "Il se joue à Flushing Meadows dans le quartier du Queens."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle ville australienne se dispute l’Open d’Australie ?",
+    "a": "Melbourne",
+    "o": [
+      "Sydney",
+      "Brisbane",
+      "Perth"
+    ],
+    "e": "Le tournoi a lieu chaque année en janvier à Melbourne Park."
+  },
+  {
+    "d": "facile",
+    "q": "Quel joueur suisse aux 20 titres du Grand Chelem est surnommé « le Maître » ?",
+    "a": "Roger Federer",
+    "o": [
+      "Stan Wawrinka",
+      "Martina Hingis",
+      "Marc Rosset"
+    ],
+    "e": "Roger Federer a notamment remporté 8 fois Wimbledon."
+  },
+  {
+    "d": "facile",
+    "q": "Quel joueur français a remporté Roland-Garros en simple messieurs en 1983 ?",
+    "a": "Yannick Noah",
+    "o": [
+      "Henri Leconte",
+      "Cédric Pioline",
+      "Guy Forget"
+    ],
+    "e": "Yannick Noah reste le dernier Français vainqueur à Roland-Garros en simple messieurs."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on un service gagnant que l’adversaire ne parvient même pas à toucher ?",
+    "a": "Un ace",
+    "o": [
+      "Un smash",
+      "Un lob",
+      "Un passing"
+    ],
+    "e": "L’ace rapporte le point directement sur le service."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le score annoncé au tennis lorsqu’un joueur a remporté deux points dans un jeu ?",
+    "a": "30",
+    "o": [
+      "15",
+      "40",
+      "20"
+    ],
+    "e": "La progression des points dans un jeu est 0, 15, 30, 40, jeu."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle joueuse américaine a remporté 23 titres du Grand Chelem en simple dans l’ère Open ?",
+    "a": "Serena Williams",
+    "o": [
+      "Venus Williams",
+      "Chris Evert",
+      "Martina Navrátilová"
+    ],
+    "e": "Serena Williams détient le record de l’ère Open chez les femmes."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle le court central principal du stade Roland-Garros ?",
+    "a": "Le court Philippe-Chatrier",
+    "o": [
+      "Le court Suzanne-Lenglen",
+      "Le court Simonne-Mathieu",
+      "Le court Arthur-Ashe"
+    ],
+    "e": "Il porte le nom de l’ancien président de la FFT depuis 2001."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de sets faut-il remporter pour gagner un match masculin en Grand Chelem ?",
+    "a": "3 sets",
+    "o": [
+      "2 sets",
+      "4 sets",
+      "5 sets"
+    ],
+    "e": "Les matchs masculins en Grand Chelem se jouent au meilleur des cinq manches."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du trophée remis au vainqueur du simple messieurs à Roland-Garros ?",
+    "a": "La Coupe des Mousquetaires",
+    "o": [
+      "La Coupe Suzanne-Lenglen",
+      "Le Saladier d’Argent",
+      "La Coupe Challenge"
+    ],
+    "e": "Elle rend hommage aux quatre Mousquetaires : Lacoste, Cochet, Borotra et Brugnon."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom familier du trophée remis au vainqueur de la Coupe Davis ?",
+    "a": "Le Saladier d’Argent",
+    "o": [
+      "La Coupe des Mousquetaires",
+      "La Coupe Billie Jean King",
+      "Le Bouclier d’Or"
+    ],
+    "e": "Donné en 1900 par Dwight Davis."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle joueuse allemande a réalisé le « Grand Chelem doré » en 1988 (les 4 Majeurs + l’or olympique) ?",
+    "a": "Steffi Graf",
+    "o": [
+      "Monica Seles",
+      "Martina Hingis",
+      "Arantxa Sánchez"
+    ],
+    "e": "Steffi Graf est la seule personne de l’histoire à avoir réalisé cet exploit sur une année civile."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur suédois a remporté 6 fois Roland-Garros et 5 fois consécutivement Wimbledon ?",
+    "a": "Björn Borg",
+    "o": [
+      "Stefan Edberg",
+      "Mats Wilander",
+      "Robin Söderling"
+    ],
+    "e": "Björn Borg a pris sa retraite très jeune, à 26 ans."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle joueuse française a remporté Wimbledon et l’Open d’Australie en 2006 ?",
+    "a": "Amélie Mauresmo",
+    "o": [
+      "Mary Pierce",
+      "Marion Bartoli",
+      "Caroline Garcia"
+    ],
+    "e": "Amélie Mauresmo a également été numéro 1 mondiale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel jeune prodige espagnol a remporté l’US Open 2022, Wimbledon 2023 et 2024 ainsi que Roland-Garros 2024 ?",
+    "a": "Carlos Alcaraz",
+    "o": [
+      "Jannik Sinner",
+      "Holger Rune",
+      "Casper Ruud"
+    ],
+    "e": "Alcaraz est devenu le plus jeune numéro 1 mondial de l’histoire de l’ATP en 2022."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur italien a remporté l’Open d’Australie et l’US Open en 2024 en devenant numéro 1 mondial ?",
+    "a": "Jannik Sinner",
+    "o": [
+      "Matteo Berrettini",
+      "Lorenzo Musetti",
+      "Fabio Fognini"
+    ],
+    "e": "Jannik Sinner est le premier Italien à atteindre la place de n° 1 mondial."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle joueuse polonaise a dominé Roland-Garros en remportant quatre titres entre 2020 et 2024 ?",
+    "a": "Iga Świątek",
+    "o": [
+      "Aryna Sabalenka",
+      "Coco Gauff",
+      "Elena Rybakina"
+    ],
+    "e": "Iga Świątek s’est imposée en 2020, 2022, 2023 et 2024 à Paris."
+  },
+  {
+    "d": "moyen",
+    "q": "Au tennis, comment appelle-t-on un coup frappé avant que la balle ne touche le sol ?",
+    "a": "Une volée",
+    "o": [
+      "Un amorti",
+      "Un slice",
+      "Un lift"
+    ],
+    "e": "La volée s’effectue généralement près du filet."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle joueuse française a remporté Wimbledon en 2013 avant de prendre sa retraite quelques semaines plus tard ?",
+    "a": "Marion Bartoli",
+    "o": [
+      "Amélie Mauresmo",
+      "Alizé Cornet",
+      "Kristina Mladenovic"
+    ],
+    "e": "Elle a battu Sabine Lisicki en finale sans perdre un seul set du tournoi."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur américain était surnommé « Pistol Pete » pour la puissance de son service ?",
+    "a": "Pete Sampras",
+    "o": [
+      "Andre Agassi",
+      "Jim Courier",
+      "John McEnroe"
+    ],
+    "e": "Pete Sampras a remporté 14 titres du Grand Chelem, dont 7 à Wimbledon."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le jeu décisif disputé à 6-6 dans un set de tennis ?",
+    "a": "Le tie-break",
+    "o": [
+      "Le super-set",
+      "Le deuce",
+      "Le let"
+    ],
+    "e": "Le premier joueur à 7 points avec deux points d’écart remporte le tie-break."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur britannique a mis fin en 2013 à 77 ans de disette britannique en simple messieurs à Wimbledon ?",
+    "a": "Andy Murray",
+    "o": [
+      "Tim Henman",
+      "Greg Rusedski",
+      "Cameron Norrie"
+    ],
+    "e": "Andy Murray a remporté deux fois Wimbledon (2013 et 2016) et deux titres olympiques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel match de Wimbledon 2010 a duré 11 heures et 5 minutes sur trois jours, record absolu de l’histoire du tennis ?",
+    "a": "John Isner contre Nicolas Mahut",
+    "o": [
+      "Novak Djokovic contre Rafael Nadal",
+      "Roger Federer contre Andy Roddick",
+      "Kevin Anderson contre John Isner"
+    ],
+    "e": "John Isner s’est imposé 70-68 au cinquième set."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel joueur australien est le dernier homme à avoir réalisé le Grand Chelem calendaire en 1969 ?",
+    "a": "Rod Laver",
+    "o": [
+      "Ken Rosewall",
+      "Roy Emerson",
+      "John Newcombe"
+    ],
+    "e": "Rod Laver l’a même réalisé deux fois, en 1962 et 1969."
+  },
+  {
+    "d": "difficile",
+    "q": "Qui a donné son nom au stade Roland-Garros inauguré en 1928 ?",
+    "a": "Un aviateur français pionnier",
+    "o": [
+      "Un ancien champion de tennis",
+      "Un président de la République",
+      "Un architecte parisien"
+    ],
+    "e": "Roland Garros fut le premier aviateur à traverser la Méditerranée en 1913."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom officiel de l’équivalent féminin de la Coupe Davis depuis 2020 ?",
+    "a": "La Billie Jean King Cup",
+    "o": [
+      "La Steffi Graf Cup",
+      "La Suzanne Lenglen Cup",
+      "La Chris Evert Cup"
+    ],
+    "e": "Anciennement appelée Fed Cup."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel joueur américain est célèbre pour ses coups de colère et sa phrase « You cannot be serious! » ?",
+    "a": "John McEnroe",
+    "o": [
+      "Jimmy Connors",
+      "Ilie Năstase",
+      "Nick Kyrgios"
+    ],
+    "e": "Prononcée à Wimbledon en 1981 face à l’arbitre Edward James."
+  },
+  {
+    "d": "difficile",
+    "q": "Combien de balles neuves sont mises en jeu au début d’un match de Grand Chelem avant le premier changement après 7 jeux ?",
+    "a": "6 balles",
+    "o": [
+      "4 balles",
+      "8 balles",
+      "9 balles"
+    ],
+    "e": "Les balles sont changées après 7 jeux (pour tenir compte de l’échauffement), puis tous les 9 jeux."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle joueuse détient le record absolu de 24 titres du Grand Chelem en simple (ère amateur et Open réunies) ?",
+    "a": "Margaret Court",
+    "o": [
+      "Serena Williams",
+      "Steffi Graf",
+      "Billie Jean King"
+    ],
+    "e": "L’Australienne Margaret Court a remporté 24 titres entre 1960 et 1973."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur français a disputé la finale de Roland-Garros en 1988 contre Mats Wilander ?",
+    "a": "Henri Leconte",
+    "o": [
+      "Guy Forget",
+      "Arnaud Boetsch",
+      "Sébastien Grosjean"
+    ],
+    "e": "Henri Leconte a aussi remporté la Coupe Davis 1991 avec la France."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mot dit l’arbitre lorsque la balle de service touche la bande du filet mais retombe dans le bon carré ?",
+    "a": "Let",
+    "o": [
+      "Out",
+      "Fault",
+      "Break"
+    ],
+    "e": "Le service est alors à rejouer sans pénalité."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays a remporté le plus grand nombre de Coupes Davis de l’histoire ?",
+    "a": "Les États-Unis",
+    "o": [
+      "L’Australie",
+      "La France",
+      "La Grande-Bretagne"
+    ],
+    "e": "Les États-Unis comptent 32 titres devant l’Australie (28)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel joueur brésilien au jeu spectaculaire a remporté trois fois Roland-Garros (1997, 2000, 2001) ?",
+    "a": "Gustavo Kuerten",
+    "o": [
+      "Guillermo Vilas",
+      "Juan Martín del Potro",
+      "Marcelo Ríos"
+    ],
+    "e": "Surnommé « Guga », il a dessiné un cœur sur la terre battue en 2001."
+  },
+  {
+    "d": "difficile",
+    "q": "En quelle année le tie-break a-t-il été introduit pour la première fois à l’US Open ?",
+    "a": "1970",
+    "o": [
+      "1965",
+      "1975",
+      "1980"
+    ],
+    "e": "Inventé par James Van Alen pour éviter les matchs interminables."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle couleur de maillot porte le meilleur grimpeur du Tour de France ?",
+    "a": "Blanc à pois rouges",
+    "o": [
+      "Vert",
+      "Jaune",
+      "Bleu"
+    ],
+    "e": "Introduit en 1975, il récompense le leader du classement de la montagne."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle couleur de maillot récompense le leader du classement par points (sprinteurs) sur le Tour de France ?",
+    "a": "Vert",
+    "o": [
+      "Jaune",
+      "Blanc",
+      "Rose"
+    ],
+    "e": "Le maillot vert existe depuis 1953."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle couleur de maillot porte le leader du classement général du Tour d’Italie (Giro) ?",
+    "a": "Rose",
+    "o": [
+      "Jaune",
+      "Rouge",
+      "Bleu"
+    ],
+    "e": "En référence à la couleur du papier du quotidien La Gazzetta dello Sport."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle couleur de maillot porte le meilleur jeune (moins de 25 ans) du Tour de France ?",
+    "a": "Blanc",
+    "o": [
+      "Vert",
+      "Rose",
+      "Orange"
+    ],
+    "e": "Le maillot blanc a été instauré en 1975."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle célèbre avenue parisienne accueille traditionnellement l’arrivée finale du Tour de France ?",
+    "a": "Les Champs-Élysées",
+    "o": [
+      "La rue de Rivoli",
+      "L’avenue Foch",
+      "Le boulevard Haussmann"
+    ],
+    "e": "L’arrivée s’y déroule depuis 1975 (à l’exception de 2024 à Nice pour les JO)."
+  },
+  {
+    "d": "facile",
+    "q": "Comment surnomme-t-on le dernier coureur du classement général du Tour de France ?",
+    "a": "La lanterne rouge",
+    "o": [
+      "Le porteur d’eau",
+      "Le domestique",
+      "Le chasse-patate"
+    ],
+    "e": "Référence au feu rouge placé à l’arrière des trains."
+  },
+  {
+    "d": "facile",
+    "q": "Quel cycliste belge surnommé « le Cannibale » a remporté 5 Tours de France et 5 Tours d’Italie ?",
+    "a": "Eddy Merckx",
+    "o": [
+      "Bernard Hinault",
+      "Jacques Anquetil",
+      "Miguel Indurain"
+    ],
+    "e": "Eddy Merckx détient l’un des plus grands palmarès de l’histoire du sport."
+  },
+  {
+    "d": "facile",
+    "q": "Quel coureur slovène a remporté les Tours de France 2020, 2021 et 2024 ?",
+    "a": "Tadej Pogačar",
+    "o": [
+      "Primož Roglič",
+      "Jonas Vingegaard",
+      "Remco Evenepoel"
+    ],
+    "e": "Pogačar a réalisé en 2024 le doublé Giro + Tour de France + Championnat du monde."
+  },
+  {
+    "d": "facile",
+    "q": "Quel coureur danois a remporté les Tours de France 2022 et 2023 ?",
+    "a": "Jonas Vingegaard",
+    "o": [
+      "Tadej Pogačar",
+      "Wout van Aert",
+      "Mathieu van der Poel"
+    ],
+    "e": "Il évolue au sein de l’équipe Visma-Lease a Bike."
+  },
+  {
+    "d": "moyen",
+    "q": "En quelle année s’est déroulée la toute première édition du Tour de France ?",
+    "a": "1903",
+    "o": [
+      "1896",
+      "1910",
+      "1920"
+    ],
+    "e": "Créé par Henri Desgrange pour le journal L’Auto, il fut remporté par Maurice Garin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel coureur français fut le premier quintuple vainqueur du Tour de France (1957, 1961-1964) ?",
+    "a": "Jacques Anquetil",
+    "o": [
+      "Bernard Hinault",
+      "Louison Bobet",
+      "Laurent Fignon"
+    ],
+    "e": "Surnommé « Maître Jacques », spécialiste du contre-la-montre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel coureur français surnommé « le Blaireau » a remporté 5 Tours de France entre 1978 et 1985 ?",
+    "a": "Bernard Hinault",
+    "o": [
+      "Raymond Poulidor",
+      "Laurent Fignon",
+      "Richard Virenque"
+    ],
+    "e": "Bernard Hinault est le dernier Français vainqueur du Tour de France (1985)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel coureur français très populaire, surnommé « Poupou », n’a jamais porté le maillot jaune malgré 8 podiums sur le Tour ?",
+    "a": "Raymond Poulidor",
+    "o": [
+      "Laurent Jalabert",
+      "Thomas Voeckler",
+      "Thibaut Pinot"
+    ],
+    "e": "Il est le grand-père maternel du champion Mathieu van der Poel."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle classique cycliste printanière est surnommée « l’Enfer du Nord » en raison de ses secteurs pavés ?",
+    "a": "Paris-Roubaix",
+    "o": [
+      "Milan-San Remo",
+      "Liège-Bastogne-Liège",
+      "Le Tour de Lombardie"
+    ],
+    "e": "Elle se termine traditionnellement sur le vélodrome de Roubaix."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle couleur de maillot porte le leader du Tour d’Espagne (La Vuelta) ?",
+    "a": "Rouge",
+    "o": [
+      "Jaune",
+      "Rose",
+      "Vert"
+    ],
+    "e": "Le maillot rouge a remplacé le maillot or en 2010."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel coureur espagnol a remporté cinq Tours de France consécutifs de 1991 à 1995 ?",
+    "a": "Miguel Indurain",
+    "o": [
+      "Alberto Contador",
+      "Pedro Delgado",
+      "Federico Bahamontes"
+    ],
+    "e": "Premier coureur à enchaîner cinq victoires consécutives sur la Grande Boucle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sommet mythique de Provence, surnommé le « Géant de Provence », est célèbre sur le Tour de France ?",
+    "a": "Le mont Ventoux",
+    "o": [
+      "Le col du Tourmalet",
+      "L’Alpe d’Huez",
+      "Le col du Galibier"
+    ],
+    "e": "Son sommet dénudé et calcaire culmine à 1 910 mètres."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de virages en épingle numérotés compte la célèbre montée de l’Alpe d’Huez ?",
+    "a": "21 virages",
+    "o": [
+      "15 virages",
+      "18 virages",
+      "25 virages"
+    ],
+    "e": "Chaque virage porte le nom d’un ou plusieurs vainqueurs d’étape."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sprinteur britannique détient le record absolu de 35 victoires d’étapes sur le Tour de France ?",
+    "a": "Mark Cavendish",
+    "o": [
+      "Eddy Merckx",
+      "Peter Sagan",
+      "André Greipel"
+    ],
+    "e": "Il a battu le record de 34 victoires d’Eddy Merckx lors du Tour 2024."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel coureur français a remporté le championnat du monde sur route deux années de suite en 2020 et 2021 ?",
+    "a": "Julian Alaphilippe",
+    "o": [
+      "Romain Bardet",
+      "Christophe Laporte",
+      "Arnaud Démare"
+    ],
+    "e": "Sacré à Imola (2020) puis à Louvain (2021)."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelle le maillot blanc barré de cinq bandes colorées porté par le champion du monde de cyclisme ?",
+    "a": "Le maillot arc-en-ciel",
+    "o": [
+      "Le maillot tricolore",
+      "Le maillot étoilé",
+      "Le maillot d’or"
+    ],
+    "e": "Les cinq bandes reprennent les couleurs des anneaux olympiques."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de « Monuments » compte le calendrier des grandes classiques cyclistes d’un jour ?",
+    "a": "5 Monuments",
+    "o": [
+      "3 Monuments",
+      "4 Monuments",
+      "6 Monuments"
+    ],
+    "e": "Milan-San Remo, Tour des Flandres, Paris-Roubaix, Liège-Bastogne-Liège et Tour de Lombardie."
+  },
+  {
+    "d": "difficile",
+    "q": "Pour combien de secondes Laurent Fignon a-t-il perdu le Tour de France 1989 face à Greg LeMond ?",
+    "a": "8 secondes",
+    "o": [
+      "2 secondes",
+      "15 secondes",
+      "24 secondes"
+    ],
+    "e": "C’est le plus faible écart final de toute l’histoire du Tour de France."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle cycliste française détient un palmarès record de 13 titres mondiaux sur route et 14 Tours de France / Grande Boucle ?",
+    "a": "Jeannie Longo",
+    "o": [
+      "Pauline Ferrand-Prévot",
+      "Marion Rousse",
+      "Audrey Cordon-Ragot"
+    ],
+    "e": "Jeannie Longo a remporté 59 titres de championne de France toutes disciplines confondues."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle cycliste française a remporté l’or olympique en VTT cross-country aux JO de Paris 2024 ?",
+    "a": "Pauline Ferrand-Prévot",
+    "o": [
+      "Loana Lecomte",
+      "Juliette Labous",
+      "Cédrine Kerbaol"
+    ],
+    "e": "Elle s’est imposée sur la colline d’Élancourt."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel col pyrénéen culminant à 2 115 m est le col le plus souvent franchi par le Tour de France ?",
+    "a": "Le col du Tourmalet",
+    "o": [
+      "Le col d’Aubisque",
+      "Le col de Peyresourde",
+      "Le col d’Aspin"
+    ],
+    "e": "Franchi dès 1910 par Octave Lapize."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel coureur italien surnommé « le Pirate » a réalisé le doublé Giro–Tour de France en 1998 ?",
+    "a": "Marco Pantani",
+    "o": [
+      "Fausto Coppi",
+      "Gino Bartali",
+      "Vincenzo Nibali"
+    ],
+    "e": "Marco Pantani était un grimpeur d’exception."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme cycliste désigne un coureur qui roule seul entre le peloton et l’échappée sans parvenir à faire la jonction ?",
+    "a": "Un chasse-patate",
+    "o": [
+      "Un poisson-pilote",
+      "Un baroudeur",
+      "Un puncheur"
+    ],
+    "e": "Un effort souvent très coûteux et inutile."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel coureur belge a réalisé le doublé olympique contre-la-montre + course en ligne aux JO de Paris 2024 ?",
+    "a": "Remco Evenepoel",
+    "o": [
+      "Wout van Aert",
+      "Filippo Ganna",
+      "Tadej Pogačar"
+    ],
+    "e": "Il est le premier cycliste masculin à réussir ce doublé olympique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel coureur slovaque détient le record de 7 maillots verts sur le Tour de France ?",
+    "a": "Peter Sagan",
+    "o": [
+      "Erik Zabel",
+      "Sean Kelly",
+      "Mark Cavendish"
+    ],
+    "e": "Il a remporté le classement par points en 2012, 2013, 2014, 2015, 2016, 2018 et 2019."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de joueurs composent une équipe de rugby à XV sur le terrain au coup d’envoi ?",
+    "a": "15 joueurs",
+    "o": [
+      "11 joueurs",
+      "13 joueurs",
+      "12 joueurs"
+    ],
+    "e": "Huit avants et sept arrières forment une équipe de rugby à XV."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de points vaut une pénalité réussie entre les poteaux au rugby à XV ?",
+    "a": "3 points",
+    "o": [
+      "2 points",
+      "5 points",
+      "1 point"
+    ],
+    "e": "Une pénalité et un drop valent chacun 3 points."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on l’équipe nationale masculine de rugby de Nouvelle-Zélande ?",
+    "a": "Les All Blacks",
+    "o": [
+      "Les Wallabies",
+      "Les Springboks",
+      "Les Pumas"
+    ],
+    "e": "Célèbres pour leur maillot noir et leur danse rituelle, le haka."
+  },
+  {
+    "d": "facile",
+    "q": "Comment surnomme-t-on l’équipe nationale masculine de rugby d’Afrique du Sud ?",
+    "a": "Les Springboks",
+    "o": [
+      "Les All Blacks",
+      "Les Wallabies",
+      "Le XV du Chardon"
+    ],
+    "e": "Le springbok est une antilope d’Afrique australe."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle nation a remporté la Coupe du monde de rugby à XV 2023 en France ?",
+    "a": "L’Afrique du Sud",
+    "o": [
+      "La Nouvelle-Zélande",
+      "La France",
+      "L’Irlande"
+    ],
+    "e": "Les Springboks ont battu les All Blacks 12-11 en finale, décrochant un 4e titre record."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le nom du championnat de France professionnel de première division de rugby à XV ?",
+    "a": "Le Top 14",
+    "o": [
+      "La Pro D2",
+      "La Ligue 1",
+      "La Premiership"
+    ],
+    "e": "Il réunit 14 clubs chaque saison depuis 2005."
+  },
+  {
+    "d": "facile",
+    "q": "Quel demi de mêlée français a mené l’équipe de France à l’or olympique de rugby à 7 aux JO de Paris 2024 ?",
+    "a": "Antoine Dupont",
+    "o": [
+      "Romain Ntamack",
+      "Matthieu Jalibert",
+      "Grégory Alldritt"
+    ],
+    "e": "Antoine Dupont a aussi été élu meilleur joueur du monde à XV en 2021 et à 7 en 2024."
+  },
+  {
+    "d": "facile",
+    "q": "Quel club français détient le record absolu de titres de champion de France de rugby (plus de 23 Boucliers de Brennus) ?",
+    "a": "Le Stade toulousain",
+    "o": [
+      "Le Stade français",
+      "L’ASM Clermont",
+      "Le RC Toulon"
+    ],
+    "e": "Le Stade toulousain est aussi le club le plus titré en Coupe d’Europe."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la durée réglementaire d’un match de rugby à XV (hors arrêts de jeu) ?",
+    "a": "80 minutes (2 × 40 min)",
+    "o": [
+      "90 minutes (2 × 45 min)",
+      "60 minutes (2 × 30 min)",
+      "70 minutes (2 × 35 min)"
+    ],
+    "e": "Deux mi-temps de 40 minutes séparées par une pause."
+  },
+  {
+    "d": "facile",
+    "q": "Au rugby, dans quelle direction les passes à la main doivent-elles obligatoirement être effectuées ?",
+    "a": "Vers l’arrière (ou à plat)",
+    "o": [
+      "Vers l’avant",
+      "Uniquement au pied",
+      "En diagonale avant"
+    ],
+    "e": "Une passe vers l’avant est sanctionnée par une mêlée."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le fait pour une équipe de remporter tous ses matchs lors d’un Tournoi des Six Nations ?",
+    "a": "Le Grand Chelem",
+    "o": [
+      "La Triple Couronne",
+      "La Cuillère de bois",
+      "Le Bonus offensif"
+    ],
+    "e": "La France a notamment réalisé le Grand Chelem en 2022."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel trophée symbolique et peu enviable est attribué à l’équipe qui perd tous ses matchs du Tournoi des Six Nations ?",
+    "a": "La Cuillère de bois",
+    "o": [
+      "La Lanterne rouge",
+      "Le Chardon d’argent",
+      "Le Carton noir"
+    ],
+    "e": "Cette tradition remonte au XIXe siècle dans les universités britanniques."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de points vaut un drop (coup de pied tombé réussi entre les poteaux) au rugby à XV ?",
+    "a": "3 points",
+    "o": [
+      "2 points",
+      "4 points",
+      "5 points"
+    ],
+    "e": "Le ballon doit toucher le sol juste avant d’être frappé du pied."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment surnomme-t-on l’équipe nationale de rugby d’Australie ?",
+    "a": "Les Wallabies",
+    "o": [
+      "Les All Blacks",
+      "Les Springboks",
+      "Les Pumas"
+    ],
+    "e": "Le wallaby est un marsupial australien proche du kangourou."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est l’emblème floral qui figure sur le maillot de l’équipe nationale de rugby d’Angleterre ?",
+    "a": "La rose rouge",
+    "o": [
+      "Le trèfle",
+      "Le chardon",
+      "Le poireau"
+    ],
+    "e": "D’où son surnom de « XV de la Rose »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est l’emblème végétal du maillot de l’équipe nationale de rugby d’Irlande ?",
+    "a": "Le trèfle",
+    "o": [
+      "Le chardon",
+      "La fougère",
+      "La rose"
+    ],
+    "e": "L’équipe d’Irlande réunit les joueurs de la République d’Irlande et d’Irlande du Nord."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du trophée remis au vainqueur de la Coupe du monde de rugby à XV ?",
+    "a": "La Coupe Webb Ellis",
+    "o": [
+      "Le Bouclier de Brennus",
+      "La Bledisloe Cup",
+      "La Calcutta Cup"
+    ],
+    "e": "En hommage à William Webb Ellis, figure légendaire des origines du rugby."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de minutes dure une expulsion temporaire (carton jaune) au rugby à XV ?",
+    "a": "10 minutes",
+    "o": [
+      "5 minutes",
+      "15 minutes",
+      "20 minutes"
+    ],
+    "e": "Le joueur sanctionné quitte le terrain pendant 10 minutes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur néo-zélandais à la puissance physique phénoménale fut l’ailier star de la Coupe du monde 1995 ?",
+    "a": "Jonah Lomu",
+    "o": [
+      "Dan Carter",
+      "Richie McCaw",
+      "Beauden Barrett"
+    ],
+    "e": "Jonah Lomu a inscrit 15 essais en Coupes du monde."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le numéro traditionnel porté par le demi de mêlée au rugby à XV ?",
+    "a": "Le numéro 9",
+    "o": [
+      "Le numéro 10",
+      "Le numéro 8",
+      "Le numéro 15"
+    ],
+    "e": "Le 9 (demi de mêlée) et le 10 (demi d’ouverture) forment la charnière."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de minutes dure une mi-temps dans un match standard de rugby à 7 ?",
+    "a": "7 minutes",
+    "o": [
+      "10 minutes",
+      "15 minutes",
+      "5 minutes"
+    ],
+    "e": "Un match de rugby à 7 dure 14 minutes (2 × 7 min), très intense."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays a rejoint le Tournoi des Cinq Nations en 2000 pour en faire le Tournoi des Six Nations ?",
+    "a": "L’Italie",
+    "o": [
+      "L’Argentine",
+      "La Géorgie",
+      "L’Espagne"
+    ],
+    "e": "L’Italie a remporté son tout premier match face à l’Écosse en février 2000."
+  },
+  {
+    "d": "difficile",
+    "q": "En quelle année s’est disputée la première Coupe du monde de rugby à XV ?",
+    "a": "1987",
+    "o": [
+      "1979",
+      "1983",
+      "1991"
+    ],
+    "e": "Organisée en Nouvelle-Zélande et en Australie, elle fut remportée par les All Blacks face à la France."
+  },
+  {
+    "d": "difficile",
+    "q": "Combien de finales de Coupe du monde de rugby à XV la France a-t-elle disputées (sans la remporter) ?",
+    "a": "3 finales (1987, 1999, 2011)",
+    "o": [
+      "1 finale",
+      "2 finales",
+      "4 finales"
+    ],
+    "e": "En 2011, les Bleus se sont inclinés d’un seul point (8-7) face aux All Blacks à Auckland."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel trophée historique se disputent chaque année l’Angleterre et l’Écosse lors du Tournoi des Six Nations ?",
+    "a": "La Calcutta Cup",
+    "o": [
+      "La Bledisloe Cup",
+      "Le Trophée Garibaldi",
+      "La Freedom Cup"
+    ],
+    "e": "La Calcutta Cup est en jeu depuis 1879."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel joueur anglais a inscrit le drop victorieux en prolongation lors de la finale de la Coupe du monde 2003 ?",
+    "a": "Jonny Wilkinson",
+    "o": [
+      "Owen Farrell",
+      "Martin Johnson",
+      "Jason Robinson"
+    ],
+    "e": "L’Angleterre a battu l’Australie 20-17 à Sydney."
+  },
+  {
+    "d": "difficile",
+    "q": "Combien de joueurs composent une mêlée complète au rugby à XV (les deux équipes réunies) ?",
+    "a": "16 joueurs (8 contre 8)",
+    "o": [
+      "12 joueurs",
+      "14 joueurs",
+      "18 joueurs"
+    ],
+    "e": "Huit avants de chaque côté s’engagent en mêlée fermée."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel ancien international français détient le record d’essais en équipe de France masculine (38 essais, égalé puis menacé) ?",
+    "a": "Serge Blanco",
+    "o": [
+      "Philippe Sella",
+      "Vincent Clerc",
+      "Damian Penaud"
+    ],
+    "e": "Serge Blanco a marqué 38 essais en 93 sélections entre 1980 et 1991."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on le fait de plaquer un adversaire au-dessus de la ligne des épaules au rugby ?",
+    "a": "Un plaquage haut",
+    "o": [
+      "Un raffut",
+      "Un maul",
+      "Un ruck"
+    ],
+    "e": "Un plaquage haut est strictement interdit et sanctionné."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du stade de Londres où joue l’équipe nationale de rugby d’Angleterre ?",
+    "a": "Twickenham",
+    "o": [
+      "Wembley",
+      "Murrayfield",
+      "Aviva Stadium"
+    ],
+    "e": "Twickenham peut accueillir 82 000 spectateurs."
+  },
+  {
+    "d": "facile",
+    "q": "Quel basketteur américain légendaire a remporté 6 titres NBA avec les Chicago Bulls sous le numéro 23 ?",
+    "a": "Michael Jordan",
+    "o": [
+      "Kobe Bryant",
+      "LeBron James",
+      "Magic Johnson"
+    ],
+    "e": "Michael Jordan a été élu MVP des finales lors de chacun de ses six titres."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de points vaut un panier réussi derrière la ligne des trois points au basket-ball ?",
+    "a": "3 points",
+    "o": [
+      "2 points",
+      "4 points",
+      "1 point"
+    ],
+    "e": "Un lancer franc vaut 1 point, un panier intérieur 2 points et un tir extérieur 3 points."
+  },
+  {
+    "d": "facile",
+    "q": "Quel basketteur français de 2,24 m a été choisi en numéro 1 de la Draft NBA 2023 par les San Antonio Spurs ?",
+    "a": "Victor Wembanyama",
+    "o": [
+      "Rudy Gobert",
+      "Evan Fournier",
+      "Tony Parker"
+    ],
+    "e": "Surnommé « Wemby », il a été élu Rookie of the Year 2024 à l’unanimité."
+  },
+  {
+    "d": "facile",
+    "q": "Quel meneur français a remporté 4 titres NBA avec les San Antonio Spurs ?",
+    "a": "Tony Parker",
+    "o": [
+      "Boris Diaw",
+      "Nicolas Batum",
+      "Joakim Noah"
+    ],
+    "e": "Tony Parker a aussi été élu MVP des finales NBA en 2007."
+  },
+  {
+    "d": "facile",
+    "q": "Quel joueur américain est devenu le meilleur marqueur de l’histoire de la NBA en 2023 devant Kareem Abdul-Jabbar ?",
+    "a": "LeBron James",
+    "o": [
+      "Kevin Durant",
+      "Stephen Curry",
+      "Kobe Bryant"
+    ],
+    "e": "LeBron James a franchi la barre historique des 40 000 points en saison régulière."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de quart-temps compose un match de basket-ball ?",
+    "a": "4 quart-temps",
+    "o": [
+      "2 mi-temps",
+      "3 tiers-temps",
+      "5 quart-temps"
+    ],
+    "e": "10 minutes par quart-temps en FIBA et 12 minutes en NBA."
+  },
+  {
+    "d": "facile",
+    "q": "Quel joueur des Golden State Warriors détient le record absolu de paniers à trois points inscrits en NBA ?",
+    "a": "Stephen Curry",
+    "o": [
+      "Ray Allen",
+      "Reggie Miller",
+      "James Harden"
+    ],
+    "e": "Stephen Curry a révolutionné le jeu moderne par son adresse longue distance."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle équipe NBA basée à Los Angeles porte les couleurs violet et or ?",
+    "a": "Les Los Angeles Lakers",
+    "o": [
+      "Les Los Angeles Clippers",
+      "Les Boston Celtics",
+      "Les Miami Heat"
+    ],
+    "e": "Les Lakers comptent 17 titres NBA."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pays a remporté le tournoi olympique masculin de basket-ball aux JO de Paris 2024 face à la France ?",
+    "a": "Les États-Unis",
+    "o": [
+      "La Serbie",
+      "L’Allemagne",
+      "Le Canada"
+    ],
+    "e": "Team USA s’est imposée 98-87 face aux Bleus en finale à Bercy."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de secondes possède une équipe de basket-ball pour tenter un tir en attaque ?",
+    "a": "24 secondes",
+    "o": [
+      "15 secondes",
+      "30 secondes",
+      "20 secondes"
+    ],
+    "e": "La règle des 24 secondes a été instaurée pour dynamiser le jeu."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur légendaire des Lakers, tragiquement disparu en 2020, était surnommé « Black Mamba » ?",
+    "a": "Kobe Bryant",
+    "o": [
+      "Shaquille O’Neal",
+      "Tim Duncan",
+      "Allen Iverson"
+    ],
+    "e": "Kobe Bryant a passé ses 20 saisons NBA aux Lakers (5 titres)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle franchise NBA détient le record absolu de 18 titres de champion NBA après sa victoire en 2024 ?",
+    "a": "Les Boston Celtics",
+    "o": [
+      "Les Los Angeles Lakers",
+      "Les Chicago Bulls",
+      "Les San Antonio Spurs"
+    ],
+    "e": "Les Celtics ont battu les Dallas Mavericks en finales 2024."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de fautes personnelles entraînent l’exclusion d’un joueur dans un match FIBA (hors NBA) ?",
+    "a": "5 fautes",
+    "o": [
+      "4 fautes",
+      "6 fautes",
+      "3 fautes"
+    ],
+    "e": "En FIBA c’est 5 fautes ; en NBA, un joueur est exclu à sa 6e faute."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pivot français a remporté quatre fois le trophée de meilleur défenseur de l’année en NBA ?",
+    "a": "Rudy Gobert",
+    "o": [
+      "Victor Wembanyama",
+      "Joakim Noah",
+      "Ian Mahinmi"
+    ],
+    "e": "Il égale ainsi le record de Dikembe Mutombo et Ben Wallace."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on au basket-ball une performance à au moins 10 unités dans trois catégories statistiques (ex. points, rebonds, passes) ?",
+    "a": "Un triple-double",
+    "o": [
+      "Un double-double",
+      "Un alley-oop",
+      "Un buzzer beater"
+    ],
+    "e": "Russell Westbrook et Nikola Jokić en sont de grands spécialistes."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on un tir réussi au moment exact où retentit la sirène de fin de période ?",
+    "a": "Un buzzer beater",
+    "o": [
+      "Un dunk",
+      "Un fadeaway",
+      "Un lay-up"
+    ],
+    "e": "Les buzzer beaters décident parfois d’un match à la dernière seconde."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pivot serbe des Denver Nuggets a remporté trois titres de MVP de la NBA entre 2021 et 2024 ?",
+    "a": "Nikola Jokić",
+    "o": [
+      "Luka Dončić",
+      "Joel Embiid",
+      "Giannis Antetokounmpo"
+    ],
+    "e": "Il a mené Denver à son premier titre NBA en 2023."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment surnommait-on l’équipe américaine de basket-ball aux JO de Barcelone en 1992 (Jordan, Magic, Bird) ?",
+    "a": "La Dream Team",
+    "o": [
+      "La Redeem Team",
+      "La Golden Team",
+      "La All-Star Team"
+    ],
+    "e": "Ce fut la première fois que des professionnels NBA participaient aux JO."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur américain de 2,16 m a popularisé le « skyhook » (bras roulé) et remporté 6 titres NBA ?",
+    "a": "Kareem Abdul-Jabbar",
+    "o": [
+      "Wilt Chamberlain",
+      "Bill Russell",
+      "Hakeem Olajuwon"
+    ],
+    "e": "Il a détenu le record de points en NBA pendant près de 39 ans."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la violation commise lorsqu’un joueur fait plus de deux pas sans dribbler ?",
+    "a": "Un marcher",
+    "o": [
+      "Une reprise de dribble",
+      "Un retour en zone",
+      "Un passage en force"
+    ],
+    "e": "Le ballon est alors rendu à l’équipe adverse."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel joueur NBA détient le record absolu de 100 points inscrits dans un seul match en 1962 ?",
+    "a": "Wilt Chamberlain",
+    "o": [
+      "Kobe Bryant",
+      "Michael Jordan",
+      "Elgin Baylor"
+    ],
+    "e": "Réalisé le 2 mars 1962 avec les Philadelphia Warriors contre New York."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel ancien joueur des Boston Celtics détient le record absolu de 11 bagues de champion NBA ?",
+    "a": "Bill Russell",
+    "o": [
+      "Sam Jones",
+      "Michael Jordan",
+      "Robert Horry"
+    ],
+    "e": "Son numéro 6 a été retiré par l’ensemble des franchises de la NBA."
+  },
+  {
+    "d": "difficile",
+    "q": "Qui a inventé le basket-ball en décembre 1891 à Springfield dans le Massachusetts ?",
+    "a": "James Naismith",
+    "o": [
+      "William G. Morgan",
+      "Pierre de Coubertin",
+      "Walter Camp"
+    ],
+    "e": "Ce professeur d’éducation physique canadien avait fixé des paniers de pêches au mur."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel club français de basket a remporté la Coupe d’Europe des clubs champions (Euroligue) en 1993 ?",
+    "a": "Le CSP Limoges",
+    "o": [
+      "L’ASVEL",
+      "Pau-Orthez",
+      "L’AS Monaco"
+    ],
+    "e": "Coaché par Božidar Maljković, Limoges a battu Trévise en finale à Athènes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle nation a remporté la Coupe du monde masculine de basket-ball FIBA 2023 ?",
+    "a": "L’Allemagne",
+    "o": [
+      "La Serbie",
+      "Les États-Unis",
+      "Le Canada"
+    ],
+    "e": "L’Allemagne a battu la Serbie 83-77 en finale à Manille."
+  },
+  {
+    "d": "facile",
+    "q": "Quel athlète suédois a battu à de multiples reprises le record du monde du saut à la perche (au-delà de 6,25 m) ?",
+    "a": "Armand Duplantis",
+    "o": [
+      "Renaud Lavillenie",
+      "Sergueï Bubka",
+      "Sam Kendricks"
+    ],
+    "e": "Surnommé « Mondo », il a été sacré champion olympique à Tokyo et Paris."
+  },
+  {
+    "d": "facile",
+    "q": "Combien d’épreuves compose un décathlon masculin en athlétisme ?",
+    "a": "10 épreuves",
+    "o": [
+      "7 épreuves",
+      "8 épreuves",
+      "12 épreuves"
+    ],
+    "e": "Disputé sur deux jours, il combine courses, sauts et lancers."
+  },
+  {
+    "d": "facile",
+    "q": "Combien d’épreuves compose un heptathlon féminin en athlétisme ?",
+    "a": "7 épreuves",
+    "o": [
+      "5 épreuves",
+      "8 épreuves",
+      "10 épreuves"
+    ],
+    "e": "100 m haies, hauteur, poids, 200 m, longueur, javelot et 800 m."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la longueur d’un tour complet sur une piste standard d’athlétisme en extérieur (couloir 1) ?",
+    "a": "400 mètres",
+    "o": [
+      "200 mètres",
+      "300 mètres",
+      "500 mètres"
+    ],
+    "e": "En salle, la piste mesure traditionnellement 200 mètres."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle athlète française a remporté trois médailles d’or olympiques sur 200 m et 400 m (1992 et 1996) ?",
+    "a": "Marie-José Pérec",
+    "o": [
+      "Christine Arron",
+      "Muriel Hurtis",
+      "Colette Besson"
+    ],
+    "e": "Elle a réalisé le doublé 200 m / 400 m aux JO d’Atlanta en 1996."
+  },
+  {
+    "d": "facile",
+    "q": "Dans une course de relais 4 × 100 m, quel objet les coureurs doivent-ils se transmettre ?",
+    "a": "Le témoin",
+    "o": [
+      "Le relais",
+      "Le bâton de marche",
+      "Le fanion"
+    ],
+    "e": "La transmission doit s’effectuer dans une zone délimitée de 30 mètres."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle discipline d’athlétisme consiste à franchir des obstacles et une rivière d’eau sur 3 000 m ?",
+    "a": "Le 3 000 m steeple",
+    "o": [
+      "Le 400 m haies",
+      "Le cross-country",
+      "Le demi-fond"
+    ],
+    "e": "Les athlètes franchissent 28 barrières fixes et 7 rivières d’eau."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel athlète français détient le record du monde du décathlon depuis 2018 (9 126 points) ?",
+    "a": "Kevin Mayer",
+    "o": [
+      "Ashton Eaton",
+      "Damian Warner",
+      "Romain Barras"
+    ],
+    "e": "Établi au meeting de Talence en septembre 2018."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sprinteur américain a remporté quatre médailles d’or aux Jeux olympiques de Berlin en 1936 ?",
+    "a": "Jesse Owens",
+    "o": [
+      "Carl Lewis",
+      "Tommie Smith",
+      "Bob Hayes"
+    ],
+    "e": "Il s’est imposé sur 100 m, 200 m, saut en longueur et relais 4 × 100 m."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sauteur en hauteur américain a révolutionné la discipline en 1968 en passant la barre sur le dos ?",
+    "a": "Dick Fosbury",
+    "o": [
+      "Javier Sotomayor",
+      "Mutaz Essa Barshim",
+      "Patrik Sjöberg"
+    ],
+    "e": "Cette technique porte aujourd’hui le nom de « Fosbury flop »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel athlète cubain détient le record du monde du saut en hauteur (2,45 m) depuis 1993 ?",
+    "a": "Javier Sotomayor",
+    "o": [
+      "Ivan Pedroso",
+      "Dick Fosbury",
+      "Stefan Holm"
+    ],
+    "e": "Un des plus anciens records du monde toujours en vigueur en athlétisme."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel perchiste français a battu le record du monde de Sergueï Bubka en 2014 en franchissant 6,16 m à Donetsk ?",
+    "a": "Renaud Lavillenie",
+    "o": [
+      "Jean Galfione",
+      "Thierry Vigneron",
+      "Pierre Quinon"
+    ],
+    "e": "Il a également été champion olympique à Londres en 2012."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel marathonien kényan a été le premier humain à courir la distance d’un marathon en moins de 2 heures (en 2019, hors record officiel) ?",
+    "a": "Eliud Kipchoge",
+    "o": [
+      "Kelvin Kiptum",
+      "Haile Gebrselassie",
+      "Kenenisa Bekele"
+    ],
+    "e": "Réalisé à Vienne en 1 h 59 min 40 s dans des conditions assistées."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel athlète américain surnommé « King Carl » a remporté 9 médailles d’or olympiques entre 1984 et 1996 ?",
+    "a": "Carl Lewis",
+    "o": [
+      "Michael Johnson",
+      "Maurice Greene",
+      "Justin Gatlin"
+    ],
+    "e": "Il a notamment gagné quatre titres olympiques consécutifs au saut en longueur."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la distance d’un semi-marathon ?",
+    "a": "21,0975 km",
+    "o": [
+      "20 km",
+      "21,5 km",
+      "22 km"
+    ],
+    "e": "Exactement la moitié d’un marathon officiel (42,195 km)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel athlète éthiopien a remporté le marathon olympique de Rome en 1960 en courant pieds nus ?",
+    "a": "Abebe Bikila",
+    "o": [
+      "Haile Gebrselassie",
+      "Kenenisa Bekele",
+      "Miruts Yifter"
+    ],
+    "e": "Il a conservé son titre olympique à Tokyo en 1964, cette fois avec des chaussures."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le poids réglementaire du poids utilisé par les seniors hommes au lancer du poids ?",
+    "a": "7,26 kg",
+    "o": [
+      "4 kg",
+      "5 kg",
+      "10 kg"
+    ],
+    "e": "Chez les femmes seniors, le poids pèse exactement 4 kg."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de haies doit franchir un athlète lors d’une course de 110 m haies ou de 400 m haies ?",
+    "a": "10 haies",
+    "o": [
+      "8 haies",
+      "12 haies",
+      "6 haies"
+    ],
+    "e": "Toutes les courses olympiques de haies comportent 10 obstacles."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel athlète américain détient le record du monde du saut en longueur (8,95 m) depuis les Mondiaux de Tokyo en 1991 ?",
+    "a": "Mike Powell",
+    "o": [
+      "Bob Beamon",
+      "Carl Lewis",
+      "Ivan Pedroso"
+    ],
+    "e": "Il a battu de 5 cm le saut légendaire de Bob Beamon (8,90 m à Mexico en 1968)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle sprinteuse américaine détient les records du monde du 100 m (10,49 s) et du 200 m (21,34 s) depuis 1988 ?",
+    "a": "Florence Griffith-Joyner",
+    "o": [
+      "Marion Jones",
+      "Shelly-Ann Fraser-Pryce",
+      "Elaine Thompson-Herah"
+    ],
+    "e": "Surnommée « Flo-Jo », ses records tiennent depuis les JO de Séoul."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel athlète tchécoslovaque surnommé la « Locomotive humaine » a remporté 5 000 m, 10 000 m et marathon aux mêmes JO en 1952 ?",
+    "a": "Emil Zátopek",
+    "o": [
+      "Paavo Nurmi",
+      "Lasse Virén",
+      "Hicham El Guerrouj"
+    ],
+    "e": "Un triplé unique dans l’histoire des Jeux olympiques, réalisé à Helsinki."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel coureur marocain détient le record du monde du 1 500 m (3 min 26 s 00) depuis 1998 ?",
+    "a": "Hicham El Guerrouj",
+    "o": [
+      "Saïd Aouita",
+      "Noureddine Morceli",
+      "Jakob Ingebrigtsen"
+    ],
+    "e": "Il a également réussi le doublé 1 500 m / 5 000 m aux JO d’Athènes en 2004."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel athlète britannique détient le record du monde du triple saut (18,29 m) depuis 1995 ?",
+    "a": "Jonathan Edwards",
+    "o": [
+      "Christian Taylor",
+      "Teddy Tamgho",
+      "Pedro Pichardo"
+    ],
+    "e": "Établi aux Championnats du monde de Göteborg."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle athlète vénézuélienne détient le record du monde du triple saut féminin (15,74 m) ?",
+    "a": "Yulimar Rojas",
+    "o": [
+      "Inessa Kravets",
+      "Caterine Ibargüen",
+      "Françoise Mbango"
+    ],
+    "e": "Elle a été championne olympique à Tokyo et multiple championne du monde."
+  },
+  {
+    "d": "difficile",
+    "q": "Au lancer du javelot, quelle partie de l’engin doit obligatoirement toucher le sol en premier pour que le jet soit validé ?",
+    "a": "La pointe métallique",
+    "o": [
+      "La poignée",
+      "La queue",
+      "N’importe quelle partie"
+    ],
+    "e": "La pointe doit marquer le sol avant toute autre partie du javelot."
+  },
+  {
+    "d": "facile",
+    "q": "Quelles sont les quatre nages réglementaires en natation sportive ?",
+    "a": "Papillon, dos, brasse et nage libre (crawl)",
+    "o": [
+      "Brasse, crawl, plongeon et apnée",
+      "Dos, brasse, crawl et coulée",
+      "Papillon, brasse, nage indienne et crawl"
+    ],
+    "e": "Dans l’épreuve du 4 nages individuel, elles s’enchaînent dans l’ordre : papillon, dos, brasse, crawl."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle célèbre course à la voile en solitaire, sans escale et sans assistance fait le tour du monde depuis Les Sables-d’Olonne ?",
+    "a": "Le Vendée Globe",
+    "o": [
+      "La Route du Rhum",
+      "La Solitaire du Figaro",
+      "La Transat Jacques-Vabre"
+    ],
+    "e": "Surnommée « l’Everest des mers », elle a lieu tous les quatre ans."
+  },
+  {
+    "d": "facile",
+    "q": "Entre quelles villes se dispute la Route du Rhum tous les quatre ans ?",
+    "a": "Saint-Malo et Pointe-à-Pitre (Guadeloupe)",
+    "o": [
+      "Brest et New York",
+      "Le Havre et Fort-de-France",
+      "La Rochelle et Dakar"
+    ],
+    "e": "La première édition a eu lieu en 1978."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle nageuse française a remporté l’or olympique sur 400 m nage libre à Athènes en 2004 ?",
+    "a": "Laure Manaudou",
+    "o": [
+      "Camille Muffat",
+      "Charlotte Bonnet",
+      "Roxana Maracineanu"
+    ],
+    "e": "Elle avait alors seulement 17 ans."
+  },
+  {
+    "d": "facile",
+    "q": "Quel nageur français a remporté le 50 m nage libre aux JO de Londres en 2012 ?",
+    "a": "Florent Manaudou",
+    "o": [
+      "Alain Bernard",
+      "Frédérick Bousquet",
+      "Fabien Gilot"
+    ],
+    "e": "Il est le frère cadet de Laure Manaudou."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nageur français a remporté le 100 m nage libre aux JO de Pékin en 2008 ?",
+    "a": "Alain Bernard",
+    "o": [
+      "Florent Manaudou",
+      "Yannick Agnel",
+      "Amaury Leveaux"
+    ],
+    "e": "Il est le premier Français champion olympique de l’épreuve reine du 100 m."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle nageuse américaine domine le demi-fond mondial avec 9 médailles d’or olympiques (800 m et 1 500 m) ?",
+    "a": "Katie Ledecky",
+    "o": [
+      "Ariarne Titmus",
+      "Summer McIntosh",
+      "Missy Franklin"
+    ],
+    "e": "Katie Ledecky a remporté quatre titres olympiques consécutifs sur 800 m (2012 à 2024)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nageur chinois a battu le record du monde du 100 m nage libre (46 s 40) aux JO de Paris 2024 ?",
+    "a": "Pan Zhanle",
+    "o": [
+      "Sun Yang",
+      "Kyle Chalmers",
+      "David Popovici"
+    ],
+    "e": "Il a devancé ses concurrents de plus d’une seconde en finale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel navigateur français est le seul marin à avoir remporté deux fois le Vendée Globe (2001 et 2009) ?",
+    "a": "Michel Desjoyeaux",
+    "o": [
+      "François Gabart",
+      "Armel Le Cléac’h",
+      "Loïck Peyron"
+    ],
+    "e": "Surnommé « le Professeur » pour sa maîtrise tactique et technique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel navigateur français a remporté le Vendée Globe 2024-2025 en battant le record de l’épreuve en 64 jours ?",
+    "a": "Charlie Dalin",
+    "o": [
+      "Yoann Richomme",
+      "Yannick Bestaven",
+      "Thomas Ruyant"
+    ],
+    "e": "Il a pulvérisé l’ancien record de 74 jours d’Armel Le Cléac’h."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la plus ancienne compétition sportive internationale encore disputée, créée en 1851 à la voile ?",
+    "a": "La Coupe de l’America (America’s Cup)",
+    "o": [
+      "Le Vendée Globe",
+      "La Volvo Ocean Race",
+      "La Transat anglaise"
+    ],
+    "e": "Elle oppose un defender à un challenger sur des voiliers ultra-technologiques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle navigatrice française a été la première femme à remporter la Route du Rhum en 1990 ?",
+    "a": "Florence Arthaud",
+    "o": [
+      "Ellen MacArthur",
+      "Clarisse Crémer",
+      "Samantha Davies"
+    ],
+    "e": "Surnommée « la Petite Fiancée de l’Atlantique »."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien de mètres au maximum un nageur est-il autorisé à parcourir sous l’eau en coulée après le départ ou un virage ?",
+    "a": "15 mètres",
+    "o": [
+      "10 mètres",
+      "20 mètres",
+      "25 mètres"
+    ],
+    "e": "La tête du nageur doit impérativement percer la surface avant la ligne des 15 m."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sport nautique consiste à faire avancer une embarcation étroite dos au sens de la marche à l’aide de rames ?",
+    "a": "L’aviron",
+    "o": [
+      "Le canoë",
+      "Le kayak",
+      "Le stand-up paddle"
+    ],
+    "e": "En canoë-kayak, les athlètes regardent vers l’avant ; en aviron, vers l’arrière."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel nageur australien surnommé « la Torpille » a remporté 5 médailles d’or olympiques (2000 et 2004) ?",
+    "a": "Ian Thorpe",
+    "o": [
+      "Grant Hackett",
+      "Kyle Chalmers",
+      "Kieren Perkins"
+    ],
+    "e": "Il chaussait du 52 et portait une combinaison intégrale novatrice."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel nageur américain a remporté 7 médailles d’or aux JO de Munich en 1972 avec 7 records du monde ?",
+    "a": "Mark Spitz",
+    "o": [
+      "Matt Biondi",
+      "Johnny Weissmuller",
+      "Ryan Lochte"
+    ],
+    "e": "Son record de 7 titres sur une seule édition a tenu 36 ans jusqu’à Michael Phelps en 2008."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel navigateur français a remporté la toute première édition du Vendée Globe en 1989-1990 ?",
+    "a": "Titouan Lamazou",
+    "o": [
+      "Alain Gautier",
+      "Christophe Auguin",
+      "Philippe Poupon"
+    ],
+    "e": "Titouan Lamazou a bouclé le tour du monde en 109 jours en 1990."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom du trophée récompensant le record absolu du tour du monde à la voile en équipage sans escale ?",
+    "a": "Le Trophée Jules-Verne",
+    "o": [
+      "La Coupe de l’America",
+      "Le Trophée Éric-Tabarly",
+      "Le Ruban Bleu"
+    ],
+    "e": "En référence au roman « Le Tour du monde en quatre-vingts jours »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel nageur américain des années 1920, quintuple champion olympique, est devenu célèbre au cinéma dans le rôle de Tarzan ?",
+    "a": "Johnny Weissmuller",
+    "o": [
+      "Duke Kahanamoku",
+      "Mark Spitz",
+      "Buster Crabbe"
+    ],
+    "e": "Il fut le premier homme à descendre sous la minute au 100 m nage libre."
+  },
+  {
+    "d": "moyen",
+    "q": "Au water-polo, combien de joueurs par équipe sont présents dans l’eau en même temps (gardien compris) ?",
+    "a": "7 joueurs",
+    "o": [
+      "5 joueurs",
+      "6 joueurs",
+      "9 joueurs"
+    ],
+    "e": "Six joueurs de champ et un gardien, qui n’ont pas le droit de toucher le fond du bassin."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pilote britannique partage avec Michael Schumacher le record de 7 titres de champion du monde de Formule 1 ?",
+    "a": "Lewis Hamilton",
+    "o": [
+      "Jenson Button",
+      "Lando Norris",
+      "George Russell"
+    ],
+    "e": "Lewis Hamilton détient aussi le record absolu de victoires en Grand Prix (plus de 100)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pilote néerlandais a remporté quatre titres consécutifs de champion du monde de F1 avec Red Bull (2021 à 2024) ?",
+    "a": "Max Verstappen",
+    "o": [
+      "Sergio Pérez",
+      "Charles Leclerc",
+      "Carlos Sainz"
+    ],
+    "e": "Max Verstappen est aussi le plus jeune vainqueur d’un Grand Prix de F1 (à 18 ans)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle écurie italienne rouge est la plus ancienne et la plus titrée de l’histoire de la Formule 1 ?",
+    "a": "Ferrari",
+    "o": [
+      "McLaren",
+      "Williams",
+      "Mercedes"
+    ],
+    "e": "La Scuderia Ferrari participe au championnat du monde depuis sa création en 1950."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle ville française se déroule la célèbre course d’endurance des 24 Heures chaque mois de juin ?",
+    "a": "Le Mans",
+    "o": [
+      "Magny-Cours",
+      "Le Castellet",
+      "Pau"
+    ],
+    "e": "Les 24 Heures du Mans existent depuis 1923."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pilote français surnommé « le Professeur » a remporté 4 titres de champion du monde de Formule 1 ?",
+    "a": "Alain Prost",
+    "o": [
+      "Jean Alesi",
+      "René Arnoux",
+      "Jacques Laffite"
+    ],
+    "e": "Il est le seul Français sacré champion du monde de F1."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pilote brésilien mythique, triple champion du monde de F1, est décédé lors du Grand Prix de Saint-Marin en 1994 ?",
+    "a": "Ayrton Senna",
+    "o": [
+      "Nelson Piquet",
+      "Emerson Fittipaldi",
+      "Rubens Barrichello"
+    ],
+    "e": "Ayrton Senna reste une icône mondiale pour sa vitesse sous la pluie et à Monaco."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle principauté se dispute le Grand Prix de Formule 1 urbain le plus célèbre du calendrier ?",
+    "a": "Monaco",
+    "o": [
+      "Andorre",
+      "Saint-Marin",
+      "Liechtenstein"
+    ],
+    "e": "Le circuit serpente dans les rues de Monte-Carlo depuis 1929."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pilote français détient le record absolu de 9 titres de champion du monde des rallyes (WRC) ?",
+    "a": "Sébastien Loeb",
+    "o": [
+      "Sébastien Ogier",
+      "Didier Auriol",
+      "Ari Vatanen"
+    ],
+    "e": "Sébastien Loeb a remporté neuf titres consécutifs de 2004 à 2012 avec Citroën."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pilote moto français a remporté le titre de champion du monde MotoGP en 2021 avec Yamaha ?",
+    "a": "Fabio Quartararo",
+    "o": [
+      "Johann Zarco",
+      "Randy de Puniet",
+      "Christian Sarron"
+    ],
+    "e": "Il est le premier Français sacré dans la catégorie reine des Grands Prix moto."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pilote moto italien surnommé « The Doctor » a remporté 9 titres de champion du monde (dont 7 en catégorie reine) ?",
+    "a": "Valentino Rossi",
+    "o": [
+      "Giacomo Agostini",
+      "Francesco Bagnaia",
+      "Marco Simoncelli"
+    ],
+    "e": "Reconnaissable à son numéro 46 jaune fluo."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pilote français surnommé « Monsieur Dakar » détient le record absolu de 14 victoires sur le Rallye Dakar (6 en moto, 8 en auto) ?",
+    "a": "Stéphane Peterhansel",
+    "o": [
+      "Cyril Despres",
+      "Carlos Sainz",
+      "Nasser Al-Attiyah"
+    ],
+    "e": "Il a remporté le Dakar aussi bien sur deux que sur quatre roues."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pilote français a remporté 8 titres de champion du monde des rallyes (WRC) entre 2013 et 2021 ?",
+    "a": "Sébastien Ogier",
+    "o": [
+      "Sébastien Loeb",
+      "Thierry Neuville",
+      "Ott Tänak"
+    ],
+    "e": "Avec Volkswagen, M-Sport Ford et Toyota."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pilote monégasque de Ferrari a remporté son Grand Prix national de Monaco pour la première fois en 2024 ?",
+    "a": "Charles Leclerc",
+    "o": [
+      "Carlos Sainz",
+      "Pierre Gasly",
+      "Esteban Ocon"
+    ],
+    "e": "Il est le premier Monégasque à remporter le GP de Monaco en F1."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie un drapeau à damier noir et blanc agité en bord de piste dans les sports mécaniques ?",
+    "a": "La fin de la course (ou de la séance)",
+    "o": [
+      "Un danger immédiat",
+      "Une pénalité pour un pilote",
+      "La sortie de la voiture de sécurité"
+    ],
+    "e": "Le premier pilote à franchir la ligne sous le drapeau à damier remporte la course."
+  },
+  {
+    "d": "moyen",
+    "q": "En Formule 1, que signifie l’acronyme « DRS » utilisé pour faciliter les dépassements ?",
+    "a": "Drag Reduction System (aileron arrière mobile)",
+    "o": [
+      "Direct Racing Speed",
+      "Dynamic Road Stabilizer",
+      "Driver Recovery System"
+    ],
+    "e": "Il permet d’ouvrir l’aileron arrière dans certaines zones lorsqu’on est à moins d’une seconde du concurrent devant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel constructeur allemand détient le record absolu de victoires aux 24 Heures du Mans (19 victoires) ?",
+    "a": "Porsche",
+    "o": [
+      "Audi",
+      "Ferrari",
+      "Toyota"
+    ],
+    "e": "Porsche devance Audi (13) et Ferrari (11)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel circuit belge mythique est célèbre pour son virage en montée ultra-rapide de l’Eau Rouge et du Raidillon ?",
+    "a": "Spa-Francorchamps",
+    "o": [
+      "Monza",
+      "Silverstone",
+      "Suzuka"
+    ],
+    "e": "Situé dans les Ardennes belges, il est l’un des circuits préférés des pilotes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pilote argentin des années 1950 a remporté 5 titres de champion du monde de F1 avec quatre marques différentes ?",
+    "a": "Juan Manuel Fangio",
+    "o": [
+      "Alberto Ascari",
+      "Stirling Moss",
+      "Jack Brabham"
+    ],
+    "e": "Son record de 5 titres a tenu pendant 46 ans jusqu’à Michael Schumacher."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pilote espagnol de MotoGP surnommé la « Fourmi de Cervera » a remporté 6 titres en catégorie reine avec Honda ?",
+    "a": "Marc Márquez",
+    "o": [
+      "Jorge Lorenzo",
+      "Dani Pedrosa",
+      "Jorge Martín"
+    ],
+    "e": "Marc Márquez a remporté son premier titre MotoGP dès son année de rookie en 2013."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelles sont les trois courses mythiques qui composent la « Triple Couronne » du sport automobile ?",
+    "a": "Grand Prix de Monaco, 24 Heures du Mans et 500 Miles d’Indianapolis",
+    "o": [
+      "Grand Prix de Monza, Dakar et 24 Heures du Mans",
+      "Monaco, Spa-Francorchamps et Silverstone",
+      "Indianapolis, Daytona et Le Mans"
+    ],
+    "e": "Seul le Britannique Graham Hill a remporté les trois."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pilote autrichien de F1 a remporté trois titres mondiaux après avoir survécu à un terrible accident au Nürburgring en 1976 ?",
+    "a": "Niki Lauda",
+    "o": [
+      "Jochen Rindt",
+      "Gerhard Berger",
+      "James Hunt"
+    ],
+    "e": "Sa rivalité avec James Hunt en 1976 a inspiré le film « Rush »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pilote danois détient le record absolu de 9 victoires aux 24 Heures du Mans ?",
+    "a": "Tom Kristensen",
+    "o": [
+      "Jacky Ickx",
+      "Derek Bell",
+      "Henri Pescarolo"
+    ],
+    "e": "Surnommé « Monsieur Le Mans », il s’est imposé notamment avec Audi."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pilote moto italien détient le record absolu de 15 titres de champion du monde de vitesse moto (toutes catégories) ?",
+    "a": "Giacomo Agostini",
+    "o": [
+      "Valentino Rossi",
+      "Ángel Nieto",
+      "Mike Hailwood"
+    ],
+    "e": "Giacomo Agostini a dominé les années 1960 et 1970 avec MV Agusta et Yamaha."
+  },
+  {
+    "d": "difficile",
+    "q": "En quelle année le tout premier championnat du monde de Formule 1 a-t-il été organisé ?",
+    "a": "1950",
+    "o": [
+      "1946",
+      "1954",
+      "1960"
+    ],
+    "e": "Le premier Grand Prix s’est couru à Silverstone et le titre est revenu à Giuseppe Farina."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pilote français a remporté le Grand Prix d’Italie à Monza en 2020 avec AlphaTauri ?",
+    "a": "Pierre Gasly",
+    "o": [
+      "Esteban Ocon",
+      "Romain Grosjean",
+      "Jean-Éric Vergne"
+    ],
+    "e": "C’était la première victoire d’un Français en F1 depuis Olivier Panis en 1996."
+  },
+  {
+    "d": "facile",
+    "q": "Quelles sont les trois armes utilisées en escrime olympique ?",
+    "a": "Le fleuret, l’épée et le sabre",
+    "o": [
+      "La rapière, le sabre et la dague",
+      "Le fleuret, la lance et l’épée",
+      "Le sabre, le katana et le fleuret"
+    ],
+    "e": "Chacune a ses propres règles de priorité et de surface valable."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle ceinture représente traditionnellement le premier grade de maîtrise (1er dan) au judo ?",
+    "a": "La ceinture noire",
+    "o": [
+      "La ceinture marron",
+      "La ceinture rouge",
+      "La ceinture bleue"
+    ],
+    "e": "En judo, la progression passe par blanche, jaune, orange, verte, bleue, marron puis noire."
+  },
+  {
+    "d": "facile",
+    "q": "Quel boxeur américain surnommé « The Greatest » est célèbre pour sa phrase « Vole comme un papillon, pique comme une abeille » ?",
+    "a": "Mohamed Ali (Cassius Clay)",
+    "o": [
+      "Mike Tyson",
+      "Joe Frazier",
+      "George Foreman"
+    ],
+    "e": "Triple champion du monde des poids lourds et champion olympique en 1960."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on le tapis sur lequel se déroulent les combats de judo ou de karaté ?",
+    "a": "Le tatami",
+    "o": [
+      "Le ring",
+      "L’octogone",
+      "La piste"
+    ],
+    "e": "Le mot « tatami » vient du japonais."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle judokate française a remporté 6 titres de championne du monde et l’or olympique en -63 kg à Tokyo ?",
+    "a": "Clarisse Agbegnenou",
+    "o": [
+      "Lucie Décosse",
+      "Romane Dicko",
+      "Amandine Buchard"
+    ],
+    "e": "Elle a également remporté le titre olympique par équipes mixtes à Tokyo et Paris."
+  },
+  {
+    "d": "facile",
+    "q": "Dans un combat de boxe anglaise professionnelle, combien de minutes dure généralement un round masculin ?",
+    "a": "3 minutes",
+    "o": [
+      "2 minutes",
+      "4 minutes",
+      "5 minutes"
+    ],
+    "e": "Séparés par une minute de récupération."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel boxeur français, champion du monde des poids moyens en 1948, fut le grand amour d’Édith Piaf ?",
+    "a": "Marcel Cerdan",
+    "o": [
+      "Jean-Claude Bouttier",
+      "Brahim Asloum",
+      "Tony Yoka"
+    ],
+    "e": "Marcel Cerdan a péri dans un accident d’avion aux Açores en 1949."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel boxeur américain est devenu en 1986 le plus jeune champion du monde des poids lourds de l’histoire, à 20 ans ?",
+    "a": "Mike Tyson",
+    "o": [
+      "Evander Holyfield",
+      "Lennox Lewis",
+      "Floyd Mayweather"
+    ],
+    "e": "Il a battu Trevor Berbick par K.-O. technique au deuxième round."
+  },
+  {
+    "d": "moyen",
+    "q": "Au judo, quelle valeur marque une projection presque parfaite qui ne suffit pas pour un ippon ?",
+    "a": "Waza-ari",
+    "o": [
+      "Shido",
+      "Hansoku-make",
+      "Matte"
+    ],
+    "e": "Deux waza-ari dans un même combat équivalent à un ippon (waza-ari-awasete-ippon)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays d’origine a vu naître le taekwondo, art martial olympique privilégiant les coups de pied ?",
+    "a": "La Corée du Sud",
+    "o": [
+      "Le Japon",
+      "La Chine",
+      "La Thaïlande"
+    ],
+    "e": "« Tae » signifie pied, « Kwon » poing et « Do » la voie."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la zone de combat grillagée à huit côtés utilisée dans l’organisation de MMA UFC ?",
+    "a": "L’Octogone",
+    "o": [
+      "Le Ring",
+      "Le Dojo",
+      "Le Dodjo"
+    ],
+    "e": "L’UFC a popularisé cette cage octogonale dès 1993."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence entre la lutte libre et la lutte gréco-romaine aux Jeux olympiques ?",
+    "a": "En lutte gréco-romaine, il est interdit de saisir les jambes ou d’attaquer sous la ceinture",
+    "o": [
+      "La lutte gréco-romaine se joue sans tapis",
+      "La lutte libre autorise les coups de poing",
+      "La lutte gréco-romaine est réservée aux poids lourds"
+    ],
+    "e": "La lutte gréco-romaine se concentre uniquement sur le haut du corps."
+  },
+  {
+    "d": "moyen",
+    "q": "En escrime, quelle est la seule arme avec laquelle les touches peuvent se porter avec le tranchant (de taille) autant qu’avec la pointe ?",
+    "a": "Le sabre",
+    "o": [
+      "L’épée",
+      "Le fleuret",
+      "La rapière"
+    ],
+    "e": "Au fleuret et à l’épée, seule la pointe de la lame compte."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel judoka français a remporté deux titres olympiques des poids lourds (1996 et 2000) avant Teddy Riner ?",
+    "a": "David Douillet",
+    "o": [
+      "Angelo Parisi",
+      "Djamel Bouras",
+      "Thierry Rey"
+    ],
+    "e": "David Douillet a également remporté quatre titres de champion du monde."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel combattant russe de MMA a pris sa retraite invaincu en 29 combats professionnels (29-0) en 2020 ?",
+    "a": "Khabib Nurmagomedov",
+    "o": [
+      "Conor McGregor",
+      "Fedor Emelianenko",
+      "Islam Makhachev"
+    ],
+    "e": "Il a notamment défendu sa ceinture UFC face à Conor McGregor, Dustin Poirier et Justin Gaethje."
+  },
+  {
+    "d": "difficile",
+    "q": "Qui a fondé le judo moderne au Japon en 1882 au sein de l’école du Kodokan ?",
+    "a": "Jigorō Kanō",
+    "o": [
+      "Morihei Ueshiba",
+      "Gichin Funakoshi",
+      "Masutatsu Ōyama"
+    ],
+    "e": "« Judo » signifie littéralement « la voie de la souplesse »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel boxeur américain a achevé sa carrière professionnelle invaincu avec un bilan record de 50 victoires pour 0 défaite ?",
+    "a": "Floyd Mayweather Jr.",
+    "o": [
+      "Rocky Marciano",
+      "Sugar Ray Leonard",
+      "Manny Pacquiao"
+    ],
+    "e": "Rocky Marciano avait terminé à 49-0 chez les poids lourds."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle escrimeuse française surnommée « la Guêpe » a remporté 5 médailles olympiques à l’épée (dont 2 en or en 1996) ?",
+    "a": "Laura Flessel",
+    "o": [
+      "Manon Apithy-Brunet",
+      "Ysaora Thibus",
+      "Auriane Mallo-Breton"
+    ],
+    "e": "Laura Flessel est également devenue ministre des Sports en 2017."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel combat de boxe mythique de 1974 à Kinshasa (Zaïre) a opposé Mohamed Ali à George Foreman ?",
+    "a": "The Rumble in the Jungle",
+    "o": [
+      "The Thrilla in Manila",
+      "The Fight of the Century",
+      "The Battle of Las Vegas"
+    ],
+    "e": "Mohamed Ali a reconquis le titre mondial en mettant Foreman K.-O. au 8e round."
+  },
+  {
+    "d": "difficile",
+    "q": "En sumo japonais, quel est le titre suprême décerné au plus grand champion ?",
+    "a": "Yokozuna",
+    "o": [
+      "Ozeki",
+      "Sensei",
+      "Shogun"
+    ],
+    "e": "Un lutteur promu yokozuna ne peut plus être rétrogradé ; il prend sa retraite quand son niveau baisse."
+  },
+  {
+    "d": "facile",
+    "q": "Quel biathlète français a remporté 5 médailles d’or olympiques et 7 gros globes de cristal consécutifs ?",
+    "a": "Martin Fourcade",
+    "o": [
+      "Quentin Fillon Maillet",
+      "Raphaël Poirée",
+      "Émilien Jacquelin"
+    ],
+    "e": "Martin Fourcade est le sportif français le plus titré de l’histoire des Jeux olympiques."
+  },
+  {
+    "d": "facile",
+    "q": "Quel sport d’hiver se joue sur glace avec des pierres de granit glissées vers une cible et des balais ?",
+    "a": "Le curling",
+    "o": [
+      "Le bobsleigh",
+      "Le skeleton",
+      "Le hockey sur glace"
+    ],
+    "e": "Le balayage devant la pierre réchauffe légèrement la glace pour ajuster sa trajectoire et sa distance."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de joueurs d’une même équipe de hockey sur glace sont sur la patinoire en situation normale (gardien inclus) ?",
+    "a": "6 joueurs",
+    "o": [
+      "5 joueurs",
+      "7 joueurs",
+      "8 joueurs"
+    ],
+    "e": "Cinq patineurs et un gardien de but."
+  },
+  {
+    "d": "facile",
+    "q": "Quel skieur français a réalisé le triplé olympique historique en ski alpin aux JO de Grenoble en 1968 ?",
+    "a": "Jean-Claude Killy",
+    "o": [
+      "Luc Alphand",
+      "Alexis Pinturault",
+      "Clément Noël"
+    ],
+    "e": "Il a remporté la descente, le géant et le slalom à Chamrousse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle skieuse américaine détient le record absolu de victoires en Coupe du monde de ski alpin (hommes et femmes confondus) ?",
+    "a": "Mikaela Shiffrin",
+    "o": [
+      "Lindsey Vonn",
+      "Tina Maze",
+      "Lara Gut-Behrami"
+    ],
+    "e": "Elle a dépassé le record d’Ingemar Stenmark (86 victoires) en mars 2023."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence de position entre la luge et le skeleton ?",
+    "a": "En skeleton on descend sur le ventre tête la première, en luge sur le dos pieds les premiers",
+    "o": [
+      "En skeleton on descend debout",
+      "En luge il y a toujours deux pilotes",
+      "Le skeleton se pratique sur neige fraîche"
+    ],
+    "e": "Les deux disciplines atteignent des vitesses dépassant 130 km/h."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel biathlète français a remporté 5 médailles (dont 2 en or) lors des seuls Jeux olympiques de Pékin 2022 ?",
+    "a": "Quentin Fillon Maillet",
+    "o": [
+      "Martin Fourcade",
+      "Émilien Jacquelin",
+      "Simon Desthieux"
+    ],
+    "e": "Il a également remporté le classement général de la Coupe du monde en 2022."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel couple français de danse sur glace a remporté l’or olympique à Pékin en 2022 et cinq titres mondiaux ?",
+    "a": "Gabriella Papadakis et Guillaume Cizeron",
+    "o": [
+      "Marina Anissina et Gwendal Peizerat",
+      "Isabelle et Paul Duchesnay",
+      "Nathalie Péchalat et Fabian Bourzat"
+    ],
+    "e": "Ils ont établi de nombreux records du monde de points."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ville française a accueilli les tout premiers Jeux olympiques d’hiver en 1924 ?",
+    "a": "Chamonix",
+    "o": [
+      "Grenoble",
+      "Albertville",
+      "Megève"
+    ],
+    "e": "La « Semaine internationale des sports d’hiver » de Chamonix fut reconnue a posteriori comme 1ers JO d’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel joueur canadien surnommé « The Great One » détient presque tous les records offensifs de l’histoire de la NHL ?",
+    "a": "Wayne Gretzky",
+    "o": [
+      "Mario Lemieux",
+      "Sidney Crosby",
+      "Connor McDavid"
+    ],
+    "e": "Son numéro 99 a été retiré dans toute la NHL."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel skieur suédois a longtemps détenu le record masculin de 86 victoires en Coupe du monde de ski alpin ?",
+    "a": "Ingemar Stenmark",
+    "o": [
+      "Hermann Maier",
+      "Marcel Hirscher",
+      "Alberto Tomba"
+    ],
+    "e": "Spécialiste absolu du slalom et du slalom géant dans les années 1970-1980."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelles sont les quatre disciplines individuelles du ski alpin olympique (hors combiné) ?",
+    "a": "Descente, Super-G, Slalom géant et Slalom",
+    "o": [
+      "Descente, Ski de fond, Slalom et Saut",
+      "Super-G, Biathlon, Slalom et Bosses",
+      "Descente, Freeride, Géant et Slalom"
+    ],
+    "e": "La descente et le Super-G sont les épreuves de vitesse ; le géant et le slalom sont les épreuves techniques."
+  },
+  {
+    "d": "difficile",
+    "q": "En patinage artistique, quel saut est le seul qui s’exécute avec un appel vers l’avant (donc avec un demi-tour supplémentaire) ?",
+    "a": "L’Axel",
+    "o": [
+      "Le Lutz",
+      "Le Salchow",
+      "Le Boucle piqué"
+    ],
+    "e": "Un triple Axel comporte en réalité trois tours et demi en l’air."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel sauteur à ski finlandais surnommé « l’Aigle » a remporté 4 médailles d’or olympiques dans les années 1980 ?",
+    "a": "Matti Nykänen",
+    "o": [
+      "Simon Ammann",
+      "Kamil Stoch",
+      "Ryōyū Kobayashi"
+    ],
+    "e": "Il a gagné trois titres lors des seuls JO de Calgary en 1988."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel skieur français a remporté le titre olympique de slalom aux JO de Pékin en 2022 ?",
+    "a": "Clément Noël",
+    "o": [
+      "Alexis Pinturault",
+      "Jean-Baptiste Grange",
+      "Cyprien Sarrazin"
+    ],
+    "e": "Il a succédé à Jean-Pierre Vidal (2002) au palmarès français du slalom olympique."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de joueurs d’une même équipe de volley-ball sont sur le terrain en même temps ?",
+    "a": "6 joueurs",
+    "o": [
+      "5 joueurs",
+      "7 joueurs",
+      "8 joueurs"
+    ],
+    "e": "Les joueurs effectuent une rotation dans le sens des aiguilles d’une montre à chaque récupération de service."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de points faut-il atteindre (avec deux points d’écart) pour remporter un set standard au volley-ball (hors 5e set) ?",
+    "a": "25 points",
+    "o": [
+      "21 points",
+      "15 points",
+      "30 points"
+    ],
+    "e": "Le 5e set décisif (tie-break) se joue quant à lui en 15 points."
+  },
+  {
+    "d": "facile",
+    "q": "Quel golfeur américain aux 15 titres majeurs est l’une des plus grandes stars de l’histoire du golf ?",
+    "a": "Tiger Woods",
+    "o": [
+      "Jack Nicklaus",
+      "Rory McIlroy",
+      "Phil Mickelson"
+    ],
+    "e": "Tiger Woods a notamment remporté 5 fois le Masters d’Augusta."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pays a remporté le tournoi olympique masculin de volley-ball deux fois de suite à Tokyo (2021) et Paris (2024) ?",
+    "a": "La France",
+    "o": [
+      "La Pologne",
+      "Le Brésil",
+      "L’Italie"
+    ],
+    "e": "Les Bleus ont battu la Pologne 3 sets à 0 en finale à l’Arena Paris Sud."
+  },
+  {
+    "d": "facile",
+    "q": "Quel handballeur français emblématique a remporté 3 titres olympiques, 4 titres mondiaux et 4 titres européens avant sa retraite en 2024 ?",
+    "a": "Nikola Karabatic",
+    "o": [
+      "Thierry Omeyer",
+      "Luc Abalo",
+      "Daniel Narcisse"
+    ],
+    "e": "Il est considéré comme l’un des plus grands handballeurs de tous les temps."
+  },
+  {
+    "d": "facile",
+    "q": "Quel jeune pongiste français a remporté le bronze olympique en simple et par équipes aux JO de Paris 2024 ?",
+    "a": "Félix Lebrun",
+    "o": [
+      "Alexis Lebrun",
+      "Simon Gauzy",
+      "Jean-Philippe Gatien"
+    ],
+    "e": "Félix Lebrun joue en prise porte-plume, un style très rare en Europe."
+  },
+  {
+    "d": "moyen",
+    "q": "Au golf, comment appelle-t-on le fait de réussir un trou en un coup de moins que le par ?",
+    "a": "Un birdie",
+    "o": [
+      "Un bogey",
+      "Un eagle",
+      "Un albatros"
+    ],
+    "e": "Un coup sous le par = birdie ; deux sous le par = eagle ; un au-dessus = bogey."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle veste de couleur emblématique est remise au vainqueur du Masters d’Augusta au golf ?",
+    "a": "La veste verte",
+    "o": [
+      "La veste jaune",
+      "La veste bleue",
+      "La veste rouge"
+    ],
+    "e": "Cette tradition existe à Augusta National depuis 1949."
+  },
+  {
+    "d": "moyen",
+    "q": "Au tennis de table (ping-pong), en combien de points se joue un set réglementaire depuis 2001 ?",
+    "a": "11 points",
+    "o": [
+      "21 points",
+      "15 points",
+      "25 points"
+    ],
+    "e": "Avec deux points d’écart en cas d’égalité à 10-10."
+  },
+  {
+    "d": "moyen",
+    "q": "Au badminton, en combien de points se joue un set réglementaire (avec 2 points d’écart) ?",
+    "a": "21 points",
+    "o": [
+      "11 points",
+      "15 points",
+      "25 points"
+    ],
+    "e": "Avec un plafond maximal à 30 points en cas d’égalité prolongée à 29-29."
+  },
+  {
+    "d": "moyen",
+    "q": "Au volley-ball, quel joueur porte un maillot d’une couleur différente et est spécialisé en défense et réception ?",
+    "a": "Le libéro",
+    "o": [
+      "Le passeur",
+      "Le pointu",
+      "Le central"
+    ],
+    "e": "Le libéro ne peut pas attaquer au-dessus du filet ni servir (en règles internationales)."
+  },
+  {
+    "d": "moyen",
+    "q": "Au handball, combien de pas maximum un joueur peut-il faire ballon en main sans dribbler ?",
+    "a": "3 pas",
+    "o": [
+      "2 pas",
+      "4 pas",
+      "5 pas"
+    ],
+    "e": "Au-delà de 3 pas sans dribbler, l’arbitre siffle un marcher."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel surnom a été donné à l’équipe de France masculine de handball après son titre olympique de Pékin en 2008 ?",
+    "a": "Les Experts",
+    "o": [
+      "Les Barjots",
+      "Les Costauds",
+      "Les Indestructibles"
+    ],
+    "e": "Ils avaient succédé aux « Barjots » (1995) et aux « Costauds » (2001)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle compétition biennale de golf oppose une équipe des États-Unis à une équipe d’Europe ?",
+    "a": "La Ryder Cup",
+    "o": [
+      "La Presidents Cup",
+      "La Solheim Cup",
+      "La Walker Cup"
+    ],
+    "e": "La Solheim Cup est son équivalent féminin."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel golfeur américain détient le record absolu de 18 victoires en tournois majeurs ?",
+    "a": "Jack Nicklaus",
+    "o": [
+      "Tiger Woods",
+      "Arnold Palmer",
+      "Ben Hogan"
+    ],
+    "e": "Surnommé « the Golden Bear », il a remporté son dernier majeur à 46 ans."
+  },
+  {
+    "d": "difficile",
+    "q": "Au handball, quelle est la distance de la ligne de zone (surface du gardien) par rapport au but ?",
+    "a": "6 mètres",
+    "o": [
+      "7 mètres",
+      "9 mètres",
+      "5 mètres"
+    ],
+    "e": "La zone est à 6 m, le jet de penalty à 7 m et la ligne de jet franc à 9 m."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle gymnaste américaine est devenue la plus médaillée de l’histoire de son sport avec 7 titres olympiques et 23 titres mondiaux ?",
+    "a": "Simone Biles",
+    "o": [
+      "Nadia Comăneci",
+      "Larissa Latynina",
+      "Svetlana Khorkina"
+    ],
+    "e": "Plusieurs éléments acrobatiques extrêmement difficiles portent son nom."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle gymnaste roumaine fut la première à obtenir la note parfaite de 10/10 aux Jeux olympiques (Montréal 1976) ?",
+    "a": "Nadia Comăneci",
+    "o": [
+      "Olga Korbut",
+      "Larissa Latynina",
+      "Simona Amânar"
+    ],
+    "e": "Le tableau d’affichage n’était même pas prévu pour afficher 10.00 : il afficha 1.00."
+  },
+  {
+    "d": "difficile",
+    "q": "Combien de quilles de chaque côté ou combien de points vaut un match parfait au bowling (12 strikes consécutifs) ?",
+    "a": "300 points",
+    "o": [
+      "200 points",
+      "250 points",
+      "360 points"
+    ],
+    "e": "Un jeu parfait nécessite 12 strikes d’affilée sur 10 carreaux."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans quel sport de raquette joue-t-on dans un court entouré de quatre murs vitrés ou pleins avec une petite balle creuse en caoutchouc ?",
+    "a": "Le squash",
+    "o": [
+      "Le padel",
+      "La pelote basque",
+      "Le badminton"
+    ],
+    "e": "Au padel, on joue en double avec un filet central et des parois vitrées."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle ville a accueilli les Jeux olympiques d’été de 2024 ?",
+    "a": "Paris",
+    "o": [
+      "Londres",
+      "Los Angeles",
+      "Tokyo"
+    ],
+    "e": "Paris a organisé les JO pour la troisième fois après 1900 et 1924."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle ville accueillera les Jeux olympiques d’été de 2028 ?",
+    "a": "Los Angeles",
+    "o": [
+      "Brisbane",
+      "New York",
+      "Toronto"
+    ],
+    "e": "Los Angeles les accueillera également pour la troisième fois (1932, 1984, 2028)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle ville australienne a été désignée pour accueillir les Jeux olympiques d’été de 2032 ?",
+    "a": "Brisbane",
+    "o": [
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "e": "Ce seront les troisièmes JO d’été en Australie après Melbourne (1956) et Sydney (2000)."
+  },
+  {
+    "d": "facile",
+    "q": "Tous les combien d’années ont lieu les Jeux olympiques d’été ?",
+    "a": "Tous les 4 ans",
+    "o": [
+      "Tous les 2 ans",
+      "Tous les 3 ans",
+      "Tous les 5 ans"
+    ],
+    "e": "Cette période de quatre ans s’appelle une olympiade."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quel pays la flamme olympique est-elle allumée avant chaque édition grâce aux rayons du soleil ?",
+    "a": "En Grèce (à Olympie)",
+    "o": [
+      "En Italie",
+      "En France",
+      "En Suisse"
+    ],
+    "e": "Allumée sur le site antique d’Olympie à l’aide d’un miroir parabolique."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la devise officielle des Jeux olympiques (actualisée en 2021) ?",
+    "a": "Plus vite, plus haut, plus fort – ensemble",
+    "o": [
+      "L’important c’est de participer",
+      "Un esprit sain dans un corps sain",
+      "Force, honneur et victoire"
+    ],
+    "e": "En latin : Citius, Altius, Fortius – Communiter."
+  },
+  {
+    "d": "facile",
+    "q": "Quels sont les trois métaux qui distinguent les médailles du podium olympique ?",
+    "a": "Or, argent et bronze",
+    "o": [
+      "Platine, or et argent",
+      "Or, cuivre et fer",
+      "Diamant, or et argent"
+    ],
+    "e": "La médaille d’or est en réalité composée majoritairement d’argent recouvert d’au moins 6 g d’or pur."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ville suisse abrite le siège du Comité international olympique (CIO) ?",
+    "a": "Lausanne",
+    "o": [
+      "Genève",
+      "Zurich",
+      "Berne"
+    ],
+    "e": "Lausanne est reconnue comme la « Capitale olympique » et abrite le Musée olympique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelles villes italiennes accueillent les Jeux olympiques d’hiver de 2026 ?",
+    "a": "Milan et Cortina d’Ampezzo",
+    "o": [
+      "Turin et Aoste",
+      "Rome et Bologne",
+      "Vérone et Bolzano"
+    ],
+    "e": "Cortina d’Ampezzo avait déjà organisé les JO d’hiver en 1956."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle région française a été sélectionnée pour accueillir les Jeux olympiques d’hiver de 2030 ?",
+    "a": "Les Alpes françaises",
+    "o": [
+      "Les Pyrénées",
+      "Les Vosges",
+      "Le Massif central"
+    ],
+    "e": "Ce seront les quatrièmes JO d’hiver en France après Chamonix (1924), Grenoble (1968) et Albertville (1992)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nouveau sport urbain issu du hip-hop a fait son apparition unique aux JO de Paris 2024 ?",
+    "a": "Le breaking (breakdance)",
+    "o": [
+      "Le parkour",
+      "Le roller freestyle",
+      "Le padel"
+    ],
+    "e": "Les épreuves de breaking se sont tenues place de la Concorde."
+  },
+  {
+    "d": "moyen",
+    "q": "Sur quelle île polynésienne se sont déroulées les épreuves de surf des Jeux olympiques de Paris 2024 ?",
+    "a": "Tahiti (Teahupo’o)",
+    "o": [
+      "La Réunion",
+      "La Guadeloupe",
+      "La Corse"
+    ],
+    "e": "À plus de 15 000 km de Paris, un record de distance pour un site olympique."
+  },
+  {
+    "d": "moyen",
+    "q": "En quelle année les Jeux olympiques d’été et d’hiver ont-ils été décalés pour alterner tous les deux ans ?",
+    "a": "1994 (Lillehammer)",
+    "o": [
+      "1988 (Calgary)",
+      "1992 (Albertville)",
+      "1998 (Nagano)"
+    ],
+    "e": "Lillehammer 1994 a eu lieu seulement deux ans après Albertville 1992."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays ouvre traditionnellement le défilé des nations lors de la cérémonie d’ouverture des Jeux olympiques ?",
+    "a": "La Grèce",
+    "o": [
+      "Le pays hôte",
+      "La France",
+      "Les États-Unis"
+    ],
+    "e": "La Grèce défile toujours en premier et le pays organisateur toujours en dernier."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelaient les mascottes officielles des Jeux olympiques et paralympiques de Paris 2024 ?",
+    "a": "Les Phryges",
+    "o": [
+      "Les Coqs",
+      "Les Lutèces",
+      "Les Mariannes"
+    ],
+    "e": "Inspirées du bonnet phrygien, symbole de liberté."
+  },
+  {
+    "d": "difficile",
+    "q": "Qui fut la première femme à remporter un titre olympique individuel (en tennis à Paris en 1900) ?",
+    "a": "Charlotte Cooper",
+    "o": [
+      "Suzanne Lenglen",
+      "Alice Milliat",
+      "Fanny Blankers-Koen"
+    ],
+    "e": "Les femmes ont participé aux Jeux olympiques pour la première fois à Paris en 1900."
+  },
+  {
+    "d": "difficile",
+    "q": "En quelle année ont eu lieu les tout premiers Jeux paralympiques officiels (à Rome) ?",
+    "a": "1960",
+    "o": [
+      "1948",
+      "1952",
+      "1968"
+    ],
+    "e": "Initiés par le médecin Ludwig Guttmann à partir des Jeux de Stoke Mandeville."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle gymnaste soviétique détient le record féminin absolu de 18 médailles olympiques (dont 9 en or) ?",
+    "a": "Larissa Latynina",
+    "o": [
+      "Simone Biles",
+      "Věra Čáslavská",
+      "Nadia Comăneci"
+    ],
+    "e": "Elle a détenu le record absolu tous sexes confondus pendant 48 ans avant Michael Phelps."
+  },
+  {
+    "d": "difficile",
+    "q": "En quelle année les Jeux olympiques d’été de Tokyo 2020 ont-ils réellement eu lieu en raison de la pandémie de Covid-19 ?",
+    "a": "2021",
+    "o": [
+      "2020",
+      "2022",
+      "2019"
+    ],
+    "e": "Ils ont conservé le nom officiel « Tokyo 2020 » malgré leur report à l’été 2021."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays a été interdit de participer aux JO de 1964 à 1988 en raison de sa politique d’apartheid ?",
+    "a": "L’Afrique du Sud",
+    "o": [
+      "Le Zimbabwe",
+      "La Namibie",
+      "L’Argentine"
+    ],
+    "e": "L’Afrique du Sud a fait son retour olympique à Barcelone en 1992."
+  }
+]
