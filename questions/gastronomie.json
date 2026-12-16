@@ -1,0 +1,3522 @@
+[
+  {
+    "d": "facile",
+    "q": "De quelle région française est originaire la bouillabaisse, célèbre soupe de poissons de roche ?",
+    "a": "La Provence (Marseille)",
+    "o": [
+      "La Bretagne",
+      "La Normandie",
+      "Le Pays basque"
+    ],
+    "e": "Elle est servie traditionnellement avec des croûtons aillés et de la rouille."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat traditionnel alsacien est composé d’une pâte fine garnie de crème fraîche, d’oignons et de lardons ?",
+    "a": "La tarte flambée (flammekueche)",
+    "o": [
+      "La quiche lorraine",
+      "La pissaladière",
+      "La fougasse"
+    ],
+    "e": "Cuite très brièvement dans un four très chaud."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat lyonnais est composé de quenelles, souvent servies avec une sauce Nantua aux écrevisses ?",
+    "a": "Les quenelles de brochet",
+    "o": [
+      "Les paupiettes de veau",
+      "Les bouchées à la reine",
+      "Les caillettes"
+    ],
+    "e": "La sauce Nantua est une spécialité du Bugey à base de beurre d’écrevisses."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité provençale de légumes mijotés associe aubergines, courgettes, poivrons, tomates et oignons ?",
+    "a": "La ratatouille",
+    "o": [
+      "La piperade",
+      "La caponata",
+      "La chakchouka"
+    ],
+    "e": "Originaire de Nice, son nom vient du verbe « touiller »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat bourguignon mythique fait mijoter du bœuf dans du vin rouge avec des carottes, oignons, lardons et champignons ?",
+    "a": "Le bœuf bourguignon",
+    "o": [
+      "La carbonnade flamande",
+      "La daube provençale",
+      "Le navarin d’agneau"
+    ],
+    "e": "Un des plats les plus emblématiques de la gastronomie française."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat du Nord de la France fait mijoter du bœuf dans de la bière brune avec du pain d’épices et de la cassonade ?",
+    "a": "La carbonnade flamande",
+    "o": [
+      "Le potjevleesch",
+      "Le waterzooï",
+      "Le welsh"
+    ],
+    "e": "Elle est traditionnellement accompagnée de frites."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité du Nord associe du cheddar fondu dans la bière sur une tranche de pain, souvent avec du jambon et un œuf ?",
+    "a": "Le welsh",
+    "o": [
+      "Le croque-madame",
+      "La fondue savoyarde",
+      "La ficelle picarde"
+    ],
+    "e": "Très populaire dans les estaminets du Nord-Pas-de-Calais."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle tarte salée emblématique de Lorraine est garnie d’une migaine (œufs et crème) et de lardons fumés ?",
+    "a": "La quiche lorraine",
+    "o": [
+      "La tarte au maroilles",
+      "La tourte à la viande",
+      "La flamiche"
+    ],
+    "e": "La recette traditionnelle lorraine ne comporte pas de fromage râpé."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle région déguste-t-on traditionnellement la galette de sarrasin (blé noir) garnie d’œuf, de jambon et de fromage ?",
+    "a": "La Bretagne",
+    "o": [
+      "La Vendée",
+      "La Normandie",
+      "L’Auvergne"
+    ],
+    "e": "Appelée galette complète, elle s’accompagne souvent de cidre brut."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat d’hiver savoyard consiste à faire fondre un fromage local (abondance, beaufort, comté) dans du vin blanc pour y tremper du pain ?",
+    "a": "La fondue savoyarde",
+    "o": [
+      "La raclette",
+      "La tartiflette",
+      "La boîte chaude"
+    ],
+    "e": "On utilise un caquelon posé sur un réchaud."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité niçoise est une sorte de tarte à pâte à pain garnie d’oignons confits, d’anchois et d’olives noires ?",
+    "a": "La pissaladière",
+    "o": [
+      "La socca",
+      "La fougasse",
+      "La tarte flambée"
+    ],
+    "e": "Son nom vient du pissalat, une purée d’anchois aromatisée."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat traditionnel français associe de la viande de veau mijotée dans une sauce blanche crémeuse aux champignons et oignons grelots ?",
+    "a": "La blanquette de veau",
+    "o": [
+      "Le marengo de veau",
+      "L’osso buco",
+      "La fricassée de volaille"
+    ],
+    "e": "Elle est servie classiquement avec du riz blanc."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat traditionnel familial associe plusieurs morceaux de bœuf et des légumes d’hiver cuits longuement dans un bouillon aromatisé ?",
+    "a": "Le pot-au-feu",
+    "o": [
+      "La poule au pot",
+      "La potée auvergnate",
+      "Le baeckeoffe"
+    ],
+    "e": "Souvent accompagné de gros sel, cornichons et os à moelle."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle région du Sud-Ouest prépare-t-on la piperade à base de tomates, poivrons, oignons et piment d’Espelette ?",
+    "a": "Le Pays basque",
+    "o": [
+      "La Gascogne",
+      "Le Périgord",
+      "Le Roussillon"
+    ],
+    "e": "La piperade accompagne souvent le jambon de Bayonne ou des œufs."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle salade emblématique du Sud-Est associe tomates, œufs durs, thon ou anchois, olives noires, févettes et huile d’olive ?",
+    "a": "La salade niçoise",
+    "o": [
+      "La salade lyonnaise",
+      "La salade périgourdine",
+      "La salade landaise"
+    ],
+    "e": "La véritable salade niçoise ne contient ni pommes de terre ni haricots verts cuits selon les puristes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre plat de volaille mijotée au vin rouge, champignons et lardons porte le nom d’un mâle de basse-cour ?",
+    "a": "Le coq au vin",
+    "o": [
+      "Le poulet basquaise",
+      "La poule au pot",
+      "Le canard à l’orange"
+    ],
+    "e": "Le coq au vin jaune est sa variante franc-comtoise."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité auvergnate est préparée avec des pommes de terre sautées au lard et de la tome fraîche de Cantal ?",
+    "a": "La truffade",
+    "o": [
+      "L’aligot",
+      "La tartiflette",
+      "Le gratin dauphinois"
+    ],
+    "e": "Contrairement à l’aligot (purée), les pommes de terre de la truffade sont coupées en rondelles."
+  },
+  {
+    "d": "facile",
+    "q": "Quel gratin originaire du Dauphiné associe fines rondelles de pommes de terre, crème (ou lait), ail et muscade, sans fromage dans la recette traditionnelle ?",
+    "a": "Le gratin dauphinois",
+    "o": [
+      "Le gratin savoyard",
+      "La tartiflette",
+      "La crique ardéchoise"
+    ],
+    "e": "Le gratin savoyard, lui, utilise du bouillon et du fromage râpé (beaufort ou emmental)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité du Sud-Ouest consiste à cuire lentement des cuisses de canard dans leur propre graisse ?",
+    "a": "Le confit de canard",
+    "o": [
+      "Le magret séché",
+      "Le tournedos Rossini",
+      "La garbure"
+    ],
+    "e": "Il est traditionnellement accompagné de pommes de terre sarladaises."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat picard est une crêpe salée garnie de jambon et d’une duxelles de champignons, gratinée au four avec de la crème ?",
+    "a": "La ficelle picarde",
+    "o": [
+      "La galette saucisse",
+      "La flamiche aux poireaux",
+      "La gougère"
+    ],
+    "e": "Créée à Amiens dans les années 1950 par le chef Marcel Lefèvre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel alsacien fait mariner trois viandes (porc, bœuf, agneau) dans du vin blanc avec des pommes de terre dans une terrine en terre cuite ?",
+    "a": "Le baeckeoffe",
+    "o": [
+      "La choucroute garnie",
+      "Le fleischschnacka",
+      "Le presskopf"
+    ],
+    "e": "Son nom signifie « four du boulanger », où les familles déposaient autrefois la terrine à cuire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité flamande du Nord est une terrine froide de quatre viandes blanches (lapin, poulet, veau, porc) prises en gelée ?",
+    "a": "Le potjevleesch",
+    "o": [
+      "La carbonnade",
+      "La hochepot",
+      "Le waterzooï"
+    ],
+    "e": "Il se sert généralement froid avec des frites chaudes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité de rue niçoise est une grande galette fine et croustillante à base de farine de pois chiches et d’huile d’olive ?",
+    "a": "La socca",
+    "o": [
+      "La panisse",
+      "La pissaladière",
+      "Le pan bagnat"
+    ],
+    "e": "Elle se mange brûlante avec du poivre noir, sur les marchés du Vieux-Nice."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sandwich rond niçois est garni des mêmes ingrédients que la salade niçoise dans un pain imbibé d’huile d’olive ?",
+    "a": "Le pan bagnat",
+    "o": [
+      "La fougasse",
+      "Le casse-croûte lyonnais",
+      "La faluche"
+    ],
+    "e": "« Pan bagnat » signifie littéralement « pain mouillé » en niçois."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit chou salé au fromage (comté ou gruyère) est une spécialité emblématique de Bourgogne ?",
+    "a": "La gougère",
+    "o": [
+      "La madeleine salée",
+      "Le cannelé salé",
+      "Le kougelhopf"
+    ],
+    "e": "La gougère se déguste traditionnellement à l’apéritif avec un vin blanc de Bourgogne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle soupe épaisse traditionnelle du Béarn et de Gascogne réunit chou, légumes, haricots tarbais et confit de canard ou jambon ?",
+    "a": "La garbure",
+    "o": [
+      "La soupe au pistou",
+      "La cotriade",
+      "La bouillabaisse"
+    ],
+    "e": "La légende veut que la cuillère doive tenir debout dans une vraie garbure."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle soupe provençale d’été aux légumes et pâtes est servie avec une sauce froide au basilic, ail et huile d’olive ?",
+    "a": "La soupe au pistou",
+    "o": [
+      "La bourride",
+      "La bouillabaisse",
+      "La vichyssoise"
+    ],
+    "e": "« Pistou » vient du provençal et signifie « pilé » (au mortier)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat breton de pêcheurs est une soupe ou un ragoût de poissons (maquereaux, congres, grondins) avec pommes de terre et croûtons ?",
+    "a": "La cotriade",
+    "o": [
+      "La matelote",
+      "La bourride",
+      "La marmite dieppoise"
+    ],
+    "e": "C’est en quelque sorte l’équivalent breton de la bouillabaisse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité savoyarde est composée de petites pâtes carrées à la farine de sarrasin, souvent préparées en gratin ?",
+    "a": "Les crozets",
+    "o": [
+      "Les diots",
+      "Les spätzle",
+      "Les ravioles du Royans"
+    ],
+    "e": "La « croziflette » remplace les pommes de terre de la tartiflette par des crozets."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on les petites saucisses savoyardes souvent cuites au vin blanc avec des oignons ?",
+    "a": "Les diots",
+    "o": [
+      "Les chipolatas",
+      "Les figatelli",
+      "Les knacks"
+    ],
+    "e": "Les diots sont traditionnellement servis avec de la polenta ou des crozets."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité corse est une saucisse sèche de foie de porc fumée, très parfumée ?",
+    "a": "Le figatellu",
+    "o": [
+      "Le lonzu",
+      "La coppa",
+      "Le prisuttu"
+    ],
+    "e": "Le figatellu se déguste souvent grillé à la braise avec de la polenta à la farine de châtaigne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel du Limousin et de la Creuse est une tourte feuilletée garnie de pommes de terre, crème fraîche et persil ?",
+    "a": "Le pâté aux pommes de terre",
+    "o": [
+      "La flamiche",
+      "La tourte berrichonne",
+      "Le tourtière"
+    ],
+    "e": "On y ajoute parfois de la viande de porc selon les variantes locales."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité de la Drôme (Romans-sur-Isère) consiste en de minuscules carrés de pâte farcis au comté, fromage blanc et persil ?",
+    "a": "Les ravioles du Dauphiné (du Royans)",
+    "o": [
+      "Les quenelles",
+      "Les crozets",
+      "Les gnocchis"
+    ],
+    "e": "Elles cuisent en une minute seulement dans de l’eau frémissante."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat normand associe des tripes mijotées longuement au cidre et au calvados avec carottes, oignons et pieds de bœuf ?",
+    "a": "Les tripes à la mode de Caen",
+    "o": [
+      "L’andouillette de Troyes",
+      "Le tablier de sapeur",
+      "Les pieds et paquets"
+    ],
+    "e": "La recette est traditionnellement attribuée au moine Sidoine Benoît au Moyen Âge."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité de Marseille et de Provence associe des tripes d’agneau farcies (paquets) et des pieds d’agneau mijotés à la tomate et au vin blanc ?",
+    "a": "Les pieds et paquets",
+    "o": [
+      "La daube avignonnaise",
+      "Les tripes à la niçoise",
+      "Le fricandeau"
+    ],
+    "e": "Plat emblématique de la cuisine populaire marseillaise."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité lyonnaise est une escalope de panse de bœuf marinée au vin blanc, panée et frite ?",
+    "a": "Le tablier de sapeur",
+    "o": [
+      "La cervelle de canut",
+      "Le saucisson brioché",
+      "L’andouillette tirée à la ficelle"
+    ],
+    "e": "Son nom viendrait du tablier de cuir porté par les sapeurs du génie."
+  },
+  {
+    "d": "moyen",
+    "q": "Malgré son nom trompeur, quel est l’ingrédient principal de la « cervelle de canut » lyonnaise ?",
+    "a": "Du fromage blanc battu aux herbes, échalotes, vinaigre et huile",
+    "o": [
+      "De la cervelle d’agneau",
+      "De la purée de marrons",
+      "Du boudin blanc"
+    ],
+    "e": "Plat économique des tisserands de soie (canuts) de la Croix-Rousse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat du Sud-Ouest (Bordeaux) associe de l’entrecôte grillée sur sarments de vigne servie avec une sauce au vin rouge et aux échalotes ?",
+    "a": "L’entrecôte à la bordelaise",
+    "o": [
+      "Le tournedos Rossini",
+      "La côte de bœuf béarnaise",
+      "Le chateaubriand"
+    ],
+    "e": "La sauce bordelaise traditionnelle contient aussi de la moelle de bœuf."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel catalan (Roussillon) se compose de boulettes de viande mijotées avec des olives vertes, des cèpes et de la cannelle ?",
+    "a": "Les boles de picolat (boulettes de viande aux olives)",
+    "o": [
+      "Le cassoulet",
+      "La garbure",
+      "La poule au pot"
+    ],
+    "e": "Les boles de picolat sont des boulettes de porc et bœuf mijotées avec olives vertes et cèpes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité de la mer typique du bassin d’Arcachon ou de Charente-Maritime consiste en des moules cuites sur des aiguilles de pin enflammées ?",
+    "a": "L’éclade (ou églade) de moules",
+    "o": [
+      "Les moules marinières",
+      "La mouclade",
+      "La chaudrée"
+    ],
+    "e": "Les moules sont disposées verticalement en spirale sur une planche avant d’être recouvertes d’aiguilles de pin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat charentais associe des moules dans une sauce crémeuse au pineau des Charentes (ou vin blanc) parfumée au curry ou au safran ?",
+    "a": "La mouclade",
+    "o": [
+      "La cotriade",
+      "La bourride",
+      "La matelote"
+    ],
+    "e": "Très populaire autour de La Rochelle et de l’île de Ré."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle salade lyonnaise traditionnelle contient de la frisée, des lardons, des croûtons à l’ail et un œuf poché ?",
+    "a": "La salade lyonnaise",
+    "o": [
+      "La salade auvergnate",
+      "La salade comtoise",
+      "La salade périgourdine"
+    ],
+    "e": "Elle est servie dans tous les bouchons lyonnais."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat de poisson du Languedoc (Sète) est une tourte ronde garnie de poulpe ou de calamar en sauce tomate épicée ?",
+    "a": "La tielle sétoise",
+    "o": [
+      "La pissaladière",
+      "La fougasse aux grattons",
+      "La brandade de Nîmes"
+    ],
+    "e": "Apportée à Sète par les pêcheurs immigrés italiens de Gaète."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité de Nîmes est une émulsion onctueuse de morue dessalée et d’huile d’olive (parfois avec du lait) ?",
+    "a": "La brandade de morue",
+    "o": [
+      "L’aïoli",
+      "La tapenade",
+      "L’anchoïade"
+    ],
+    "e": "Son nom vient de l’occitan « brandar » (remuer vivement)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel ragoût de poissons blancs (lotte) provençal et languedocien est lié à l’aïoli ?",
+    "a": "La bourride",
+    "o": [
+      "La bouillabaisse",
+      "La matelote",
+      "La marmite dieppoise"
+    ],
+    "e": "Contrairement à la bouillabaisse, la bourride est blanche et crémeuse grâce à l’aïoli."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat traditionnel alsacien se compose de tranches de pâte à nouilles roulées avec un reste de pot-au-feu, coupées en spirales et dorées au beurre ?",
+    "a": "Les fleischschnacka (escargots de viande)",
+    "o": [
+      "Les spätzle",
+      "Les dampfnudle",
+      "Les knepfle"
+    ],
+    "e": "Elles sont ensuite pochées dans un bouillon de bœuf."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle spécialité bretonne du Finistère (Léon) consiste en un pot-au-feu de porc et légumes accompagné d’une pâte de blé noir cuite dans un sac en toile ?",
+    "a": "Le kig ha farz",
+    "o": [
+      "La cotriade",
+      "Le kouign-amann",
+      "La galette saucisse"
+    ],
+    "e": "En breton, « kig ha farz » signifie littéralement « viande et far »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat traditionnel du Périgord associe du chou farci ou une soupe à l’ail et aux œufs appelée « tourin » ?",
+    "a": "Le tourin blanchi",
+    "o": [
+      "La garbure",
+      "La soupe à l’oignon",
+      "La panade"
+    ],
+    "e": "Le tourin à l’ail ou à la tomate est un grand classique du Sud-Ouest."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce que le « farcement », plat de fête traditionnel de Savoie ?",
+    "a": "Un plat sucré-salé de pommes de terre râpées, pruneaux, raisins secs et lardons cuit lentement dans un moule cannelé",
+    "o": [
+      "Une brioche aux pralines roses",
+      "Une tarte au reblochon",
+      "Une saucisse fumée au genièvre"
+    ],
+    "e": "Plat de fête traditionnel des vallées du Mont-Blanc et de la Tarentaise."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat typique de la cuisine créole réunionnaise associe des saucisses fumées mijotées avec tomates, oignons, curcuma et piment ?",
+    "a": "Le rougail saucisses",
+    "o": [
+      "Le colombo de poulet",
+      "Le matoutou de crabe",
+      "Le poulet boucané"
+    ],
+    "e": "Servi traditionnellement avec du riz blanc et des grains (lentilles ou haricots)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat antillais (Guadeloupe, Martinique) est un ragoût de viande ou de poisson parfumé avec un mélange d’épices inspiré du curry indien ?",
+    "a": "Le colombo",
+    "o": [
+      "Le cari",
+      "Le rougail",
+      "Le mafé"
+    ],
+    "e": "Introduit aux Antilles au XIXe siècle par les travailleurs venus d’Inde."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle spécialité lorraine de Verdun ou de Nancy est une tourte garnie de viande marinée au vin blanc et liée à la crème et aux œufs ?",
+    "a": "La tourte lorraine",
+    "o": [
+      "Le pâté lorrain",
+      "La quiche vosgienne",
+      "La quiche au munster"
+    ],
+    "e": "Le pâté lorrain, lui, est de forme rectangulaire et sans appareil œufs-crème."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat traditionnel du Berry est une galette feuilletée fourrée de pommes de terre et d’oignons ou de fromage de chèvre ?",
+    "a": "La galette aux pommes de terre (ou galette berrichonne)",
+    "o": [
+      "La fouée angevine",
+      "Le millas",
+      "La pompe aux grattons"
+    ],
+    "e": "Spécialité rustique du centre de la France."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle spécialité d’Anjou et de Touraine consiste en de petits pains creux cuits au four à bois et garnis chauds de rillettes ou de mogettes ?",
+    "a": "Les fouées (ou fouaces)",
+    "o": [
+      "Les gougères",
+      "Les panisses",
+      "Les bugnes"
+    ],
+    "e": "On les déguste souvent dans des restaurants troglodytiques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat traditionnel de la cuisine provençale associe de l’agneau ou du bœuf mariné au vin rouge et mijoté avec des écorces d’orange et des olives ?",
+    "a": "La daube provençale",
+    "o": [
+      "Le navarin",
+      "La gardianne de taureau",
+      "Le civet de lapin"
+    ],
+    "e": "La gardianne de taureau est la variante camarguaise à base de viande de taureau de Camargue."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité d’Aveyron est un chou farci de viande de porc, d’herbes et de pain, cuit dans un bouillon ?",
+    "a": "Les farçous (ou le chou farci aveyronnais)",
+    "o": [
+      "La truffade",
+      "La flognarde",
+      "La fouace"
+    ],
+    "e": "Les farçous sont de petites galettes vertes aux blettes, herbes et chair à saucisse poêlées."
+  },
+  {
+    "d": "facile",
+    "q": "Quel condiment provençal à tartiner est préparé à base d’olives noires (ou vertes), de câpres, d’anchois et d’huile d’olive ?",
+    "a": "La tapenade",
+    "o": [
+      "Le pesto",
+      "L’aïoli",
+      "La rouille"
+    ],
+    "e": "Son nom vient du provençal « tapeno », qui signifie câpre."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle soupe gratinée au fromage et aux croûtons est un grand classique des brasseries parisiennes ?",
+    "a": "La soupe à l’oignon gratinée",
+    "o": [
+      "La bisque de homard",
+      "Le consommé",
+      "La garbure"
+    ],
+    "e": "Autrefois servie au petit matin aux travailleurs des Halles de Paris."
+  },
+  {
+    "d": "facile",
+    "q": "Quel légume sec est l’ingrédient incontournable du véritable cassoulet de Castelnaudary ?",
+    "a": "Le haricot blanc (lingot)",
+    "o": [
+      "La lentille verte",
+      "Le pois chiche",
+      "La fève"
+    ],
+    "e": "Le haricot lingot du Lauragais bénéficie d’une IGP."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité du Jura associe du poulet de Bresse, du vin jaune et des morilles à la crème ?",
+    "a": "Le poulet au vin jaune et aux morilles",
+    "o": [
+      "La poularde demi-deuil",
+      "Le coq au riesling",
+      "La volaille à la normande"
+    ],
+    "e": "C’est l’un des plats les plus prestigieux de Franche-Comté."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans quelle ville de France sert-on la « galette-saucisse », une saucisse de porc grillée enroulée dans une galette de blé noir froide ?",
+    "a": "Rennes (Haute-Bretagne)",
+    "o": [
+      "Nantes",
+      "Brest",
+      "Rouen"
+    ],
+    "e": "Incontournable au marché des Lices et autour du stade Roazhon Park."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat du Sud-Ouest associe des pommes de terre coupées en rondelles et cuites dans la graisse de canard avec ail et persil ?",
+    "a": "Les pommes de terre sarladaises",
+    "o": [
+      "Les pommes dauphine",
+      "Les pommes duchesse",
+      "Les pommes Anna"
+    ],
+    "e": "Originaire de Sarlat-la-Canéda en Dordogne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat emblématique du Sud-Ouest (Bassin de l’Adour) associe du poulet mijoté avec poivrons, tomates, jambon de Bayonne et piment d’Espelette ?",
+    "a": "Le poulet basquaise",
+    "o": [
+      "Le poulet chasseur",
+      "Le poulet vallée d’Auge",
+      "Le poulet Marengo"
+    ],
+    "e": "Il reprend les couleurs du drapeau basque : rouge, vert et blanc."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat normand associe du poulet mijoté avec des pommes, du cidre, du calvados et de la crème fraîche ?",
+    "a": "Le poulet vallée d’Auge",
+    "o": [
+      "Le coq au vin",
+      "La poularde au champagne",
+      "Le poulet basquaise"
+    ],
+    "e": "La vallée d’Auge est au cœur du pays du cidre et du camembert."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle sauce piquante provençale à base d’ail, de piment, de safran et d’huile d’olive accompagne obligatoirement la bouillabaisse ?",
+    "a": "La rouille",
+    "o": [
+      "L’aïoli",
+      "La gribiche",
+      "La rémoulade"
+    ],
+    "e": "Sa couleur ocre-rouge lui vaut son nom de « rouille »."
+  },
+  {
+    "d": "facile",
+    "q": "Avec quel lait est fabriqué le véritable roquefort AOP ?",
+    "a": "Du lait cru de brebis",
+    "o": [
+      "Du lait de vache",
+      "Du lait de chèvre",
+      "Un mélange vache et chèvre"
+    ],
+    "e": "Il est affiné dans les caves naturelles du mont Combalou à Roquefort-sur-Soulzon."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage de Savoie est indispensable pour réaliser une véritable tartiflette ?",
+    "a": "Le reblochon",
+    "o": [
+      "Le beaufort",
+      "La raclette",
+      "Le saint-nectaire"
+    ],
+    "e": "Son nom vient de « reblocher » (traire une seconde fois les vaches)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage italien à pâte dure râpé sur les pâtes est affiné au minimum 12 à 24 mois en Émilie-Romagne ?",
+    "a": "Le parmigiano reggiano (parmesan)",
+    "o": [
+      "Le pecorino",
+      "Le provolone",
+      "La ricotta"
+    ],
+    "e": "Il faut environ 550 litres de lait pour fabriquer une meule de parmesan de 40 kg."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage grec blanc en saumure est traditionnellement utilisé dans la salade grecque ?",
+    "a": "La feta",
+    "o": [
+      "Le halloumi",
+      "La ricotta",
+      "Le manouri"
+    ],
+    "e": "La feta AOP est fabriquée avec au moins 70 % de lait de brebis et jusqu’à 30 % de lait de chèvre."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage suisse célèbre pour sa saveur fruitée ne possède en réalité pas de grands trous (contrairement à l’emmental) ?",
+    "a": "Le gruyère suisse",
+    "o": [
+      "L’emmental",
+      "Le maasdam",
+      "L’appenzeller"
+    ],
+    "e": "Dans le langage courant en France, on confond souvent gruyère et emmental."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage français du Jura est facilement reconnaissable à la fine raie noire horizontale de cendre qui le traverse ?",
+    "a": "Le morbier",
+    "o": [
+      "Le comté",
+      "Le mont d’or",
+      "La cancoillotte"
+    ],
+    "e": "Autrefois, les fromagers couvraient le caillé du matin de suie pour le protéger avant d’ajouter le caillé du soir."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage français crémeux du Haut-Doubs est vendu cerclé dans une boîte en bois d’épicéa et souvent mangé chaud au four ?",
+    "a": "Le mont d’or (vacherin du Haut-Doubs)",
+    "o": [
+      "Le reblochon",
+      "Le camembert",
+      "Le brie de Meaux"
+    ],
+    "e": "C’est un fromage saisonnier fabriqué uniquement du 15 août au 15 mars."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage d’Île-de-France à pâte molle et croûte fleurie était surnommé « le roi des fromages » au congrès de Vienne en 1815 ?",
+    "a": "Le brie de Meaux",
+    "o": [
+      "Le coulommiers",
+      "Le camembert",
+      "Le chaource"
+    ],
+    "e": "Talleyrand organisa un concours de fromages européens que le brie remporta haut la main."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage italien très crémeux est l’ingrédient de base du tiramisu ?",
+    "a": "Le mascarpone",
+    "o": [
+      "La ricotta",
+      "La burrata",
+      "La mozzarella"
+    ],
+    "e": "Le mascarpone est originaire de Lombardie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage italien en forme de bourse renferme un cœur coulant de crème et de filaments de mozzarella (stracciatella) ?",
+    "a": "La burrata",
+    "o": [
+      "La scamorza",
+      "La ricotta",
+      "Le gorgonzola"
+    ],
+    "e": "Originaire des Pouilles, dans le sud de l’Italie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage de chèvre du Berry (Indre) a une forme caractéristique de pyramide tronquée cendrée ?",
+    "a": "Le valençay",
+    "o": [
+      "Le crottin de Chavignol",
+      "Le sainte-maure-de-touraine",
+      "Le rocamadour"
+    ],
+    "e": "Selon la légende, sa pointe fut coupée sur ordre de Talleyrand après l’échec de Napoléon en Égypte."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage de chèvre de Touraine en forme de bûche cendrée est traversé en son centre par une paille de seigle gravée ?",
+    "a": "Le sainte-maure-de-touraine",
+    "o": [
+      "Le pouligny-saint-pierre",
+      "Le selles-sur-cher",
+      "Le picodon"
+    ],
+    "e": "La paille servait à l’origine à assurer la tenue de la bûche pendant l’affinage."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage français à pâte molle et croûte lavée, originaire du Nord (Avesnois), est le héros d’une scène culte de « Bienvenue chez les Ch’tis » ?",
+    "a": "Le maroilles",
+    "o": [
+      "Le munster",
+      "L’époisses",
+      "Le livarot"
+    ],
+    "e": "Son odeur prononcée contraste avec son goût doux et fruité."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage bourguignon très parfumé à croûte lavée orangée est affiné au marc de Bourgogne ?",
+    "a": "L’époisses",
+    "o": [
+      "Le langres",
+      "Le soumaintrain",
+      "Le brillat-savarin"
+    ],
+    "e": "Napoléon Bonaparte en était particulièrement friand."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage normand à pâte molle et croûte lavée est surnommé le « colonel » en raison des cinq bandelettes de laîche qui l’entourent ?",
+    "a": "Le livarot",
+    "o": [
+      "Le pont-l’évêque",
+      "Le neufchâtel",
+      "Le camembert"
+    ],
+    "e": "Ces cinq bandelettes rappellent les cinq galons d’un colonel."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage normand en forme de cœur est considéré comme le plus ancien fromage de Normandie ?",
+    "a": "Le neufchâtel",
+    "o": [
+      "Le pont-l’évêque",
+      "Le livarot",
+      "Le brillat-savarin"
+    ],
+    "e": "Déjà mentionné au XIe siècle, il est originaire du pays de Bray."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage corse frais (ou affiné) est fabriqué à partir de lactosérum (petit-lait) de brebis ou de chèvre ?",
+    "a": "Le brocciu",
+    "o": [
+      "La ricotta",
+      "La faisselle",
+      "Le pélardon"
+    ],
+    "e": "Le brocciu AOP est un ingrédient essentiel du fiadone et des cannellonis corses."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage savoyard à pâte pressée cuite, surnommé le « prince des gruyères », se reconnaît à son talon concave ?",
+    "a": "Le beaufort",
+    "o": [
+      "L’abondance",
+      "Le comté",
+      "L’emmental de Savoie"
+    ],
+    "e": "Le talon concave provient du cercle en bois de hêtre utilisé pour le moulage."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage fondu franc-comtois très peu calorique est fabriqué à partir de metton (lait écrémé caillé) ?",
+    "a": "La cancoillotte",
+    "o": [
+      "Le morbier",
+      "Le mont d’or",
+      "Le bleu de Gex"
+    ],
+    "e": "Elle se déguste froide ou chaude, souvent parfumée à l’ail ou au vin jaune."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage chypriote à pâte semi-ferme est célèbre pour ne pas fondre à la cuisson et se déguster grillé à la poêle ou au barbecue ?",
+    "a": "Le halloumi",
+    "o": [
+      "La feta",
+      "Le kasseri",
+      "La scamorza"
+    ],
+    "e": "Fabriqué à Chypre avec un mélange de laits de brebis, de chèvre et parfois de vache."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage anglais à pâte persillée est considéré comme le roi des bleus britanniques ?",
+    "a": "Le stilton",
+    "o": [
+      "Le cheddar",
+      "Le red leicester",
+      "Le wensleydale"
+    ],
+    "e": "Le Blue Stilton bénéficie d’une AOP et se marie classiquement avec du porto."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage italien à pâte persillée originaire de Lombardie et du Piémont porte le nom d’une petite ville près de Milan ?",
+    "a": "Le gorgonzola",
+    "o": [
+      "Le taleggio",
+      "La fontina",
+      "L’asiago"
+    ],
+    "e": "Il existe en version « dolce » (doux et crémeux) ou « piccante » (plus ferme et corsé)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage espagnol de brebis originaire de Castille-La Manche était cité par Cervantès dans « Don Quichotte » ?",
+    "a": "Le manchego",
+    "o": [
+      "Le cabrales",
+      "L’idiazábal",
+      "Le mahón"
+    ],
+    "e": "Sa croûte porte un motif caractéristique en chevrons rappelant les moules en sparte."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage auvergnat à pâte pressée non cuite porte le nom d’un volcan et d’un village du Puy-de-Dôme ?",
+    "a": "Le saint-nectaire",
+    "o": [
+      "Le cantal",
+      "La fourme d’Ambert",
+      "Le salers"
+    ],
+    "e": "Il était très apprécié à la table du roi Louis XIV grâce au maréchal de La Ferté-Senneterre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage néerlandais en forme de boule est souvent recouvert d’une cire rouge pour sa conservation à l’export ?",
+    "a": "L’edam",
+    "o": [
+      "Le gouda",
+      "La mimolette",
+      "Le maasdam"
+    ],
+    "e": "La mimolette française (boule de Lille) s’est inspirée de l’edam au XVIIe siècle sous Colbert."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage des Pyrénées basques et béarnaises au lait de brebis est souvent servi avec de la confiture de cerises noires ?",
+    "a": "L’ossau-iraty",
+    "o": [
+      "La tomme des Pyrénées",
+      "Le bethmale",
+      "Le roc-amadour"
+    ],
+    "e": "Son nom associe la vallée d’Ossau (Béarn) et la forêt d’Iraty (Pays basque)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage de chèvre provençal est affiné enveloppé dans des feuilles de châtaignier ?",
+    "a": "Le banon",
+    "o": [
+      "Le pélardon",
+      "Le picodon",
+      "Le cabécou"
+    ],
+    "e": "Les feuilles de châtaignier protègent le fromage et lui donnent des arômes boisés."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage d’Auvergne à pâte persillée a une forme haute et cylindrique, et un goût particulièrement doux pour un bleu ?",
+    "a": "La fourme d’Ambert",
+    "o": [
+      "Le bleu d’Auvergne",
+      "Le roquefort",
+      "Le bleu des Causses"
+    ],
+    "e": "C’est l’un des plus anciens fromages de France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage de Champagne-Ardenne à croûte lavée possède une petite cuvette (fontaine) sur le dessus où l’on verse parfois du champagne ou du marc ?",
+    "a": "Le langres",
+    "o": [
+      "Le chaource",
+      "L’époisses",
+      "Le maroilles"
+    ],
+    "e": "Cette cuvette se forme naturellement parce que le fromage n’est pas retourné pendant l’affinage."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit fromage de chèvre rond et crémeux du Lot porte le nom d’une célèbre cité médiévale accrochée à la falaise ?",
+    "a": "Le rocamadour",
+    "o": [
+      "Le pélardon",
+      "Le chabichou",
+      "Le charolais"
+    ],
+    "e": "Il se mange chaud sur du pain grillé ou froid, nature ou avec du miel."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel minuscule acarien appelé « ciron » est utilisé volontairement sur la croûte de la mimolette vieille pour lui donner sa texture poussiéreuse et son arôme ?",
+    "a": "L’acarus siro (ciron)",
+    "o": [
+      "Le penicillium roqueforti",
+      "La levure de bière",
+      "Le lactobacille"
+    ],
+    "e": "Les cirons creusent de minuscules galeries qui permettent à la mimolette de respirer pendant son long affinage."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fromage suisse du Jura bernois se déguste en fines rosettes raclées à l’aide d’un appareil appelé « girolle » ?",
+    "a": "La tête de moine",
+    "o": [
+      "L’appenzeller",
+      "Le sbrinz",
+      "Le vacherin fribourgeois"
+    ],
+    "e": "Râper le fromage en fines corolles libère pleinement ses arômes au contact de l’air."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle moisissure noble donne ses veines bleu-vert au roquefort et à la plupart des fromages bleus ?",
+    "a": "Penicillium roqueforti",
+    "o": [
+      "Penicillium camemberti",
+      "Aspergillus oryzae",
+      "Saccharomyces cerevisiae"
+    ],
+    "e": "Penicillium camemberti forme quant à lui la croûte blanche duveteuse du camembert et du brie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fromage italien au lait de brebis est traditionnellement utilisé (à la place du parmesan) dans les véritables pâtes carbonara et cacio e pepe ?",
+    "a": "Le pecorino romano",
+    "o": [
+      "Le grana padano",
+      "Le provolone",
+      "L’asiago"
+    ],
+    "e": "Son nom vient de « pecora », qui signifie brebis en italien."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fromage français du Jura (Haut-Jura) est un bleu doux et crémeux aussi appelé « bleu de Septmoncel » ?",
+    "a": "Le bleu de Gex",
+    "o": [
+      "Le bleu du Vercors-Sassenage",
+      "Le bleu d’Auvergne",
+      "La fourme de Montbrison"
+    ],
+    "e": "Il porte le mot « Gex » moulé en relief sur sa croûte."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle enzyme animale (ou microbienne) est traditionnellement ajoutée au lait pour le faire cailler lors de la fabrication du fromage ?",
+    "a": "La présure",
+    "o": [
+      "La levure",
+      "La pectine",
+      "La gélatine"
+    ],
+    "e": "La présure naturelle provient de la caillette des jeunes ruminants."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fromage sarde traditionnel, interdit à la vente commerciale dans l’UE, est affiné grâce à des larves vivantes de mouches ?",
+    "a": "Le casu marzu",
+    "o": [
+      "Le pecorino sardo",
+      "Le caciocavallo",
+      "Le taleggio"
+    ],
+    "e": "En sarde, « casu marzu » signifie littéralement « fromage pourri »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage à pâte molle très riche en crème (triple crème) porte le nom du célèbre gastronome auteur de la « Physiologie du goût » ?",
+    "a": "Le brillat-savarin",
+    "o": [
+      "Le saint-félicien",
+      "Le chaource",
+      "Le coulommiers"
+    ],
+    "e": "Créé dans les années 1930 par le crémier parisien Henri Androuët."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fromage italien au nom proche de « recuit » est fabriqué à partir de petit-lait chauffé une seconde fois ?",
+    "a": "La ricotta",
+    "o": [
+      "La mozzarella",
+      "Le mascarpone",
+      "La burrata"
+    ],
+    "e": "« Ricotta » signifie littéralement « recuite » en italien."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage de chèvre du Poitou en forme de petit cône tronqué bénéficie d’une AOP depuis 1990 ?",
+    "a": "Le chabichou du Poitou",
+    "o": [
+      "Le crottin de Chavignol",
+      "Le mothais sur feuille",
+      "Le valençay"
+    ],
+    "e": "C’est l’un des plus anciens fromages de chèvre de l’ouest de la France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage d’Auvergne se vend sous trois affinages principaux : jeune, entre-deux et vieux ?",
+    "a": "Le cantal",
+    "o": [
+      "Le saint-nectaire",
+      "Le bleu d’Auvergne",
+      "Le laguiole"
+    ],
+    "e": "La fourme de Cantal pèse environ 40 kg."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage frais de l’Aubrac est l’ingrédient traditionnel indispensable de l’aligot ?",
+    "a": "La tome fraîche de Laguiole (ou d’Aubrac)",
+    "o": [
+      "Le roquefort",
+      "Le saint-nectaire",
+      "Le beaufort"
+    ],
+    "e": "La tome fraîche est un caillé pressé non affiné qui file merveilleusement à chaud."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle célèbre marque de fromage fondu en portions triangulaires affiche une vache rouge souriante aux boucles d’oreilles ?",
+    "a": "La Vache qui rit",
+    "o": [
+      "Kiri",
+      "Boursin",
+      "Babybel"
+    ],
+    "e": "Créée à Lons-le-Saunier (Jura) par Léon Bel en 1921, dessinée par Benjamin Rabier."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fromage fondu d’origine suisse est servi traditionnellement avec des pommes de terre en robe des champs et de la charcuterie en hiver ?",
+    "a": "La raclette",
+    "o": [
+      "Le morbier",
+      "Le maroilles",
+      "Le chaource"
+    ],
+    "e": "Originaire du Valais suisse, son nom vient du fait de « racler » la demi-meule fondue."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fromage anglais à pâte dure, le plus consommé au monde, tire son nom d’un village du Somerset où il était affiné dans des grottes ?",
+    "a": "Le cheddar",
+    "o": [
+      "Le stilton",
+      "Le cheshire",
+      "Le lancashire"
+    ],
+    "e": "Sa fabrication inclut une étape particulière appelée « cheddaring »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle pâtisserie française en forme de roue de vélo, garnie de crème mousseline au praliné, a été créée en 1910 pour célébrer une course cycliste ?",
+    "a": "Le Paris-Brest",
+    "o": [
+      "Le Saint-Honoré",
+      "L’opéra",
+      "Le mille-feuille"
+    ],
+    "e": "Créé par le pâtissier Louis Durand à Maisons-Laffitte."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle pâtisserie bretonne au nom signifiant « gâteau au beurre » est célèbre pour sa pâte feuilletée ultra-beurrée et caramélisée ?",
+    "a": "Le kouign-amann",
+    "o": [
+      "Le far breton",
+      "Le quatre-quarts",
+      "Le gâteau nantais"
+    ],
+    "e": "Né à Douarnenez vers 1860 chez le boulanger Yves-René Scordia."
+  },
+  {
+    "d": "facile",
+    "q": "Quel dessert traditionnel du Limousin est composé de cerises noires entières prises dans une pâte proche de celle des crêpes ?",
+    "a": "Le clafoutis",
+    "o": [
+      "Le far breton",
+      "La tarte Bourdaloue",
+      "Le financier"
+    ],
+    "e": "Les puristes laissent les noyaux des cerises pour qu’elles ne rendent pas trop de jus."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle pâtisserie française à base de pâte à choux, de crème pâtissière (souvent au chocolat ou au café) et de glaçage porte un nom météorologique ?",
+    "a": "L’éclair",
+    "o": [
+      "La religieuse",
+      "Le chou à la crème",
+      "Le salambo"
+    ],
+    "e": "On dit qu’il se mange « en un éclair »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle pâtisserie française associe deux choux superposés garnis de crème et reliés par une collerette de crème au beurre ?",
+    "a": "La religieuse",
+    "o": [
+      "Le Saint-Honoré",
+      "Le profiterole",
+      "Le divorce"
+    ],
+    "e": "Autrefois appelée ainsi en raison de sa silhouette rappelant l’habit d’une religieuse."
+  },
+  {
+    "d": "facile",
+    "q": "Quel dessert français est composé d’une crème vanillée surmontée d’une fine couche de sucre caramélisée au chalumeau ?",
+    "a": "La crème brûlée",
+    "o": [
+      "La crème catalane",
+      "L’île flottante",
+      "La panna cotta"
+    ],
+    "e": "La crème brûlée est cuite au four au bain-marie, tandis que la crème catalane est cuite à la casserole."
+  },
+  {
+    "d": "facile",
+    "q": "Quel dessert français consiste en un blanc d’œuf en neige poché posé sur de la crème anglaise et nappé de caramel ?",
+    "a": "L’île flottante (ou œufs à la neige)",
+    "o": [
+      "La mousse au chocolat",
+      "Le riz au lait",
+      "Le blanc-manger"
+    ],
+    "e": "Souvent parsemé d’amandes effilées grillées."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit gâteau lorrain en forme de coquillage est rendu célèbre en littérature par Marcel Proust ?",
+    "a": "La madeleine (de Commercy)",
+    "o": [
+      "Le financier",
+      "Le cannelé",
+      "Le macaron"
+    ],
+    "e": "Dans « Du côté de chez Swann », la madeleine trempée dans le thé déclenche un souvenir involontaire."
+  },
+  {
+    "d": "facile",
+    "q": "Quel gâteau au chocolat français possède un cœur liquide et chaud qui coule lorsqu’on plante la cuillère ?",
+    "a": "Le coulant (ou mi-cuit) au chocolat",
+    "o": [
+      "La forêt-noire",
+      "Le brownie",
+      "L’opéra"
+    ],
+    "e": "Le coulant au chocolat a été inventé en 1981 par le chef Michel Bras à Laguiole."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre gâteau allemand associe génoise au chocolat, crème chantilly, cerises griottes et alcool de kirsch ?",
+    "a": "La forêt-noire (Schwarzwälder Kirschtorte)",
+    "o": [
+      "La Sachertorte",
+      "L’Apfelstrudel",
+      "Le Stollen"
+    ],
+    "e": "Originaire de la région de la Forêt-Noire dans le sud-ouest de l’Allemagne."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité pâtissière provençale (Saint-Tropez) est une brioche ronde garnie d’une crème légère et parsemée de gros sucre ?",
+    "a": "La tarte tropézienne",
+    "o": [
+      "La fougasse d’Aigues-Mortes",
+      "Le calisson",
+      "La pompe à l’huile"
+    ],
+    "e": "Baptisée ainsi en 1955 par Brigitte Bardot lors du tournage de « Et Dieu… créa la femme »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel dessert italien à base de crème fraîche chauffée et gélifiée se sert souvent avec un coulis de fruits rouges ?",
+    "a": "La panna cotta",
+    "o": [
+      "Le tiramisu",
+      "Le zabaglione",
+      "Le cannolo"
+    ],
+    "e": "« Panna cotta » signifie littéralement « crème cuite » en italien."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle viennoiserie en forme de croissant de lune, originaire de Vienne, est devenue l’icône du petit-déjeuner français ?",
+    "a": "Le croissant",
+    "o": [
+      "La brioche",
+      "Le pain suisse",
+      "Le chausson aux pommes"
+    ],
+    "e": "Il est fabriqué avec une pâte levée feuilletée riche en beurre."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit gâteau rectangulaire doré à la poudre d’amandes et au beurre noisette porte un nom issu du monde de la Bourse ?",
+    "a": "Le financier",
+    "o": [
+      "Le macaron",
+      "La madeleine",
+      "Le sablé"
+    ],
+    "e": "Créé près de la Bourse de Paris à la fin du XIXe siècle pour ressembler à un lingot d’or."
+  },
+  {
+    "d": "facile",
+    "q": "Quel dessert glacé associe une boule de glace vanille, une demi-poire pochée, du chocolat chaud et de la chantilly ?",
+    "a": "La poire Belle-Hélène",
+    "o": [
+      "La pêche Melba",
+      "Le banana split",
+      "La dame blanche"
+    ],
+    "e": "Créée par Auguste Escoffier en hommage à l’opéra-bouffe d’Offenbach."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle pâtisserie française rectangulaire superpose biscuit Joconde au café, ganache au chocolat et crème au beurre au café sous un glaçage noir brillant ?",
+    "a": "L’opéra",
+    "o": [
+      "Le royal (Trianon)",
+      "Le fraisier",
+      "Le succès"
+    ],
+    "e": "Créée dans les années 1950 par Cyriaque Gavillon chez Dalloyau."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle pâtisserie prestigieuse associe un fond de pâte feuilletée, des petits choux caramélisés disposés en couronne et de la crème Chiboust (ou chantilly) ?",
+    "a": "Le Saint-Honoré",
+    "o": [
+      "Le Paris-Brest",
+      "Le croquembouche",
+      "La charlotte"
+    ],
+    "e": "Il porte le nom du saint patron des boulangers et pâtissiers."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gâteau de Noël traditionnel français en forme de rondin roulé remplace l’ancienne coutume de brûler une vraie bûche dans l’âtre ?",
+    "a": "La bûche de Noël",
+    "o": [
+      "La galette des rois",
+      "Le panettone",
+      "Le stollen"
+    ],
+    "e": "Elle s’est popularisée chez les pâtissiers parisiens à la fin du XIXe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle grande brioche italienne haute, originaire de Milan, garnie de raisins secs et d’écorces d’agrumes confits, se déguste à Noël ?",
+    "a": "Le panettone",
+    "o": [
+      "Le pandoro",
+      "Le kougelhopf",
+      "La colomba"
+    ],
+    "e": "Le pandoro est son cousin de Vérone, en forme d’étoile et sans fruits confits."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gâteau alsacien en forme de couronne haute cannelée, à pâte briochée aux raisins secs et amandes, porte un nom germanique ?",
+    "a": "Le kougelhopf",
+    "o": [
+      "Le streusel",
+      "Le stollen",
+      "La brioche vendéenne"
+    ],
+    "e": "Il existe aussi en version salée aux lardons et aux noix."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle pâtisserie portugaise emblématique de Lisbonne est un petit flan crémeux caramélisé sur pâte feuilletée croustillante ?",
+    "a": "Le pastel de nata",
+    "o": [
+      "Le churro",
+      "La crème catalane",
+      "Le flan pâtissier"
+    ],
+    "e": "Créé au XIXe siècle par les moines du monastère des Hiéronymites à Belém."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gâteau au chocolat viennois, fourré à la confiture d’abricot et recouvert d’un glaçage au chocolat noir, est un symbole de l’Autriche ?",
+    "a": "La Sachertorte",
+    "o": [
+      "La Linzertorte",
+      "La forêt-noire",
+      "L’Esterházy"
+    ],
+    "e": "Inventé en 1832 par le jeune apprenti Franz Sacher pour le prince de Metternich."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle pâtisserie du Nord (Lille) et de Belgique associe meringue, crème fouettée et copeaux de chocolat ?",
+    "a": "Le merveilleux",
+    "o": [
+      "Le cramique",
+      "La gaufre fourrée",
+      "Le spéculoos"
+    ],
+    "e": "Popularisé récemment dans le monde entier par la maison Fred."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel dessert français est composé de poires pochées posées sur une crème d’amandes (frangipane) dans une pâte sucrée ?",
+    "a": "La tarte Bourdaloue",
+    "o": [
+      "La tarte Tatin",
+      "La tarte normande",
+      "La tarte au citron meringuée"
+    ],
+    "e": "Créée vers 1850 par un pâtissier de la rue Bourdaloue à Paris."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel dessert glacé créé par Auguste Escoffier associe pêches pochées, glace à la vanille et coulis de framboise ?",
+    "a": "La pêche Melba",
+    "o": [
+      "La poire Belle-Hélène",
+      "La coupe Colonel",
+      "Le vacherin glacé"
+    ],
+    "e": "Dédié à la célèbre cantatrice australienne Nellie Melba."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle confiserie provençale en forme de losange, spécialité d’Aix-en-Provence, est composée de pâte de melon confit et d’amandes sous un glaçage royal ?",
+    "a": "Le calisson d’Aix",
+    "o": [
+      "Le nougat de Montélimar",
+      "Le berlingot de Carpentras",
+      "La pâte de coing"
+    ],
+    "e": "Sa forme évoquerait un sourire ou une amande."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle pâtisserie traditionnelle du Pays basque est une pâte sablée épaisse fourrée soit de crème pâtissière, soit de confiture de cerises noires ?",
+    "a": "Le gâteau basque",
+    "o": [
+      "Le tourteau fromager",
+      "Le pastis landais",
+      "Le gâteau à la broche"
+    ],
+    "e": "Sa surface est traditionnellement décorée d’une croix basque (lauburu) ou de losanges."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gâteau du Poitou se reconnaît immédiatement à sa croûte volontairement toute noire sur le dessus et sa mie très légère au fromage de chèvre ?",
+    "a": "Le tourteau fromager",
+    "o": [
+      "Le gâteau nantais",
+      "Le broyé du Poitou",
+      "Le far breton"
+    ],
+    "e": "Selon la légende, il serait né d’une cuisson accidentellement trop forte."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre dessert australien et néo-zélandais à base de meringue craquante, chantilly et fruits frais porte le nom d’une ballerine russe ?",
+    "a": "La pavlova",
+    "o": [
+      "La charlotte",
+      "Le vacherin",
+      "Le mille-feuille"
+    ],
+    "e": "Créé dans les années 1920 en hommage à la danseuse Anna Pavlova."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle pâtisserie orientale et grecque superpose de fines feuilles de pâte filo, des noix ou pistaches et un sirop au miel ou à la fleur d’oranger ?",
+    "a": "Le baklava",
+    "o": [
+      "La corne de gazelle",
+      "Le loukoum",
+      "Le makroud"
+    ],
+    "e": "Très répandu en Turquie, en Grèce, au Liban et dans les Balkans."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel dessert japonais traditionnel est une petite boule de pâte de riz gluant pilé, souvent fourrée de pâte de haricots rouges sucrés (anko) ?",
+    "a": "Le mochi (daifuku)",
+    "o": [
+      "Le dorayaki",
+      "Le taiyaki",
+      "Le castella"
+    ],
+    "e": "Il existe aussi des mochis glacés très populaires en Occident."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel dessert français est un gâteau imbibé d’un sirop au rhum, souvent servi avec de la crème chantilly ?",
+    "a": "Le baba au rhum",
+    "o": [
+      "Le savarin",
+      "Le pudding",
+      "Le pain perdu"
+    ],
+    "e": "Inspiré du kougelhopf arrosé de vin par le roi Stanislas Leszczynski, puis perfectionné par Nicolas Stohrer à Paris."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gâteau traditionnel breton, proche d’un flan épais, est traditionnellement garni de pruneaux ?",
+    "a": "Le far breton",
+    "o": [
+      "Le clafoutis",
+      "Le kouign-amann",
+      "La teurgoule"
+    ],
+    "e": "En Normandie, la « teurgoule » est un riz au lait cuit longuement au four avec de la cannelle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence entre une meringue française et une meringue italienne ?",
+    "a": "La meringue italienne est montée en versant un sirop de sucre bouillant sur les blancs en neige",
+    "o": [
+      "La meringue italienne contient des jaunes d’œufs",
+      "La meringue française ne contient pas de sucre",
+      "La meringue italienne est toujours cuite à la friteuse"
+    ],
+    "e": "La meringue italienne est ainsi déjà pasteurisée et très stable (idéale pour la tarte au citron meringuée)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité sucrée de Lyon est une brioche garnie de pralines roses concassées ?",
+    "a": "La praluline (ou brioche aux pralines roses)",
+    "o": [
+      "La bugne",
+      "La tarte tropézienne",
+      "La pogne de Romans"
+    ],
+    "e": "Créée à Roanne par le pâtissier Auguste Pralus en 1955."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit beignet plat et croustillant ou moelleux est traditionnellement préparé pour Mardi gras à Lyon et en Savoie ?",
+    "a": "La bugne",
+    "o": [
+      "Le chichi frégi",
+      "Le bottereau",
+      "La merveille"
+    ],
+    "e": "Dans le Sud-Ouest on parle de merveilles, en Provence d’oreillettes."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la crème légère obtenue en mélangeant de la crème pâtissière et de la crème fouettée (chantilly) ?",
+    "a": "La crème diplomate (ou Madame)",
+    "o": [
+      "La crème mousseline",
+      "La crème Chiboust",
+      "La crème frangipane"
+    ],
+    "e": "La crème mousseline mélange crème pâtissière et beurre ; la Chiboust mélange crème pâtissière et meringue italienne."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on le mélange de crème d’amandes et de crème pâtissière qui garnit la galette des rois ?",
+    "a": "La frangipane",
+    "o": [
+      "La ganache",
+      "Le praliné",
+      "La gianduja"
+    ],
+    "e": "Une véritable frangipane associe environ 2/3 de crème d’amandes pour 1/3 de crème pâtissière."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle pâte italienne onctueuse associe chocolat et noisettes du Piémont finement broyées (ancêtre des pâtes à tartiner) ?",
+    "a": "Le gianduja",
+    "o": [
+      "La ganache",
+      "Le caramel au beurre salé",
+      "La nougatine"
+    ],
+    "e": "Né à Turin au XIXe siècle lorsque le blocus napoléonien rendait le cacao rare et cher."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel dessert glacé spectaculaire consiste en une glace enveloppée de génoise et de meringue, passée brièvement au four ou flambée sans fondre ?",
+    "a": "L’omelette norvégienne (Baked Alaska)",
+    "o": [
+      "Le vacherin glacé",
+      "La bombe glacée",
+      "Le soufflé glacé"
+    ],
+    "e": "La meringue pleine de bulles d’air agit comme un excellent isolant thermique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la particularité de la farine de type T45 par rapport à une farine T80 ou T150 ?",
+    "a": "La T45 est très blanche et raffinée (peu de son), idéale pour la pâtisserie",
+    "o": [
+      "La T45 est une farine complète très foncée",
+      "La T45 ne contient pas de gluten",
+      "La T45 est fabriquée avec du maïs"
+    ],
+    "e": "Plus le chiffre T (taux de cendres) est élevé, plus la farine est complète."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel gâteau traditionnel des Pyrénées et de l’Aveyron est cuit lentement en versant de la pâte sur une broche tournante devant un feu de bois ?",
+    "a": "Le gâteau à la broche",
+    "o": [
+      "La fouace",
+      "Le pastis gascon",
+      "Le millas"
+    ],
+    "e": "Il prend ainsi une forme conique hérissée de pointes comme un sapin."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre pâtissier français du XIXe siècle, surnommé « le roi des chefs et le chef des rois » (avant Escoffier), a inventé les pièces montées et la toque blanche ?",
+    "a": "Marie-Antoine (Antonin) Carême",
+    "o": [
+      "François Vatel",
+      "Auguste Escoffier",
+      "Gaston Lenôtre"
+    ],
+    "e": "Il a notamment travaillé pour Talleyrand et le futur roi George IV d’Angleterre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pâtissier contemporain surnommé le « Picasso de la pâtisserie » a popularisé le macaron « Ispahan » (rose, framboise, litchi) ?",
+    "a": "Pierre Hermé",
+    "o": [
+      "Christophe Michalak",
+      "Cédric Grolet",
+      "Cyril Lignac"
+    ],
+    "e": "Pierre Hermé a modernisé la haute pâtisserie française à l’international."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pain français long et croustillant a été inscrit au patrimoine culturel immatériel de l’UNESCO en 2022 ?",
+    "a": "La baguette de tradition française",
+    "o": [
+      "Le pain de campagne",
+      "La fougasse",
+      "La miche au levain"
+    ],
+    "e": "La baguette de tradition ne contient que quatre ingrédients : farine, eau, sel et levure ou levain."
+  },
+  {
+    "d": "facile",
+    "q": "Quel ingrédient gras et sucré associe du chocolat fondu et de la crème liquide chaude pour fourrer macarons et gâteaux ?",
+    "a": "La ganache",
+    "o": [
+      "Le praliné",
+      "La frangipane",
+      "Le sabayon"
+    ],
+    "e": "Elle peut être montée au fouet une fois froide pour devenir une ganache montée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gâteau roulé ou monté en cercle associe biscuits à la cuillère sur le pourtour et mousse (aux fruits ou au chocolat) au centre ?",
+    "a": "La charlotte",
+    "o": [
+      "Le bavarois",
+      "Le fraisier",
+      "L’entremet"
+    ],
+    "e": "La charlotte aux fraises et la charlotte au chocolat sont les plus classiques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel dessert viennois est un fin rouleau de pâte étirée garni de pommes, raisins secs, cannelle et chapelure ?",
+    "a": "L’Apfelstrudel",
+    "o": [
+      "La Sachertorte",
+      "Le Kaiserschmarrn",
+      "Le Stollen"
+    ],
+    "e": "La pâte à strudel traditionnelle doit être étirée si finement qu’on pourrait lire un journal à travers."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité sucrée de la région de Nantes est un gâteau moelleux aux amandes imbibé de rhum et recouvert d’un glaçage blanc ?",
+    "a": "Le gâteau nantais",
+    "o": [
+      "Le quatre-quarts",
+      "Le financier géant",
+      "Le gâteau basque"
+    ],
+    "e": "Il rappelle l’histoire maritime et commerciale du port de Nantes avec les Antilles."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle crêpe française flambée au Grand Marnier avec un beurre parfumé à l’orange porte un prénom féminin ?",
+    "a": "La crêpe Suzette",
+    "o": [
+      "La crêpe Mikado",
+      "La crêpe normande",
+      "La crêpe dentelle"
+    ],
+    "e": "Créée à la fin du XIXe siècle, probablement au Café de Paris à Monte-Carlo."
+  },
+  {
+    "d": "facile",
+    "q": "De quelle région d’Espagne est originaire la véritable paella (à base de riz rond, safran, poulet, lapin et haricots verts plats) ?",
+    "a": "Valence",
+    "o": [
+      "La Catalogne",
+      "L’Andalousie",
+      "La Galice"
+    ],
+    "e": "Son nom vient de la grande poêle ronde à deux poignées dans laquelle elle est cuite."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat traditionnel italien du Nord (Piémont, Lombardie) consiste en du riz rond cuit lentement par ajouts successifs de bouillon jusqu’à devenir crémeux ?",
+    "a": "Le risotto",
+    "o": [
+      "La polenta",
+      "Les gnocchis",
+      "Les lasagnes"
+    ],
+    "e": "Les variétés de riz arborio et carnaroli sont les plus utilisées."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle soupe froide andalouse est préparée avec des tomates crues mixées, poivron, concombre, ail, huile d’olive et pain rassis ?",
+    "a": "Le gaspacho",
+    "o": [
+      "Le salmorejo",
+      "Le minestrone",
+      "La vichyssoise"
+    ],
+    "e": "Le salmorejo de Cordoue est plus épais et ne contient ni concombre ni poivron."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat national du Maghreb associe de la semoule de blé dur roulée et cuite à la vapeur avec un bouillon de légumes et de viandes ?",
+    "a": "Le couscous",
+    "o": [
+      "Le tajine",
+      "La pastilla",
+      "La chorba"
+    ],
+    "e": "Le couscous a été inscrit au patrimoine culturel immatériel de l’UNESCO en 2020."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat japonais populaire se compose de nouilles de blé servies dans un bouillon chaud riche (porc, miso, sauce soja) avec œuf mollet et porc chashu ?",
+    "a": "Le ramen",
+    "o": [
+      "Le udon",
+      "Le soba",
+      "Le pho"
+    ],
+    "e": "Les ramen sont d’origine chinoise mais sont devenus un pilier de la cuisine japonaise moderne."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité du Moyen-Orient est une purée onctueuse de pois chiches et de crème de sésame (tahini) à l’huile d’olive et au citron ?",
+    "a": "Le houmous",
+    "o": [
+      "Le baba ganoush",
+      "Le tzatziki",
+      "Le taboulé"
+    ],
+    "e": "« Houmous » signifie tout simplement « pois chiche » en arabe."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité grecque de gratin associe aubergines, viande hachée d’agneau ou de bœuf, tomates et sauce béchamel ?",
+    "a": "La moussaka",
+    "o": [
+      "Le pastitsio",
+      "La spanakopita",
+      "Le souvlaki"
+    ],
+    "e": "Le pastitsio remplace les aubergines par des pâtes tubulaires."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle sauce froide grecque est préparée à base de yaourt égoutté, concombre râpé, ail, aneth et huile d’olive ?",
+    "a": "Le tzatziki",
+    "o": [
+      "Le tarama",
+      "Le houmous",
+      "La skordalia"
+    ],
+    "e": "Le tarama est quant à lui préparé à base d’œufs de cabillaud ou de mulet fumés."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat national du Québec réunit frites, fromage en grains qui fait « squick-squick » et sauce brune chaude ?",
+    "a": "La poutine",
+    "o": [
+      "La tourtière",
+      "Le pâté chinois",
+      "Le smoked meat"
+    ],
+    "e": "Née dans le Centre-du-Québec à la fin des années 1950."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat traditionnel vietnamien est une soupe parfumée de bouillon de bœuf (ou poulet), nouilles de riz et herbes fraîches (coriandre, basilic thaï) ?",
+    "a": "Le phở",
+    "o": [
+      "Le bò bún",
+      "Le bánh mì",
+      "Le ramen"
+    ],
+    "e": "On le déguste souvent dès le petit-déjeuner au Vietnam."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat de nouilles de riz sautées au wok avec tamarin, œuf, crevettes ou poulet, pousses de soja et cacahuètes est le plat emblématique de la Thaïlande ?",
+    "a": "Le pad thaï",
+    "o": [
+      "Le tom yum",
+      "Le curry vert",
+      "Le nasi goreng"
+    ],
+    "e": "Promu dans les années 1930-1940 pour forger une identité culinaire nationale thaïlandaise."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat péruvien (et d’Amérique latine) consiste en du poisson cru mariné brièvement dans du jus de citron vert avec oignon rouge, coriandre et piment ?",
+    "a": "Le ceviche",
+    "o": [
+      "Le carpaccio",
+      "Le tartare",
+      "Le poke bowl"
+    ],
+    "e": "L’acidité du citron vert « cuit » superficiellement les protéines du poisson."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité italienne de Rome associe pâtes, guanciale (joue de porc), œufs, pecorino romano et poivre noir, sans aucune crème fraîche ?",
+    "a": "Les pâtes alla carbonara",
+    "o": [
+      "Les pâtes all’amatriciana",
+      "Les pâtes alla bolognese",
+      "Les pâtes al pesto"
+    ],
+    "e": "Ajouter de la crème fraîche dans la carbonara est considéré comme une hérésie en Italie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pain plat indien cuit contre la paroi brûlante d’un four tandoor accompagne souvent les currys (et existe en version au fromage) ?",
+    "a": "Le naan",
+    "o": [
+      "Le chapati",
+      "La pita",
+      "La tortilla"
+    ],
+    "e": "Le cheese naan est particulièrement populaire en France."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité du Moyen-Orient consiste en des boulettes frites croustillantes à base de pois chiches (ou de fèves) et d’herbes fraîches ?",
+    "a": "Les falafels",
+    "o": [
+      "Les samoussas",
+      "Les keftas",
+      "Les acras"
+    ],
+    "e": "Souvent servis dans du pain pita avec du houmous et des crudités."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat mexicain se compose d’une petite galette de maïs (tortilla) pliée et garnie de viande, légumes, coriandre et salsa ?",
+    "a": "Le taco",
+    "o": [
+      "La quesadilla",
+      "L’empanada",
+      "La pupusa"
+    ],
+    "e": "La quesadilla est quant à elle garnie principalement de fromage fondu."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat traditionnel du Sénégal réunit du riz cassé cuit dans une sauce tomate avec du poisson farci et des légumes (manioc, carotte, chou) ?",
+    "a": "Le thiéboudienne (ceebu jën)",
+    "o": [
+      "Le mafé",
+      "Le yassa",
+      "L’attiéké"
+    ],
+    "e": "Inscrit au patrimoine culturel immatériel de l’UNESCO en 2021."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat d’Afrique de l’Ouest (Mali, Sénégal) est un ragoût de viande ou de poulet dans une sauce onctueuse à la pâte d’arachide ?",
+    "a": "Le mafé",
+    "o": [
+      "Le yassa",
+      "Le ndolé",
+      "Le kedjenou"
+    ],
+    "e": "Servi traditionnellement avec du riz blanc."
+  },
+  {
+    "d": "facile",
+    "q": "Quel plat national de la Belgique est servi traditionnellement avec des frites et de la mayonnaise ?",
+    "a": "Les moules-frites",
+    "o": [
+      "Le stoemp",
+      "Le waterzooï",
+      "Les chicons au gratin"
+    ],
+    "e": "Le « stoemp » est une purée belge rustique de pommes de terre et de légumes."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle spécialité culinaire de Chine consiste en de petites bouchées cuites à la vapeur (raviolis, brioches bao) servies traditionnellement avec du thé ?",
+    "a": "Les dim sum",
+    "o": [
+      "Les tempuras",
+      "Les tapas",
+      "Les mezze"
+    ],
+    "e": "Très populaires à Canton et Hong Kong."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel coréen à base de chou chinois fermenté au piment, ail et gingembre accompagne presque tous les repas ?",
+    "a": "Le kimchi",
+    "o": [
+      "Le bibimbap",
+      "Le bulgogi",
+      "Le tteokbokki"
+    ],
+    "e": "Le kimchi est riche en probiotiques grâce à la lactofermentation."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat coréen servi dans un bol chaud associe riz, légumes sautés colorés, viande, œuf au plat et pâte de piment gochujang ?",
+    "a": "Le bibimbap",
+    "o": [
+      "Le japchae",
+      "Le samgyeopsal",
+      "Le kimchi jjigae"
+    ],
+    "e": "« Bibimbap » signifie littéralement « riz mélangé »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat italien de Milan associe un jarret de veau braisé au vin blanc et légumes, servi avec du risotto au safran et de la gremolata ?",
+    "a": "L’osso buco",
+    "o": [
+      "La saltimbocca",
+      "La piccata",
+      "Le vitello tonnato"
+    ],
+    "e": "« Osso buco » signifie « os troué », en référence à l’os à moelle au centre de la tranche."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat italien du Piémont associe de fines tranches de veau cuit froides nappées d’une sauce crémeuse au thon et aux câpres ?",
+    "a": "Le vitello tonnato",
+    "o": [
+      "Le carpaccio",
+      "La bresaola",
+      "La saltimbocca"
+    ],
+    "e": "Un grand classique des antipasti italiens."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat indien populaire dans le monde entier associe des morceaux de poulet marinés au yaourt et épices, cuits au tandoor, dans une sauce tomate crémeuse ?",
+    "a": "Le poulet tikka masala (ou butter chicken)",
+    "o": [
+      "Le biryani",
+      "Le dahl",
+      "Le vindaloo"
+    ],
+    "e": "Le poulet tikka masala a été popularisé au Royaume-Uni avant de conquérir le monde."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat d’Inde et du Pakistan est un plat de riz basmati parfumé au safran et aux épices entières, cuit à l’étouffée avec de la viande ou des légumes ?",
+    "a": "Le biryani",
+    "o": [
+      "Le dahl",
+      "Le korma",
+      "Le palak paneer"
+    ],
+    "e": "Le dahl est quant à lui un plat de lentilles épicées."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle soupe rouge d’Europe de l’Est (Ukraine, Pologne, Russie) doit sa couleur éclatante à la betterave ?",
+    "a": "Le bortsch",
+    "o": [
+      "La solianka",
+      "Le goulasch",
+      "Le phở"
+    ],
+    "e": "Le bortsch ukrainien a été inscrit au patrimoine culturel immatériel en péril de l’UNESCO en 2022."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat national hongrois est un ragoût (ou une soupe riche) de bœuf, d’oignons et de pommes de terre généreusement parfumé au paprika ?",
+    "a": "Le goulasch",
+    "o": [
+      "Le paprikash",
+      "Le bigos",
+      "Le cevapcici"
+    ],
+    "e": "À l’origine, c’était le plat des bouviers (gulyás) dans la plaine hongroise."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat national du Brésil est un ragoût de haricots noirs mijotés avec différents morceaux de porc, servi avec du riz et de la farine de manioc ?",
+    "a": "La feijoada",
+    "o": [
+      "La moqueca",
+      "La picanha",
+      "Le churrasco"
+    ],
+    "e": "On la sert traditionnellement le mercredi et le samedi au Brésil."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel du Japon consiste en des légumes ou des crevettes enrobés d’une pâte à frire très légère et croustillante ?",
+    "a": "La tempura",
+    "o": [
+      "Le yakitori",
+      "Le tonkatsu",
+      "L’okonomiyaki"
+    ],
+    "e": "Cette technique de friture a été introduite au Japon par les missionnaires portugais au XVIe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle « crêpe » épaisse japonaise d’Osaka et d’Hiroshima est garnie de chou émincé, viande ou fruits de mer et nappée de sauce sucrée-salée et mayonnaise ?",
+    "a": "L’okonomiyaki",
+    "o": [
+      "Le takoyaki",
+      "Le gyoza",
+      "Le donburi"
+    ],
+    "e": "« Okonomi » signifie « ce que vous aimez » et « yaki » signifie « grillé »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité de rue d’Osaka consiste en de petites boules de pâte cuites dans un moule alvéolé et fourrées d’un morceau de poulpe ?",
+    "a": "Les takoyaki",
+    "o": [
+      "Les onigiri",
+      "Les yakitori",
+      "Les edamame"
+    ],
+    "e": "Ils sont garnis de flocons de bonite séchée (katsuobushi) qui ondulent avec la chaleur."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel marocain sucré-salé est une tourte feuilletée en feuilles de brick garnie de pigeon ou poulet, amandes, cannelle et sucre glace ?",
+    "a": "La pastilla",
+    "o": [
+      "Le tajine",
+      "La harira",
+      "La chakchouka"
+    ],
+    "e": "Originaire de Fès et d’Andalousie, elle est servie lors des grandes fêtes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité d’Afrique du Nord et du Moyen-Orient fait cuire des œufs directement dans une poêlée mijotée de tomates, poivrons, oignons et cumin ?",
+    "a": "La chakchouka",
+    "o": [
+      "La piperade",
+      "La harira",
+      "La loubia"
+    ],
+    "e": "Elle se déguste souvent au petit-déjeuner ou au brunch avec du pain."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel d’Indonésie consiste en du riz sauté au wok avec sauce soja sucrée (kecap manis), légumes, œuf et crevettes ou poulet ?",
+    "a": "Le nasi goreng",
+    "o": [
+      "Le pad thaï",
+      "Le rendang",
+      "Le satay"
+    ],
+    "e": "« Nasi » signifie riz et « goreng » signifie frit en indonésien."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel de Côte d’Ivoire est une semoule de manioc fermenté cuite à la vapeur, souvent servie avec du poisson braisé ?",
+    "a": "L’attiéké",
+    "o": [
+      "Le foutou",
+      "Le thiéboudienne",
+      "L’alloco"
+    ],
+    "e": "L’alloco désigne quant à lui des rondelles de banane plantain frites."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel d’Éthiopie se compose d’une grande crêpe spongieuse au teff servant à la fois d’assiette et de couvert pour attraper des ragoûts épicés ?",
+    "a": "L’injera",
+    "o": [
+      "Le naan",
+      "Le lavash",
+      "L’arepa"
+    ],
+    "e": "Le teff est une céréale sans gluten cultivée sur les hauts plateaux éthiopiens."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel de Grande-Bretagne associe du filet de bœuf enrobé de duxelles de champignons et de jambon cru, cuit dans une pâte feuilletée ?",
+    "a": "Le bœuf Wellington",
+    "o": [
+      "Le shepherd’s pie",
+      "Le roast beef",
+      "Le haggis"
+    ],
+    "e": "Son nom rend hommage au duc de Wellington."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat national écossais est une panse de brebis farcie d’abats hachés, d’oignons et de flocons d’avoine ?",
+    "a": "Le haggis",
+    "o": [
+      "Le black pudding",
+      "Le shepherd’s pie",
+      "Le colcannon"
+    ],
+    "e": "Servi traditionnellement le 25 janvier (Burns Night) avec purée de pommes de terre et navets (neeps and tatties)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle spécialité hawaïenne très tendance consiste en un bol de riz vinaigré garni de cubes de poisson cru mariné, d’avocat, d’edamame et de mangue ?",
+    "a": "Le poke bowl",
+    "o": [
+      "Le chirashi",
+      "Le bibimbap",
+      "Le ceviche"
+    ],
+    "e": "En hawaïen, « poke » signifie « couper en dés »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sandwich vietnamien préparé dans une baguette croustillante héritée de la présence française associe porc ou poulet, carottes marinées, coriandre et piment ?",
+    "a": "Le bánh mì",
+    "o": [
+      "Le bun cha",
+      "Le bao",
+      "Le rouleau de printemps"
+    ],
+    "e": "Il illustre la fusion entre boulangerie française et saveurs vietnamiennes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat de rue libanais et du Moyen-Orient consiste en des brochettes de viande grillée à la broche verticale, tranchée finement dans un pain pita ?",
+    "a": "Le chawarma (ou kebab)",
+    "o": [
+      "Le kibbeh",
+      "Le taouk",
+      "Le falafel"
+    ],
+    "e": "Au Mexique, cette technique apportée par les immigrés libanais a donné les « tacos al pastor »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat traditionnel géorgien est un pain en forme de barque garni de fromage fondu, de beurre et d’un jaune d’œuf coulant ?",
+    "a": "Le khatchapouri (adjarien)",
+    "o": [
+      "Le khinkali",
+      "Le börek",
+      "Le pide"
+    ],
+    "e": "Les khinkali sont quant à eux de gros raviolis géorgiens remplis de bouillon et de viande."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat traditionnel péruvien associe du bœuf sauté au wok avec oignons rouges, tomates, sauce soja et frites (cuisine chifa sino-péruvienne) ?",
+    "a": "Le lomo saltado",
+    "o": [
+      "L’ají de gallina",
+      "Le ceviche",
+      "La causa limeña"
+    ],
+    "e": "Il reflète l’influence historique de l’immigration chinoise au Pérou."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel ragoût indonésien de bœuf mijoté très lentement dans du lait de coco et des épices jusqu’à caramélisation vient de l’île de Sumatra ?",
+    "a": "Le rendang",
+    "o": [
+      "Le nasi lemak",
+      "Le laksa",
+      "Le gado-gado"
+    ],
+    "e": "Originaire du peuple Minangkabau, il est régulièrement cité parmi les meilleurs plats du monde."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle soupe épicée malaisienne et singapourienne à base de nouilles, lait de coco, pâte de crevettes et citronnelle porte un nom court ?",
+    "a": "Le laksa",
+    "o": [
+      "Le tom kha gai",
+      "Le phở",
+      "Le bun bo hue"
+    ],
+    "e": "Il existe aussi une version acidulée au tamarin appelée Assam Laksa."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat traditionnel suédois à base de hareng de la Baltique fermenté en boîte est célèbre pour son odeur extrêmement puissante ?",
+    "a": "Le surströmming",
+    "o": [
+      "Le gravlax",
+      "Le lutefisk",
+      "Le smörgåsbord"
+    ],
+    "e": "On ouvre généralement la boîte sous l’eau en plein air."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat traditionnel de Colombie et du Venezuela consiste en une galette ronde et épaisse de farine de maïs précuit, fendue et farcie ?",
+    "a": "L’arepa",
+    "o": [
+      "La pupusa",
+      "La tortilla",
+      "L’empanada"
+    ],
+    "e": "Les arepas se mangent aussi bien au petit-déjeuner qu’au dîner."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plat traditionnel polonais est un ragoût riche mêlant chou fermenté (choucroute), chou frais, diverses viandes, champignons séchés et pruneaux ?",
+    "a": "Le bigos",
+    "o": [
+      "Les pierogi",
+      "Le żurek",
+      "Le kotlet schabowy"
+    ],
+    "e": "Les pierogi sont quant à eux les célèbres raviolis polonais."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel condiment ou sauce mexicaine complexe d’Oaxaca associe piments séchés, épices, graines et chocolat amer pour napper la volaille ?",
+    "a": "Le mole poblano (ou mole negro)",
+    "o": [
+      "Le chimichurri",
+      "La salsa verde",
+      "L’achiote"
+    ],
+    "e": "Une recette traditionnelle de mole peut compter plus de vingt ingrédients."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle sauce argentine fraîche et herbacée à base de persil, origan, ail, vinaigre et huile accompagne traditionnellement les viandes grillées (asado) ?",
+    "a": "Le chimichurri",
+    "o": [
+      "Le pesto",
+      "La salsa criolla",
+      "Le guacamole"
+    ],
+    "e": "Indispensable dans les barbecues argentins et uruguayens."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat chinois du Sichuan est célèbre pour son tofu soyeux mijoté dans une sauce rouge pimentée et anesthésiante au poivre du Sichuan ?",
+    "a": "Le mapo tofu",
+    "o": [
+      "Le poulet Kung Pao",
+      "Le canard laqué",
+      "Le porc aigre-doux"
+    ],
+    "e": "Son nom signifie littéralement « tofu de la vieille dame grêlée »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre plat pékinois se compose d’un canard à la peau ultra-croustillante et dorée, servi en fines tranches avec crêpes, ciboule et sauce hoisin ?",
+    "a": "Le canard laqué de Pékin",
+    "o": [
+      "Le poulet au caramel",
+      "Le porc au caramel",
+      "Le bœuf aux oignons"
+    ],
+    "e": "Un plat impérial dont la préparation demande plusieurs jours de séchage et de laquage."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat national de la Jamaïque associe du poulet mariné dans un mélange très épicé (piment de la Jamaïque, thym, piment Scotch bonnet) et fumé au bois ?",
+    "a": "Le poulet jerk",
+    "o": [
+      "Le colombo",
+      "Le poulet yassa",
+      "Le poulet tikka"
+    ],
+    "e": "Cuit traditionnellement sur du bois de pimentier."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel du Sénégal fait mariner du poulet (ou du poisson) dans beaucoup d’oignons, de jus de citron vert et de moutarde ?",
+    "a": "Le yassa",
+    "o": [
+      "Le mafé",
+      "Le thiéboudienne",
+      "Le domoda"
+    ],
+    "e": "Originaire de la région de Casamance."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle pâte de soja fermentée japonaise est utilisée pour préparer la célèbre soupe servie en début de repas au Japon ?",
+    "a": "Le miso",
+    "o": [
+      "Le wasabi",
+      "Le mirin",
+      "Le dashi"
+    ],
+    "e": "La soupe miso associe du bouillon dashi, de la pâte miso, des dés de tofu et des algues wakame."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat italien de Venise est composé de très fines tranches de bœuf cru nappées d’huile d’olive, citron et copeaux de parmesan ?",
+    "a": "Le carpaccio",
+    "o": [
+      "La bresaola",
+      "Le tartare",
+      "Le vitello tonnato"
+    ],
+    "e": "Inventé en 1950 au Harry’s Bar de Venise par Giuseppe Cipriani, en hommage au peintre Vittore Carpaccio."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plat traditionnel espagnol de Galice associe du poulpe cuit coupé aux ciseaux, arrosé d’huile d’olive, gros sel et paprika fumé sur une planche de bois ?",
+    "a": "Le pulpo a la gallega (ou pulpo á feira)",
+    "o": [
+      "La zarzuela",
+      "Les calamares a la romana",
+      "La fideuà"
+    ],
+    "e": "La fideuà est une variante valencienne de la paella où le riz est remplacé par des vermicelles."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle purée d’aubergines grillées au feu, mélangée avec du tahini, du citron et de l’ail, est un incontournable des mezzés libanais ?",
+    "a": "Le caviar d’aubergine (baba ganoush / moutabal)",
+    "o": [
+      "Le houmous",
+      "Le taboulé",
+      "Le labneh"
+    ],
+    "e": "La cuisson directe sur la flamme lui donne son goût fumé caractéristique."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans la cuisine libanaise, quelle est la principale différence entre le véritable taboulé libanais et le taboulé souvent vendu en France ?",
+    "a": "Le taboulé libanais est composé essentiellement de persil plat et de menthe avec très peu de boulgour",
+    "o": [
+      "Le taboulé libanais se mange chaud",
+      "Le taboulé libanais contient des raisins secs et du curry",
+      "Le taboulé libanais est préparé avec du riz"
+    ],
+    "e": "C’est une salade d’herbes très fraîche, assaisonnée d’huile d’olive et de jus de citron."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle région française produit exclusivement le véritable champagne AOC ?",
+    "a": "La Champagne",
+    "o": [
+      "La Bourgogne",
+      "L’Alsace",
+      "La Vallée de la Loire"
+    ],
+    "e": "Reims et Épernay sont les deux grandes capitales du champagne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel cépage rouge unique est utilisé pour élaborer les grands vins rouges de Bourgogne (comme la Romanée-Conti ou le Gevrey-Chambertin) ?",
+    "a": "Le pinot noir",
+    "o": [
+      "Le cabernet sauvignon",
+      "La syrah",
+      "Le merlot"
+    ],
+    "e": "Pour les grands vins blancs de Bourgogne (Chablis, Meursault), le cépage roi est le chardonnay."
+  },
+  {
+    "d": "facile",
+    "q": "Quel cépage blanc unique produit le Chablis, le Meursault et le Montrachet en Bourgogne ?",
+    "a": "Le chardonnay",
+    "o": [
+      "Le sauvignon blanc",
+      "Le riesling",
+      "Le chenin"
+    ],
+    "e": "Le chardonnay est aussi l’un des trois cépages principaux du champagne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel vin nouveau fruité issu du cépage gamay est célébré chaque troisième jeudi de novembre ?",
+    "a": "Le beaujolais nouveau",
+    "o": [
+      "Le muscadet primeur",
+      "Le côtes-du-rhône primeur",
+      "Le gaillac primeur"
+    ],
+    "e": "Produit au nord de Lyon, dans le vignoble du Beaujolais."
+  },
+  {
+    "d": "facile",
+    "q": "Avec quel fruit produit-on le cidre et le calvados en Normandie ?",
+    "a": "La pomme (et parfois la poire pour le poiré)",
+    "o": [
+      "Le raisin",
+      "La prune",
+      "La cerise"
+    ],
+    "e": "Le calvados est une eau-de-vie obtenue par distillation du cidre."
+  },
+  {
+    "d": "facile",
+    "q": "De quel pays est originaire le whisky écossais (Scotch whisky) ?",
+    "a": "L’Écosse",
+    "o": [
+      "L’Irlande",
+      "Le Japon",
+      "Les États-Unis"
+    ],
+    "e": "En Irlande et aux États-Unis, on écrit généralement « whiskey » avec un « e »."
+  },
+  {
+    "d": "facile",
+    "q": "À partir de quelle plante est élaboré le rhum ?",
+    "a": "La canne à sucre",
+    "o": [
+      "L’agave bleu",
+      "L’orge maltée",
+      "Le raisin"
+    ],
+    "e": "Le rhum agricole est distillé à partir du pur jus de canne frais (vesou), et le rhum traditionnel à partir de la mélasse."
+  },
+  {
+    "d": "facile",
+    "q": "À partir de quelle plante mexicaine est fabriquée la tequila ?",
+    "a": "L’agave bleu (Agave tequilana)",
+    "o": [
+      "Le cactus figuier de Barbarie",
+      "Le maïs",
+      "La canne à sucre"
+    ],
+    "e": "Elle est produite principalement dans l’État de Jalisco autour de la ville de Tequila."
+  },
+  {
+    "d": "facile",
+    "q": "Quel vin blanc liquoreux prestigieux du Bordelais est produit grâce à la « pourriture noble » (Botrytis cinerea) ?",
+    "a": "Le sauternes",
+    "o": [
+      "Le pessac-léognan",
+      "Le pomerol",
+      "Le saint-émilion"
+    ],
+    "e": "Le Château d’Yquem est le plus célèbre cru de Sauternes."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on le professionnel spécialiste du service et des accords mets et vins au restaurant ?",
+    "a": "Le sommelier",
+    "o": [
+      "L’œnologue",
+      "Le maître d’hôtel",
+      "Le caviste"
+    ],
+    "e": "L’œnologue est le scientifique spécialiste de l’élaboration du vin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel vin mythique du Jura, élevé plus de 6 ans sous voile de levures sans ouillage, est mis en bouteille dans un flacon spécial appelé « clavelin » (62 cl) ?",
+    "a": "Le vin jaune",
+    "o": [
+      "Le vin de paille",
+      "Le macvin",
+      "L’arbois rouge"
+    ],
+    "e": "Il est issu exclusivement du cépage savagnin et développe des arômes de noix et de curry."
+  },
+  {
+    "d": "moyen",
+    "q": "Quels sont les trois principaux cépages autorisés dans l’assemblage du champagne ?",
+    "a": "Chardonnay, pinot noir et pinot meunier",
+    "o": [
+      "Sauvignon, merlot et syrah",
+      "Riesling, gewurztraminer et pinot gris",
+      "Chenin, cabernet franc et gamay"
+    ],
+    "e": "Un champagne « Blanc de Blancs » est élaboré uniquement à partir de chardonnay."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie la mention « Blanc de Noirs » sur une bouteille de champagne ?",
+    "a": "Un champagne blanc élaboré uniquement à partir de raisins noirs (pinot noir et/ou meunier)",
+    "o": [
+      "Un champagne rosé très foncé",
+      "Un champagne millésimé de plus de 10 ans",
+      "Un champagne sans sucre ajouté"
+    ],
+    "e": "Comme le jus de raisin noir est incolore, un pressurage doux évite de colorer le moût avec la peau."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la contenance d’un « magnum » de vin ou de champagne ?",
+    "a": "1,5 litre (2 bouteilles standards)",
+    "o": [
+      "1 litre",
+      "3 litres",
+      "6 litres"
+    ],
+    "e": "Le jéroboam contient 3 litres (en champagne) et le mathusalem 6 litres."
+  },
+  {
+    "d": "moyen",
+    "q": "De quelle eau-de-vie française produite en Charente et Charente-Maritime la ville de Cognac est-elle le berceau ?",
+    "a": "Le cognac",
+    "o": [
+      "L’armagnac",
+      "Le marc de Bourgogne",
+      "La fine de Bordeaux"
+    ],
+    "e": "Le cognac est obtenu par double distillation de vins blancs (principalement cépage ugni blanc) en alambic charentais."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la plus ancienne eau-de-vie de vin de France, produite en Gascogne depuis le Moyen Âge ?",
+    "a": "L’armagnac",
+    "o": [
+      "Le cognac",
+      "Le calvados",
+      "La chartreuse"
+    ],
+    "e": "Mentionnée dès le XIVe siècle pour ses vertus médicinales par le cardinal Vital Du Four."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle célèbre liqueur verte ou jaune à base de 130 plantes est fabriquée par les moines chartreux en Isère ?",
+    "a": "La Chartreuse",
+    "o": [
+      "La Bénédictine",
+      "Le Génépi",
+      "La Verveine du Velay"
+    ],
+    "e": "La recette exacte n’est connue que de deux moines de la Grande Chartreuse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel vin fortifié portugais de la vallée du Douro est vieilli dans les chais de Vila Nova de Gaia ?",
+    "a": "Le porto",
+    "o": [
+      "Le madère",
+      "Le xérès",
+      "Le marsala"
+    ],
+    "e": "Le mutage à l’eau-de-vie de vin stoppe la fermentation et conserve le sucre naturel du raisin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel apéritif italien pétillant très populaire associe prosecco, liqueur amère (Aperol ou Campari) et eau gazeuse ?",
+    "a": "Le Spritz",
+    "o": [
+      "Le Negroni",
+      "Le Bellini",
+      "L’Americano"
+    ],
+    "e": "Né en Vénétie (Venise, Padoue) au XIXe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel cocktail vénitien créé au Harry’s Bar associe prosecco et purée de pêche blanche ?",
+    "a": "Le Bellini",
+    "o": [
+      "Le Rossini",
+      "Le Kir royal",
+      "Le Mimosa"
+    ],
+    "e": "Le Mimosa associe champagne et jus d’orange ; le Kir royal associe champagne et crème de cassis."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle boisson alcoolisée japonaise est fabriquée par fermentation de riz, d’eau et de moisissure koji (et non par distillation) ?",
+    "a": "Le saké (nihonshu)",
+    "o": [
+      "Le shōchū",
+      "Le mirin",
+      "L’umeshu"
+    ],
+    "e": "Son procédé de brassage se rapproche davantage de la bière que du vin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel ingrédient botanique donne à la bière son amertume et une grande partie de ses arômes floraux ou fruités ?",
+    "a": "Le houblon",
+    "o": [
+      "Le malt d’orge",
+      "La levure",
+      "L’anis étoilé"
+    ],
+    "e": "Le houblon possède aussi des propriétés conservatrices naturelles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel cépage rouge emblématique règne sur les grands crus du nord de la Vallée du Rhône (Côte-Rôtie, Hermitage, Cornas) ?",
+    "a": "La syrah",
+    "o": [
+      "Le grenache",
+      "Le malbec",
+      "Le cabernet franc"
+    ],
+    "e": "En Australie, la syrah est connue sous le nom de « Shiraz »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel cépage rouge originaire du Sud-Ouest français (Cahors) est devenu le cépage emblématique des vins d’Argentine ?",
+    "a": "Le malbec (côt)",
+    "o": [
+      "Le tannat",
+      "Le merlot",
+      "Le mourvèdre"
+    ],
+    "e": "Le malbec s’épanouit particulièrement dans les vignobles d’altitude de Mendoza."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel vin italien pétillant blanc de Vénétie, issu principalement du cépage glera, est le vin effervescent le plus vendu au monde ?",
+    "a": "Le prosecco",
+    "o": [
+      "Le franciacorta",
+      "Le lambrusco",
+      "L’asti spumante"
+    ],
+    "e": "Il est généralement élaboré selon la méthode Charmat (en cuve close)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel apéritif bourguignon porte le nom d’un ancien chanoine et maire de Dijon, mélangeant vin blanc aligoté et crème de cassis ?",
+    "a": "Le kir",
+    "o": [
+      "Le picon bière",
+      "Le suze cassis",
+      "Le blanc-limé"
+    ],
+    "e": "Le chanoine Félix Kir popularisa ce mélange appelé autrefois « blanc-cassis »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle plante aromatique de montagne donne son goût amer caractéristique à la liqueur jaune « Suze » ?",
+    "a": "La racine de gentiane",
+    "o": [
+      "L’absinthe",
+      "L’anis vert",
+      "Le génépi"
+    ],
+    "e": "La gentiane jaune pousse dans les pâturages d’Auvergne et du Jura."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel alcool blanc aromatisé principalement aux baies de genévrier est la base du célèbre cocktail Gin Tonic ?",
+    "a": "Le gin",
+    "o": [
+      "La vodka",
+      "L’aquavit",
+      "Le schnaps"
+    ],
+    "e": "Son nom vient du genièvre (genever aux Pays-Bas)."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie le mot « ouillage » dans l’élevage du vin en tonneau ?",
+    "a": "Remplir régulièrement le fût à ras bord pour compenser l’évaporation (la part des anges)",
+    "o": [
+      "Filtrer le vin avec du blanc d’œuf",
+      "Retirer la peau des raisins",
+      "Retourner les bouteilles de champagne sur pupitre"
+    ],
+    "e": "En évitant le contact avec l’air, l’ouillage empêche l’oxydation du vin."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel cépage rouge français est l’ingrédient principal des vins puissants et tanniques de Madiran dans le Sud-Ouest ?",
+    "a": "Le tannat",
+    "o": [
+      "Le manseng",
+      "La négrette",
+      "Le fer servadou"
+    ],
+    "e": "Le tannat est aussi devenu le cépage emblématique de l’Uruguay."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce que la « part des anges » lors du vieillissement en fûts de chêne d’un whisky ou d’un cognac ?",
+    "a": "La fraction d’alcool qui s’évapore naturellement à travers le bois du tonneau",
+    "o": [
+      "La première gorgée versée au sol",
+      "Le dépôt solide au fond du fût",
+      "La taxe prélevée par les moines"
+    ],
+    "e": "Elle représente environ 2 % du volume du fût chaque année."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on le défaut d’un vin contaminé par la molécule TCA (trichloroanisole) qui lui donne une odeur de moisissure et de carton humide ?",
+    "a": "Un vin bouchonné",
+    "o": [
+      "Un vin madérisé",
+      "Un vin éventé",
+      "Un vin réduit"
+    ],
+    "e": "Ce défaut provient le plus souvent du bouchon en liège."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel grand vin rouge italien de Toscane est élaboré à 100 % à partir du cépage sangiovese autour de Montalcino ?",
+    "a": "Le Brunello di Montalcino",
+    "o": [
+      "Le Barolo",
+      "L’Amarone della Valpolicella",
+      "Le Chianti Classico"
+    ],
+    "e": "Le Barolo, lui, est élaboré au Piémont à partir du cépage nebbiolo."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel procédé japonais consiste à fouetter de la poudre de thé vert finement broyée dans de l’eau chaude à l’aide d’un fouet en bambou (chasen) ?",
+    "a": "La préparation du thé matcha",
+    "o": [
+      "Le thé sencha",
+      "Le thé oolong",
+      "Le thé pu-erh"
+    ],
+    "e": "Contrairement aux thés infusés, on consomme ici l’intégralité de la feuille de thé réduite en poudre."
+  },
+  {
+    "d": "facile",
+    "q": "Quelles sont les deux grandes espèces de caféiers cultivées pour produire le café dans le monde ?",
+    "a": "L’arabica et le robusta",
+    "o": [
+      "Le moka et l’espresso",
+      "Le bourbon et le liberica",
+      "Le colombia et le java"
+    ],
+    "e": "L’arabica est plus doux et aromatique, le robusta plus corsé et plus riche en caféine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel café italien classique est composé d’un tiers d’espresso, un tiers de lait chaud et un tiers de mousse de lait ?",
+    "a": "Le cappuccino",
+    "o": [
+      "Le macchiato",
+      "Le ristretto",
+      "L’americano"
+    ],
+    "e": "Son nom évoque la couleur de la robe des moines capucins."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel champagne très sec contient moins de 3 grammes de sucre résiduel par litre (aucun dosage sucré) ?",
+    "a": "Le brut nature (ou pas dosé / zéro dosage)",
+    "o": [
+      "Le demi-sec",
+      "L’extra-dry",
+      "Le doux"
+    ],
+    "e": "Le champagne brut classique contient quant à lui moins de 12 g de sucre par litre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle appellation viticole d’Alsace est célèbre pour ses « vendanges tardives » et « sélections de grains nobles » (gewurztraminer, pinot gris, riesling, muscat) ?",
+    "a": "L’AOC Alsace (et Alsace Grand Cru)",
+    "o": [
+      "L’AOC Crémant d’Alsace",
+      "L’AOC Côtes de Toul",
+      "L’AOC Moselle"
+    ],
+    "e": "Les raisins sont récoltés en surmaturité pour concentrer sucres et arômes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel apéritif anisé emblématique de Marseille a été créé par Paul Ricard en 1932 ?",
+    "a": "Le pastis",
+    "o": [
+      "L’absinthe",
+      "L’ouzo",
+      "La sambuca"
+    ],
+    "e": "Il contient notamment de l’anis étoilé (badiane) et de la réglisse."
+  },
+  {
+    "d": "facile",
+    "q": "Dans un repas gastronomique français, à quelle température sert-on généralement un vin blanc sec ou un champagne ?",
+    "a": "Frais (entre 8 et 12 °C)",
+    "o": [
+      "À température ambiante (20 °C)",
+      "Glacé à 0 °C",
+      "Tiède (25 °C)"
+    ],
+    "e": "Un vin trop glacé masque ses arômes ; trop chaud, l’alcool domine."
+  },
+  {
+    "d": "facile",
+    "q": "De quelle plante tropicale (une orchidée) proviennent les gousses de vanille ?",
+    "a": "Une orchidée liane (Vanilla planifolia)",
+    "o": [
+      "Un palmier",
+      "Un arbuste à épines",
+      "Un rhizome souterrain"
+    ],
+    "e": "Madagascar et La Réunion (vanille Bourbon) comptent parmi les producteurs les plus réputés."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle épice jaune vif est l’ingrédient principal qui donne sa couleur au curry indien ?",
+    "a": "Le curcuma",
+    "o": [
+      "Le cumin",
+      "La coriandre",
+      "La cardamome"
+    ],
+    "e": "Le curcuma provient du rhizome d’une plante proche du gingembre."
+  },
+  {
+    "d": "facile",
+    "q": "De quelle partie de l’arbre provient la cannelle ?",
+    "a": "L’écorce interne séchée du cannelier",
+    "o": [
+      "La racine",
+      "Les graines",
+      "Les fleurs séchées"
+    ],
+    "e": "La cannelle de Ceylan (Sri Lanka) est la plus fine et la plus recherchée."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle épice en forme d’étoile à huit branches a un goût prononcé d’anis ?",
+    "a": "La badiane (anis étoilé)",
+    "o": [
+      "Le clou de girofle",
+      "La cardamome",
+      "Le fenugrec"
+    ],
+    "e": "Elle est l’une des cinq épices du mélange chinois « cinq-épices »."
+  },
+  {
+    "d": "facile",
+    "q": "En cuisine, que signifie « faire suer » des oignons ?",
+    "a": "Les cuire doucement dans un peu de matière grasse sans coloration pour qu’ils rendent leur eau",
+    "o": [
+      "Les faire griller à feu vif jusqu’à ce qu’ils noircissent",
+      "Les plonger dans l’eau bouillante",
+      "Les laisser mariner au sel toute une nuit"
+    ],
+    "e": "Cette technique développe la douceur des légumes avant de les mouiller."
+  },
+  {
+    "d": "facile",
+    "q": "En cuisine, que signifie « blanchir » un légume (comme les haricots verts) ?",
+    "a": "Le plonger brièvement dans l’eau bouillante puis souvent dans l’eau glacée",
+    "o": [
+      "Le recouvrir de farine",
+      "Le cuire dans du lait",
+      "L’éplucher entièrement"
+    ],
+    "e": "Le choc thermique dans l’eau glacée fixe la belle couleur verte de la chlorophylle."
+  },
+  {
+    "d": "facile",
+    "q": "En cuisine, que signifie « déglacer » une poêle après la cuisson d’une viande ?",
+    "a": "Verser un liquide (vin, bouillon, eau) dans la poêle chaude pour dissoudre les sucs caramélisés",
+    "o": [
+      "Mettre la poêle au congélateur",
+      "Retirer le givre d’un aliment surgelé",
+      "Ajouter des glaçons dans une sauce"
+    ],
+    "e": "Les sucs récupérés forment la base d’un jus ou d’une sauce très savoureuse."
+  },
+  {
+    "d": "facile",
+    "q": "Quels sont les trois ingrédients de base d’une sauce béchamel classique ?",
+    "a": "Beurre, farine et lait",
+    "o": [
+      "Œufs, huile et moutarde",
+      "Crème, vin blanc et échalotes",
+      "Tomates, oignons et huile d’olive"
+    ],
+    "e": "On commence par réaliser un roux blanc (beurre + farine) avant d’ajouter le lait."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’ingrédient principal de la sauce pesto alla genovese (pesto vert) ?",
+    "a": "Le basilic frais",
+    "o": [
+      "Le persil plat",
+      "La roquette",
+      "L’estragon"
+    ],
+    "e": "Il est pilé avec des pignons de pin, de l’ail, du parmesan/pecorino et de l’huile d’olive."
+  },
+  {
+    "d": "facile",
+    "q": "Quel poisson frais ou fumé est traditionnellement utilisé pour préparer le « gravlax » scandinave ?",
+    "a": "Le saumon",
+    "o": [
+      "La morue",
+      "Le maquereau",
+      "Le thon"
+    ],
+    "e": "Le saumon cru est mariné à sec dans un mélange de sel, de sucre et d’aneth."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le nom de la cinquième saveur de base (avec le sucré, le salé, l’acide et l’amer), identifiée au Japon ?",
+    "a": "L’umami",
+    "o": [
+      "Le piquant",
+      "L’astringent",
+      "Le fumé"
+    ],
+    "e": "« Umami » signifie « goût savoureux » ; on le retrouve dans le parmesan, la sauce soja, les tomates mûres et les champignons."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre guide rouge, créé en 1900 par un fabricant de pneus, décerne de 1 à 3 étoiles aux meilleurs restaurants ?",
+    "a": "Le Guide Michelin",
+    "o": [
+      "Le Gault & Millau",
+      "Le Guide du Routard",
+      "Le Bottin Gourmand"
+    ],
+    "e": "Les premières étoiles ont été attribuées en 1926 (et le système jusqu’à 3 étoiles en 1931)."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on la technique de cuisson qui consiste à cuire un aliment dans un récipient placé dans une casserole d’eau frémissante ?",
+    "a": "Le bain-marie",
+    "o": [
+      "La cuisson à l’étouffée",
+      "Le pochage",
+      "Le braisage"
+    ],
+    "e": "Idéal pour faire fondre du chocolat sans le brûler ou cuire des crèmes délicates."
+  },
+  {
+    "d": "facile",
+    "q": "Quel champignon forestier à la forme alvéolée (comme une éponge) pousse au printemps et doit impérativement être bien cuit car il est toxique cru ?",
+    "a": "La morille",
+    "o": [
+      "Le cèpe de Bordeaux",
+      "La girolle",
+      "La trompette de la mort"
+    ],
+    "e": "La morille séchée ou fraîche est l’un des champignons les plus prisés de la haute gastronomie."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle herbe aromatique est indispensable pour parfumer une véritable sauce béarnaise ?",
+    "a": "L’estragon (et le cerfeuil)",
+    "o": [
+      "La menthe",
+      "Le romarin",
+      "La sauge"
+    ],
+    "e": "La béarnaise est une émulsion chaude de jaunes d’œufs, beurre clarifié et réduction d’échalotes, vinaigre et estragon."
+  },
+  {
+    "d": "moyen",
+    "q": "En cuisine, comment appelle-t-on une taille de légumes en tout petits dés réguliers d’environ 2 mm de côté ?",
+    "a": "Une brunoise",
+    "o": [
+      "Une julienne",
+      "Une mirepoix",
+      "Une chiffonnade"
+    ],
+    "e": "La julienne correspond à de fins bâtonnets (allumettes) ; la mirepoix à des dés plus gros (1 cm)."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le beurre fondu doucement dont on a retiré l’eau et les protéines (petit-lait) afin qu’il supporte des températures plus élevées ?",
+    "a": "Le beurre clarifié (ou ghee en Inde)",
+    "o": [
+      "Le beurre manié",
+      "Le beurre pommade",
+      "Le beurre noisette"
+    ],
+    "e": "Le beurre noisette est un beurre fondu chauffé jusqu’à coloration ambrée et odeur de noisette."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce que le « beurre manié » utilisé par les chefs pour épaissir une sauce en fin de cuisson ?",
+    "a": "Un mélange travaillé à froid de beurre mou et de farine à parts égales",
+    "o": [
+      "Du beurre fouetté avec de la crème",
+      "Du beurre parfumé à l’ail et au persil",
+      "Du beurre salé battu à la main"
+    ],
+    "e": "Il permet de lier une sauce sans former de grumeaux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle sauce chaude classique est une émulsion de jaunes d’œufs, de beurre fondu et de jus de citron (qui nappe notamment les œufs Bénédicte et les asperges) ?",
+    "a": "La sauce hollandaise",
+    "o": [
+      "La sauce béchamel",
+      "La sauce veloutée",
+      "La sauce Mornay"
+    ],
+    "e": "La sauce Mornay est une béchamel enrichie de fromage râpé et parfois de jaune d’œuf."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel ingrédient surprenant est la base du « clou de girofle » ?",
+    "a": "Le bouton floral séché du giroflier",
+    "o": [
+      "La graine d’un arbre",
+      "L’écorce d’une racine",
+      "Un petit fruit sec"
+    ],
+    "e": "Les îles Moluques (Indonésie) et Zanzibar en sont des terres historiques."
+  },
+  {
+    "d": "moyen",
+    "q": "De quel fruit provient la « noix de muscade » (et le macis qui l’entoure) ?",
+    "a": "Le noyau (amande) du fruit du muscadier",
+    "o": [
+      "Une noisette tropicale",
+      "Une racine séchée",
+      "Un bulbe"
+    ],
+    "e": "Le macis est la fine enveloppe rouge qui entoure la noix de muscade."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence entre le poivre vert, le poivre noir et le poivre blanc (issus de la même plante Piper nigrum) ?",
+    "a": "Leur degré de maturité à la récolte et le fait de conserver ou non l’enveloppe du grain",
+    "o": [
+      "Ce sont trois plantes totalement différentes",
+      "Le poivre noir est grillé au feu de bois",
+      "Le poivre blanc est blanchi chimiquement"
+    ],
+    "e": "Vert = cueilli immature ; noir = séché entier ; blanc = cueilli mûr et débarrassé de sa peau."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel condiment japonais vert très piquant, servi avec les sushis, provient de la racine râpée d’une plante de la famille de la moutarde ?",
+    "a": "Le wasabi",
+    "o": [
+      "Le gingembre mariné",
+      "Le yuzu",
+      "Le shiso"
+    ],
+    "e": "En dehors du Japon, la pâte verte servie dans les restaurants est souvent à base de raifort coloré."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel agrume japonais très parfumé, au goût entre mandarine, citron vert et pamplemousse, est très prisé des chefs pâtissiers ?",
+    "a": "Le yuzu",
+    "o": [
+      "Le kumquat",
+      "La bergamote",
+      "Le cédrat"
+    ],
+    "e": "La bergamote est quant à elle l’agrume qui parfume le thé Earl Grey et les bonbons de Nancy."
+  },
+  {
+    "d": "moyen",
+    "q": "En cuisine, qu’est-ce qu’un « bouquet garni » classique ?",
+    "a": "Un petit fagot de thym, laurier et queues de persil ficelés ensemble pour parfumer un bouillon",
+    "o": [
+      "Une salade de fleurs comestibles",
+      "Un assortiment d’épices en poudre",
+      "Une décoration de légumes sculptés"
+    ],
+    "e": "On le retire facilement avant de servir le plat."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre chef lyonnais (1926-2018), trois étoiles Michelin pendant plus de 50 ans, a donné son nom au plus grand concours mondial de cuisine ?",
+    "a": "Paul Bocuse",
+    "o": [
+      "Joël Robuchon",
+      "Alain Ducasse",
+      "Georges Blanc"
+    ],
+    "e": "Le Bocuse d’Or se tient tous les deux ans à Lyon."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chef français (1945-2018) a détenu le record mondial absolu de 32 étoiles Michelin cumulées et est célèbre pour sa purée de pommes de terre ?",
+    "a": "Joël Robuchon",
+    "o": [
+      "Paul Bocuse",
+      "Bernard Loiseau",
+      "Alain Passard"
+    ],
+    "e": "Sa purée contient une proportion généreuse de beurre et des pommes de terre rattes passées au tamis fin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle cheffe française, héritière d’une dynastie à Valence, est la femme la plus étoilée au monde au Guide Michelin ?",
+    "a": "Anne-Sophie Pic",
+    "o": [
+      "Hélène Darroze",
+      "Eugénie Brazier",
+      "Dominique Crenn"
+    ],
+    "e": "La Maison Pic à Valence détient trois étoiles Michelin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle « mère lyonnaise » (1895-1977) fut la première personne de l’histoire à obtenir deux fois trois étoiles Michelin simultanément en 1933 ?",
+    "a": "Eugénie Brazier (la mère Brazier)",
+    "o": [
+      "La mère Poulard",
+      "Anne-Sophie Pic",
+      "Marguerite Bise"
+    ],
+    "e": "Paul Bocuse a fait son apprentissage auprès d’Eugénie Brazier."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle célèbre auberge du Mont-Saint-Michel est connue depuis 1888 pour son omelette baveuse et mousseuse cuite au feu de bois ?",
+    "a": "La Mère Poulard",
+    "o": [
+      "La Mère Brazier",
+      "La Tour d’Argent",
+      "Maxim’s"
+    ],
+    "e": "Les œufs sont battus longuement au fouet dans un grand bol en cuivre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel piment basque bénéficie de la seule AOP d’épice en France métropolitaine ?",
+    "a": "Le piment d’Espelette",
+    "o": [
+      "Le piment de Cayenne",
+      "Le paprika fumé",
+      "Le piment oiseau"
+    ],
+    "e": "Les grappes de piments rouges sèchent traditionnellement sur les façades blanches des maisons d’Espelette."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel ingrédient marin (algue rouge en poudre) est utilisé comme gélifiant végétal à la place de la gélatine animale ?",
+    "a": "L’agar-agar",
+    "o": [
+      "La spiruline",
+      "Le wakame",
+      "Le nori"
+    ],
+    "e": "Son pouvoir gélifiant est environ huit fois supérieur à celui de la gélatine classique."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on l’échelle qui mesure la force (le piquant) des piments grâce à leur teneur en capsaïcine ?",
+    "a": "L’échelle de Scoville",
+    "o": [
+      "L’échelle de Richter",
+      "L’échelle de Mohs",
+      "L’échelle de Beaufort"
+    ],
+    "e": "Un poivron doux vaut 0 ; le piment d’Espelette environ 2 000 ; les piments les plus forts dépassent 2 millions."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est l’ingrédient principal de la sauce « gribiche » qui accompagne traditionnellement la tête de veau ?",
+    "a": "Des œufs durs (jaunes écrasés montés à l’huile, blancs hachés), cornichons, câpres et herbes",
+    "o": [
+      "Du beurre fondu et du vin rouge",
+      "De la crème fraîche et du roquefort",
+      "Des tomates et des poivrons"
+    ],
+    "e": "C’est une mayonnaise froide particulière réalisée à partir de jaunes d’œufs cuits durs."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie le terme culinaire « chemiser » un moule ?",
+    "a": "Tapisser les parois intérieures d’un moule (de beurre et farine, de papier sulfurisé, de biscuits ou de gelée)",
+    "o": [
+      "Envelopper un plat dans du papier aluminium",
+      "Laisser reposer une pâte sous un torchon",
+      "Recouvrir un gâteau de sucre glace"
+    ],
+    "e": "Chemiser un moule facilite le démoulage."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie « lever les filets » d’un poisson ?",
+    "a": "Détacher la chair le long de l’arête centrale avec un couteau souple",
+    "o": [
+      "Retirer les écailles",
+      "Cuire le poisson à la vapeur",
+      "Faire mariner le poisson au citron"
+    ],
+    "e": "On utilise un couteau spécial appelé « filet de sole »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la particularité de la « fleur de sel » récoltée à Guérande, à l’île de Ré ou en Camargue ?",
+    "a": "C’est la fine couche de cristaux blancs qui se forme à la surface de l’eau des marais salants",
+    "o": [
+      "C’est du sel gemme extrait des mines",
+      "C’est du sel aromatisé aux fleurs de lavande",
+      "C’est du sel fin raffiné industriellement"
+    ],
+    "e": "Elle s’utilise uniquement en finition sur les plats, jamais pour saler l’eau des pâtes."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce qu’une « duxelles » en cuisine française classique ?",
+    "a": "Un hachis très fin de champignons et d’échalotes revenus au beurre jusqu’à évaporation complète de l’eau",
+    "o": [
+      "Un bouillon clair de volaille",
+      "Une pâte feuilletée inversée",
+      "Un mélange d’herbes de Provence"
+    ],
+    "e": "Attribuée au chef François Pierre de La Varenne au XVIIe siècle, en hommage au marquis d’Uxelles."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom du bouillon japonais fondamental préparé à base d’algue kombu et de flocons de bonite séchée (katsuobushi) ?",
+    "a": "Le dashi",
+    "o": [
+      "Le mirin",
+      "Le ponzu",
+      "Le tare"
+    ],
+    "e": "Le dashi est la source principale de saveur umami dans la cuisine japonaise."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre maître d’hôtel du XVIIe siècle (1631-1671) s’est donné la mort à Chantilly par crainte que la marée (le poisson) n’arrive pas à temps pour le festin de Louis XIV ?",
+    "a": "François Vatel",
+    "o": [
+      "Antonin Carême",
+      "Guillaume Tirel (Taillevent)",
+      "Auguste Escoffier"
+    ],
+    "e": "Le poisson finit par arriver quelques instants après sa mort, racontée par Madame de Sévigné."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel restaurant parisien historique fondé en 1582 (selon la tradition) numérote chaque canard au sang servi à ses clients depuis 1890 ?",
+    "a": "La Tour d’Argent",
+    "o": [
+      "Le Procope",
+      "Maxim’s",
+      "Le Grand Véfour"
+    ],
+    "e": "Plus d’un million de canards numérotés y ont déjà été servis."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie le verbe « chiqueter » en pâtisserie ?",
+    "a": "Faire de petites entailles obliques régulières sur le bord d’une pâte feuilletée (comme une galette des rois) pour la souder et la décorer",
+    "o": [
+      "Tamiser la farine",
+      "Caraméliser au chalumeau",
+      "Fouetter une crème en chantilly"
+    ],
+    "e": "On utilise généralement le dos de la lame d’un petit couteau d’office."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la différence entre une « cuisson à l’anglaise » et une « cuisson à l’étuvée » ?",
+    "a": "À l’anglaise, on cuit dans un grand volume d’eau bouillante salée ; à l’étuvée, à couvert dans très peu de liquide ou dans le jus propre de l’aliment",
+    "o": [
+      "À l’anglaise, on cuit toujours au four",
+      "À l’étuvée, on fait frire dans l’huile",
+      "Les deux termes sont strictement synonymes"
+    ],
+    "e": "Les légumes verts sont souvent cuits à l’anglaise pour rester croquants et bien colorés."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle épice rare de Madagascar (Piper borbonense), poussant à l’état sauvage en haut des arbres, porte le nom de « poivre sauvage de Madagascar » ?",
+    "a": "Le poivre voatsiperifery",
+    "o": [
+      "Le poivre de Kampot",
+      "Le poivre de Timut",
+      "Le poivre long"
+    ],
+    "e": "Le poivre de Kampot est originaire du Cambodge et le poivre de Timut du Népal."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chef espagnol du restaurant elBulli en Catalogne est considéré comme le grand pionnier de la gastronomie moléculaire ?",
+    "a": "Ferran Adrià",
+    "o": [
+      "Joan Roca",
+      "Martín Berasategui",
+      "José Andrés"
+    ],
+    "e": "Il a popularisé les sphérifications, espumas (mousses au siphon) et azote liquide en cuisine."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle molécule présente naturellement dans les fruits (surtout pommes, coings et agrumes) permet aux confitures de prendre en gelée ?",
+    "a": "La pectine",
+    "o": [
+      "L’amidon",
+      "Le gluten",
+      "La caséine"
+    ],
+    "e": "C’est pour cette raison qu’on ajoute parfois du jus de citron ou des pépins de pomme dans les confitures de fruits pauvres en pectine."
+  },
+  {
+    "d": "difficile",
+    "q": "En cuisine, qu’appelle-t-on « singer » une viande ou des légumes en ragoût ?",
+    "a": "Les saupoudrer de farine puis les faire revenir légèrement avant de mouiller, afin de lier la sauce",
+    "o": [
+      "Les couper en tranches très fines",
+      "Les flamber à l’alcool",
+      "Les piquer d’ail et de romarin"
+    ],
+    "e": "C’est une étape classique du bœuf bourguignon ou du navarin."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel grand livre de cuisine médiévale du XIVe siècle, attribué à Guillaume Tirel dit Taillevent, est l’un des plus célèbres de l’histoire française ?",
+    "a": "Le Viandier",
+    "o": [
+      "Le Guide Culinaire",
+      "La Physiologie du goût",
+      "L’Art de la cuisine française"
+    ],
+    "e": "« Le Guide Culinaire » (1903) est l’œuvre d’Auguste Escoffier."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mélange d’épices emblématique du Maghreb signifie littéralement « la tête de l’épicerie » (le meilleur choix de l’épicier) ?",
+    "a": "Le ras el-hanout",
+    "o": [
+      "Le garam masala",
+      "Le zaatar",
+      "Le baharat"
+    ],
+    "e": "Il peut contenir entre 20 et 40 épices et aromates différents (curcuma, cumin, cannelle, boutons de rose...)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mélange d’épices et d’herbes du Levant associe thym sauvage, sésame grillé et sumac acidulé ?",
+    "a": "Le zaatar",
+    "o": [
+      "Le dukkah",
+      "Le ras el-hanout",
+      "Le berbere"
+    ],
+    "e": "Il se saupoudre sur du pain chaud arrosé d’huile d’olive ou sur du fromage frais (labneh)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mélange d’épices grillées et moulues d’Inde signifie littéralement « mélange chaud » ?",
+    "a": "Le garam masala",
+    "o": [
+      "Le colombo",
+      "Le cinq-épices",
+      "Le ras el-hanout"
+    ],
+    "e": "Il contient souvent cardamome, cannelle, clou de girofle, cumin, coriandre et poivre noir."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la technique qui consiste à enrober un aliment successivement de farine, d’œuf battu et de chapelure avant de le frire ?",
+    "a": "Paner à l’anglaise",
+    "o": [
+      "Pocher",
+      "Braiser",
+      "Glacer à brun"
+    ],
+    "e": "Utilisée pour l’escalope viennoise (Wiener Schnitzel) ou le cordon-bleu."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre couteau de cuisine japonais à lame rectangulaire ou triangulaire fine porte un nom signifiant « trois vertus » (trancher, découper, hacher) ?",
+    "a": "Le couteau santoku",
+    "o": [
+      "Le couteau d’office",
+      "Le couperet",
+      "Le désosseur"
+    ],
+    "e": "Il est devenu l’alternative japonaise incontournable au couteau de chef occidental."
+  },
+  {
+    "d": "facile",
+    "q": "Quel ustensile muni d’une lame inclinée permet de trancher les légumes en rondelles ultra-fines et régulières (attention aux doigts !) ?",
+    "a": "La mandoline",
+    "o": [
+      "La râpe",
+      "L’économe",
+      "Le mortier"
+    ],
+    "e": "Il est vivement conseillé d’utiliser le poussoir de protection."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fruit sec est l’ingrédient principal du nougat blanc de Montélimar (avec le miel et les blancs d’œufs) ?",
+    "a": "L’amande (et la pistache)",
+    "o": [
+      "La noix de pécan",
+      "La cacahuète",
+      "La noix de cajou"
+    ],
+    "e": "Pour porter l’appellation nougat de Montélimar, il doit contenir au moins 30 % d’amandes (ou 28 % d’amandes + 2 % de pistaches)."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans la cuisson des œufs, combien de minutes environ faut-il cuire un œuf dans l’eau bouillante pour qu’il soit « à la coque » (blanc pris, jaune liquide) ?",
+    "a": "3 minutes",
+    "o": [
+      "1 minute",
+      "6 minutes",
+      "10 minutes"
+    ],
+    "e": "3 min = à la coque ; 6 min = mollet ; 9 à 10 min = œuf dur."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du célèbre jambon cru sec espagnol issu de porcs noirs ibériques nourris aux glands de chêne ?",
+    "a": "Le jamón ibérico de bellota (Pata Negra)",
+    "o": [
+      "Le prosciutto di Parma",
+      "La bresaola",
+      "Le jambon de Bayonne"
+    ],
+    "e": "« Bellota » signifie « gland » en espagnol."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle charcuterie italienne de Lombardie est réalisée non pas avec du porc, mais avec du filet de bœuf salé et séché à l’air ?",
+    "a": "La bresaola",
+    "o": [
+      "La coppa",
+      "La pancetta",
+      "La mortadelle"
+    ],
+    "e": "Très maigre, elle se sert en fines tranches avec huile d’olive, citron et roquette."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fruit sec est utilisé pour fabriquer la pâte d’amande (massepain) ?",
+    "a": "L’amande",
+    "o": [
+      "La noisette",
+      "La pistache",
+      "La châtaigne"
+    ],
+    "e": "Préparée avec des amandes mondées finement broyées et du sucre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel légume racine orange ou violet, très populaire au Moyen Âge avant l’arrivée de la pomme de terre, est aujourd’hui revenu à la mode en purée douce ?",
+    "a": "Le panais",
+    "o": [
+      "Le topinambour",
+      "Le rutabaga",
+      "Le céleri-rave"
+    ],
+    "e": "De la même famille que la carotte, le panais est de couleur blanc crème et au goût légèrement sucré."
+  }
+]
