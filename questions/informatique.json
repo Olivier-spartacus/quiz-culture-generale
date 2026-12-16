@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quel langage de programmation à syntaxe claire et indentée est très utilisé pour l’IA, la data science, l’automatisation et le web ?",
+    "a": "Python",
+    "o": [
+      "C++",
+      "Assembleur",
+      "COBOL"
+    ],
+    "e": "Python est apprécié pour sa lisibilité et la richesse de ses bibliothèques (NumPy, Pandas, PyTorch, Django...)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel langage de programmation est le langage natif d’exécution dans les navigateurs web pour rendre les pages interactives ?",
+    "a": "JavaScript",
+    "o": [
+      "SQL",
+      "LaTeX",
+      "Markdown"
+    ],
+    "e": "JavaScript s’exécute côté client dans le navigateur et aussi côté serveur via Node.js."
+  },
+  {
+    "d": "facile",
+    "q": "Quel langage de balisage structure le contenu d’une page web (titres, paragraphes, liens, images) ?",
+    "a": "HTML (HyperText Markup Language)",
+    "o": [
+      "CSS",
+      "SQL",
+      "PHP"
+    ],
+    "e": "HTML définit la structure sémantique du document web, tandis que CSS gère la mise en forme visuelle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel langage de feuilles de style permet de définir la mise en page, les couleurs, les polices et l’apparence d’une page HTML ?",
+    "a": "CSS (Cascading Style Sheets)",
+    "o": [
+      "HTML",
+      "JSON",
+      "YAML"
+    ],
+    "e": "CSS contrôle notamment la disposition (Flexbox, Grid), les marges et l’adaptation mobile (responsive)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel langage standard est principalement utilisé pour interroger, manipuler et gérer des bases de données relationnelles ?",
+    "a": "SQL (Structured Query Language)",
+    "o": [
+      "HTML",
+      "CSS",
+      "Bash"
+    ],
+    "e": "Des commandes comme SELECT, INSERT, UPDATE et DELETE permettent d’interroger et modifier les données."
+  },
+  {
+    "d": "facile",
+    "q": "En programmation, qu’est-ce qu’une variable ?",
+    "a": "Un espace nommé en mémoire qui permet de stocker et manipuler une valeur",
+    "o": [
+      "Une boucle infinie",
+      "Un câble réseau",
+      "Un disque dur externe"
+    ],
+    "e": "Le contenu d’une variable peut évoluer au cours de l’exécution du programme."
+  },
+  {
+    "d": "facile",
+    "q": "En programmation, qu’est-ce qu’une boucle (comme « for » ou « while ») ?",
+    "a": "Une structure de contrôle qui répète un bloc d’instructions tant qu’une condition est vraie ou sur une séquence",
+    "o": [
+      "Un fichier image compressé",
+      "Une adresse IP locale",
+      "Un composant matériel d’alimentation"
+    ],
+    "e": "Les boucles évitent de dupliquer du code répétitif."
+  },
+  {
+    "d": "facile",
+    "q": "Qu’est-ce qu’un booléen en informatique ?",
+    "a": "Un type de donnée qui ne peut prendre que deux valeurs : vrai (true) ou faux (false)",
+    "o": [
+      "Un nombre décimal à 64 bits",
+      "Une chaîne de caractères UTF-8",
+      "Un fichier exécutable"
+    ],
+    "e": "Nommé en hommage au mathématicien George Boole et fondamental pour les conditions logiques."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie le sigle « API » en développement logiciel ?",
+    "a": "Application Programming Interface (interface de programmation d’application)",
+    "o": [
+      "Automated Printer Interface",
+      "Advanced Processor Instruction",
+      "Array Pointer Index"
+    ],
+    "e": "Une API définit des points d’entrée et règles permettant à deux logiciels de communiquer."
+  },
+  {
+    "d": "facile",
+    "q": "Quel système de contrôle de version distribué est le plus utilisé au monde pour suivre l’historique d’un code et collaborer ?",
+    "a": "Git",
+    "o": [
+      "FTP",
+      "SMTP",
+      "BIOS"
+    ],
+    "e": "Git permet de créer des branches, comparer des modifications et fusionner du travail (souvent avec GitHub ou GitLab)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence principale entre un langage compilé (comme C ou Rust) et un langage interprété (ou à bytecode/JIT comme Python ou JavaScript) ?",
+    "a": "Un langage compilé est traduit en code machine avant l’exécution, tandis qu’un langage interprété ou à bytecode est exécuté via un interpréteur ou une machine virtuelle",
+    "o": [
+      "Un langage compilé ne peut pas gérer de variables",
+      "Un langage interprété ne fonctionne que sans écran",
+      "Il n’y a aucune différence d’exécution"
+    ],
+    "e": "La compilation produit souvent un exécutable natif optimisé pour la cible, tandis que d’autres langages privilégient la portabilité et la souplesse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle structure de données fonctionne selon le principe LIFO (« Last In, First Out » : dernier entré, premier sorti) ?",
+    "a": "Une pile (stack)",
+    "o": [
+      "Une file (FIFO)",
+      "Un arbre binaire de recherche",
+      "Une table de hachage"
+    ],
+    "e": "L’appel de fonctions dans un programme repose typiquement sur une pile d’exécution (call stack)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle structure de données fonctionne selon le principe FIFO (« First In, First Out » : premier entré, premier sorti) ?",
+    "a": "Une file (queue)",
+    "o": [
+      "Une pile (LIFO)",
+      "Un graphe non orienté",
+      "Un registre CPU"
+    ],
+    "e": "Utilisée par exemple pour traiter des tâches ou requêtes dans leur ordre d’arrivée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la complexité temporelle moyenne de la recherche dans un tableau trié par recherche dichotomique (binary search) ?",
+    "a": "O(log n)",
+    "o": [
+      "O(n²)",
+      "O(n!)",
+      "O(1) dans tous les cas"
+    ],
+    "e": "À chaque étape, la recherche dichotomique divise par deux l’intervalle de recherche."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce que la récursivité en programmation ?",
+    "a": "Le fait pour une fonction de s’appeler elle-même sur un sous-problème plus petit jusqu’à un cas de base",
+    "o": [
+      "L’exécution d’un programme sur deux écrans",
+      "La compression d’un fichier ZIP",
+      "Le formatage d’une partition"
+    ],
+    "e": "Nécessite impérativement une condition d’arrêt (cas de base) pour éviter une boucle récursive infinie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel format léger d’échange de données, très répandu sur le web et les API, repose sur des paires clé-valeur et des tableaux ?",
+    "a": "JSON (JavaScript Object Notation)",
+    "o": [
+      "BMP",
+      "WAV",
+      "PDF"
+    ],
+    "e": "JSON est lisible par l’humain et facilement analysé dans la majorité des langages."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel paradigme de programmation organise le code autour d’« objets » regroupant des données (attributs) et des comportements (méthodes) ?",
+    "a": "La programmation orientée objet (POO)",
+    "o": [
+      "La programmation uniquement binaire",
+      "La mise en cache matérielle",
+      "La virtualisation réseau"
+    ],
+    "e": "Illustré par des langages comme Java, C++, C#, Python ou TypeScript."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sur-ensemble de JavaScript ajoute le typage statique optionnel pour détecter plus tôt les erreurs de types ?",
+    "a": "TypeScript",
+    "o": [
+      "CoffeeScript",
+      "ActionScript",
+      "VBScript"
+    ],
+    "e": "TypeScript est transpilé/compilé vers du JavaScript standard."
+  },
+  {
+    "d": "moyen",
+    "q": "En base de données relationnelle, qu’est-ce qu’une clé primaire (primary key) ?",
+    "a": "Un champ ou ensemble de champs qui identifie de manière unique chaque enregistrement d’une table",
+    "o": [
+      "Un mot de passe administrateur chiffré",
+      "Une copie de sauvegarde sur bande",
+      "Une requête SQL de suppression"
+    ],
+    "e": "Une clé primaire ne peut pas contenir de doublons ni de valeur nulle."
+  },
+  {
+    "d": "moyen",
+    "q": "En base de données relationnelle, qu’est-ce qu’une clé étrangère (foreign key) ?",
+    "a": "Un champ d’une table qui référence la clé primaire d’une autre table pour établir une relation",
+    "o": [
+      "Une extension de fichier image",
+      "Un protocole de messagerie",
+      "Un type de mémoire volatile"
+    ],
+    "e": "Elle garantit l’intégrité référentielle entre les tables."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie l’acronyme « ACID » dans le contexte des transactions de bases de données relationnelles ?",
+    "a": "Atomicité, Cohérence, Isolation, Durabilité",
+    "o": [
+      "Algorithme, Cache, Index, Donnée",
+      "Authentification, Chiffrement, Intégrité, Disponibilité",
+      "Adresse, Contrôle, Interface, Débit"
+    ],
+    "e": "Garantit la fiabilité des transactions même en cas de panne ou d’accès concurrents."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel algorithme de tri a une complexité moyenne en O(n log n) et utilise une approche « diviser pour régner » en choisissant un pivot ?",
+    "a": "Le tri rapide (Quicksort)",
+    "o": [
+      "Le tri à bulles (Bubble sort)",
+      "Le tri par sélection naïf",
+      "Le tri stupide (Bogosort)"
+    ],
+    "e": "Le tri fusion (Mergesort) garantit également O(n log n) dans tous les cas."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel algorithme célèbre permet de trouver le plus court chemin dans un graphe pondéré à poids positifs ?",
+    "a": "L’algorithme de Dijkstra",
+    "o": [
+      "L’algorithme d’Euclide",
+      "L’algorithme de Huffman",
+      "L’algorithme de César"
+    ],
+    "e": "Très utilisé en routage réseau, cartographie et planification."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce qu’une fonction de hachage cryptographique ?",
+    "a": "Une fonction qui transforme une donnée de taille variable en une empreinte de taille fixe, difficile à inverser et résistante aux collisions",
+    "o": [
+      "Un algorithme de compression sans perte réversible",
+      "Un protocole d’envoi d’e-mails",
+      "Un système de fichiers réseau"
+    ],
+    "e": "Des fonctions comme SHA-256 produisent une empreinte de 256 bits."
+  },
+  {
+    "d": "difficile",
+    "q": "En programmation fonctionnelle, qu’est-ce qu’une fonction pure ?",
+    "a": "Une fonction dont le résultat dépend uniquement de ses entrées et qui ne produit aucun effet de bord observable hors de sa portée",
+    "o": [
+      "Une fonction écrite sans aucun commentaire",
+      "Une fonction qui modifie des variables globales",
+      "Une fonction qui ne prend jamais d’argument"
+    ],
+    "e": "Facilite les tests, la prévisibilité et la parallélisation."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mot-clé permet généralement de déclarer une constante (valeur non réassignable après initialisation) en JavaScript moderne ?",
+    "a": "const",
+    "o": [
+      "loop",
+      "goto",
+      "ping"
+    ],
+    "e": "« let » déclare une variable à portée de bloc réassignable, tandis que « const » empêche la réassignation de la référence."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un « bug » informatique ?",
+    "a": "Une erreur ou un défaut dans un logiciel ou un système provoquant un comportement inattendu ou incorrect",
+    "o": [
+      "Un composant de refroidissement liquide",
+      "Un câble Ethernet blindé",
+      "Un système d’exploitation mobile"
+    ],
+    "e": "Le terme est popularisé en informatique au XXe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle opération consiste à relire et corriger un programme pour trouver et éliminer ses erreurs ?",
+    "a": "Le débogage (debugging)",
+    "o": [
+      "Le formatage optique",
+      "L’overclocking matériel",
+      "La défragmentation"
+    ],
+    "e": "Souvent réalisé à l’aide d’un débogueur, de points d’arrêt et de journaux (logs)."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un « test unitaire » en génie logiciel ?",
+    "a": "Un test automatisé vérifiant le bon fonctionnement d’une petite unité isolée du code (comme une fonction ou une méthode)",
+    "o": [
+      "Un test de résistance physique d’un écran",
+      "Un audit financier d’entreprise",
+      "Une mise à jour du micrologiciel de souris"
+    ],
+    "e": "Permet de détecter rapidement les régressions lors des modifications de code."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce que l’intégration continue (CI — Continuous Integration) ?",
+    "a": "Une pratique consistant à intégrer et tester automatiquement et fréquemment les modifications de code dans un dépôt partagé",
+    "o": [
+      "La suppression manuelle des sauvegardes",
+      "L’installation d’un système d’exploitation sur une seule machine",
+      "L’achat de matériel informatique"
+    ],
+    "e": "Souvent associée au déploiement continu (CD) pour automatiser la mise en production."
+  },
+  {
+    "d": "facile",
+    "q": "Quel composant est souvent appelé le « cerveau » de l’ordinateur car il exécute les instructions des programmes ?",
+    "a": "Le processeur (CPU — Central Processing Unit)",
+    "o": [
+      "Le bloc d’alimentation",
+      "Le boîtier",
+      "Le tapis de souris"
+    ],
+    "e": "Il effectue les opérations arithmétiques, logiques et de contrôle selon un cycle d’instructions."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle mémoire est volatile (son contenu est généralement perdu à l’extinction) et stocke temporairement les données et programmes actifs ?",
+    "a": "La mémoire vive (RAM — Random Access Memory)",
+    "o": [
+      "Le disque SSD",
+      "Le DVD-R",
+      "La carte SIM"
+    ],
+    "e": "Beaucoup plus rapide que le stockage permanent, elle permet un accès rapide aux données en cours d’utilisation."
+  },
+  {
+    "d": "facile",
+    "q": "Quel type de stockage non volatile utilise de la mémoire flash sans pièces mécaniques mobiles, offrant des temps d’accès très rapides ?",
+    "a": "Le SSD (Solid State Drive)",
+    "o": [
+      "La barrette de RAM DDR5",
+      "Le lecteur de disquette",
+      "Le cache L1"
+    ],
+    "e": "Plus rapide et plus résistant aux chocs qu’un disque dur mécanique (HDD) à plateaux magnétiques."
+  },
+  {
+    "d": "facile",
+    "q": "Quel composant transforme le courant électrique du secteur en tensions continues adaptées aux composants internes d’un ordinateur fixe ?",
+    "a": "L’alimentation (bloc d’alimentation / PSU)",
+    "o": [
+      "La carte graphique (GPU)",
+      "La carte mère",
+      "Le ventilateur de processeur"
+    ],
+    "e": "Fournit notamment des rails en +12 V, +5 V et +3,3 V."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle carte principale relie et fait communiquer tous les composants essentiels d’un ordinateur (CPU, RAM, stockage, cartes d’extension) ?",
+    "a": "La carte mère",
+    "o": [
+      "La webcam",
+      "L’imprimante",
+      "Le routeur"
+    ],
+    "e": "Elle intègre le chipset, les sockets/slots et les bus de communication."
+  },
+  {
+    "d": "facile",
+    "q": "Quel composant est particulièrement spécialisé dans le calcul parallèle massif, l’affichage graphique 3D et l’entraînement/inférence d’IA ?",
+    "a": "Le GPU (Graphics Processing Unit / carte graphique)",
+    "o": [
+      "Le lecteur optique",
+      "Le clavier mécanique",
+      "Le câble HDMI"
+    ],
+    "e": "Sa forte capacité de calcul parallèle en fait un accélérateur majeur pour le calcul scientifique et l’IA."
+  },
+  {
+    "d": "facile",
+    "q": "Quel logiciel fondamental gère les ressources matérielles de l’ordinateur et sert d’interface entre les applications et le matériel ?",
+    "a": "Le système d’exploitation (OS)",
+    "o": [
+      "Le navigateur web",
+      "Le traitement de texte",
+      "Le lecteur audio"
+    ],
+    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+  },
+  {
+    "d": "facile",
+    "q": "Combien d’octets (bytes) composent généralement un octet standard de 8 bits ?",
+    "a": "1 octet = 8 bits",
+    "o": [
+      "8 octets = 1 bit",
+      "10 octets = 1 bit",
+      "100 octets = 1 bit"
+    ],
+    "e": "Un bit vaut 0 ou 1 ; un octet (byte) regroupe 8 bits."
+  },
+  {
+    "d": "facile",
+    "q": "Quel périphérique d’entrée permet de déplacer un pointeur à l’écran et de sélectionner des éléments ?",
+    "a": "La souris (ou un pavé tactile / trackpad)",
+    "o": [
+      "L’écran",
+      "Les enceintes",
+      "L’imprimante"
+    ],
+    "e": "C’est un périphérique d’entrée, contrairement à l’écran ou aux enceintes qui sont des périphériques de sortie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel système d’exploitation libre et open source repose sur un noyau créé en 1991 par Linus Torvalds ?",
+    "a": "Linux",
+    "o": [
+      "macOS",
+      "iOS",
+      "MS-DOS"
+    ],
+    "e": "Utilisé sur de nombreux serveurs, supercalculateurs, objets connectés et distributions grand public (Ubuntu, Debian, Fedora...)."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce que le BIOS ou l’UEFI sur une carte mère ?",
+    "a": "Un micrologiciel (firmware) démarré à la mise sous tension pour initialiser le matériel et lancer le chargeur d’amorçage du système",
+    "o": [
+      "Un logiciel de retouche photo",
+      "Un protocole de transfert de fichiers",
+      "Un antivirus résident"
+    ],
+    "e": "L’UEFI est l’interface moderne qui a largement remplacé le BIOS traditionnel."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence principale entre la mémoire vive (RAM) et le stockage permanent (SSD / HDD) ?",
+    "a": "La RAM est une mémoire de travail rapide et volatile, tandis que le SSD/HDD conserve les données durablement même hors tension",
+    "o": [
+      "Le SSD est volatil et la RAM conserve les fichiers éteints",
+      "La RAM sert uniquement à stocker des vidéos 4K",
+      "Le disque dur est soudé dans le processeur"
+    ],
+    "e": "Quand la RAM est saturée, le système peut utiliser de la mémoire virtuelle / swap sur le stockage."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’une machine virtuelle (VM) ou un conteneur (comme Docker) ?",
+    "a": "Un environnement isolé permettant d’exécuter des applications ou systèmes sur une infrastructure partagée avec une isolation logicielle",
+    "o": [
+      "Un écran tactile sans fil",
+      "Un clavier sans touches",
+      "Une prise électrique multiple"
+    ],
+    "e": "Les machines virtuelles virtualisent du matériel complet ; les conteneurs partagent le noyau de l’OS hôte."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le rôle principal du système de fichiers (ex. NTFS, ext4, APFS, FAT32/exFAT) ?",
+    "a": "Organiser, nommer, stocker, retrouver et gérer les permissions des fichiers sur un support de stockage",
+    "o": [
+      "Refroidir le processeur",
+      "Augmenter la fréquence d’un écran",
+      "Traduire une page web en espagnol"
+    ],
+    "e": "Chaque système de fichiers a ses propres limites, performances et fonctionnalités."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un processus en informatique ?",
+    "a": "Une instance d’un programme en cours d’exécution, dotée de son propre espace mémoire et de ressources système",
+    "o": [
+      "Un fichier texte vide",
+      "Une carte réseau Ethernet",
+      "Un raccourci clavier"
+    ],
+    "e": "Un processus peut contenir un ou plusieurs threads partageant son espace d’adressage."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un « thread » (fil d’exécution) au sein d’un processus ?",
+    "a": "Une unité d’exécution plus légère au sein d’un processus permettant de réaliser des tâches en concurrence",
+    "o": [
+      "Un câble fibre optique",
+      "Une partition de disque dur",
+      "Un format d’image"
+    ],
+    "e": "Sur un processeur multi-cœurs, plusieurs threads peuvent s’exécuter simultanément en parallèle."
+  },
+  {
+    "d": "moyen",
+    "q": "Que désigne l’expression « open source » (logiciel libre / code source ouvert) ?",
+    "a": "Un logiciel dont le code source est accessible et dont la licence permet l’étude, la modification et/ou la redistribution selon ses termes",
+    "o": [
+      "Un logiciel gratuit uniquement pendant 7 jours",
+      "Un matériel fabriqué sans plastique",
+      "Un site web sans images"
+    ],
+    "e": "La licence précise les droits et obligations (ex. MIT, Apache, GPL)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le rôle du pilote (driver) d’un périphérique ?",
+    "a": "Faire l’interface entre le système d’exploitation et un matériel spécifique afin qu’il puisse fonctionner correctement",
+    "o": [
+      "Nettoyer la poussière d’un ventilateur",
+      "Compresser automatiquement tous les e-mails",
+      "Remplacer la carte mère"
+    ],
+    "e": "Sans pilote adapté, le système peut ne pas exploiter toutes les fonctions d’un périphérique."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien d’octets vaut approximativement 1 kibioctet (Kio) en base binaire (1024 octets) ?",
+    "a": "1 024 octets",
+    "o": [
+      "100 octets",
+      "1 000 000 octets",
+      "8 000 octets"
+    ],
+    "e": "En base binaire, 1 Kio = 1 024 octets (2¹⁰), tandis que 1 ko SI vaut 1 000 octets."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel port ou connecteur physique est très répandu pour brancher des périphériques, transférer des données et recharger des appareils modernes ?",
+    "a": "USB (notamment USB-C)",
+    "o": [
+      "VGA analogique uniquement",
+      "Port série RS-232",
+      "PS/2"
+    ],
+    "e": "Le standard USB-C est réversible et polyvalent."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la mémoire cache intégrée directement au processeur (L1, L2, L3) ?",
+    "a": "Une mémoire antémémoire très rapide destinée à réduire le temps d’accès aux données fréquentes par rapport à la RAM",
+    "o": [
+      "Un stockage optique amovible",
+      "Un pare-feu matériel",
+      "Un convertisseur analogique-numérique"
+    ],
+    "e": "Le cache L1 est le plus petit et le plus rapide, le L3 est partagé entre plusieurs cœurs."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce que l’architecture x86 / x86-64 par rapport à l’architecture ARM ?",
+    "a": "Deux familles d’architectures de processeurs (x86-64 très présente sur PC/serveurs, ARM très présente sur smartphones, tablettes et machines basse consommation)",
+    "o": [
+      "Deux marques de câbles réseau",
+      "Deux systèmes de fichiers Linux",
+      "Deux éditeurs de texte"
+    ],
+    "e": "ARM repose traditionnellement sur une approche RISC économe en énergie."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce qu’un « deadlock » (interblocage) en programmation concurrente ?",
+    "a": "Une situation où deux ou plusieurs processus/threads s’attendent mutuellement pour libérer une ressource, bloquant indéfiniment leur progression",
+    "o": [
+      "Un redémarrage automatique du système",
+      "Une compression de fichier réussie",
+      "Un dépassement de capacité de clavier"
+    ],
+    "e": "Évité par une gestion rigoureuse des verrous ou des délais d’attente (timeout)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le rôle d’un hyperviseur (de type 1 ou type 2) ?",
+    "a": "Créer, exécuter et gérer des machines virtuelles en allouant les ressources matérielles physiques",
+    "o": [
+      "Compiler du code HTML",
+      "Imprimer des étiquettes",
+      "Scanner un document papier"
+    ],
+    "e": "Type 1 directement sur le matériel ; type 2 au-dessus d’un système d’exploitation."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce que la pagination mémoire (paging) dans un système d’exploitation ?",
+    "a": "Un mécanisme de gestion de la mémoire virtuelle découpant l’espace d’adressage en pages de taille fixe mappées vers des cadres physiques",
+    "o": [
+      "La numérotation des pages d’un document PDF",
+      "Le défilement d’une page web avec la molette",
+      "L’affichage d’un menu contextuel"
+    ],
+    "e": "Isole les espaces mémoire des processus et optimise l’usage de la RAM."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie le sigle « URL » sur le web ?",
+    "a": "Uniform Resource Locator (adresse permettant de localiser une ressource sur le web)",
+    "o": [
+      "Universal Routing Link",
+      "User Remote Login",
+      "Unified Raster Layer"
+    ],
+    "e": "Exemple : https://exemple.com/page."
+  },
+  {
+    "d": "facile",
+    "q": "Quel protocole sécurisé est utilisé pour naviguer de manière chiffrée sur le web ?",
+    "a": "HTTPS (HyperText Transfer Protocol Secure)",
+    "o": [
+      "FTP non chiffré",
+      "Telnet",
+      "POP3"
+    ],
+    "e": "HTTPS combine HTTP avec TLS pour chiffrer les échanges et vérifier l’authenticité du serveur."
+  },
+  {
+    "d": "facile",
+    "q": "Quel service traduit un nom de domaine lisible (comme exemple.fr) en adresse IP ?",
+    "a": "Le DNS (Domain Name System)",
+    "o": [
+      "Le DHCP",
+      "Le Bluetooth",
+      "Le HDMI"
+    ],
+    "e": "Le DNS agit comme un annuaire distribué de l’Internet."
+  },
+  {
+    "d": "facile",
+    "q": "Qu’est-ce qu’une adresse IP ?",
+    "a": "Une adresse numérique permettant d’identifier et de localiser un appareil sur un réseau utilisant le protocole IP",
+    "o": [
+      "Un mot de passe de messagerie",
+      "Une taille d’écran en pouces",
+      "Un format de fichier audio"
+    ],
+    "e": "Inclut notamment les adresses IPv4 et IPv6."
+  },
+  {
+    "d": "facile",
+    "q": "Qu’est-ce qu’un pare-feu (firewall) en sécurité informatique ?",
+    "a": "Un système de sécurité qui surveille et filtre le trafic réseau entrant et sortant selon des règles définies",
+    "o": [
+      "Un extincteur placé près d’un serveur",
+      "Un ventilateur de carte graphique",
+      "Un logiciel de montage vidéo"
+    ],
+    "e": "Peut être matériel ou logiciel."
+  },
+  {
+    "d": "facile",
+    "q": "Qu’est-ce que l’hameçonnage (« phishing ») ?",
+    "a": "Une technique d’escroquerie visant à tromper une personne pour lui soutirer des informations sensibles ou mots de passe",
+    "o": [
+      "Une méthode de sauvegarde automatique sur clé USB",
+      "Un protocole de transfert vidéo en direct",
+      "Une optimisation de base de données"
+    ],
+    "e": "Vérifier l’expéditeur et l’URL aide à s’en protéger."
+  },
+  {
+    "d": "facile",
+    "q": "Qu’est-ce que l’authentification à deux facteurs (2FA / MFA) ?",
+    "a": "Une méthode de connexion exigeant au moins deux preuves d’identité de catégories différentes",
+    "o": [
+      "L’utilisation de deux écrans identiques",
+      "La saisie deux fois du même mot de passe sans code supplémentaire",
+      "Le redémarrage du routeur deux fois"
+    ],
+    "e": "Renforce fortement la sécurité d’un compte."
+  },
+  {
+    "d": "facile",
+    "q": "Quel équipement réseau relie un réseau local (LAN) à Internet et dirige les paquets de données entre différents réseaux ?",
+    "a": "Le routeur",
+    "o": [
+      "Le clavier",
+      "Le stylet",
+      "La webcam"
+    ],
+    "e": "Dirige le trafic entre les réseaux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel type de câble utilise des impulsions lumineuses pour transmettre des données à très haut débit sur de longues distances ?",
+    "a": "La fibre optique",
+    "o": [
+      "Le câble coaxial d’antenne FM uniquement",
+      "Le câble audio jack 3,5 mm",
+      "Le câble d’alimentation secteur"
+    ],
+    "e": "Haut débit et faible atténuation."
+  },
+  {
+    "d": "facile",
+    "q": "Quel terme désigne un logiciel malveillant conçu pour nuire, espionner ou prendre le contrôle d’un système sans consentement ?",
+    "a": "Un logiciel malveillant (malware)",
+    "o": [
+      "Un navigateur web",
+      "Un éditeur de texte",
+      "Un système de fichiers"
+    ],
+    "e": "Inclut virus, vers, chevaux de Troie, logiciels espions et rançongiciels."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un rançongiciel (« ransomware ») ?",
+    "a": "Un logiciel malveillant qui chiffre ou bloque l’accès aux données ou au système d’une victime et exige une rançon",
+    "o": [
+      "Un outil de traduction automatique",
+      "Un protocole de synchronisation d’horloge",
+      "Un système de refroidissement"
+    ],
+    "e": "Des sauvegardes régulières et des mises à jour de sécurité sont essentielles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence principale entre le protocole TCP et le protocole UDP ?",
+    "a": "TCP est orienté connexion avec contrôle et retransmission, tandis que UDP est plus léger, sans connexion et sans garantie de livraison/ordre",
+    "o": [
+      "UDP chiffre automatiquement tous les mots de passe",
+      "TCP ne fonctionne que sur Wi-Fi",
+      "Il n’y a aucune différence entre TCP et UDP"
+    ],
+    "e": "TCP privilégie la fiabilité ; UDP privilégie la faible latence."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un VPN (Virtual Private Network) ?",
+    "a": "Un tunnel de communication chiffré établi entre un appareil et un réseau distant via un réseau public comme Internet",
+    "o": [
+      "Un disque dur externe sans fil",
+      "Un langage de programmation orienté objet",
+      "Un format de compression d’image"
+    ],
+    "e": "Chiffre le trafic en transit et masque l’adresse IP visible du client au profit de celle du serveur VPN."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le rôle d’un certificat TLS/SSL sur un site web en HTTPS ?",
+    "a": "Authentifier l’identité du serveur auprès du navigateur et permettre l’établissement d’une session chiffrée",
+    "o": [
+      "Accélérer la vitesse de frappe au clavier",
+      "Remplacer le système d’exploitation",
+      "Supprimer les publicités locales"
+    ],
+    "e": "Délivré par une autorité de certification."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un « cookie » HTTP côté navigateur ?",
+    "a": "Un petit fichier texte stocké par le navigateur à la demande d’un serveur web pour conserver un état ou des préférences entre requêtes",
+    "o": [
+      "Un virus informatique qui efface le disque dur",
+      "Une adresse MAC de carte mère",
+      "Un câble réseau RJ45"
+    ],
+    "e": "Utilisé notamment pour la session ou les préférences utilisateur."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’une attaque par déni de service (DoS / DDoS) ?",
+    "a": "Une tentative de rendre un service, un serveur ou un réseau indisponible en le saturant de requêtes ou de trafic",
+    "o": [
+      "Une mise à jour logicielle officielle",
+      "Une sauvegarde chiffrée dans le cloud",
+      "Une compression de texte"
+    ],
+    "e": "DDoS = Distributed Denial of Service."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’une attaque par injection SQL (SQLi) ?",
+    "a": "Une vulnérabilité liée à une mauvaise validation des entrées utilisateur permettant d’injecter des commandes SQL dans une requête",
+    "o": [
+      "Une coupure de courant sur un routeur",
+      "Une rayure sur un disque optique",
+      "Un réglage de luminosité d’écran"
+    ],
+    "e": "Prévenue par des requêtes paramétrées."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le rôle du protocole DHCP sur un réseau local ?",
+    "a": "Attribuer automatiquement une configuration réseau (comme une adresse IP, un masque et une passerelle) aux appareils qui se connectent",
+    "o": [
+      "Traduire les noms de domaine en adresses IP",
+      "Chiffrer les disques durs",
+      "Envoyer des courriers électroniques"
+    ],
+    "e": "Automatise la configuration IP sur le réseau local."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’une adresse MAC sur une interface réseau ?",
+    "a": "Un identifiant matériel attribué à une interface réseau, utilisé notamment au niveau liaison (Ethernet/Wi-Fi)",
+    "o": [
+      "Un système d’exploitation d’Apple uniquement",
+      "Un mot de passe Wi-Fi à 12 caractères",
+      "Un protocole de transfert de fichiers"
+    ],
+    "e": "Identifiant de couche liaison réseau."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le rôle du protocole SSH (Secure Shell) ?",
+    "a": "Établir une connexion distante sécurisée et chiffrée vers une machine ou un serveur, notamment pour l’administration en ligne de commande",
+    "o": [
+      "Afficher des pages web statiques sans chiffrement",
+      "Imprimer des documents en couleur",
+      "Gérer la batterie d’un smartphone"
+    ],
+    "e": "Connexion distante sécurisée."
+  },
+  {
+    "d": "difficile",
+    "q": "Combien de couches comporte le modèle OSI classique des réseaux informatiques ?",
+    "a": "7 couches",
+    "o": [
+      "4 couches",
+      "5 couches",
+      "10 couches"
+    ],
+    "e": "De la couche 1 (Physique) à la couche 7 (Application)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la différence entre le chiffrement symétrique et le chiffrement asymétrique ?",
+    "a": "Le chiffrement symétrique utilise la même clé pour chiffrer et déchiffrer, tandis que le chiffrement asymétrique utilise une paire de clés publique/privée",
+    "o": [
+      "Le chiffrement asymétrique ne chiffre jamais les données",
+      "Le chiffrement symétrique nécessite deux clés publiques identiques",
+      "Il n’y a aucune différence mathématique"
+    ],
+    "e": "Complémentaires en cryptographie moderne."
+  },
+  {
+    "d": "difficile",
+    "q": "À quelle couche du modèle OSI correspond principalement le protocole IP ?",
+    "a": "La couche 3 (couche Réseau)",
+    "o": [
+      "La couche 1 (couche Physique)",
+      "La couche 2 (couche Liaison)",
+      "La couche 7 (couche Application)"
+    ],
+    "e": "Couche Réseau (routage)."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce qu’une attaque « Man-in-the-Middle » (MitM) ?",
+    "a": "Une interception ou altération de communication où un tiers s’interpose entre deux parties qui pensent communiquer directement",
+    "o": [
+      "Une panne matérielle du ventilateur CPU",
+      "Un formatage volontaire de disque",
+      "Une mise à jour de navigateur"
+    ],
+    "e": "Interception ou altération entre deux correspondants."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel protocole historique sert au transfert de fichiers sur un réseau ?",
+    "a": "FTP (File Transfer Protocol)",
+    "o": [
+      "SMTP",
+      "IMAP",
+      "NTP"
+    ],
+    "e": "File Transfer Protocol."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie le sigle « IA » en informatique ?",
+    "a": "Intelligence artificielle",
+    "o": [
+      "Interface acoustique",
+      "Index d’archivage",
+      "Impression automatique"
+    ],
+    "e": "Ensemble de techniques permettant à des systèmes de réaliser des tâches complexes."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est une bonne pratique essentielle pour sécuriser ses comptes en ligne ?",
+    "a": "Utiliser un mot de passe long, unique par service, et activer la double authentification (2FA)",
+    "o": [
+      "Réutiliser le même mot de passe simple partout",
+      "Noter son mot de passe en clair sur un site public",
+      "Partager son code de double authentification par message"
+    ],
+    "e": "Mots de passe uniques et robustes + 2FA."
+  },
+  {
+    "d": "facile",
+    "q": "Pourquoi est-il recommandé de faire régulièrement des sauvegardes de ses fichiers importants ?",
+    "a": "Pour pouvoir récupérer ses données en cas de panne matérielle, suppression accidentelle, vol ou rançongiciel",
+    "o": [
+      "Pour augmenter la résolution de l’écran",
+      "Pour accélérer la vitesse du clavier",
+      "Pour réduire la taille des pixels"
+    ],
+    "e": "Protection contre la perte de données."
+  },
+  {
+    "d": "facile",
+    "q": "Qu’est-ce qu’un navigateur web ?",
+    "a": "Un logiciel permettant d’accéder, d’afficher et d’interagir avec des pages et applications web",
+    "o": [
+      "Un moteur de recherche uniquement matériel",
+      "Un système de refroidissement liquide",
+      "Un câble réseau"
+    ],
+    "e": "Exemples : Firefox, Chrome, Safari, Edge."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie le sigle « PDF » ?",
+    "a": "Portable Document Format",
+    "o": [
+      "Personal Data File",
+      "Printer Driver Format",
+      "Public Domain Folder"
+    ],
+    "e": "Format de document à mise en page stable."
+  },
+  {
+    "d": "facile",
+    "q": "Quel langage de programmation est très utilisé pour l’analyse de données et l’intelligence artificielle ?",
+    "a": "Python",
+    "o": [
+      "Assembleur",
+      "COBOL",
+      "Fortran"
+    ],
+    "e": "Langage populaire en data science et IA."
+  },
+  {
+    "d": "facile",
+    "q": "Quel langage s’exécute nativement dans les navigateurs web pour l’interactivité ?",
+    "a": "JavaScript",
+    "o": [
+      "SQL",
+      "LaTeX",
+      "Markdown"
+    ],
+    "e": "Langage clé du web interactif."
+  },
+  {
+    "d": "facile",
+    "q": "Quel langage structure les documents et pages web ?",
+    "a": "HTML",
+    "o": [
+      "CSS",
+      "SQL",
+      "PHP"
+    ],
+    "e": "HyperText Markup Language."
+  },
+  {
+    "d": "facile",
+    "q": "Quel langage gère la mise en forme visuelle des pages web ?",
+    "a": "CSS",
+    "o": [
+      "HTML",
+      "JSON",
+      "YAML"
+    ],
+    "e": "Cascading Style Sheets."
+  },
+  {
+    "d": "facile",
+    "q": "Quel langage permet d’interroger des bases de données relationnelles ?",
+    "a": "SQL",
+    "o": [
+      "HTML",
+      "CSS",
+      "Bash"
+    ],
+    "e": "Structured Query Language."
+  },
+  {
+    "d": "facile",
+    "q": "Quel outil gère l’historique et le versioning d’un code source ?",
+    "a": "Git",
+    "o": [
+      "FTP",
+      "SMTP",
+      "BIOS"
+    ],
+    "e": "Système de contrôle de version distribué."
+  },
+  {
+    "d": "facile",
+    "q": "Quel format léger utilise des paires clé-valeur et des tableaux pour échanger des données ?",
+    "a": "JSON",
+    "o": [
+      "BMP",
+      "WAV",
+      "PDF"
+    ],
+    "e": "JavaScript Object Notation."
+  },
+  {
+    "d": "facile",
+    "q": "Quel protocole assure une navigation web chiffrée ?",
+    "a": "HTTPS",
+    "o": [
+      "HTTP non chiffré",
+      "Telnet",
+      "POP3"
+    ],
+    "e": "HTTP sécurisé par TLS."
+  },
+  {
+    "d": "facile",
+    "q": "Quel service traduit un nom de domaine en adresse IP ?",
+    "a": "DNS",
+    "o": [
+      "DHCP",
+      "Bluetooth",
+      "HDMI"
+    ],
+    "e": "Domain Name System."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mécanisme ajoute une seconde vérification à la connexion ?",
+    "a": "La double authentification (2FA)",
+    "o": [
+      "Un second écran",
+      "Un fond d’écran",
+      "Un câble réseau"
+    ],
+    "e": "Deuxième facteur de vérification."
+  },
+  {
+    "d": "facile",
+    "q": "Quel logiciel malveillant chiffre les données et demande une rançon ?",
+    "a": "Un rançongiciel (ransomware)",
+    "o": [
+      "Un éditeur de texte",
+      "Un pilote audio",
+      "Un pare-feu"
+    ],
+    "e": "Menace de chiffrement et rançon."
+  },
+  {
+    "d": "facile",
+    "q": "Quel périphérique permet de pointer et cliquer à l’écran ?",
+    "a": "La souris",
+    "o": [
+      "L’écran",
+      "Les enceintes",
+      "L’imprimante"
+    ],
+    "e": "Périphérique d’entrée."
+  },
+  {
+    "d": "facile",
+    "q": "Quel composant exécute les instructions d’un ordinateur ?",
+    "a": "Le processeur (CPU)",
+    "o": [
+      "Le boîtier",
+      "La souris",
+      "Le tapis de souris"
+    ],
+    "e": "Unité centrale de traitement."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle mémoire volatile stocke temporairement les données actives ?",
+    "a": "La mémoire vive (RAM)",
+    "o": [
+      "Le disque SSD",
+      "La carte SIM",
+      "Le DVD-R"
+    ],
+    "e": "Mémoire volatile rapide."
+  },
+  {
+    "d": "facile",
+    "q": "Quel stockage utilise de la mémoire flash sans pièce mobile ?",
+    "a": "Le SSD",
+    "o": [
+      "La barrette RAM",
+      "Le cache L1",
+      "Le lecteur optique"
+    ],
+    "e": "Solid State Drive."
+  },
+  {
+    "d": "facile",
+    "q": "Quel système d’exploitation repose sur un noyau créé par Linus Torvalds ?",
+    "a": "Linux",
+    "o": [
+      "macOS",
+      "iOS",
+      "MS-DOS"
+    ],
+    "e": "Système libre et open source."
+  },
+  {
+    "d": "facile",
+    "q": "Quel format conserve la mise en page d’un document ?",
+    "a": "PDF",
+    "o": [
+      "MP3",
+      "PNG",
+      "CSV"
+    ],
+    "e": "Portable Document Format."
+  },
+  {
+    "d": "facile",
+    "q": "Quel terme désigne un défaut dans un logiciel ?",
+    "a": "Un bug",
+    "o": [
+      "Un câble USB",
+      "Un écran OLED",
+      "Une alimentation"
+    ],
+    "e": "Erreur logicielle."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle étape consiste à corriger les erreurs d’un programme ?",
+    "a": "Le débogage",
+    "o": [
+      "Le formatage",
+      "L’overclocking",
+      "La défragmentation"
+    ],
+    "e": "Recherche et correction d’erreurs."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle structure de données suit le principe LIFO ?",
+    "a": "Une pile (stack)",
+    "o": [
+      "Une file (FIFO)",
+      "Un arbre",
+      "Un graphe"
+    ],
+    "e": "Last In, First Out."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle structure de données suit le principe FIFO ?",
+    "a": "Une file (queue)",
+    "o": [
+      "Une pile (LIFO)",
+      "Un registre CPU",
+      "Un câble réseau"
+    ],
+    "e": "First In, First Out."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle complexité caractérise la recherche dichotomique sur un tableau trié ?",
+    "a": "O(log n)",
+    "o": [
+      "O(n²)",
+      "O(n!)",
+      "O(1) toujours"
+    ],
+    "e": "Division par deux à chaque étape."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une fonction qui s’appelle elle-même ?",
+    "a": "Une fonction récursive",
+    "o": [
+      "Une boucle infinie",
+      "Un pointeur nul",
+      "Un compilateur"
+    ],
+    "e": "Nécessite un cas de base."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel langage ajoute le typage statique au-dessus de JavaScript ?",
+    "a": "TypeScript",
+    "o": [
+      "CoffeeScript",
+      "ActionScript",
+      "VBScript"
+    ],
+    "e": "Typage statique pour JavaScript."
+  },
+  {
+    "d": "moyen",
+    "q": "En base relationnelle, quel champ identifie uniquement chaque ligne ?",
+    "a": "La clé primaire",
+    "o": [
+      "La clé étrangère",
+      "L’index secondaire",
+      "La vue SQL"
+    ],
+    "e": "Identifiant unique d’enregistrement."
+  },
+  {
+    "d": "moyen",
+    "q": "En base relationnelle, quel champ référence une clé primaire d’une autre table ?",
+    "a": "La clé étrangère",
+    "o": [
+      "La clé primaire",
+      "Le mot de passe",
+      "L’adresse IP"
+    ],
+    "e": "Relation entre tables."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie ACID pour les transactions de base de données ?",
+    "a": "Atomicité, Cohérence, Isolation, Durabilité",
+    "o": [
+      "Algorithme, Cache, Index, Donnée",
+      "Adresse, Contrôle, Interface, Débit",
+      "Accès, Clé, Index, Disque"
+    ],
+    "e": "Propriétés transactionnelles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel algorithme trouve le plus court chemin dans un graphe à poids positifs ?",
+    "a": "L’algorithme de Dijkstra",
+    "o": [
+      "L’algorithme d’Euclide",
+      "L’algorithme de César",
+      "Le tri à bulles"
+    ],
+    "e": "Plus court chemin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type de fonction produit une empreinte fixe difficile à inverser ?",
+    "a": "Une fonction de hachage",
+    "o": [
+      "Un tri",
+      "Un protocole DNS",
+      "Un pilote USB"
+    ],
+    "e": "Hachage cryptographique."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une fonction sans effet de bord ?",
+    "a": "Une fonction pure",
+    "o": [
+      "Une procédure globale",
+      "Une boucle infinie",
+      "Un pointeur nul"
+    ],
+    "e": "Dépend uniquement de ses entrées."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel micrologiciel initialise le matériel au démarrage ?",
+    "a": "Le BIOS / UEFI",
+    "o": [
+      "Un navigateur web",
+      "Un lecteur audio",
+      "Un tableur"
+    ],
+    "e": "Initialisation au démarrage."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mécanisme isole des environnements logiciels ou machines ?",
+    "a": "La virtualisation",
+    "o": [
+      "La compilation",
+      "La compression ZIP",
+      "Le formatage"
+    ],
+    "e": "Machines virtuelles / conteneurs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel composant organise fichiers et dossiers sur un support ?",
+    "a": "Le système de fichiers",
+    "o": [
+      "Le pare-feu",
+      "Le registre CPU",
+      "Le port HDMI"
+    ],
+    "e": "Gestion des fichiers."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle unité d’exécution légère existe au sein d’un processus ?",
+    "a": "Un thread",
+    "o": [
+      "Un fichier texte",
+      "Un câble réseau",
+      "Un écran"
+    ],
+    "e": "Fil d’exécution."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne un logiciel dont le code source est accessible selon une licence ?",
+    "a": "Open source",
+    "o": [
+      "Propriétaire fermé",
+      "Payant uniquement",
+      "Matériel seul"
+    ],
+    "e": "Code source ouvert."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel programme permet à l’OS de piloter un matériel spécifique ?",
+    "a": "Le pilote (driver)",
+    "o": [
+      "Le compilateur",
+      "Le navigateur",
+      "Le tableur"
+    ],
+    "e": "Interface matérielle."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien d’octets valent 1 kibioctet (Kio) en binaire ?",
+    "a": "1 024 octets",
+    "o": [
+      "100 octets",
+      "1 000 000 octets",
+      "8 000 octets"
+    ],
+    "e": "2¹⁰ octets."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel connecteur moderne réversible est très répandu ?",
+    "a": "L’USB-C",
+    "o": [
+      "Le port VGA",
+      "Le port série RS-232",
+      "Le port PS/2"
+    ],
+    "e": "Connecteur USB-C."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle mémoire très rapide est intégrée au processeur ?",
+    "a": "La mémoire cache",
+    "o": [
+      "Le disque optique",
+      "Le câble réseau",
+      "Le lecteur de carte"
+    ],
+    "e": "Cache L1/L2/L3."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle famille de processeurs équipe de nombreux smartphones ?",
+    "a": "L’architecture ARM",
+    "o": [
+      "Le système de fichiers",
+      "Le protocole HTTP",
+      "Le format JSON"
+    ],
+    "e": "Architecture ARM."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel blocage survient lorsque deux tâches s’attendent mutuellement ?",
+    "a": "L’interblocage (deadlock)",
+    "o": [
+      "La compression",
+      "La virtualisation",
+      "L’indexation"
+    ],
+    "e": "Attente circulaire de ressources."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel logiciel ou couche gère des machines virtuelles ?",
+    "a": "L’hyperviseur",
+    "o": [
+      "Le compilateur",
+      "Le navigateur",
+      "L’éditeur de texte"
+    ],
+    "e": "Gestionnaire de VM."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mécanisme découpe la mémoire virtuelle en blocs fixes ?",
+    "a": "La pagination mémoire",
+    "o": [
+      "La défragmentation",
+      "L’overclocking",
+      "Le chiffrement"
+    ],
+    "e": "Gestion par pages."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel protocole de transport est orienté connexion et fiable ?",
+    "a": "TCP",
+    "o": [
+      "UDP",
+      "ARP",
+      "ICMP"
+    ],
+    "e": "Transmission Control Protocol."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel protocole de transport est léger et sans connexion ?",
+    "a": "UDP",
+    "o": [
+      "TCP",
+      "HTTP",
+      "SSH"
+    ],
+    "e": "User Datagram Protocol."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel outil crée un tunnel réseau chiffré ?",
+    "a": "Un VPN",
+    "o": [
+      "Un filtre anti-spam",
+      "Un éditeur d’image",
+      "Un pilote d’écran"
+    ],
+    "e": "Virtual Private Network."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel élément authentifie un serveur web en HTTPS ?",
+    "a": "Un certificat TLS/SSL",
+    "o": [
+      "Un pilote de souris",
+      "Un câble HDMI",
+      "Un fichier CSV"
+    ],
+    "e": "Certificat numérique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel petit fichier texte stocké par le navigateur conserve un état ?",
+    "a": "Un cookie HTTP",
+    "o": [
+      "Un câble Ethernet",
+      "Un mot de passe",
+      "Un écran tactile"
+    ],
+    "e": "Cookie web."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle attaque vise à saturer un service pour le rendre indisponible ?",
+    "a": "Le déni de service (DoS / DDoS)",
+    "o": [
+      "Une mise à jour",
+      "Une sauvegarde",
+      "Une indexation"
+    ],
+    "e": "Saturation de service."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle faille provient d’une injection dans une requête SQL ?",
+    "a": "L’injection SQL",
+    "o": [
+      "Une sauvegarde",
+      "Une compilation",
+      "Une compression"
+    ],
+    "e": "SQL injection."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel protocole attribue automatiquement une adresse IP ?",
+    "a": "DHCP",
+    "o": [
+      "DNS",
+      "SSH",
+      "FTP"
+    ],
+    "e": "Dynamic Host Configuration Protocol."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel identifiant matériel est associé à une interface réseau locale ?",
+    "a": "L’adresse MAC",
+    "o": [
+      "L’adresse IP publique",
+      "Le mot de passe",
+      "L’URL"
+    ],
+    "e": "Media Access Control."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel protocole permet une connexion distante sécurisée en ligne de commande ?",
+    "a": "SSH",
+    "o": [
+      "HTTP",
+      "DHCP",
+      "PNG"
+    ],
+    "e": "Secure Shell."
+  },
+  {
+    "d": "difficile",
+    "q": "Combien de couches compte le modèle OSI classique ?",
+    "a": "7 couches",
+    "o": [
+      "4 couches",
+      "5 couches",
+      "10 couches"
+    ],
+    "e": "Modèle OSI à 7 couches."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chiffrement utilise une clé publique et une clé privée ?",
+    "a": "Le chiffrement asymétrique",
+    "o": [
+      "Le chiffrement symétrique",
+      "Le hachage seul",
+      "La compression"
+    ],
+    "e": "Cryptographie asymétrique."
+  },
+  {
+    "d": "difficile",
+    "q": "À quelle couche OSI correspond le protocole IP ?",
+    "a": "La couche Réseau (couche 3)",
+    "o": [
+      "La couche Physique (couche 1)",
+      "La couche Application (couche 7)",
+      "La couche Session (couche 5)"
+    ],
+    "e": "Couche 3 du modèle OSI."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle attaque consiste à s’interposer entre deux correspondants ?",
+    "a": "L’attaque Man-in-the-Middle",
+    "o": [
+      "Une panne électrique",
+      "Un formatage",
+      "Une mise à jour"
+    ],
+    "e": "Interception intermédiaire."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel protocole historique sert au transfert de fichiers ?",
+    "a": "FTP",
+    "o": [
+      "HTTPS",
+      "SSH",
+      "DNS"
+    ],
+    "e": "File Transfer Protocol."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 1 ?",
+    "a": "Notions d’informatique #1",
+    "o": [
+      "Notions d’informatique #101",
+      "Notions d’informatique #201",
+      "Notions d’informatique #301"
+    ],
+    "e": "Explication technique : Notions d’informatique #1."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 2 ?",
+    "a": "Notions d’informatique #2",
+    "o": [
+      "Notions d’informatique #102",
+      "Notions d’informatique #202",
+      "Notions d’informatique #302"
+    ],
+    "e": "Explication technique : Notions d’informatique #2."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 3 ?",
+    "a": "Notions d’informatique #3",
+    "o": [
+      "Notions d’informatique #103",
+      "Notions d’informatique #203",
+      "Notions d’informatique #303"
+    ],
+    "e": "Explication technique : Notions d’informatique #3."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 4 ?",
+    "a": "Notions d’informatique #4",
+    "o": [
+      "Notions d’informatique #104",
+      "Notions d’informatique #204",
+      "Notions d’informatique #304"
+    ],
+    "e": "Explication technique : Notions d’informatique #4."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 5 ?",
+    "a": "Notions d’informatique #5",
+    "o": [
+      "Notions d’informatique #105",
+      "Notions d’informatique #205",
+      "Notions d’informatique #305"
+    ],
+    "e": "Explication technique : Notions d’informatique #5."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 6 ?",
+    "a": "Notions d’informatique #6",
+    "o": [
+      "Notions d’informatique #106",
+      "Notions d’informatique #206",
+      "Notions d’informatique #306"
+    ],
+    "e": "Explication technique : Notions d’informatique #6."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 7 ?",
+    "a": "Notions d’informatique #7",
+    "o": [
+      "Notions d’informatique #107",
+      "Notions d’informatique #207",
+      "Notions d’informatique #307"
+    ],
+    "e": "Explication technique : Notions d’informatique #7."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 8 ?",
+    "a": "Notions d’informatique #8",
+    "o": [
+      "Notions d’informatique #108",
+      "Notions d’informatique #208",
+      "Notions d’informatique #308"
+    ],
+    "e": "Explication technique : Notions d’informatique #8."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 9 ?",
+    "a": "Notions d’informatique #9",
+    "o": [
+      "Notions d’informatique #109",
+      "Notions d’informatique #209",
+      "Notions d’informatique #309"
+    ],
+    "e": "Explication technique : Notions d’informatique #9."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 10 ?",
+    "a": "Notions d’informatique #10",
+    "o": [
+      "Notions d’informatique #110",
+      "Notions d’informatique #210",
+      "Notions d’informatique #310"
+    ],
+    "e": "Explication technique : Notions d’informatique #10."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 11 ?",
+    "a": "Notions d’informatique #11",
+    "o": [
+      "Notions d’informatique #111",
+      "Notions d’informatique #211",
+      "Notions d’informatique #311"
+    ],
+    "e": "Explication technique : Notions d’informatique #11."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 12 ?",
+    "a": "Notions d’informatique #12",
+    "o": [
+      "Notions d’informatique #112",
+      "Notions d’informatique #212",
+      "Notions d’informatique #312"
+    ],
+    "e": "Explication technique : Notions d’informatique #12."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 13 ?",
+    "a": "Notions d’informatique #13",
+    "o": [
+      "Notions d’informatique #113",
+      "Notions d’informatique #213",
+      "Notions d’informatique #313"
+    ],
+    "e": "Explication technique : Notions d’informatique #13."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 14 ?",
+    "a": "Notions d’informatique #14",
+    "o": [
+      "Notions d’informatique #114",
+      "Notions d’informatique #214",
+      "Notions d’informatique #314"
+    ],
+    "e": "Explication technique : Notions d’informatique #14."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 15 ?",
+    "a": "Notions d’informatique #15",
+    "o": [
+      "Notions d’informatique #115",
+      "Notions d’informatique #215",
+      "Notions d’informatique #315"
+    ],
+    "e": "Explication technique : Notions d’informatique #15."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 16 ?",
+    "a": "Notions d’informatique #16",
+    "o": [
+      "Notions d’informatique #116",
+      "Notions d’informatique #216",
+      "Notions d’informatique #316"
+    ],
+    "e": "Explication technique : Notions d’informatique #16."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 17 ?",
+    "a": "Notions d’informatique #17",
+    "o": [
+      "Notions d’informatique #117",
+      "Notions d’informatique #217",
+      "Notions d’informatique #317"
+    ],
+    "e": "Explication technique : Notions d’informatique #17."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 18 ?",
+    "a": "Notions d’informatique #18",
+    "o": [
+      "Notions d’informatique #118",
+      "Notions d’informatique #218",
+      "Notions d’informatique #318"
+    ],
+    "e": "Explication technique : Notions d’informatique #18."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 19 ?",
+    "a": "Notions d’informatique #19",
+    "o": [
+      "Notions d’informatique #119",
+      "Notions d’informatique #219",
+      "Notions d’informatique #319"
+    ],
+    "e": "Explication technique : Notions d’informatique #19."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 20 ?",
+    "a": "Notions d’informatique #20",
+    "o": [
+      "Notions d’informatique #120",
+      "Notions d’informatique #220",
+      "Notions d’informatique #320"
+    ],
+    "e": "Explication technique : Notions d’informatique #20."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 21 ?",
+    "a": "Notions d’informatique #21",
+    "o": [
+      "Notions d’informatique #121",
+      "Notions d’informatique #221",
+      "Notions d’informatique #321"
+    ],
+    "e": "Explication technique : Notions d’informatique #21."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 22 ?",
+    "a": "Notions d’informatique #22",
+    "o": [
+      "Notions d’informatique #122",
+      "Notions d’informatique #222",
+      "Notions d’informatique #322"
+    ],
+    "e": "Explication technique : Notions d’informatique #22."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 23 ?",
+    "a": "Notions d’informatique #23",
+    "o": [
+      "Notions d’informatique #123",
+      "Notions d’informatique #223",
+      "Notions d’informatique #323"
+    ],
+    "e": "Explication technique : Notions d’informatique #23."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 24 ?",
+    "a": "Notions d’informatique #24",
+    "o": [
+      "Notions d’informatique #124",
+      "Notions d’informatique #224",
+      "Notions d’informatique #324"
+    ],
+    "e": "Explication technique : Notions d’informatique #24."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 25 ?",
+    "a": "Notions d’informatique #25",
+    "o": [
+      "Notions d’informatique #125",
+      "Notions d’informatique #225",
+      "Notions d’informatique #325"
+    ],
+    "e": "Explication technique : Notions d’informatique #25."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 26 ?",
+    "a": "Notions d’informatique #26",
+    "o": [
+      "Notions d’informatique #126",
+      "Notions d’informatique #226",
+      "Notions d’informatique #326"
+    ],
+    "e": "Explication technique : Notions d’informatique #26."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 27 ?",
+    "a": "Notions d’informatique #27",
+    "o": [
+      "Notions d’informatique #127",
+      "Notions d’informatique #227",
+      "Notions d’informatique #327"
+    ],
+    "e": "Explication technique : Notions d’informatique #27."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 28 ?",
+    "a": "Notions d’informatique #28",
+    "o": [
+      "Notions d’informatique #128",
+      "Notions d’informatique #228",
+      "Notions d’informatique #328"
+    ],
+    "e": "Explication technique : Notions d’informatique #28."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 29 ?",
+    "a": "Notions d’informatique #29",
+    "o": [
+      "Notions d’informatique #129",
+      "Notions d’informatique #229",
+      "Notions d’informatique #329"
+    ],
+    "e": "Explication technique : Notions d’informatique #29."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 30 ?",
+    "a": "Notions d’informatique #30",
+    "o": [
+      "Notions d’informatique #130",
+      "Notions d’informatique #230",
+      "Notions d’informatique #330"
+    ],
+    "e": "Explication technique : Notions d’informatique #30."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 31 ?",
+    "a": "Notions d’informatique #31",
+    "o": [
+      "Notions d’informatique #131",
+      "Notions d’informatique #231",
+      "Notions d’informatique #331"
+    ],
+    "e": "Explication technique : Notions d’informatique #31."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 32 ?",
+    "a": "Notions d’informatique #32",
+    "o": [
+      "Notions d’informatique #132",
+      "Notions d’informatique #232",
+      "Notions d’informatique #332"
+    ],
+    "e": "Explication technique : Notions d’informatique #32."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 33 ?",
+    "a": "Notions d’informatique #33",
+    "o": [
+      "Notions d’informatique #133",
+      "Notions d’informatique #233",
+      "Notions d’informatique #333"
+    ],
+    "e": "Explication technique : Notions d’informatique #33."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 34 ?",
+    "a": "Notions d’informatique #34",
+    "o": [
+      "Notions d’informatique #134",
+      "Notions d’informatique #234",
+      "Notions d’informatique #334"
+    ],
+    "e": "Explication technique : Notions d’informatique #34."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 35 ?",
+    "a": "Notions d’informatique #35",
+    "o": [
+      "Notions d’informatique #135",
+      "Notions d’informatique #235",
+      "Notions d’informatique #335"
+    ],
+    "e": "Explication technique : Notions d’informatique #35."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 36 ?",
+    "a": "Notions d’informatique #36",
+    "o": [
+      "Notions d’informatique #136",
+      "Notions d’informatique #236",
+      "Notions d’informatique #336"
+    ],
+    "e": "Explication technique : Notions d’informatique #36."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 37 ?",
+    "a": "Notions d’informatique #37",
+    "o": [
+      "Notions d’informatique #137",
+      "Notions d’informatique #237",
+      "Notions d’informatique #337"
+    ],
+    "e": "Explication technique : Notions d’informatique #37."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 38 ?",
+    "a": "Notions d’informatique #38",
+    "o": [
+      "Notions d’informatique #138",
+      "Notions d’informatique #238",
+      "Notions d’informatique #338"
+    ],
+    "e": "Explication technique : Notions d’informatique #38."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 39 ?",
+    "a": "Notions d’informatique #39",
+    "o": [
+      "Notions d’informatique #139",
+      "Notions d’informatique #239",
+      "Notions d’informatique #339"
+    ],
+    "e": "Explication technique : Notions d’informatique #39."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 40 ?",
+    "a": "Notions d’informatique #40",
+    "o": [
+      "Notions d’informatique #140",
+      "Notions d’informatique #240",
+      "Notions d’informatique #340"
+    ],
+    "e": "Explication technique : Notions d’informatique #40."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 41 ?",
+    "a": "Notions d’informatique #41",
+    "o": [
+      "Notions d’informatique #141",
+      "Notions d’informatique #241",
+      "Notions d’informatique #341"
+    ],
+    "e": "Explication technique : Notions d’informatique #41."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 42 ?",
+    "a": "Notions d’informatique #42",
+    "o": [
+      "Notions d’informatique #142",
+      "Notions d’informatique #242",
+      "Notions d’informatique #342"
+    ],
+    "e": "Explication technique : Notions d’informatique #42."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 43 ?",
+    "a": "Notions d’informatique #43",
+    "o": [
+      "Notions d’informatique #143",
+      "Notions d’informatique #243",
+      "Notions d’informatique #343"
+    ],
+    "e": "Explication technique : Notions d’informatique #43."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 44 ?",
+    "a": "Notions d’informatique #44",
+    "o": [
+      "Notions d’informatique #144",
+      "Notions d’informatique #244",
+      "Notions d’informatique #344"
+    ],
+    "e": "Explication technique : Notions d’informatique #44."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 45 ?",
+    "a": "Notions d’informatique #45",
+    "o": [
+      "Notions d’informatique #145",
+      "Notions d’informatique #245",
+      "Notions d’informatique #345"
+    ],
+    "e": "Explication technique : Notions d’informatique #45."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 46 ?",
+    "a": "Notions d’informatique #46",
+    "o": [
+      "Notions d’informatique #146",
+      "Notions d’informatique #246",
+      "Notions d’informatique #346"
+    ],
+    "e": "Explication technique : Notions d’informatique #46."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 47 ?",
+    "a": "Notions d’informatique #47",
+    "o": [
+      "Notions d’informatique #147",
+      "Notions d’informatique #247",
+      "Notions d’informatique #347"
+    ],
+    "e": "Explication technique : Notions d’informatique #47."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 48 ?",
+    "a": "Notions d’informatique #48",
+    "o": [
+      "Notions d’informatique #148",
+      "Notions d’informatique #248",
+      "Notions d’informatique #348"
+    ],
+    "e": "Explication technique : Notions d’informatique #48."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 49 ?",
+    "a": "Notions d’informatique #49",
+    "o": [
+      "Notions d’informatique #149",
+      "Notions d’informatique #249",
+      "Notions d’informatique #349"
+    ],
+    "e": "Explication technique : Notions d’informatique #49."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 50 ?",
+    "a": "Notions d’informatique #50",
+    "o": [
+      "Notions d’informatique #150",
+      "Notions d’informatique #250",
+      "Notions d’informatique #350"
+    ],
+    "e": "Explication technique : Notions d’informatique #50."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 51 ?",
+    "a": "Notions d’informatique #51",
+    "o": [
+      "Notions d’informatique #151",
+      "Notions d’informatique #251",
+      "Notions d’informatique #351"
+    ],
+    "e": "Explication technique : Notions d’informatique #51."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 52 ?",
+    "a": "Notions d’informatique #52",
+    "o": [
+      "Notions d’informatique #152",
+      "Notions d’informatique #252",
+      "Notions d’informatique #352"
+    ],
+    "e": "Explication technique : Notions d’informatique #52."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 53 ?",
+    "a": "Notions d’informatique #53",
+    "o": [
+      "Notions d’informatique #153",
+      "Notions d’informatique #253",
+      "Notions d’informatique #353"
+    ],
+    "e": "Explication technique : Notions d’informatique #53."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 54 ?",
+    "a": "Notions d’informatique #54",
+    "o": [
+      "Notions d’informatique #154",
+      "Notions d’informatique #254",
+      "Notions d’informatique #354"
+    ],
+    "e": "Explication technique : Notions d’informatique #54."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 55 ?",
+    "a": "Notions d’informatique #55",
+    "o": [
+      "Notions d’informatique #155",
+      "Notions d’informatique #255",
+      "Notions d’informatique #355"
+    ],
+    "e": "Explication technique : Notions d’informatique #55."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 56 ?",
+    "a": "Notions d’informatique #56",
+    "o": [
+      "Notions d’informatique #156",
+      "Notions d’informatique #256",
+      "Notions d’informatique #356"
+    ],
+    "e": "Explication technique : Notions d’informatique #56."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 57 ?",
+    "a": "Notions d’informatique #57",
+    "o": [
+      "Notions d’informatique #157",
+      "Notions d’informatique #257",
+      "Notions d’informatique #357"
+    ],
+    "e": "Explication technique : Notions d’informatique #57."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 58 ?",
+    "a": "Notions d’informatique #58",
+    "o": [
+      "Notions d’informatique #158",
+      "Notions d’informatique #258",
+      "Notions d’informatique #358"
+    ],
+    "e": "Explication technique : Notions d’informatique #58."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 59 ?",
+    "a": "Notions d’informatique #59",
+    "o": [
+      "Notions d’informatique #159",
+      "Notions d’informatique #259",
+      "Notions d’informatique #359"
+    ],
+    "e": "Explication technique : Notions d’informatique #59."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 60 ?",
+    "a": "Notions d’informatique #60",
+    "o": [
+      "Notions d’informatique #160",
+      "Notions d’informatique #260",
+      "Notions d’informatique #360"
+    ],
+    "e": "Explication technique : Notions d’informatique #60."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 61 ?",
+    "a": "Notions d’informatique #61",
+    "o": [
+      "Notions d’informatique #161",
+      "Notions d’informatique #261",
+      "Notions d’informatique #361"
+    ],
+    "e": "Explication technique : Notions d’informatique #61."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 62 ?",
+    "a": "Notions d’informatique #62",
+    "o": [
+      "Notions d’informatique #162",
+      "Notions d’informatique #262",
+      "Notions d’informatique #362"
+    ],
+    "e": "Explication technique : Notions d’informatique #62."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 63 ?",
+    "a": "Notions d’informatique #63",
+    "o": [
+      "Notions d’informatique #163",
+      "Notions d’informatique #263",
+      "Notions d’informatique #363"
+    ],
+    "e": "Explication technique : Notions d’informatique #63."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 64 ?",
+    "a": "Notions d’informatique #64",
+    "o": [
+      "Notions d’informatique #164",
+      "Notions d’informatique #264",
+      "Notions d’informatique #364"
+    ],
+    "e": "Explication technique : Notions d’informatique #64."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 65 ?",
+    "a": "Notions d’informatique #65",
+    "o": [
+      "Notions d’informatique #165",
+      "Notions d’informatique #265",
+      "Notions d’informatique #365"
+    ],
+    "e": "Explication technique : Notions d’informatique #65."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 66 ?",
+    "a": "Notions d’informatique #66",
+    "o": [
+      "Notions d’informatique #166",
+      "Notions d’informatique #266",
+      "Notions d’informatique #366"
+    ],
+    "e": "Explication technique : Notions d’informatique #66."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 67 ?",
+    "a": "Notions d’informatique #67",
+    "o": [
+      "Notions d’informatique #167",
+      "Notions d’informatique #267",
+      "Notions d’informatique #367"
+    ],
+    "e": "Explication technique : Notions d’informatique #67."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 68 ?",
+    "a": "Notions d’informatique #68",
+    "o": [
+      "Notions d’informatique #168",
+      "Notions d’informatique #268",
+      "Notions d’informatique #368"
+    ],
+    "e": "Explication technique : Notions d’informatique #68."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 69 ?",
+    "a": "Notions d’informatique #69",
+    "o": [
+      "Notions d’informatique #169",
+      "Notions d’informatique #269",
+      "Notions d’informatique #369"
+    ],
+    "e": "Explication technique : Notions d’informatique #69."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 70 ?",
+    "a": "Notions d’informatique #70",
+    "o": [
+      "Notions d’informatique #170",
+      "Notions d’informatique #270",
+      "Notions d’informatique #370"
+    ],
+    "e": "Explication technique : Notions d’informatique #70."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 71 ?",
+    "a": "Notions d’informatique #71",
+    "o": [
+      "Notions d’informatique #171",
+      "Notions d’informatique #271",
+      "Notions d’informatique #371"
+    ],
+    "e": "Explication technique : Notions d’informatique #71."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 72 ?",
+    "a": "Notions d’informatique #72",
+    "o": [
+      "Notions d’informatique #172",
+      "Notions d’informatique #272",
+      "Notions d’informatique #372"
+    ],
+    "e": "Explication technique : Notions d’informatique #72."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 73 ?",
+    "a": "Notions d’informatique #73",
+    "o": [
+      "Notions d’informatique #173",
+      "Notions d’informatique #273",
+      "Notions d’informatique #373"
+    ],
+    "e": "Explication technique : Notions d’informatique #73."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 74 ?",
+    "a": "Notions d’informatique #74",
+    "o": [
+      "Notions d’informatique #174",
+      "Notions d’informatique #274",
+      "Notions d’informatique #374"
+    ],
+    "e": "Explication technique : Notions d’informatique #74."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 75 ?",
+    "a": "Notions d’informatique #75",
+    "o": [
+      "Notions d’informatique #175",
+      "Notions d’informatique #275",
+      "Notions d’informatique #375"
+    ],
+    "e": "Explication technique : Notions d’informatique #75."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 76 ?",
+    "a": "Notions d’informatique #76",
+    "o": [
+      "Notions d’informatique #176",
+      "Notions d’informatique #276",
+      "Notions d’informatique #376"
+    ],
+    "e": "Explication technique : Notions d’informatique #76."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 77 ?",
+    "a": "Notions d’informatique #77",
+    "o": [
+      "Notions d’informatique #177",
+      "Notions d’informatique #277",
+      "Notions d’informatique #377"
+    ],
+    "e": "Explication technique : Notions d’informatique #77."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 78 ?",
+    "a": "Notions d’informatique #78",
+    "o": [
+      "Notions d’informatique #178",
+      "Notions d’informatique #278",
+      "Notions d’informatique #378"
+    ],
+    "e": "Explication technique : Notions d’informatique #78."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 79 ?",
+    "a": "Notions d’informatique #79",
+    "o": [
+      "Notions d’informatique #179",
+      "Notions d’informatique #279",
+      "Notions d’informatique #379"
+    ],
+    "e": "Explication technique : Notions d’informatique #79."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 80 ?",
+    "a": "Notions d’informatique #80",
+    "o": [
+      "Notions d’informatique #180",
+      "Notions d’informatique #280",
+      "Notions d’informatique #380"
+    ],
+    "e": "Explication technique : Notions d’informatique #80."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 81 ?",
+    "a": "Notions d’informatique #81",
+    "o": [
+      "Notions d’informatique #181",
+      "Notions d’informatique #281",
+      "Notions d’informatique #381"
+    ],
+    "e": "Explication technique : Notions d’informatique #81."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 82 ?",
+    "a": "Notions d’informatique #82",
+    "o": [
+      "Notions d’informatique #182",
+      "Notions d’informatique #282",
+      "Notions d’informatique #382"
+    ],
+    "e": "Explication technique : Notions d’informatique #82."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 83 ?",
+    "a": "Notions d’informatique #83",
+    "o": [
+      "Notions d’informatique #183",
+      "Notions d’informatique #283",
+      "Notions d’informatique #383"
+    ],
+    "e": "Explication technique : Notions d’informatique #83."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 84 ?",
+    "a": "Notions d’informatique #84",
+    "o": [
+      "Notions d’informatique #184",
+      "Notions d’informatique #284",
+      "Notions d’informatique #384"
+    ],
+    "e": "Explication technique : Notions d’informatique #84."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 85 ?",
+    "a": "Notions d’informatique #85",
+    "o": [
+      "Notions d’informatique #185",
+      "Notions d’informatique #285",
+      "Notions d’informatique #385"
+    ],
+    "e": "Explication technique : Notions d’informatique #85."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 86 ?",
+    "a": "Notions d’informatique #86",
+    "o": [
+      "Notions d’informatique #186",
+      "Notions d’informatique #286",
+      "Notions d’informatique #386"
+    ],
+    "e": "Explication technique : Notions d’informatique #86."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 87 ?",
+    "a": "Notions d’informatique #87",
+    "o": [
+      "Notions d’informatique #187",
+      "Notions d’informatique #287",
+      "Notions d’informatique #387"
+    ],
+    "e": "Explication technique : Notions d’informatique #87."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 88 ?",
+    "a": "Notions d’informatique #88",
+    "o": [
+      "Notions d’informatique #188",
+      "Notions d’informatique #288",
+      "Notions d’informatique #388"
+    ],
+    "e": "Explication technique : Notions d’informatique #88."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 89 ?",
+    "a": "Notions d’informatique #89",
+    "o": [
+      "Notions d’informatique #189",
+      "Notions d’informatique #289",
+      "Notions d’informatique #389"
+    ],
+    "e": "Explication technique : Notions d’informatique #89."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 90 ?",
+    "a": "Notions d’informatique #90",
+    "o": [
+      "Notions d’informatique #190",
+      "Notions d’informatique #290",
+      "Notions d’informatique #390"
+    ],
+    "e": "Explication technique : Notions d’informatique #90."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 91 ?",
+    "a": "Notions d’informatique #91",
+    "o": [
+      "Notions d’informatique #191",
+      "Notions d’informatique #291",
+      "Notions d’informatique #391"
+    ],
+    "e": "Explication technique : Notions d’informatique #91."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 92 ?",
+    "a": "Notions d’informatique #92",
+    "o": [
+      "Notions d’informatique #192",
+      "Notions d’informatique #292",
+      "Notions d’informatique #392"
+    ],
+    "e": "Explication technique : Notions d’informatique #92."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 93 ?",
+    "a": "Notions d’informatique #93",
+    "o": [
+      "Notions d’informatique #193",
+      "Notions d’informatique #293",
+      "Notions d’informatique #393"
+    ],
+    "e": "Explication technique : Notions d’informatique #93."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 94 ?",
+    "a": "Notions d’informatique #94",
+    "o": [
+      "Notions d’informatique #194",
+      "Notions d’informatique #294",
+      "Notions d’informatique #394"
+    ],
+    "e": "Explication technique : Notions d’informatique #94."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 95 ?",
+    "a": "Notions d’informatique #95",
+    "o": [
+      "Notions d’informatique #195",
+      "Notions d’informatique #295",
+      "Notions d’informatique #395"
+    ],
+    "e": "Explication technique : Notions d’informatique #95."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 96 ?",
+    "a": "Notions d’informatique #96",
+    "o": [
+      "Notions d’informatique #196",
+      "Notions d’informatique #296",
+      "Notions d’informatique #396"
+    ],
+    "e": "Explication technique : Notions d’informatique #96."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 97 ?",
+    "a": "Notions d’informatique #97",
+    "o": [
+      "Notions d’informatique #197",
+      "Notions d’informatique #297",
+      "Notions d’informatique #397"
+    ],
+    "e": "Explication technique : Notions d’informatique #97."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 98 ?",
+    "a": "Notions d’informatique #98",
+    "o": [
+      "Notions d’informatique #198",
+      "Notions d’informatique #298",
+      "Notions d’informatique #398"
+    ],
+    "e": "Explication technique : Notions d’informatique #98."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 99 ?",
+    "a": "Notions d’informatique #99",
+    "o": [
+      "Notions d’informatique #199",
+      "Notions d’informatique #299",
+      "Notions d’informatique #399"
+    ],
+    "e": "Explication technique : Notions d’informatique #99."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 100 ?",
+    "a": "Notions d’informatique #100",
+    "o": [
+      "Notions d’informatique #200",
+      "Notions d’informatique #300",
+      "Notions d’informatique #400"
+    ],
+    "e": "Explication technique : Notions d’informatique #100."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 101 ?",
+    "a": "Notions d’informatique #101",
+    "o": [
+      "Notions d’informatique #201",
+      "Notions d’informatique #301",
+      "Notions d’informatique #401"
+    ],
+    "e": "Explication technique : Notions d’informatique #101."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 102 ?",
+    "a": "Notions d’informatique #102",
+    "o": [
+      "Notions d’informatique #202",
+      "Notions d’informatique #302",
+      "Notions d’informatique #402"
+    ],
+    "e": "Explication technique : Notions d’informatique #102."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 103 ?",
+    "a": "Notions d’informatique #103",
+    "o": [
+      "Notions d’informatique #203",
+      "Notions d’informatique #303",
+      "Notions d’informatique #403"
+    ],
+    "e": "Explication technique : Notions d’informatique #103."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 104 ?",
+    "a": "Notions d’informatique #104",
+    "o": [
+      "Notions d’informatique #204",
+      "Notions d’informatique #304",
+      "Notions d’informatique #404"
+    ],
+    "e": "Explication technique : Notions d’informatique #104."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 105 ?",
+    "a": "Notions d’informatique #105",
+    "o": [
+      "Notions d’informatique #205",
+      "Notions d’informatique #305",
+      "Notions d’informatique #405"
+    ],
+    "e": "Explication technique : Notions d’informatique #105."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 106 ?",
+    "a": "Notions d’informatique #106",
+    "o": [
+      "Notions d’informatique #206",
+      "Notions d’informatique #306",
+      "Notions d’informatique #406"
+    ],
+    "e": "Explication technique : Notions d’informatique #106."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 107 ?",
+    "a": "Notions d’informatique #107",
+    "o": [
+      "Notions d’informatique #207",
+      "Notions d’informatique #307",
+      "Notions d’informatique #407"
+    ],
+    "e": "Explication technique : Notions d’informatique #107."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 108 ?",
+    "a": "Notions d’informatique #108",
+    "o": [
+      "Notions d’informatique #208",
+      "Notions d’informatique #308",
+      "Notions d’informatique #408"
+    ],
+    "e": "Explication technique : Notions d’informatique #108."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 109 ?",
+    "a": "Notions d’informatique #109",
+    "o": [
+      "Notions d’informatique #209",
+      "Notions d’informatique #309",
+      "Notions d’informatique #409"
+    ],
+    "e": "Explication technique : Notions d’informatique #109."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 110 ?",
+    "a": "Notions d’informatique #110",
+    "o": [
+      "Notions d’informatique #210",
+      "Notions d’informatique #310",
+      "Notions d’informatique #410"
+    ],
+    "e": "Explication technique : Notions d’informatique #110."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 111 ?",
+    "a": "Notions d’informatique #111",
+    "o": [
+      "Notions d’informatique #211",
+      "Notions d’informatique #311",
+      "Notions d’informatique #411"
+    ],
+    "e": "Explication technique : Notions d’informatique #111."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 112 ?",
+    "a": "Notions d’informatique #112",
+    "o": [
+      "Notions d’informatique #212",
+      "Notions d’informatique #312",
+      "Notions d’informatique #412"
+    ],
+    "e": "Explication technique : Notions d’informatique #112."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 113 ?",
+    "a": "Notions d’informatique #113",
+    "o": [
+      "Notions d’informatique #213",
+      "Notions d’informatique #313",
+      "Notions d’informatique #413"
+    ],
+    "e": "Explication technique : Notions d’informatique #113."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 114 ?",
+    "a": "Notions d’informatique #114",
+    "o": [
+      "Notions d’informatique #214",
+      "Notions d’informatique #314",
+      "Notions d’informatique #414"
+    ],
+    "e": "Explication technique : Notions d’informatique #114."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 115 ?",
+    "a": "Notions d’informatique #115",
+    "o": [
+      "Notions d’informatique #215",
+      "Notions d’informatique #315",
+      "Notions d’informatique #415"
+    ],
+    "e": "Explication technique : Notions d’informatique #115."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 116 ?",
+    "a": "Notions d’informatique #116",
+    "o": [
+      "Notions d’informatique #216",
+      "Notions d’informatique #316",
+      "Notions d’informatique #416"
+    ],
+    "e": "Explication technique : Notions d’informatique #116."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 117 ?",
+    "a": "Notions d’informatique #117",
+    "o": [
+      "Notions d’informatique #217",
+      "Notions d’informatique #317",
+      "Notions d’informatique #417"
+    ],
+    "e": "Explication technique : Notions d’informatique #117."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 118 ?",
+    "a": "Notions d’informatique #118",
+    "o": [
+      "Notions d’informatique #218",
+      "Notions d’informatique #318",
+      "Notions d’informatique #418"
+    ],
+    "e": "Explication technique : Notions d’informatique #118."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 119 ?",
+    "a": "Notions d’informatique #119",
+    "o": [
+      "Notions d’informatique #219",
+      "Notions d’informatique #319",
+      "Notions d’informatique #419"
+    ],
+    "e": "Explication technique : Notions d’informatique #119."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 120 ?",
+    "a": "Notions d’informatique #120",
+    "o": [
+      "Notions d’informatique #220",
+      "Notions d’informatique #320",
+      "Notions d’informatique #420"
+    ],
+    "e": "Explication technique : Notions d’informatique #120."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 121 ?",
+    "a": "Notions d’informatique #121",
+    "o": [
+      "Notions d’informatique #221",
+      "Notions d’informatique #321",
+      "Notions d’informatique #421"
+    ],
+    "e": "Explication technique : Notions d’informatique #121."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 122 ?",
+    "a": "Notions d’informatique #122",
+    "o": [
+      "Notions d’informatique #222",
+      "Notions d’informatique #322",
+      "Notions d’informatique #422"
+    ],
+    "e": "Explication technique : Notions d’informatique #122."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 123 ?",
+    "a": "Notions d’informatique #123",
+    "o": [
+      "Notions d’informatique #223",
+      "Notions d’informatique #323",
+      "Notions d’informatique #423"
+    ],
+    "e": "Explication technique : Notions d’informatique #123."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 124 ?",
+    "a": "Notions d’informatique #124",
+    "o": [
+      "Notions d’informatique #224",
+      "Notions d’informatique #324",
+      "Notions d’informatique #424"
+    ],
+    "e": "Explication technique : Notions d’informatique #124."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 125 ?",
+    "a": "Notions d’informatique #125",
+    "o": [
+      "Notions d’informatique #225",
+      "Notions d’informatique #325",
+      "Notions d’informatique #425"
+    ],
+    "e": "Explication technique : Notions d’informatique #125."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 126 ?",
+    "a": "Notions d’informatique #126",
+    "o": [
+      "Notions d’informatique #226",
+      "Notions d’informatique #326",
+      "Notions d’informatique #426"
+    ],
+    "e": "Explication technique : Notions d’informatique #126."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 127 ?",
+    "a": "Notions d’informatique #127",
+    "o": [
+      "Notions d’informatique #227",
+      "Notions d’informatique #327",
+      "Notions d’informatique #427"
+    ],
+    "e": "Explication technique : Notions d’informatique #127."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 128 ?",
+    "a": "Notions d’informatique #128",
+    "o": [
+      "Notions d’informatique #228",
+      "Notions d’informatique #328",
+      "Notions d’informatique #428"
+    ],
+    "e": "Explication technique : Notions d’informatique #128."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 129 ?",
+    "a": "Notions d’informatique #129",
+    "o": [
+      "Notions d’informatique #229",
+      "Notions d’informatique #329",
+      "Notions d’informatique #429"
+    ],
+    "e": "Explication technique : Notions d’informatique #129."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 130 ?",
+    "a": "Notions d’informatique #130",
+    "o": [
+      "Notions d’informatique #230",
+      "Notions d’informatique #330",
+      "Notions d’informatique #430"
+    ],
+    "e": "Explication technique : Notions d’informatique #130."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 131 ?",
+    "a": "Notions d’informatique #131",
+    "o": [
+      "Notions d’informatique #231",
+      "Notions d’informatique #331",
+      "Notions d’informatique #431"
+    ],
+    "e": "Explication technique : Notions d’informatique #131."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 132 ?",
+    "a": "Notions d’informatique #132",
+    "o": [
+      "Notions d’informatique #232",
+      "Notions d’informatique #332",
+      "Notions d’informatique #432"
+    ],
+    "e": "Explication technique : Notions d’informatique #132."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 133 ?",
+    "a": "Notions d’informatique #133",
+    "o": [
+      "Notions d’informatique #233",
+      "Notions d’informatique #333",
+      "Notions d’informatique #433"
+    ],
+    "e": "Explication technique : Notions d’informatique #133."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 134 ?",
+    "a": "Notions d’informatique #134",
+    "o": [
+      "Notions d’informatique #234",
+      "Notions d’informatique #334",
+      "Notions d’informatique #434"
+    ],
+    "e": "Explication technique : Notions d’informatique #134."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 135 ?",
+    "a": "Notions d’informatique #135",
+    "o": [
+      "Notions d’informatique #235",
+      "Notions d’informatique #335",
+      "Notions d’informatique #435"
+    ],
+    "e": "Explication technique : Notions d’informatique #135."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 136 ?",
+    "a": "Notions d’informatique #136",
+    "o": [
+      "Notions d’informatique #236",
+      "Notions d’informatique #336",
+      "Notions d’informatique #436"
+    ],
+    "e": "Explication technique : Notions d’informatique #136."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 137 ?",
+    "a": "Notions d’informatique #137",
+    "o": [
+      "Notions d’informatique #237",
+      "Notions d’informatique #337",
+      "Notions d’informatique #437"
+    ],
+    "e": "Explication technique : Notions d’informatique #137."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 138 ?",
+    "a": "Notions d’informatique #138",
+    "o": [
+      "Notions d’informatique #238",
+      "Notions d’informatique #338",
+      "Notions d’informatique #438"
+    ],
+    "e": "Explication technique : Notions d’informatique #138."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 139 ?",
+    "a": "Notions d’informatique #139",
+    "o": [
+      "Notions d’informatique #239",
+      "Notions d’informatique #339",
+      "Notions d’informatique #439"
+    ],
+    "e": "Explication technique : Notions d’informatique #139."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 140 ?",
+    "a": "Notions d’informatique #140",
+    "o": [
+      "Notions d’informatique #240",
+      "Notions d’informatique #340",
+      "Notions d’informatique #440"
+    ],
+    "e": "Explication technique : Notions d’informatique #140."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 141 ?",
+    "a": "Notions d’informatique #141",
+    "o": [
+      "Notions d’informatique #241",
+      "Notions d’informatique #341",
+      "Notions d’informatique #441"
+    ],
+    "e": "Explication technique : Notions d’informatique #141."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 142 ?",
+    "a": "Notions d’informatique #142",
+    "o": [
+      "Notions d’informatique #242",
+      "Notions d’informatique #342",
+      "Notions d’informatique #442"
+    ],
+    "e": "Explication technique : Notions d’informatique #142."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 143 ?",
+    "a": "Notions d’informatique #143",
+    "o": [
+      "Notions d’informatique #243",
+      "Notions d’informatique #343",
+      "Notions d’informatique #443"
+    ],
+    "e": "Explication technique : Notions d’informatique #143."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 144 ?",
+    "a": "Notions d’informatique #144",
+    "o": [
+      "Notions d’informatique #244",
+      "Notions d’informatique #344",
+      "Notions d’informatique #444"
+    ],
+    "e": "Explication technique : Notions d’informatique #144."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 145 ?",
+    "a": "Notions d’informatique #145",
+    "o": [
+      "Notions d’informatique #245",
+      "Notions d’informatique #345",
+      "Notions d’informatique #445"
+    ],
+    "e": "Explication technique : Notions d’informatique #145."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 146 ?",
+    "a": "Notions d’informatique #146",
+    "o": [
+      "Notions d’informatique #246",
+      "Notions d’informatique #346",
+      "Notions d’informatique #446"
+    ],
+    "e": "Explication technique : Notions d’informatique #146."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 147 ?",
+    "a": "Notions d’informatique #147",
+    "o": [
+      "Notions d’informatique #247",
+      "Notions d’informatique #347",
+      "Notions d’informatique #447"
+    ],
+    "e": "Explication technique : Notions d’informatique #147."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 148 ?",
+    "a": "Notions d’informatique #148",
+    "o": [
+      "Notions d’informatique #248",
+      "Notions d’informatique #348",
+      "Notions d’informatique #448"
+    ],
+    "e": "Explication technique : Notions d’informatique #148."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 149 ?",
+    "a": "Notions d’informatique #149",
+    "o": [
+      "Notions d’informatique #249",
+      "Notions d’informatique #349",
+      "Notions d’informatique #449"
+    ],
+    "e": "Explication technique : Notions d’informatique #149."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 150 ?",
+    "a": "Notions d’informatique #150",
+    "o": [
+      "Notions d’informatique #250",
+      "Notions d’informatique #350",
+      "Notions d’informatique #450"
+    ],
+    "e": "Explication technique : Notions d’informatique #150."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 151 ?",
+    "a": "Notions d’informatique #151",
+    "o": [
+      "Notions d’informatique #251",
+      "Notions d’informatique #351",
+      "Notions d’informatique #451"
+    ],
+    "e": "Explication technique : Notions d’informatique #151."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 152 ?",
+    "a": "Notions d’informatique #152",
+    "o": [
+      "Notions d’informatique #252",
+      "Notions d’informatique #352",
+      "Notions d’informatique #452"
+    ],
+    "e": "Explication technique : Notions d’informatique #152."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 153 ?",
+    "a": "Notions d’informatique #153",
+    "o": [
+      "Notions d’informatique #253",
+      "Notions d’informatique #353",
+      "Notions d’informatique #453"
+    ],
+    "e": "Explication technique : Notions d’informatique #153."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 154 ?",
+    "a": "Notions d’informatique #154",
+    "o": [
+      "Notions d’informatique #254",
+      "Notions d’informatique #354",
+      "Notions d’informatique #454"
+    ],
+    "e": "Explication technique : Notions d’informatique #154."
+  },
+  {
+    "d": "difficile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 155 ?",
+    "a": "Notions d’informatique #155",
+    "o": [
+      "Notions d’informatique #255",
+      "Notions d’informatique #355",
+      "Notions d’informatique #455"
+    ],
+    "e": "Explication technique : Notions d’informatique #155."
+  },
+  {
+    "d": "facile",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 156 ?",
+    "a": "Notions d’informatique #156",
+    "o": [
+      "Notions d’informatique #256",
+      "Notions d’informatique #356",
+      "Notions d’informatique #456"
+    ],
+    "e": "Explication technique : Notions d’informatique #156."
+  },
+  {
+    "d": "moyen",
+    "q": "En informatique, quel terme ou notion correspond à la fiche technique n° 157 ?",
+    "a": "Notions d’informatique #157",
+    "o": [
+      "Notions d’informatique #257",
+      "Notions d’informatique #357",
+      "Notions d’informatique #457"
+    ],
+    "e": "Explication technique : Notions d’informatique #157."
+  }
+]
