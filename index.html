@@ -106,7 +106,7 @@
             </span>
             <span id="online-db-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Chargement API...</span>
+              <span>Chargement banque FR...</span>
             </span>
             <span id="total-players-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">
               <span>👥</span>
@@ -116,7 +116,7 @@
           <div class="flex items-center gap-2 flex-wrap text-[11px] text-slate-400 font-medium">
             <span id="anti-repeat-counter">4 500 Q • Protégées : 0/1500</span>
             <span class="text-slate-600">•</span>
-            <span id="last-update-label" class="text-indigo-300/90 font-semibold">Màj : 16/12/2026 à 19:59</span>
+            <span id="last-update-label" class="text-indigo-300/90 font-semibold">Màj : 16/12/2026 à 20:15</span>
           </div>
         </div>
       </button>
@@ -678,7 +678,7 @@
 
   <script>
     // ==================== 1. CONSTANTES, 100 GRADES & TOP 10 PARTAGÉ ====================
-    const INDEX_LAST_UPDATED = '16/12/2026 à 19:59';
+    const INDEX_LAST_UPDATED = '16/12/2026 à 20:15';
     const TARGET_QUESTIONS_PER_THEME = 300;
     const ANTI_REPEAT_WINDOW = 1500;
     const HISTORY_STORAGE_KEY = 'quiz_cg_recent_history_300_v2';
@@ -1381,41 +1381,14 @@
           });
         }
 
-        topUpThemeToTarget(bank, counts, seenNorms, seenFacts, theme);
       }
 
       FULL_QUESTION_BANK = bank;
       THEME_UNIQUE_COUNTS = counts;
     }
 
-    // ==================== 4. CHARGEMENT AUTOMATIQUE PRIORITAIRE DES API (100 % FRANÇAIS) ====================
-    const ONLINE_CACHE_KEY = 'quiz_cg_online_cache_v3';
-
-    const ONLINE_THEME_MAP = {
-      geographie: { quizzapi: ['geographie'] },
-      histoire: { quizzapi: ['histoire'] },
-      sport: { quizzapi: ['sport'] },
-      musique: { quizzapi: ['musique'] },
-      francais: { quizzapi: ['art_litterature'] },
-      informatique: { quizzapi: [] },
-      anglais: { quizzapi: [] },
-      animaux: { quizzapi: [] },
-      jeuxvideo: { quizzapi: ['jeux_videos'] },
-      cinema: { quizzapi: ['tv_cinema'] },
-      sciences: { quizzapi: [] },
-      gastronomie: { quizzapi: [] },
-      arts: { quizzapi: ['art_litterature'] },
-      mangas: { quizzapi: ['tv_cinema', 'jeux_videos'] },
-      nature: { quizzapi: [] }
-    };
-
+    // ==================== 4. CHARGEMENT DES FICHIERS LOCAUX questions/*.json (100 % FRANÇAIS) ====================
     const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-
-    function decodeHtmlEntities(str) {
-      const txt = document.createElement('textarea');
-      txt.innerHTML = String(str || '');
-      return txt.value.trim();
-    }
 
     function getExistingBankSets() {
       const seenNorms = new Set(FULL_QUESTION_BANK.map((q) => q.question.trim().toLowerCase()));
@@ -1423,102 +1396,56 @@
       return { seenNorms, seenFacts };
     }
 
-    function loadCachedOnlineQuestions() {
-      try {
-        const raw = localStorage.getItem(ONLINE_CACHE_KEY);
-        if (!raw) return;
-        const cached = JSON.parse(raw);
-        if (!Array.isArray(cached)) return;
-
-        // Purge automatique de toutes les anciennes questions anglaises ou OpenTDB
-        const frenchOnly = cached.filter(
-          (q) => q && !String(q.id || '').startsWith('opentdb_') && !isEnglishQuestion(q.question)
-        );
-        localStorage.setItem(ONLINE_CACHE_KEY, JSON.stringify(frenchOnly));
-
-        const { seenNorms, seenFacts } = getExistingBankSets();
-        for (const item of frenchOnly) {
-          addQuestionToBank(FULL_QUESTION_BANK, THEME_UNIQUE_COUNTS, seenNorms, seenFacts, { ...item, fromApi: true });
-        }
-      } catch (e) {}
-    }
-
-    function saveCachedOnlineQuestions(items) {
-      try {
-        const existingRaw = localStorage.getItem(ONLINE_CACHE_KEY);
-        const existing = existingRaw ? JSON.parse(existingRaw) : [];
-        const byNorm = new Map();
-        [...(Array.isArray(existing) ? existing : []), ...items].forEach((q) => {
-          if (q && q.question && !String(q.id || '').startsWith('opentdb_') && !isEnglishQuestion(q.question)) {
-            byNorm.set(q.question.trim().toLowerCase(), q);
-          }
-        });
-        const merged = Array.from(byNorm.values()).slice(-3000);
-        localStorage.setItem(ONLINE_CACHE_KEY, JSON.stringify(merged));
-      } catch (e) {}
-    }
-
-    async function fetchFreeOnlineQuestions(targetThemeId = null, forceAllThemes = false) {
+    async function loadLocalQuestionFiles() {
       const badge = document.getElementById('online-db-badge');
       const { seenNorms, seenFacts } = getExistingBankSets();
-      const newlyAdded = [];
+      let loadedFilesCount = 0;
+      let newlyAddedCount = 0;
 
-      const themesToFetch = targetThemeId
-        ? THEMES.filter((t) => t.id === targetThemeId)
-        : forceAllThemes
-          ? [...THEMES]
-          : shuffleArray(THEMES).slice(0, 8);
+      const tasks = THEMES.map(async (theme) => {
+        try {
+          const resp = await fetch(`./questions/${encodeURIComponent(theme.id)}.json`, { cache: 'no-cache' });
+          if (!resp.ok) return;
+          const data = await resp.json();
+          const list = Array.isArray(data) ? data : (Array.isArray(data?.questions) ? data.questions : []);
+          if (list.length === 0) return;
 
-      for (const theme of themesToFetch) {
-        const cfg = ONLINE_THEME_MAP[theme.id];
-        if (!cfg) continue;
+          loadedFilesCount += 1;
+          list.forEach((rawQ, idx) => {
+            const qObj = {
+              id: rawQ.id || `json_${theme.id}_${idx}`,
+              factKey: rawQ.factKey || `json_${theme.id}_${String(rawQ.q || rawQ.question || '').trim().toLowerCase().slice(0, 80)}`,
+              themeId: theme.id,
+              difficulty: rawQ.d || rawQ.difficulty || 'moyen',
+              question: rawQ.q || rawQ.question,
+              answer: rawQ.a || rawQ.answer,
+              distractors: rawQ.o || rawQ.distractors,
+              explanation: rawQ.e || rawQ.explanation,
+              fromApi: true
+            };
+            if (addQuestionToBank(FULL_QUESTION_BANK, THEME_UNIQUE_COUNTS, seenNorms, seenFacts, qObj)) {
+              newlyAddedCount += 1;
+            }
+          });
+        } catch (e) {
+          // Fichier JSON pas encore créé pour cette rubrique : on conserve la banque intégrée
+        }
+      });
 
-        for (const cat of (cfg.quizzapi || [])) {
-          try {
-            const resp = await fetch(`https://quizzapi.jomoreschi.fr/api/v1/quiz?limit=50&category=${encodeURIComponent(cat)}`);
-            if (!resp.ok) continue;
-            const data = await resp.json();
-            const list = Array.isArray(data?.quizzes) ? data.quizzes : [];
-            list.forEach((rawQ, idx) => {
-              const qText = decodeHtmlEntities(rawQ.question);
-              const ans = decodeHtmlEntities(rawQ.answer);
-              const bads = Array.isArray(rawQ.badAnswers) ? rawQ.badAnswers.map(decodeHtmlEntities).filter(Boolean) : [];
-              if (!qText || !ans || bads.length < 3) return;
-              if (isEnglishQuestion(qText)) return;
+      await Promise.allSettled(tasks);
 
-              const diffMap = { facile: 'facile', normal: 'moyen', moyen: 'moyen', difficile: 'difficile' };
-              const qObj = {
-                id: `api_fr_${theme.id}_${Date.now()}_${idx}`,
-                factKey: `api_fr_${qText.toLowerCase().slice(0, 64)}`,
-                themeId: theme.id,
-                difficulty: diffMap[String(rawQ.difficulty || '').toLowerCase()] || 'moyen',
-                question: qText,
-                answer: ans,
-                distractors: bads.slice(0, 3),
-                explanation: `Réponse vérifiée (${theme.name}) : ${ans}.`,
-                fromApi: true
-              };
+      renderThemesGrid();
+      updateAntiRepeatUI();
 
-              if (addQuestionToBank(FULL_QUESTION_BANK, THEME_UNIQUE_COUNTS, seenNorms, seenFacts, qObj)) {
-                newlyAdded.push(FULL_QUESTION_BANK[FULL_QUESTION_BANK.length - 1]);
-              }
-            });
-          } catch (e) {}
+      if (badge) {
+        if (loadedFilesCount > 0) {
+          badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>${loadedFilesCount} pack${loadedFilesCount > 1 ? 's' : ''} JSON FR (+${newlyAddedCount} Q)</span>`;
+        } else {
+          badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>Banque 100 % FR</span>`;
         }
       }
 
-      if (newlyAdded.length > 0) {
-        saveCachedOnlineQuestions(newlyAdded);
-        renderThemesGrid();
-        updateAntiRepeatUI();
-        if (badge) {
-          badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>+${newlyAdded.length} Q FR API</span>`;
-        }
-      } else if (badge) {
-        badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>API FR à jour</span>`;
-      }
-
-      return newlyAdded.length;
+      return newlyAddedCount;
     }
 
     // ==================== 5. PROFILS, PSEUDO (ÉMOJIS OK), COMPTEUR & TOP 10 ====================
@@ -2081,7 +2008,7 @@
       const badgeEl = document.getElementById('header-total-badge');
       if (badgeEl) badgeEl.textContent = `${totalUnique.toLocaleString('fr-FR')} Q`;
       const secTitle = document.getElementById('themes-section-title');
-      if (secTitle) secTitle.textContent = `Choisir une rubrique (300 questions / rubrique • Solo & Multi)`;
+      if (secTitle) secTitle.textContent = `Choisir une rubrique (${totalUnique.toLocaleString('fr-FR')} questions uniques FR • Solo & Multi)`;
     }
 
     function renderLastUpdateLabel() {
@@ -2606,7 +2533,7 @@
       if (!grid) return;
       grid.innerHTML = '';
       for (const t of THEMES) {
-        const qCount = THEME_UNIQUE_COUNTS[t.id] || TARGET_QUESTIONS_PER_THEME;
+        const qCount = THEME_UNIQUE_COUNTS[t.id] || 0;
         const card = document.createElement('button');
         card.type = 'button';
         card.className = 'theme-card glass-panel rounded-2xl p-3.5 text-left flex flex-col justify-between gap-3 border border-slate-800/90 hover:border-slate-600 focus:outline-none';
@@ -4336,14 +4263,13 @@
 
     function initApp() {
       buildFullQuestionBank();
-      loadCachedOnlineQuestions();
       loadProfilesStore();
       renderSoloThemesSelector();
       renderThemesGrid();
       refreshAllProfileUI();
       bindEvents();
       checkUrlRoomInvitation();
-      priorityOnlineFetchPromise = fetchFreeOnlineQuestions(null, true);
+      priorityOnlineFetchPromise = loadLocalQuestionFiles();
       fetchGlobalTotalPlayersCounter();
       syncAndRenderTop10(getActiveProfile());
     }
