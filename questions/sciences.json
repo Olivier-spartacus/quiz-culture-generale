@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quelle planète du système solaire est surnommée la « planète rouge » en raison de l’oxyde de fer présent à sa surface ?",
+    "a": "Mars",
+    "o": [
+      "Vénus",
+      "Jupiter",
+      "Saturne"
+    ],
+    "e": "Mars possède deux petites lunes irrégulières : Phobos et Déimos."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle planète du système solaire est célèbre pour ses anneaux spectaculaires composés principalement de glace d’eau et de poussières ?",
+    "a": "Saturne",
+    "o": [
+      "Uranus",
+      "Jupiter",
+      "Neptune"
+    ],
+    "e": "Saturne est la deuxième plus grande planète du système solaire après Jupiter."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est l’étoile située au centre de notre système solaire ?",
+    "a": "Le Soleil",
+    "o": [
+      "Proxima du Centaure",
+      "Sirius",
+      "Véga"
+    ],
+    "e": "Le Soleil est une étoile naine jaune composée surtout d’hydrogène et d’hélium."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’unique satellite naturel permanent de la Terre ?",
+    "a": "La Lune",
+    "o": [
+      "Titan",
+      "Europe",
+      "Io"
+    ],
+    "e": "La Lune influence notamment les marées océaniques sur Terre."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de planètes composent officiellement le système solaire depuis 2006 (depuis le reclassement de Pluton en planète naine) ?",
+    "a": "8 planètes",
+    "o": [
+      "9 planètes",
+      "7 planètes",
+      "10 planètes"
+    ],
+    "e": "Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus et Neptune."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle planète est la plus chaude du système solaire (avec une température moyenne dépassant 460 °C) en raison d’un effet de serre extrême ?",
+    "a": "Vénus",
+    "o": [
+      "Mercure",
+      "Mars",
+      "Jupiter"
+    ],
+    "e": "Bien que Mercure soit plus proche du Soleil, l’atmosphère très dense de Vénus piège la chaleur."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on la galaxie spirale qui abrite notre système solaire ?",
+    "a": "La Voie lactée",
+    "o": [
+      "Andromède",
+      "Le Grand Nuage de Magellan",
+      "Sombrero"
+    ],
+    "e": "Elle contient des centaines de milliards d’étoiles."
+  },
+  {
+    "d": "facile",
+    "q": "Quel phénomène astronomique se produit lorsque la Lune s’interpose entre le Soleil et la Terre et projette son ombre sur la Terre ?",
+    "a": "Une éclipse solaire",
+    "o": [
+      "Une éclipse lunaire",
+      "Une marée d’équinoxe",
+      "Une pluie d’étoiles filantes"
+    ],
+    "e": "Une éclipse lunaire se produit lorsque la Terre se place entre le Soleil et la Lune."
+  },
+  {
+    "d": "facile",
+    "q": "Quel télescope spatial lancé en 1990 (puis complété par le James-Webb en 2021) a révolutionné nos images de l’Univers ?",
+    "a": "Le télescope spatial Hubble",
+    "o": [
+      "Le télescope Kepler",
+      "Le radiotélescope d’Arecibo",
+      "Le satellite Gaïa"
+    ],
+    "e": "Le télescope spatial James-Webb (JWST) observe principalement dans l’infrarouge."
+  },
+  {
+    "d": "facile",
+    "q": "Quel objet céleste glacé et poussiéreux développe une chevelure et une queue lumineuse lorsqu’il s’approche du Soleil ?",
+    "a": "Une comète",
+    "o": [
+      "Une étoile filante",
+      "Un pulsar",
+      "Une naine blanche"
+    ],
+    "e": "Une « étoile filante » est en réalité un petit météoroïde qui s’échauffe en entrant dans l’atmosphère terrestre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la planète la plus éloignée du Soleil dans le système solaire ?",
+    "a": "Neptune",
+    "o": [
+      "Uranus",
+      "Saturne",
+      "Pluton"
+    ],
+    "e": "Neptune est une géante de glaces découverte en 1846 grâce au calcul mathématique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle planète géante de glaces a la particularité d’avoir un axe de rotation très incliné (environ 98°), donnant l’impression qu’elle « roule » sur son orbite ?",
+    "a": "Uranus",
+    "o": [
+      "Neptune",
+      "Saturne",
+      "Jupiter"
+    ],
+    "e": "Uranus possède également un système d’anneaux discrets."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle grande tempête anticyclonique permanente est visible depuis des siècles sur Jupiter ?",
+    "a": "La Grande Tache rouge",
+    "o": [
+      "L’Hexagone polaire",
+      "La Tache sombre",
+      "La ceinture d’Orion"
+    ],
+    "e": "C’est un immense vortex atmosphérique plus large que la Terre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle lune de Saturne, plus grande que Mercure, possède une atmosphère dense d’azote et des lacs d’hydrocarbures liquides (méthane et éthane) ?",
+    "a": "Titan",
+    "o": [
+      "Europe",
+      "Encelade",
+      "Ganymède"
+    ],
+    "e": "La sonde Huygens s’est posée à la surface de Titan en 2005."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle lune glacée de Jupiter est considérée comme l’un des endroits les plus prometteurs pour rechercher de la vie extraterrestre sous sa croûte de glace ?",
+    "a": "Europe",
+    "o": [
+      "Io",
+      "Callisto",
+      "Amalthée"
+    ],
+    "e": "Elle abrite un vaste océan d’eau liquide sous sa surface glacée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle lune de Jupiter est l’astre volcaniquement le plus actif du système solaire ?",
+    "a": "Io",
+    "o": [
+      "Europe",
+      "Ganymède",
+      "Phobos"
+    ],
+    "e": "Les forces de marée exercées par Jupiter et les autres lunes entretiennent un intense volcanisme sur Io."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle galaxie spirale voisine de la Voie lactée (à environ 2,5 millions d’années-lumière) se rapproche lentement de la nôtre ?",
+    "a": "La galaxie d’Andromède (M31)",
+    "o": [
+      "La galaxie du Triangle",
+      "La galaxie d’Orion",
+      "La galaxie du Tourbillon"
+    ],
+    "e": "C’est la plus grande galaxie du Groupe local."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’une année-lumière en astronomie ?",
+    "a": "Une unité de distance (la distance parcourue par la lumière dans le vide en une année terrestre)",
+    "o": [
+      "Une unité de temps mesurant la durée d’une année sur une autre planète",
+      "La vitesse de rotation de la Terre autour du Soleil",
+      "La durée d’un cycle solaire"
+    ],
+    "e": "Une année-lumière vaut environ 9 460 milliards de kilomètres."
+  },
+  {
+    "d": "moyen",
+    "q": "Environ combien de temps met la lumière du Soleil pour parcourir la distance moyenne jusqu’à la Terre ?",
+    "a": "Environ 8 minutes et 20 secondes",
+    "o": [
+      "Environ 8 secondes",
+      "Environ 8 heures",
+      "Environ 1 jour"
+    ],
+    "e": "À environ 300 000 km/s sur une distance moyenne d’environ 150 millions de kilomètres (1 unité astronomique)."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une région de l’espace où la gravité est si intense que rien, pas même la lumière, ne peut s’en échapper au-delà de l’horizon des événements ?",
+    "a": "Un trou noir",
+    "o": [
+      "Une étoile à neutrons",
+      "Un pulsar",
+      "Une nébuleuse planétaire"
+    ],
+    "e": "Prédit par la relativité générale d’Albert Einstein."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nom porte le modèle cosmologique standard décrivant l’expansion de l’Univers à partir d’un état chaud et dense il y a environ 13,8 milliards d’années ?",
+    "a": "Le Big Bang",
+    "o": [
+      "La théorie des cordes",
+      "L’état stationnaire",
+      "La panspermie"
+    ],
+    "e": "Soutenu notamment par l’expansion des galaxies et le fond diffus cosmologique."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le phénomène d’alternance des saisons sur Terre ?",
+    "a": "L’inclinaison de l’axe de rotation de la Terre par rapport au plan de son orbite (environ 23,5°)",
+    "o": [
+      "La variation de la distance entre la Terre et le Soleil uniquement",
+      "La rotation de la Lune autour de la Terre",
+      "L’inversion du champ magnétique terrestre"
+    ],
+    "e": "Dans l’hémisphère Nord, c’est en réalité en janvier que la Terre est légèrement plus proche du Soleil (périhélie)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle fusée lourde de la NASA a propulsé les astronautes vers la Lune lors du programme Apollo ?",
+    "a": "Saturn V",
+    "o": [
+      "Falcon 9",
+      "Ariane 5",
+      "Soyouz"
+    ],
+    "e": "Saturn V reste l’un des lanceurs les plus puissants jamais construits."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel lanceur spatial européen a assuré pendant des décennies les lancements commerciaux et institutionnels depuis Kourou en Guyane ?",
+    "a": "Ariane 5 (suivie d’Ariane 6)",
+    "o": [
+      "Soyouz",
+      "Delta IV",
+      "Atlas V"
+    ],
+    "e": "Le centre spatial guyanais est situé près de l’équateur, offrant un avantage dynamique pour les mises en orbite."
+  },
+  {
+    "d": "moyen",
+    "q": "À quelle altitude moyenne en orbite basse évolue la Station spatiale internationale (ISS) ?",
+    "a": "Environ 400 km",
+    "o": [
+      "Environ 36 000 km (orbite géostationnaire)",
+      "Environ 50 km",
+      "Environ 384 000 km"
+    ],
+    "e": "Elle fait le tour de la Terre en environ 90 minutes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom de la limite entourant un trou noir à partir de laquelle la vitesse de libération dépasse celle de la lumière ?",
+    "a": "L’horizon des événements",
+    "o": [
+      "La singularité nue",
+      "La photosphère",
+      "La couronne stellaire"
+    ],
+    "e": "Au centre se trouve la singularité gravitationnelle décrite classiquement par la relativité générale."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel rayonnement électromagnétique fossile, émis environ 380 000 ans après le Big Bang, constitue la plus ancienne lumière observable de l’Univers ?",
+    "a": "Le fond diffus cosmologique (CMB)",
+    "o": [
+      "Le rayonnement de Hawking",
+      "Les sursauts gamma",
+      "La lumière zodiacale"
+    ],
+    "e": "Détecté en 1964 par Arno Penzias et Robert Wilson."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on une étoile très compacte issue de l’effondrement d’une étoile massive en supernova, tournant parfois très vite sur elle-même et émettant un faisceau radio régulier ?",
+    "a": "Un pulsar (étoile à neutrons)",
+    "o": [
+      "Une naine brune",
+      "Une géante rouge",
+      "Une étoile Wolf-Rayet"
+    ],
+    "e": "Une cuillère à café de matière d’étoile à neutrons pèserait plusieurs centaines de millions de tonnes sur Terre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel astronome allemand a formulé au début du XVIIe siècle les trois lois du mouvement planétaire (orbites elliptiques...) ?",
+    "a": "Johannes Kepler",
+    "o": [
+      "Galilée",
+      "Nicolas Copernic",
+      "Isaac Newton"
+    ],
+    "e": "Ses lois ont ensuite trouvé leur explication dynamique avec la gravitation de Newton."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel nom porte la ceinture principale d’astéroïdes située entre les orbites de Mars et de Jupiter ?",
+    "a": "La ceinture principale d’astéroïdes",
+    "o": [
+      "La ceinture de Kuiper",
+      "Le nuage d’Oort",
+      "La ceinture de Van Allen"
+    ],
+    "e": "La ceinture de Kuiper se trouve au-delà de Neptune (et abrite Pluton)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gigantesque réservoir sphérique hypothétique de comètes entoure le système solaire très loin au-delà de l’orbite de Neptune ?",
+    "a": "Le nuage d’Oort",
+    "o": [
+      "La ceinture d’astéroïdes",
+      "L’héliopause",
+      "La ceinture de Kuiper"
+    ],
+    "e": "Il est considéré comme la source des comètes à longue période."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on une planète située en dehors de notre système solaire, en orbite autour d’une autre étoile ?",
+    "a": "Une exoplanète",
+    "o": [
+      "Une planète naine",
+      "Un astéroïde",
+      "Un satellite galiléen"
+    ],
+    "e": "Des milliers d’exoplanètes ont été détectées par les méthodes du transit et des vitesses radiales."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel astronome et physicien du XVIIe siècle a découvert les quatre plus grandes lunes de Jupiter (Io, Europe, Ganymède, Callisto) en 1610 ?",
+    "a": "Galilée",
+    "o": [
+      "Johannes Kepler",
+      "Christiaan Huygens",
+      "Jean-Dominique Cassini"
+    ],
+    "e": "On les appelle les lunes galiléennes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle sonde spatiale lancée en 1977 est l’objet fabriqué par l’humain le plus éloigné de la Terre (dans l’espace interstellaire) ?",
+    "a": "Voyager 1",
+    "o": [
+      "New Horizons",
+      "Cassini",
+      "Juno"
+    ],
+    "e": "Elle embarque notamment le Golden Record destiné à d’éventuelles civilisations lointaines."
+  },
+  {
+    "d": "facile",
+    "q": "Quel jour de l’année correspond généralement au solstice d’été dans l’hémisphère Nord (journée la plus longue de l’année) ?",
+    "a": "Autour du 21 juin",
+    "o": [
+      "Autour du 21 décembre",
+      "Autour du 21 mars",
+      "Autour du 22 septembre"
+    ],
+    "e": "Le solstice d’hiver dans l’hémisphère Nord a lieu autour du 21 décembre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène optique ou atmosphérique produit un arc lumineux coloré dans le ciel lorsqu’une averse rencontre les rayons du Soleil ?",
+    "a": "L’arc-en-ciel",
+    "o": [
+      "L’aurore boréale",
+      "Le mirage inférieur",
+      "La lumière cendrée"
+    ],
+    "e": "Il résulte de la réfraction, de la réflexion interne et de la dispersion de la lumière dans les gouttes d’eau."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène lumineux dans le ciel des hautes latitudes résulte de l’interaction entre les particules chargées du vent solaire et la haute atmosphère terrestre ?",
+    "a": "Les aurores polaires (boréales et australes)",
+    "o": [
+      "Les arcs-en-ciel lunaires",
+      "Les pluies de météores",
+      "Les halos de glace"
+    ],
+    "e": "Les couleurs (souvent vertes ou roses) dépendent des gaz atmosphériques excités (oxygène, azote)."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on le point de l’orbite d’une planète le plus éloigné du Soleil ?",
+    "a": "L’aphélie",
+    "o": [
+      "Le périhélie",
+      "L’apogée",
+      "Le périgée"
+    ],
+    "e": "Le point le plus proche du Soleil est le périhélie (tandis qu’apogée et périgée concernent l’orbite autour de la Terre)."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on une explosion cataclysmique d’une étoile en fin de vie qui brille brièvement avec une intensité immense ?",
+    "a": "Une supernova",
+    "o": [
+      "Une éclipse",
+      "Une marée",
+      "Une comète"
+    ],
+    "e": "Les supernovae enrichissent le milieu interstellaire en éléments chimiques lourds."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la planète la plus massive du système solaire ?",
+    "a": "Jupiter",
+    "o": [
+      "Saturne",
+      "Uranus",
+      "Neptune"
+    ],
+    "e": "C’est une géante gazeuse composée majoritairement d’hydrogène et d’hélium."
+  },
+  {
+    "d": "facile",
+    "q": "Quel astre lumineux dans le ciel nocturne reflète la lumière du Soleil et présente des phases (nouvelle lune, croissant, pleine lune) ?",
+    "a": "La Lune",
+    "o": [
+      "Vénus",
+      "Mars",
+      "Sirius"
+    ],
+    "e": "Le cycle lunaire complet (lunaison) dure environ 29,5 jours."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre astronome danois du XVIe siècle a accumulé des observations précises du ciel à l’œil nu avant l’invention de la lunette astronomique ?",
+    "a": "Tycho Brahe",
+    "o": [
+      "Nicolas Copernic",
+      "Johannes Kepler",
+      "Edmond Halley"
+    ],
+    "e": "Ses mesures ont permis à Kepler d’établir ses lois sur l’orbite de Mars."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel physicien britannique a prédit l’existence d’une faible radiation thermique émise par les trous noirs due aux effets quantiques près de l’horizon ?",
+    "a": "Stephen Hawking",
+    "o": [
+      "Roger Penrose",
+      "Subrahmanyan Chandrasekhar",
+      "Richard Feynman"
+    ],
+    "e": "Ce rayonnement est appelé rayonnement de Hawking."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la plus petite planète du système solaire (depuis le reclassement de Pluton en planète naine) ?",
+    "a": "Mercure",
+    "o": [
+      "Mars",
+      "Vénus",
+      "Neptune"
+    ],
+    "e": "Mercure ne possède pas de satellite naturel."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel nom porte la limite au-delà de laquelle le vent solaire est arrêté par le milieu interstellaire ?",
+    "a": "L’héliopause",
+    "o": [
+      "La tropopause",
+      "La magnétosphère",
+      "La ligne de Kármán"
+    ],
+    "e": "La ligne de Kármán (à 100 km d’altitude) est souvent utilisée comme frontière conventionnelle de l’espace."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle mission spatiale a permis à l’être humain de poser le pied sur la Lune pour la première fois en 1969 ?",
+    "a": "Apollo 11",
+    "o": [
+      "Apollo 13",
+      "Gemini 4",
+      "Mercury-Redstone 3"
+    ],
+    "e": "Lancé en juillet 1969 depuis le centre spatial Kennedy."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel rover de la NASA s’est posé sur Mars en février 2021 avec l’hélicoptère Ingenuity et collecte des échantillons de roches ?",
+    "a": "Perseverance",
+    "o": [
+      "Curiosity",
+      "Opportunity",
+      "Spirit"
+    ],
+    "e": "Ingenuity a effectué les premiers vols motorisés contrôlés dans l’atmosphère d’une autre planète."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel astronome français du XVIIIe siècle a dressé un célèbre catalogue d’objets célestes (nébuleuses, amas, galaxies) notés « M » (comme M31 pour Andromède) ?",
+    "a": "Charles Messier",
+    "o": [
+      "Urbain Le Verrier",
+      "Pierre-Simon de Laplace",
+      "Nicolas-Louis de Lacaille"
+    ],
+    "e": "Il avait créé ce catalogue pour éviter que les astronomes ne confondent ces objets fixes avec des comètes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel physicien et astronome français du XVIIIe-XIXe siècle a formulé l’hypothèse de la nébuleuse primitive et travaillé sur la mécanique céleste ?",
+    "a": "Pierre-Simon de Laplace",
+    "o": [
+      "Jean le Rond d’Alembert",
+      "Joseph-Louis Lagrange",
+      "André-Marie Ampère"
+    ],
+    "e": "Surnommé le « Newton français »."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quel sens la Terre tourne-t-elle sur elle-même vue depuis le pôle Nord ?",
+    "a": "Dans le sens inverse des aiguilles d’une montre (d’ouest en est)",
+    "o": [
+      "Dans le sens des aiguilles d’une montre (d’est en ouest)",
+      "Du nord au sud",
+      "Elle n’effectue pas de rotation propre"
+    ],
+    "e": "Cette rotation d’ouest en est explique que le Soleil semble se lever à l’est et se coucher à l’ouest."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la durée approximative d’une rotation complète de la Terre sur elle-même par rapport aux étoiles (jour sidéral) ?",
+    "a": "Environ 23 heures et 56 minutes",
+    "o": [
+      "Exactement 24 heures et 30 minutes",
+      "Environ 12 heures",
+      "Environ 25 heures"
+    ],
+    "e": "Le jour solaire moyen dure 24 heures en raison du déplacement orbital de la Terre autour du Soleil."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène périodique de la Terre modifie l’orientation de l’axe de rotation terrestre sur un cycle d’environ 25 800 ans (comme une toupie qui vacille) ?",
+    "a": "La précession des équinoxes",
+    "o": [
+      "La nutation diurne",
+      "La libration lunaire",
+      "L’effet Coriolis"
+    ],
+    "e": "Découverte dès l’Antiquité par l’astronome grec Hipparque."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle planète du système solaire possède la journée (rotation sur elle-même) la plus courte (environ 10 heures) ?",
+    "a": "Jupiter",
+    "o": [
+      "Terre",
+      "Mars",
+      "Vénus"
+    ],
+    "e": "Malgré sa taille gigantesque, Jupiter tourne très vite sur son axe, ce qui l’aplatit légèrement aux pôles."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle planète du système solaire a une rotation rétrograde (elle tourne d’est en ouest, à l’inverse de la plupart des autres planètes) ?",
+    "a": "Vénus (et Uranus avec son axe couché)",
+    "o": [
+      "Mars",
+      "Jupiter",
+      "Neptune"
+    ],
+    "e": "Sur Vénus, une journée sidérale dure même plus longtemps que son année orbitale."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le nom de la planète située entre Vénus et Mars ?",
+    "a": "La Terre",
+    "o": [
+      "Mercure",
+      "Jupiter",
+      "Saturne"
+    ],
+    "e": "C’est la troisième planète du système solaire en partant du Soleil."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel élément chimique constitue la majeure partie de la masse du Soleil et de Jupiter ?",
+    "a": "L’hydrogène",
+    "o": [
+      "Le carbone",
+      "Le fer",
+      "L’oxygène"
+    ],
+    "e": "Suivi de l’hélium ; au cœur du Soleil, la fusion nucléaire transforme l’hydrogène en hélium."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel processus physique produit l’énergie du Soleil en combinant des noyaux légers (hydrogène) pour former des noyaux plus lourds (hélium) ?",
+    "a": "La fusion nucléaire",
+    "o": [
+      "La fission nucléaire",
+      "La radioactivité bêta",
+      "La combustion chimique"
+    ],
+    "e": "Les centrales nucléaires terrestres utilisent aujourd’hui la fission de noyaux lourds (comme l’uranium-235)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel satellite naturel de Saturne éjecte des geysers de glace et de vapeur d’eau depuis son pôle Sud ?",
+    "a": "Encelade",
+    "o": [
+      "Titan",
+      "Japet",
+      "Rhéa"
+    ],
+    "e": "Observée notamment par la sonde Cassini."
+  },
+  {
+    "d": "facile",
+    "q": "Quel phénomène astronomique se produit deux fois par an (vers mars et septembre) lorsque le jour et la nuit ont approximativement la même durée ?",
+    "a": "L’équinoxe",
+    "o": [
+      "Le solstice",
+      "L’éclipse",
+      "La marée haute"
+    ],
+    "e": "Le Soleil se trouve alors à la verticale de l’équateur."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel astronome américain a montré dans les années 1920 que l’Univers s’étend et que les galaxies s’éloignent d’autant plus vite qu’elles sont lointaines ?",
+    "a": "Edwin Hubble",
+    "o": [
+      "Carl Sagan",
+      "Georges Lemaître",
+      "Vera Rubin"
+    ],
+    "e": "Le physicien et prêtre belge Georges Lemaître avait également proposé l’idée de l’« atome primitif » et de l’expansion cosmique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le symbole chimique de l’or dans le tableau périodique des éléments ?",
+    "a": "Au",
+    "o": [
+      "Ag",
+      "Or",
+      "Gd"
+    ],
+    "e": "Vient du latin « aurum ». L’argent a pour symbole Ag (« argentum »)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le symbole chimique de l’argent dans le tableau périodique des éléments ?",
+    "a": "Ag",
+    "o": [
+      "Au",
+      "Ar",
+      "Al"
+    ],
+    "e": "Vient du latin « argentum »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le symbole chimique du fer dans le tableau périodique ?",
+    "a": "Fe",
+    "o": [
+      "F",
+      "Ir",
+      "Fr"
+    ],
+    "e": "Vient du latin « ferrum »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le symbole chimique du sodium (présent dans le sel de table, chlorure de sodium NaCl) ?",
+    "a": "Na",
+    "o": [
+      "S",
+      "So",
+      "Sd"
+    ],
+    "e": "Vient du latin « natrium »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le symbole chimique du potassium dans le tableau périodique ?",
+    "a": "K",
+    "o": [
+      "P",
+      "Po",
+      "Pt"
+    ],
+    "e": "Vient du néolatin « kalium »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est l’unité légale de mesure de la force dans le Système international (SI) ?",
+    "a": "Le newton (N)",
+    "o": [
+      "Le joule (J)",
+      "Le pascal (Pa)",
+      "Le watt (W)"
+    ],
+    "e": "En hommage à Isaac Newton."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est l’unité de mesure de l’énergie, du travail et de la chaleur dans le Système international ?",
+    "a": "Le joule (J)",
+    "o": [
+      "Le watt (W)",
+      "L’ampère (A)",
+      "Le volt (V)"
+    ],
+    "e": "Le watt (W) mesure la puissance (énergie par seconde)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est l’unité de mesure de la puissance électrique ou mécanique dans le Système international ?",
+    "a": "Le watt (W)",
+    "o": [
+      "Le joule (J)",
+      "Le volt (V)",
+      "L’ohm (Ω)"
+    ],
+    "e": "1 watt correspond à 1 joule par seconde."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est l’unité de mesure de la tension électrique ?",
+    "a": "Le volt (V)",
+    "o": [
+      "L’ampère (A)",
+      "L’ohm (Ω)",
+      "Le farad (F)"
+    ],
+    "e": "L’ampère (A) mesure l’intensité du courant électrique et l’ohm (Ω) la résistance électrique."
+  },
+  {
+    "d": "facile",
+    "q": "À quelle température l’eau pure bout-elle sous une pression atmosphérique normale d’une atmosphère ?",
+    "a": "100 °C",
+    "o": [
+      "90 °C",
+      "110 °C",
+      "80 °C"
+    ],
+    "e": "Elle gèle à 0 °C sous la même pression normale."
+  },
+  {
+    "d": "facile",
+    "q": "À quelle température l’eau pure gèle-t-elle sous une pression atmosphérique normale ?",
+    "a": "0 °C",
+    "o": [
+      "-10 °C",
+      "4 °C",
+      "-4 °C"
+    ],
+    "e": "L’eau liquide atteint sa densité maximale autour de 4 °C."
+  },
+  {
+    "d": "facile",
+    "q": "Quel changement d’état correspond au passage direct d’un solide à l’état gazeux sans passer par l’état liquide ?",
+    "a": "La sublimation",
+    "o": [
+      "La condensation",
+      "La fusion",
+      "La solidification"
+    ],
+    "e": "L’inverse (passage direct d’un gaz à un solide) est la condensation solide (ou dépôt)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel changement d’état correspond au passage d’un liquide à l’état solide ?",
+    "a": "La solidification",
+    "o": [
+      "La vaporisation",
+      "La fusion",
+      "La liquéfaction"
+    ],
+    "e": "La fusion est le passage de l’état solide à l’état liquide."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le gaz le plus abondant dans l’atmosphère terrestre (environ 78 %) ?",
+    "a": "Le diazote (azote, N2)",
+    "o": [
+      "Le dioxygène (O2)",
+      "Le dioxyde de carbone (CO2)",
+      "L’argon (Ar)"
+    ],
+    "e": "Le dioxygène représente environ 21 % de l’air sec, et l’argon environ 0,93 %."
+  },
+  {
+    "d": "facile",
+    "q": "Quel son ne peut pas se propager dans le vide absolu de l’espace ?",
+    "a": "Le son (onde mécanique)",
+    "o": [
+      "La lumière visible",
+      "Les ondes radio",
+      "Les rayons X"
+    ],
+    "e": "Le son a besoin d’un milieu matériel (air, eau, métal) pour se propager par vibrations."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la vitesse approximative du son dans l’air à 20 °C ?",
+    "a": "Environ 340 m/s (environ 1 224 km/h)",
+    "o": [
+      "Environ 300 000 km/s",
+      "Environ 100 km/h",
+      "Environ 1 500 m/s"
+    ],
+    "e": "Dans l’eau, le son se propage environ quatre fois plus vite que dans l’air (autour de 1 500 m/s)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est l’unité de mesure de la fréquence (nombre de cycles ou vibrations par seconde) ?",
+    "a": "Le hertz (Hz)",
+    "o": [
+      "Le décibel (dB)",
+      "Le lux (lx)",
+      "Le tesla (T)"
+    ],
+    "e": "1 hertz équivaut à 1 oscillation par seconde."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est l’unité de mesure de la pression dans le Système international ?",
+    "a": "Le pascal (Pa)",
+    "o": [
+      "Le newton (N)",
+      "Le joule (J)",
+      "Le henry (H)"
+    ],
+    "e": "1 atmosphère normale vaut environ 101 325 pascals (1 013,25 hPa)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le symbole chimique du plomb dans le tableau périodique ?",
+    "a": "Pb",
+    "o": [
+      "P",
+      "Pl",
+      "Pd"
+    ],
+    "e": "Vient du latin « plumbum » (d’où également le mot « plomberie »)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le symbole chimique de l’étain dans le tableau périodique ?",
+    "a": "Sn",
+    "o": [
+      "Et",
+      "Ti",
+      "Sb"
+    ],
+    "e": "Vient du latin « stannum »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le symbole chimique du cuivre dans le tableau périodique ?",
+    "a": "Cu",
+    "o": [
+      "C",
+      "Co",
+      "Cr"
+    ],
+    "e": "Vient du latin « cuprum »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le symbole chimique du mercure dans le tableau périodique ?",
+    "a": "Hg",
+    "o": [
+      "Me",
+      "Mc",
+      "Mg"
+    ],
+    "e": "Vient du latin « hydrargyrum » (« argent liquide »)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le numéro atomique du carbone (nombre de protons dans le noyau d’un atome de carbone) ?",
+    "a": "6",
+    "o": [
+      "4",
+      "8",
+      "12"
+    ],
+    "e": "Le carbone-12 possède 6 protons et 6 neutrons."
+  },
+  {
+    "d": "moyen",
+    "q": "Quels sont les trois constituants principaux d’un atome ?",
+    "a": "Les protons, les neutrons et les électrons",
+    "o": [
+      "Les photons, les neutrinos et les quarks",
+      "Les molécules, les ions et les radicaux",
+      "Les atomes, les isotopes et les électrolytes"
+    ],
+    "e": "Protons et neutrons forment le noyau central ; les électrons gravitent autour."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type de particule subatomique porte une charge électrique négative ?",
+    "a": "L’électron",
+    "o": [
+      "Le proton",
+      "Le neutron",
+      "Le positron"
+    ],
+    "e": "Le proton porte une charge positive et le neutron est électriquement neutre."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on des atomes d’un même élément chimique qui possèdent le même nombre de protons mais un nombre différent de neutrons ?",
+    "a": "Des isotopes",
+    "o": [
+      "Des isomères",
+      "Des allotropes",
+      "Des ions"
+    ],
+    "e": "Par exemple, le carbone-12, le carbone-13 et le carbone-14."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on un atome ou une molécule qui a gagné ou perdu un ou plusieurs électrons et porte donc une charge électrique nette ?",
+    "a": "Un ion",
+    "o": [
+      "Un isotope",
+      "Un photon",
+      "Un neutron"
+    ],
+    "e": "Un cation est chargé positivement et un anion négativement."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle loi physique relie la tension électrique U, la résistance R et l’intensité du courant I dans un conducteur ohmique ?",
+    "a": "La loi d’Ohm (U = R × I)",
+    "o": [
+      "La loi de Boyle-Mariotte",
+      "La loi de Snell-Descartes",
+      "La poussée d’Archimède"
+    ],
+    "e": "Formulée par Georg Simon Ohm en 1827."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel principe physique explique pourquoi un objet immergé subit une poussée verticale dirigée vers le haut égale au poids du volume de fluide déplacé ?",
+    "a": "La poussée d’Archimède",
+    "o": [
+      "L’effet Doppler",
+      "L’inertie galiléenne",
+      "La réfraction de la lumière"
+    ],
+    "e": "Elle détermine si un objet flotte ou coule selon sa masse volumique moyenne comparée à celle du fluide."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène explique le changement apparent de fréquence d’une onde (sonore ou lumineuse) lorsqu’une source s’approche ou s’éloigne de l’observateur ?",
+    "a": "L’effet Doppler",
+    "o": [
+      "L’effet photoélectrique",
+      "La diffraction",
+      "La polarisation"
+    ],
+    "e": "Il explique par exemple le son plus aigu d’une sirène qui approche puis plus grave quand elle s’éloigne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène optique correspond au changement de direction d’un rayon lumineux lorsqu’il traverse la surface séparant deux milieux transparents différents (ex. air et eau) ?",
+    "a": "La réfraction",
+    "o": [
+      "La réflexion totale",
+      "L’interférence",
+      "L’absorption"
+    ],
+    "e": "C’est ce qui donne l’impression qu’une paille plongée dans un verre d’eau est « brisée »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gaz à effet de serre majeur est émis notamment par la combustion des énergies fossiles et la déforestation ?",
+    "a": "Le dioxyde de carbone (CO2)",
+    "o": [
+      "Le diazote (N2)",
+      "Le dihydrogène (H2)",
+      "Le dioxygène (O2)"
+    ],
+    "e": "Le méthane (CH4) est un autre gaz à effet de serre important."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la température la plus basse théoriquement possible dans l’Univers, correspondant à l’énergie thermique minimale des particules ?",
+    "a": "Le zéro absolu (-273,15 °C ou 0 kelvin)",
+    "o": [
+      "-100 °C",
+      "-200 °C",
+      "-459,67 °C"
+    ],
+    "e": "Il correspond à 0 kelvin (K) sur l’échelle thermodynamique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mode de transfert thermique se produit principalement dans les fluides (liquides et gaz) par mouvement de matière dû aux différences de densité ?",
+    "a": "La convection",
+    "o": [
+      "La conduction thermique",
+      "Le rayonnement infrarouge",
+      "La sublimation"
+    ],
+    "e": "L’air chaud moins dense monte tandis que l’air froid descend."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mode de transfert thermique permet à la chaleur de traverser le vide de l’espace sans support matériel ?",
+    "a": "Le rayonnement (électromagnétique)",
+    "o": [
+      "La conduction",
+      "La convection",
+      "L’évaporation"
+    ],
+    "e": "C’est ainsi que l’énergie du Soleil parvient jusqu’à la Terre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chimiste russe a conçu en 1869 la première version influente de la classification périodique des éléments en laissant des cases vides pour des éléments non encore découverts ?",
+    "a": "Dimitri Mendeleïev",
+    "o": [
+      "Antoine Lavoisier",
+      "Robert Boyle",
+      "Henry Moseley"
+    ],
+    "e": "Ses prédictions sur les propriétés d’éléments inconnus (comme le gallium et le germanium) ont été confirmées."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chimiste français du XVIIIe siècle est souvent considéré comme l’un des fondateurs de la chimie moderne et a formulé le principe de conservation de la masse dans les réactions chimiques ?",
+    "a": "Antoine-Laurent de Lavoisier",
+    "o": [
+      "Claude Louis Berthollet",
+      "Joseph Louis Gay-Lussac",
+      "Louis-Jacques Thénard"
+    ],
+    "e": "Il a également identifié le rôle de l’oxygène dans la combustion et la respiration."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la constante universelle approximative de la vitesse de la lumière dans le vide ?",
+    "a": "Environ 299 792 km/s (notée c)",
+    "o": [
+      "Environ 340 m/s",
+      "Environ 11,2 km/s",
+      "Environ 9,81 m/s²"
+    ],
+    "e": "En physique moderne, c est la limite supérieure de vitesse de propagation de l’information et de l’énergie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la valeur approximative de l’accélération de la pesanteur terrestre g au niveau de la mer ?",
+    "a": "Environ 9,81 m/s²",
+    "o": [
+      "Environ 1,62 m/s²",
+      "Environ 3,72 m/s²",
+      "Environ 24,79 m/s²"
+    ],
+    "e": "Sur la Lune, la pesanteur est environ six fois plus faible (environ 1,62 m/s²)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel principe fondamental de la mécanique quantique énoncé par Werner Heisenberg stipule qu’on ne peut connaître simultanément avec une précision arbitraire la position et la quantité de mouvement d’une particule ?",
+    "a": "Le principe d’incertitude (ou d’indétermination) de Heisenberg",
+    "o": [
+      "Le principe d’exclusion de Pauli",
+      "La relativité restreinte",
+      "La loi de Lenz"
+    ],
+    "e": "C’est une propriété intrinsèque des états quantiques, et non simplement une limite instrumentale."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel physicien autrichien a formulé en 1926 l’équation fondamentale décrivant l’évolution de la fonction d’onde en mécanique quantique ?",
+    "a": "Erwin Schrödinger",
+    "o": [
+      "Max Born",
+      "Paul Dirac",
+      "Wolfgang Pauli"
+    ],
+    "e": "Il est également célèbre pour l’expérience de pensée du « chat de Schrödinger »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène ondulatoire se produit lorsqu’une onde contourne un obstacle ou traverse une petite ouverture de taille comparable à sa longueur d’onde ?",
+    "a": "La diffraction",
+    "o": [
+      "La réfraction",
+      "La dispersion",
+      "La polarisation"
+    ],
+    "e": "La diffraction est observable aussi bien avec la lumière qu’avec les ondes sonores ou aquatiques."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on le phénomène d’émission d’électrons par un matériau (souvent un métal) exposé à un rayonnement électromagnétique de fréquence suffisamment élevée, expliqué par Einstein en 1905 ?",
+    "a": "L’effet photoélectrique",
+    "o": [
+      "L’effet Peltier",
+      "L’effet Seebeck",
+      "L’effet Hall"
+    ],
+    "e": "Cette explication a valu à Albert Einstein le prix Nobel de physique en 1921."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle grandeur physique mesure le désordre ou la dispersion de l’énergie d’un système thermodynamique et tend à croître dans un système isolé ?",
+    "a": "L’entropie",
+    "o": [
+      "L’enthalpie",
+      "La viscosité",
+      "La conductivité"
+    ],
+    "e": "Au cœur du deuxième principe de la thermodynamique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel élément chimique de numéro atomique 79 est un métal noble dense et ductile ?",
+    "a": "L’or (Au)",
+    "o": [
+      "Le platine (Pt)",
+      "Le mercure (Hg)",
+      "Le bismuth (Bi)"
+    ],
+    "e": "L’or résiste très bien à la corrosion et à l’oxydation dans l’air et l’eau."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel élément chimique essentiel à la vie organique forme de longues chaînes et anneaux dans les molécules biologiques (protéines, glucides, lipides, ADN) ?",
+    "a": "Le carbone (C)",
+    "o": [
+      "Le silicium (Si)",
+      "Le soufre (S)",
+      "Le phosphore (P)"
+    ],
+    "e": "La chimie organique est largement centrée sur les composés du carbone."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gaz incolore et inflammable est l’élément chimique le plus léger et le plus abondant dans l’Univers ?",
+    "a": "L’hydrogène (H)",
+    "o": [
+      "L’hélium (He)",
+      "Le méthane (CH4)",
+      "Le néon (Ne)"
+    ],
+    "e": "Un atome d’hydrogène neutre comporte généralement un proton et un électron."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gaz noble léger et ininflammable est utilisé pour gonfler des ballons dirigeables ou des ballons météorologiques sans risque d’incendie ?",
+    "a": "L’hélium (He)",
+    "o": [
+      "Le dihydrogène (H2)",
+      "Le chlore (Cl2)",
+      "Le monoxyde de carbone (CO)"
+    ],
+    "e": "L’hélium a été détecté dans le spectre solaire avant même d’être isolé sur Terre."
+  },
+  {
+    "d": "facile",
+    "q": "Quel métal liquide à température ambiante (environ 20 °C) était autrefois utilisé dans les thermomètres classiques ?",
+    "a": "Le mercure (Hg)",
+    "o": [
+      "Le gallium",
+      "Le zinc",
+      "Le cuivre"
+    ],
+    "e": "Le gallium fond quant à lui juste au-dessus de la température ambiante (vers 29,8 °C)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel état de la matière a une forme propre et un volume propre ?",
+    "a": "L’état solide",
+    "o": [
+      "L’état liquide",
+      "L’état gazeux",
+      "L’état plasma"
+    ],
+    "e": "Un liquide a un volume propre mais épouse la forme du récipient ; un gaz n’a ni forme propre ni volume propre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel quatrième état de la matière, composé d’un gaz ionisé contenant des ions et des électrons libres, compose les étoiles et les éclairs ?",
+    "a": "Le plasma",
+    "o": [
+      "Le solide amorphe",
+      "Le colloïde",
+      "L’aérosol"
+    ],
+    "e": "Le plasma est très conducteur de l’électricité et sensible aux champs magnétiques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel appareil optique utilise une lentille convergente pour former une image réelle et inversée sur une surface sensible à la lumière ou un capteur ?",
+    "a": "Un appareil photo (ou l’œil humain sur la rétine)",
+    "o": [
+      "Un baromètre",
+      "Un sismomètre",
+      "Un hygromètre"
+    ],
+    "e": "Chez l’humain, le cristallin joue le rôle de lentille convergente et la rétine reçoit l’image."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on le défaut de vision dû à un globe oculaire trop long ou une puissance optique excessive, corrigeable par un verre divergent (concave) ?",
+    "a": "La myopie",
+    "o": [
+      "L’hypermétropie",
+      "La presbytie",
+      "L’astigmatisme"
+    ],
+    "e": "La vision de près est nette mais la vision de loin est floue."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la perte progressive de l’accommodation de l’œil avec l’âge rendant la lecture de près plus difficile ?",
+    "a": "La presbytie",
+    "o": [
+      "La myopie",
+      "Le strabisme",
+      "La cataracte"
+    ],
+    "e": "Elle est liée au vieillissement et à la perte d’élasticité du cristallin."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle couleur résulte du mélange de la lumière rouge et de la lumière verte en synthèse additive (écrans, projecteurs) ?",
+    "a": "Le jaune",
+    "o": [
+      "Le violet",
+      "Le cyan",
+      "Le marron"
+    ],
+    "e": "Rouge + vert = jaune ; rouge + bleu = magenta ; vert + bleu = cyan."
+  },
+  {
+    "d": "moyen",
+    "q": "Pourquoi voit-on l’éclair d’un orage avant d’entendre le coup de tonnerre ?",
+    "a": "Parce que la lumière se propage beaucoup plus vite que le son",
+    "o": [
+      "Parce que le tonnerre est produit après l’éclair",
+      "Parce que le son est arrêté par les nuages",
+      "Parce que la lumière traverse l’air sans frottement"
+    ],
+    "e": "Compter les secondes entre l’éclair et le tonnerre et diviser par environ 3 donne une estimation de la distance en kilomètres."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel physicien britannique a découvert la loi d’induction électromagnétique et donné son nom à une unité de capacité électrique ?",
+    "a": "Michael Faraday",
+    "o": [
+      "Heinrich Hertz",
+      "André-Marie Ampère",
+      "Gustav Ohm"
+    ],
+    "e": "La variation d’un champ magnétique à travers un circuit induit une tension électrique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle particule élémentaire de lumière transporte l’énergie électromagnétique ?",
+    "a": "Le photon",
+    "o": [
+      "Le neutron",
+      "Le neutrino",
+      "Le muon"
+    ],
+    "e": "Le photon a une masse au repos nulle et se déplace à la vitesse de la lumière dans le vide."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on une réaction chimique qui libère de la chaleur vers l’extérieur (comme une combustion) ?",
+    "a": "Une réaction exothermique",
+    "o": [
+      "Une réaction endothermique",
+      "Une réaction isotherme",
+      "Une catalyse"
+    ],
+    "e": "Une réaction endothermique absorbe au contraire de la chaleur de son environnement."
+  },
+  {
+    "d": "facile",
+    "q": "Quel métal léger, résistant à la corrosion et bon conducteur est largement utilisé dans l’aéronautique et les canettes de boisson ?",
+    "a": "L’aluminium (Al)",
+    "o": [
+      "Le plomb (Pb)",
+      "Le tungstène (W)",
+      "L’uranium (U)"
+    ],
+    "e": "L’aluminium a une masse volumique d’environ 2,7 g/cm³, environ trois fois moindre que celle du fer."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel métal très dense et réfractaire (température de fusion très élevée, au-dessus de 3 400 °C) était utilisé pour les filaments d’anciennes ampoules à incandescence ?",
+    "a": "Le tungstène (W)",
+    "o": [
+      "Le lithium (Li)",
+      "L’étain (Sn)",
+      "Le sodium (Na)"
+    ],
+    "e": "Son symbole chimique W vient de « wolfram »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel élément chimique radioactif de numéro atomique 92 est utilisé comme combustible dans de nombreux réacteurs nucléaires ?",
+    "a": "L’uranium (U)",
+    "o": [
+      "Le radium (Ra)",
+      "Le thorium (Th)",
+      "Le polonium (Po)"
+    ],
+    "e": "L’uranium-235 est fissile."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la transformation d’une substance en une autre par réarrangement des liaisons chimiques entre atomes ?",
+    "a": "Une réaction chimique",
+    "o": [
+      "Un changement de fuseau horaire",
+      "Une dilatation thermique",
+      "Une décantation"
+    ],
+    "e": "Au cours d’une réaction chimique, les atomes se conservent."
+  },
+  {
+    "d": "facile",
+    "q": "Quel appareil permet de séparer deux liquides non miscibles de densités différentes (comme l’eau et l’huile) au laboratoire ?",
+    "a": "Une ampoule à décanter",
+    "o": [
+      "Un thermomètre",
+      "Un microscope optique",
+      "Un chronomètre"
+    ],
+    "e": "Le liquide le plus dense se place en bas et peut être soutiré séparément."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle technique de séparation permet de séparer un liquide de substances dissoutes ou d’un autre liquide par vaporisation suivie de condensation ?",
+    "a": "La distillation",
+    "o": [
+      "La filtration simple",
+      "La centrifugation",
+      "Le tamisage"
+    ],
+    "e": "Utilisée par exemple pour purifier l’eau ou séparer des fractions selon leur température d’ébullition."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle technique consiste à faire tourner rapidement un échantillon pour séparer des particules selon leur densité ?",
+    "a": "La centrifugation",
+    "o": [
+      "La distillation",
+      "La cristallisation",
+      "L’évaporation"
+    ],
+    "e": "Couramment utilisée en biologie médicale et en chimie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel indicateur ou quelle grandeur mesure la concentration en ions hydrogène (acidité ou basicité) d’une solution aqueuse ?",
+    "a": "Le pH (potentiel hydrogène)",
+    "o": [
+      "La masse molaire",
+      "La conductivité thermique",
+      "La pression osmotique"
+    ],
+    "e": "À 25 °C, un pH inférieur à 7 est acide, égal à 7 est neutre, et supérieur à 7 est basique (alcalin)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel liquide domestique très acide (contenant de l’acide acétique) réagit avec le bicarbonate de soude en produisant du gaz ?",
+    "a": "Le vinaigre",
+    "o": [
+      "L’eau distillée",
+      "L’huile d’olive",
+      "Le lait entier"
+    ],
+    "e": "La réaction libère du dioxyde de carbone (CO2), ce qui produit une effervescence."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gaz est produit lors de la combustion complète d’un hydrocarbure (comme le méthane ou l’essence) en présence de dioxygène ?",
+    "a": "Le dioxyde de carbone (CO2) et de l’eau (H2O)",
+    "o": [
+      "Uniquement du diazote",
+      "Uniquement de l’ozone",
+      "Uniquement de l’hélium"
+    ],
+    "e": "Si la combustion manque de dioxygène (combustion incomplète), il peut se former du monoxyde de carbone (CO), toxique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel élément chimique de numéro atomique 14 est un semi-conducteur essentiel dans la fabrication des puces électroniques et des panneaux photovoltaïques ?",
+    "a": "Le silicium (Si)",
+    "o": [
+      "Le carbone (C)",
+      "Le calcium (Ca)",
+      "Le chlore (Cl)"
+    ],
+    "e": "C’est l’un des éléments les plus abondants dans la croûte terrestre."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une substance qui accélère une réaction chimique sans être consommée globalement par la réaction ?",
+    "a": "Un catalyseur",
+    "o": [
+      "Un solvant",
+      "Un réactif limitant",
+      "Un précipité"
+    ],
+    "e": "Dans les organismes vivants, les enzymes jouent le rôle de catalyseurs biologiques."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument de laboratoire mesure la température ?",
+    "a": "Le thermomètre",
+    "o": [
+      "Le baromètre",
+      "L’ampèremètre",
+      "Le voltmètre"
+    ],
+    "e": "Il existe des thermomètres à dilatation, électroniques, infrarouges ou à résistance."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel appareil électrique mesure l’intensité d’un courant électrique en ampères ?",
+    "a": "Un ampèremètre",
+    "o": [
+      "Un voltmètre",
+      "Un ohmmètre",
+      "Un baromètre"
+    ],
+    "e": "Il se branche en série dans la branche du circuit dont on veut mesurer le courant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel appareil électrique mesure la tension électrique en volts entre deux points d’un circuit ?",
+    "a": "Un voltmètre",
+    "o": [
+      "Un ampèremètre",
+      "Un calorimètre",
+      "Un sismographe"
+    ],
+    "e": "Il se branche en dérivation (en parallèle) aux bornes du dipôle étudié."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène physique produit de la chaleur lorsqu’un courant électrique traverse une résistance (comme dans un grille-pain ou un radiateur électrique) ?",
+    "a": "L’effet Joule",
+    "o": [
+      "L’effet Compton",
+      "L’effet tunnel",
+      "L’effet Zeeman"
+    ],
+    "e": "La puissance dissipée par effet Joule vaut P = R × I²."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle molécule porte l’information génétique dans les cellules de la plupart des êtres vivants ?",
+    "a": "L’ADN (acide désoxyribonucléique)",
+    "o": [
+      "L’ARN messager uniquement",
+      "Le glucose",
+      "Le collagène"
+    ],
+    "e": "L’ADN a généralement une structure en double hélice."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le plus grand organe du corps humain (en surface et en masse) ?",
+    "a": "La peau",
+    "o": [
+      "Le foie",
+      "L’intestin grêle",
+      "Le cerveau"
+    ],
+    "e": "Elle protège l’organisme contre les agressions extérieures et aide à réguler la température corporelle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel organe du corps humain pompe le sang dans l’organisme à travers les vaisseaux sanguins ?",
+    "a": "Le cœur",
+    "o": [
+      "Les poumons",
+      "Les reins",
+      "L’estomac"
+    ],
+    "e": "Un cœur humain adulte bat généralement autour de 60 à 80 fois par minute au repos."
+  },
+  {
+    "d": "facile",
+    "q": "Quels organes permettent principalement les échanges gazeux (absorption de dioxygène et rejet de dioxyde de carbone) chez l’humain ?",
+    "a": "Les poumons",
+    "o": [
+      "Les reins",
+      "Le pancréas",
+      "La rate"
+    ],
+    "e": "Les échanges se font au niveau des alvéoles pulmonaires."
+  },
+  {
+    "d": "facile",
+    "q": "Quels organes filtrent le sang pour éliminer les déchets métaboliques sous forme d’urine ?",
+    "a": "Les reins",
+    "o": [
+      "Les poumons",
+      "Le foie",
+      "Les glandes surrénales"
+    ],
+    "e": "L’être humain possède généralement deux reins."
+  },
+  {
+    "d": "facile",
+    "q": "Quel organe volumineux de l’abdomen joue un rôle clé dans la digestion (production de bile), le métabolisme et la détoxification ?",
+    "a": "Le foie",
+    "o": [
+      "Le cœur",
+      "La thyroïde",
+      "La vésicule biliaire"
+    ],
+    "e": "La bile est stockée dans la vésicule biliaire avant d’être déversée dans l’intestin."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on l’unité de base structurelle et fonctionnelle de tout être vivant ?",
+    "a": "La cellule",
+    "o": [
+      "L’atome",
+      "La molécule",
+      "Le tissu"
+    ],
+    "e": "Certains organismes sont unicellulaires (comme les bactéries), d’autres pluricellulaires (comme les animaux et plantes)."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on les micro-organismes vivants microscopiques (procaryotes) dont certaines espèces sont utiles et d’autres pathogènes ?",
+    "a": "Les bactéries",
+    "o": [
+      "Les virus",
+      "Les champignons macroscopiques",
+      "Les algues brunes"
+    ],
+    "e": "Les antibiotiques agissent contre les bactéries, mais pas contre les virus."
+  },
+  {
+    "d": "facile",
+    "q": "Quel processus biologique permet aux plantes vertes de produire de la matière organique et du dioxygène à partir de lumière, d’eau et de CO2 ?",
+    "a": "La photosynthèse",
+    "o": [
+      "La respiration cellulaire",
+      "La fermentation lactique",
+      "La transpiration"
+    ],
+    "e": "Réalisée principalement dans les chloroplastes contenant de la chlorophylle."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de chromosomes possède normalement une cellule somatique humaine (hors cellules sexuelles) ?",
+    "a": "46 chromosomes (23 paires)",
+    "o": [
+      "23 chromosomes",
+      "44 chromosomes",
+      "48 chromosomes"
+    ],
+    "e": "Les cellules sexuelles (ovules et spermatozoïdes) possèdent 23 chromosomes (un exemplaire de chaque paire)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pigment donne sa couleur rouge aux globules rouges et transporte le dioxygène dans le sang ?",
+    "a": "L’hémoglobine",
+    "o": [
+      "La mélanine",
+      "La chlorophylle",
+      "La kératine"
+    ],
+    "e": "L’hémoglobine contient du fer."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pigment protège la peau contre les rayons ultraviolets et détermine notamment sa coloration ?",
+    "a": "La mélanine",
+    "o": [
+      "L’insuline",
+      "L’hémoglobine",
+      "L’adrénaline"
+    ],
+    "e": "Produite par les mélanocytes."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle hormone produite par le pancréas régule le taux de glucose dans le sang (glycémie) en le faisant baisser ?",
+    "a": "L’insuline",
+    "o": [
+      "L’adrénaline",
+      "La mélatonine",
+      "La thyroxine"
+    ],
+    "e": "Le diabète est lié à un défaut de production ou d’utilisation de l’insuline."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de dents définitives possède généralement un adulte humain complet (avec les dents de sagesse) ?",
+    "a": "32 dents",
+    "o": [
+      "20 dents",
+      "28 dents",
+      "36 dents"
+    ],
+    "e": "Les enfants possèdent 20 dents de lait (dents temporaires)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’os le plus long et le plus résistant du squelette humain ?",
+    "a": "Le fémur",
+    "o": [
+      "L’humérus",
+      "Le tibia",
+      "Le radius"
+    ],
+    "e": "Il relie la hanche au genou."
+  },
+  {
+    "d": "moyen",
+    "q": "Quels sont les trois petits osselets de l’oreille moyenne humaine qui transmettent les vibrations du tympan vers l’oreille interne ?",
+    "a": "Le marteau, l’enclume et l’étrier",
+    "o": [
+      "Le fémur, le cubitus et le péroné",
+      "L’atlas, l’axis et le sacrum",
+      "La rotule, le radius et le sternum"
+    ],
+    "e": "Ce sont les plus petits os du corps humain."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on les vaisseaux sanguins qui ramènent le sang vers le cœur (par opposition aux artères qui l’en éloignent) ?",
+    "a": "Les veines",
+    "o": [
+      "Les artères",
+      "Les capillaires",
+      "Les lymphatiques"
+    ],
+    "e": "Les échanges avec les tissus se font principalement au niveau des capillaires sanguins."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la protéine fibreuse majeure des tissus conjonctifs, de la peau, des tendons et des os ?",
+    "a": "Le collagène",
+    "o": [
+      "La kératine",
+      "L’actine",
+      "L’albumine"
+    ],
+    "e": "C’est la protéine la plus abondante chez les mammifères."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type de cellule du système immunitaire produit des anticorps pour neutraliser des agents pathogènes ?",
+    "a": "Les lymphocytes B (devenus plasmocytes)",
+    "o": [
+      "Les globules rouges (hématies)",
+      "Les plaquettes sanguines",
+      "Les neurones moteurs"
+    ],
+    "e": "Les globules blancs (leucocytes) regroupent plusieurs familles de cellules immunitaires."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel rôle jouent les plaquettes sanguines (thrombocytes) dans le sang ?",
+    "a": "Elles participent à la coagulation sanguine et à la cicatrisation des plaies",
+    "o": [
+      "Elles transportent le dioxygène",
+      "Elles fabriquent de l’insuline",
+      "Elles produisent la bile"
+    ],
+    "e": "Elles aident à former un caillot pour limiter les hémorragies."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel organite est souvent surnommé la « centrale énergétique » de la cellule eucaryote car il produit l’essentiel de l’ATP par respiration cellulaire ?",
+    "a": "La mitochondrie",
+    "o": [
+      "Le ribosome",
+      "L’appareil de Golgi",
+      "Le lysosome"
+    ],
+    "e": "Les mitochondries possèdent même leur propre petit ADN circulaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel organite cellulaire est responsable de la synthèse des protéines à partir de l’ARN messager ?",
+    "a": "Le ribosome",
+    "o": [
+      "La vacuole",
+      "Le centrosome",
+      "Le peroxysome"
+    ],
+    "e": "La traduction génétique a lieu au niveau des ribosomes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre biologiste du XIXe siècle a posé les bases de la génétique moderne en étudiant les caractères héréditaires chez les plants de pois ?",
+    "a": "Gregor Mendel",
+    "o": [
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Thomas Hunt Morgan"
+    ],
+    "e": "Ses lois de l’hérédité ont mis en évidence les notions de caractères dominants et récessifs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quels scientifiques ont publié en 1953 le modèle de la structure en double hélice de l’ADN (avec les contributions décisives de Rosalind Franklin) ?",
+    "a": "James Watson et Francis Crick",
+    "o": [
+      "Louis Pasteur et Robert Koch",
+      "Alexander Fleming et Howard Florey",
+      "Gregor Mendel et Hugo de Vries"
+    ],
+    "e": "Les clichés de diffraction aux rayons X de Rosalind Franklin ont été déterminants pour établir la géométrie de la double hélice."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelles sont les quatre bases azotées complémentaires de l’ADN ?",
+    "a": "Adénine (A), Thymine (T), Cytosine (C) et Guanine (G)",
+    "o": [
+      "Adénine, Uracile, Cytosine, Guanine",
+      "Alanine, Thréonine, Cystéine, Glycine",
+      "Arginine, Tyrosine, Créatine, Glutamine"
+    ],
+    "e": "Dans l’ARN, la thymine est remplacée par l’uracile (U)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel processus de division cellulaire produit deux cellules filles génétiquement identiques à la cellule mère pour la croissance et le renouvellement des tissus ?",
+    "a": "La mitose",
+    "o": [
+      "La méiose",
+      "La fécondation",
+      "La transcription"
+    ],
+    "e": "La méiose produit des cellules sexuelles (gamètes) à moitié de chromosomes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel processus de division cellulaire permet de former les gamètes (cellules sexuelles) avec réduction de moitié du nombre de chromosomes ?",
+    "a": "La méiose",
+    "o": [
+      "La mitose",
+      "La phagocytose",
+      "La réplication"
+    ],
+    "e": "Elle favorise le brassage génétique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle partie du cerveau humain joue un rôle majeur dans la mémoire et l’orientation spatiale ?",
+    "a": "L’hippocampe",
+    "o": [
+      "Le cervelet",
+      "Le bulbe rachidien",
+      "L’hypophyse"
+    ],
+    "e": "Le cervelet est particulièrement impliqué dans la coordination motrice et l’équilibre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle hormone souvent appelée « hormone du sommeil » est sécrétée surtout dans l’obscurité par la glande pinéale (épiphyse) ?",
+    "a": "La mélatonine",
+    "o": [
+      "L’adrénaline",
+      "La dopamine",
+      "Le cortisol"
+    ],
+    "e": "Elle contribue à la régulation des rythmes circadiens (veille/sommeil)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel neurotransmetteur est étroitement associé aux circuits de la récompense, de la motivation et du contrôle moteur ?",
+    "a": "La dopamine",
+    "o": [
+      "L’insuline",
+      "La kératine",
+      "L’hémoglobine"
+    ],
+    "e": "La sérotonine est une autre hormone/neurotransmetteur clé impliqué notamment dans la régulation de l’humeur."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on le processus par lequel l’information d’un gène de l’ADN est copiée en ARN messager (ARNm) dans le noyau ?",
+    "a": "La transcription",
+    "o": [
+      "La traduction",
+      "La réplication",
+      "La translocation"
+    ],
+    "e": "La traduction correspond ensuite à la synthèse d’une protéine à partir de l’ARNm."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on un changement permanent dans la séquence nucléotidique du génome d’un organisme ?",
+    "a": "Une mutation génétique",
+    "o": [
+      "Une osmose",
+      "Une mitose",
+      "Une photosynthèse"
+    ],
+    "e": "Les mutations peuvent être spontanées ou induites par des agents mutagènes (rayonnements UV, certains produits chimiques)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène biologique correspond au mouvement net de molécules de solvant (comme l’eau) à travers une membrane semi-perméable vers la solution la plus concentrée en soluté ?",
+    "a": "L’osmose",
+    "o": [
+      "La sublimation",
+      "La catalyse",
+      "La diffraction"
+    ],
+    "e": "Fondamental pour les échanges d’eau dans les cellules animales et végétales."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel scientifique français du XIXe siècle a posé les bases de la physiologie expérimentale et du concept de « milieu intérieur » (homéostasie) ?",
+    "a": "Claude Bernard",
+    "o": [
+      "Louis Pasteur",
+      "Georges Cuvier",
+      "Jean-Baptiste de Lamarck"
+    ],
+    "e": "Il a notamment étudié le rôle glycogénique du foie et la digestion pancréatique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel type de cellule immunitaire est capable d’engloutir et de digérer des débris cellulaires ou des micro-organismes ?",
+    "a": "Un phagocyte (comme un macrophage ou un neutrophile)",
+    "o": [
+      "Un érythrocyte",
+      "Un ostéoblaste",
+      "Une cellule épidermique musculaire lisse"
+    ],
+    "e": "Ce mécanisme s’appelle la phagocytose."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle glande endocrine située à la base du cerveau est souvent qualifiée de « chef d’orchestre » car elle sécrète des hormones stimulant d’autres glandes endocrines ?",
+    "a": "L’hypophyse (glande pituitaire)",
+    "o": [
+      "La rate",
+      "La vésicule biliaire",
+      "L’amygdale palatine"
+    ],
+    "e": "Elle est étroitement reliée à l’hypothalamus."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel groupe sanguin humain est traditionnellement appelé « receveur universel » pour les globules rouges (en tenant compte du système ABO) ?",
+    "a": "AB (notamment AB+ pour les globules rouges)",
+    "o": [
+      "O-",
+      "A+",
+      "B-"
+    ],
+    "e": "Les personnes du groupe AB n’ont pas d’anticorps anti-A ni anti-B dans leur plasma ; les globules rouges O- sont donneurs universels en urgence."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle molécule énergétique universelle (« monnaie énergétique ») est utilisée par les cellules pour alimenter de nombreuses réactions biologiques ?",
+    "a": "L’ATP (adénosine triphosphate)",
+    "o": [
+      "L’ADN",
+      "Le glycogène",
+      "Le cholestérol"
+    ],
+    "e": "L’hydrolyse de l’ATP en ADP libère de l’énergie utilisable par la cellule."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel organe de l’appareil digestif est le principal lieu d’absorption des nutriments dans l’organisme humain ?",
+    "a": "L’intestin grêle",
+    "o": [
+      "L’œsophage",
+      "L’estomac",
+      "Le gros intestin (côlon)"
+    ],
+    "e": "Sa paroi possède des replis, villosités et microvillosités qui décuplent la surface d’échange."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel muscle en forme de dôme sépare le thorax de l’abdomen et joue un rôle essentiel dans la respiration ?",
+    "a": "Le diaphragme",
+    "o": [
+      "Le muscle grand dorsal",
+      "Le biceps brachial",
+      "Le muscle masséter"
+    ],
+    "e": "Lorsqu’il se contracte et s’abaisse, le volume thoracique augmente et l’air entre dans les poumons."
+  },
+  {
+    "d": "facile",
+    "q": "Quel liquide vital circule dans notre corps pour transporter l’oxygène, les nutriments, les hormones et les cellules immunitaires ?",
+    "a": "Le sang",
+    "o": [
+      "La lymphe uniquement",
+      "La bile",
+      "Le liquide synovial"
+    ],
+    "e": "Composé de plasma et de cellules sanguines (globules rouges, globules blancs, plaquettes)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel organe est le centre principal du système nerveux chez l’être humain ?",
+    "a": "Le cerveau (encéphale)",
+    "o": [
+      "Le foie",
+      "Le rein",
+      "Le pancréas"
+    ],
+    "e": "Il coordonne les fonctions cognitives, sensorielles et motrices en lien avec la moelle épinière."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on l’ensemble des micro-organismes (bactéries, virus, champignons, levures) qui vivent naturellement dans notre tube digestif ?",
+    "a": "Le microbiote intestinal (anciennement flore intestinale)",
+    "o": [
+      "Le système lymphatique",
+      "Le liquide céphalo-rachidien",
+      "L’épiderme"
+    ],
+    "e": "Il joue un rôle important dans la digestion, la synthèse de certaines vitamines et l’immunité."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle vitamine est synthétisée dans la peau humaine sous l’effet des rayons ultraviolets B (UVB) du Soleil et contribue à la santé osseuse ?",
+    "a": "La vitamine D",
+    "o": [
+      "La vitamine C",
+      "La vitamine A",
+      "La vitamine K"
+    ],
+    "e": "Elle favorise l’absorption intestinale du calcium et du phosphore."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle vitamine, abondante dans les agrumes, kiwis et poivrons, est connue pour son rôle antioxydant et dans la synthèse du collagène ?",
+    "a": "La vitamine C (acide ascorbique)",
+    "o": [
+      "La vitamine D",
+      "La vitamine K",
+      "La vitamine B12"
+    ],
+    "e": "Une carence sévère en vitamine C provoque le scorbut."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mécanisme biologique permet à un organisme de maintenir la stabilité de son milieu intérieur malgré les variations extérieures ?",
+    "a": "L’homéostasie",
+    "o": [
+      "La photosynthèse",
+      "La mitose",
+      "La fermentation"
+    ],
+    "e": "Concerne par exemple la température corporelle, la glycémie ou l’équilibre hydrique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel enzyme ou protéine coupe l’ADN à des séquences spécifiques et est un outil classique de biologie moléculaire ?",
+    "a": "Une enzyme de restriction (endonucléase de restriction)",
+    "o": [
+      "L’hémoglobine",
+      "L’amylase salivaire",
+      "La pepsine"
+    ],
+    "e": "Utilisée pour manipuler et analyser des fragments d’ADN en laboratoire."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on un être vivant qui se nourrit de matière organique produite par d’autres organismes (comme les animaux et les champignons) ?",
+    "a": "Un organisme hétérotrophe",
+    "o": [
+      "Un organisme autotrophe",
+      "Un organisme photosynthétique",
+      "Un organisme minéral"
+    ],
+    "e": "Les organismes autotrophes (comme les plantes vertes) fabriquent leur propre matière organique à partir d’éléments minéraux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le nom de la science qui étudie les êtres vivants et les mécanismes du vivant ?",
+    "a": "La biologie",
+    "o": [
+      "La géologie",
+      "L’astronomie",
+      "La météorologie"
+    ],
+    "e": "Elle recouvre de nombreuses disciplines : botanique, zoologie, microbiologie, génétique, écologie..."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type de tissu relie un muscle à un os chez les vertébrés ?",
+    "a": "Un tendon",
+    "o": [
+      "Un ligament",
+      "Un cartilage articulaire",
+      "Un ménisque"
+    ],
+    "e": "Les ligaments relient plutôt deux os entre eux au niveau d’une articulation."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle cellule spécialisée du système nerveux transmet les signaux électriques et chimiques (influx nerveux) ?",
+    "a": "Le neurone",
+    "o": [
+      "L’érythrocyte",
+      "Le chondrocyte",
+      "L’hépatocyte"
+    ],
+    "e": "Les synapses assurent la communication entre neurones ou avec des cellules musculaires."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gaz est consommé lors de la respiration cellulaire aérobie dans les cellules ?",
+    "a": "Le dioxygène (O2)",
+    "o": [
+      "Le diazote (N2)",
+      "L’hélium (He)",
+      "Le monoxyde de carbone (CO)"
+    ],
+    "e": "La respiration cellulaire dégrade des nutriments (comme le glucose) pour produire de l’énergie (ATP), du CO2 et de l’eau."
+  },
+  {
+    "d": "facile",
+    "q": "Quel liquide transparent est indispensable à la vie et couvre environ 71 % de la surface de la Terre ?",
+    "a": "L’eau",
+    "o": [
+      "L’huile",
+      "Le mercure",
+      "L’éthanol"
+    ],
+    "e": "La majorité de l’eau terrestre est salée (océans et mers), et seule une faible fraction est de l’eau douce."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la molécule de sucre simple utilisée comme source d’énergie privilégiée par les cellules, notamment le cerveau ?",
+    "a": "Le glucose",
+    "o": [
+      "Le saccharose",
+      "La cellulose",
+      "La chitine"
+    ],
+    "e": "Le saccharose est le sucre de table (glucose + fructose)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel acide nucléique joue le rôle d’intermédiaire pour transporter l’information génétique de l’ADN vers les ribosomes ?",
+    "a": "L’ARN messager (ARNm)",
+    "o": [
+      "L’ADN polymérase",
+      "Le cholestérol",
+      "La myosine"
+    ],
+    "e": "L’ARN est généralement simple brin et contient de l’uracile à la place de la thymine."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le nom de la couche externe rigide de la Terre composée de la croûte terrestre et de la partie supérieure du manteau ?",
+    "a": "La lithosphère",
+    "o": [
+      "L’atmosphère",
+      "L’hydrosphère",
+      "La mésosphère"
+    ],
+    "e": "La lithosphère est découpée en plaques tectoniques."
+  },
+  {
+    "d": "facile",
+    "q": "Quel phénomène géologique se produit lorsque des roches cassent brusquement en profondeur le long d’une faille, libérant de l’énergie sous forme d’ondes ?",
+    "a": "Un séisme (tremblement de terre)",
+    "o": [
+      "Une éclipse",
+      "Une marée",
+      "Une condensation"
+    ],
+    "e": "La sismologie étudie les séismes à l’aide de sismographes."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle gigantesque vague provoquée généralement par un séisme sous-marin, une éruption volcanique ou un glissement de terrain peut ravager les côtes ?",
+    "a": "Un tsunami",
+    "o": [
+      "Une marée vive",
+      "Une vague scélérate",
+      "Un raz-de-marée de vent"
+    ],
+    "e": "Mot d’origine japonaise signifiant « vague de port »."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on une roche en fusion située à l’intérieur de la Terre (qui devient de la lave une fois sortie à la surface) ?",
+    "a": "Le magma",
+    "o": [
+      "Le basalte",
+      "Le granite",
+      "Le schiste"
+    ],
+    "e": "Le refroidissement du magma ou de la lave forme des roches magmatiques (ou volcaniques/plutoniques)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle échelle est célèbre pour mesurer la magnitude d’un séisme (énergie libérée à la source) ?",
+    "a": "L’échelle de Richter (et l’échelle de magnitude de moment Mw)",
+    "o": [
+      "L’échelle de Beaufort",
+      "L’échelle de Scoville",
+      "L’échelle de Mohs"
+    ],
+    "e": "Chaque augmentation d’une unité de magnitude correspond à une amplitude d’onde environ dix fois plus grande et une énergie libérée bien supérieure."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle échelle minéralogique classe la dureté des minéraux de 1 (talc) à 10 (diamant) ?",
+    "a": "L’échelle de Mohs",
+    "o": [
+      "L’échelle de Richter",
+      "L’échelle de Celsius",
+      "L’échelle de Beaufort"
+    ],
+    "e": "Le diamant est le minéral naturel le plus dur sur cette échelle (10)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel minéral très dur (10 sur l’échelle de Mohs) est composé d’atomes de carbone cristallisés selon une structure tridimensionnelle rigide ?",
+    "a": "Le diamant",
+    "o": [
+      "Le quartz",
+      "Le gypse",
+      "La calcite"
+    ],
+    "e": "Le graphite est également composé de carbone pur, mais avec une structure en feuillets beaucoup plus tendre."
+  },
+  {
+    "d": "facile",
+    "q": "Quel cycle naturel décrit les mouvements incessants de l’eau entre les océans, l’atmosphère et les continents (évaporation, condensation, précipitations, ruissellement) ?",
+    "a": "Le cycle de l’eau",
+    "o": [
+      "Le cycle du carbone",
+      "Le cycle des roches",
+      "Le cycle lunaire"
+    ],
+    "e": "Moteur climatique et écologique essentiel sur Terre."
+  },
+  {
+    "d": "facile",
+    "q": "Quel phénomène naturel permet à la Terre de maintenir une température moyenne clémente grâce à certains gaz retenant une partie du rayonnement infrarouge ?",
+    "a": "L’effet de serre",
+    "o": [
+      "La marée noire",
+      "L’érosion éolienne",
+      "La sublimation"
+    ],
+    "e": "L’augmentation des émissions de gaz à effet de serre d’origine humaine intensifie ce phénomène et provoque le réchauffement climatique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel type d’énergie est produit à partir du rayonnement solaire capté par des panneaux ?",
+    "a": "L’énergie solaire",
+    "o": [
+      "L’énergie fossile",
+      "L’énergie marémotrice",
+      "L’énergie géothermique"
+    ],
+    "e": "On distingue notamment le solaire photovoltaïque (électricité) et le solaire thermique (chaleur)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type d’énergie exploite la chaleur naturelle contenue dans les profondeurs de la Terre ?",
+    "a": "La géothermie",
+    "o": [
+      "L’éolien",
+      "La biomasse",
+      "L’énergie cinétique"
+    ],
+    "e": "Très développée dans des régions volcaniques comme l’Islande ou pour le chauffage urbain."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelles sont les trois grandes familles de roches en géologie ?",
+    "a": "Les roches magmatiques (ignées), sédimentaires et métamorphiques",
+    "o": [
+      "Les roches calcaires, granitiques et basaltiques uniquement",
+      "Les roches dures, molles et liquides",
+      "Les roches cristallines, vitreuses et organiques"
+    ],
+    "e": "Le cycle des roches décrit la transformation de ces roches au cours des temps géologiques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle roche sédimentaire carbonatée est constituée principalement de carbonate de calcium (CaCO3) et réagit avec l’acide chlorhydrique en produisant de l’effervescence ?",
+    "a": "Le calcaire",
+    "o": [
+      "Le granite",
+      "Le basalte",
+      "L’obsidienne"
+    ],
+    "e": "Très présent dans les karsts, grottes et falaises."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle roche magmatique plutonique à gros grains (quartz, feldspath, mica) forme une grande partie de la croûte continentale ?",
+    "a": "Le granite",
+    "o": [
+      "Le basalte",
+      "La craie",
+      "Le gypse"
+    ],
+    "e": "Il refroidit lentement en profondeur."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle roche volcanique sombre et dense forme la majeure partie de la croûte océanique et des coulées de lave fluides ?",
+    "a": "Le basalte",
+    "o": [
+      "Le marbre",
+      "Le calcaire",
+      "Le grès"
+    ],
+    "e": "Très courant sur les volcans boucliers et les dorsales océaniques."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une roche métamorphique formée à partir du calcaire soumis à de fortes pressions et températures ?",
+    "a": "Le marbre",
+    "o": [
+      "Le basalte",
+      "L’ardoise",
+      "La ponce"
+    ],
+    "e": "L’ardoise provient quant à elle du métamorphisme de roches argileuses/schisteuses."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le point en profondeur dans la Terre où se produit la rupture à l’origine d’un séisme ?",
+    "a": "Le foyer (ou hypocentre)",
+    "o": [
+      "L’épicentre",
+      "La faille",
+      "La dorsale"
+    ],
+    "e": "L’épicentre est le point à la surface de la Terre situé directement à la verticale du foyer."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la zone située à la surface terrestre directement au-dessus du foyer d’un séisme ?",
+    "a": "L’épicentre",
+    "o": [
+      "L’hypocentre",
+      "Le manteau",
+      "Le noyau externe"
+    ],
+    "e": "Les dégâts y sont souvent importants selon la profondeur du foyer et la nature des sols."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène géologique se produit lorsque deux plaques tectoniques convergent et que la plaque océanique plus dense plonge sous l’autre plaque ?",
+    "a": "La subduction",
+    "o": [
+      "L’accrétion",
+      "L’érosion",
+      "La sédimentation"
+    ],
+    "e": "La subduction s’accompagne souvent de fosses océaniques, de séismes et de volcanisme."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène se produit au niveau des dorsales océaniques lorsque deux plaques tectoniques s’écartent et que du magma remonte pour former de la nouvelle croûte ?",
+    "a": "L’accrétion (expansion océanique)",
+    "o": [
+      "La subduction",
+      "La météorisation",
+      "La glaciation"
+    ],
+    "e": "La dorsale médio-atlantique est un exemple majeur de zone de divergence et d’accrétion."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom de la couche gazeuse qui entoure la Terre et la protège en partie des rayonnements nocifs et des météorites ?",
+    "a": "L’atmosphère",
+    "o": [
+      "La biosphère",
+      "La lithosphère",
+      "La cryosphère"
+    ],
+    "e": "Elle comprend notamment la troposphère, la stratosphère (avec la couche d’ozone), la mésosphère et la thermosphère."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle couche de l’atmosphère contient la plus grande concentration d’ozone (O3) absorbant une grande partie des rayons ultraviolets (UV) nocifs ?",
+    "a": "La stratosphère (couche d’ozone)",
+    "o": [
+      "La troposphère",
+      "L’exosphère",
+      "La lithosphère"
+    ],
+    "e": "La troposphère est la couche la plus basse, où se déroulent la plupart des phénomènes météorologiques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la couche la plus basse de l’atmosphère terrestre, où se forment les nuages et la plupart des phénomènes météorologiques ?",
+    "a": "La troposphère",
+    "o": [
+      "La stratosphère",
+      "La mésosphère",
+      "La thermosphère"
+    ],
+    "e": "Elle s’étend du sol jusqu’à environ 8 à 15 km d’altitude selon la latitude et la saison."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne l’ensemble des glaces présentes sur Terre (glaciers, calottes polaires, banquise, pergélisol) ?",
+    "a": "La cryosphère",
+    "o": [
+      "La lithosphère",
+      "La pédosphère",
+      "L’asthénosphère"
+    ],
+    "e": "La fonte des glaces continentales contribue à l’élévation du niveau moyen des mers."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne l’ensemble des écosystèmes et des êtres vivants de la Terre ?",
+    "a": "La biosphère",
+    "o": [
+      "La stratosphère",
+      "La mésosphère",
+      "La magnétosphère"
+    ],
+    "e": "Elle englobe les zones de la lithosphère, de l’hydrosphère et de l’atmosphère où la vie existe."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle couche interne de la Terre est liquide et composée principalement de fer et de nickel, générant le champ magnétique terrestre par effet dynamo ?",
+    "a": "Le noyau externe",
+    "o": [
+      "Le noyau interne (graine)",
+      "Le manteau inférieur",
+      "La croûte continentale"
+    ],
+    "e": "Le noyau interne (ou graine) est solide en raison de la pression extrême malgré des températures très élevées."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel scientifique allemand a proposé au début du XXe siècle la théorie de la dérive des continents (et l’idée d’un supercontinent unique appelé Pangée) ?",
+    "a": "Alfred Wegener",
+    "o": [
+      "James Hutton",
+      "Charles Lyell",
+      "Harry Hess"
+    ],
+    "e": "Ses idées ont ensuite été intégrées dans le cadre plus large de la tectonique des plaques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel supercontinent unique regroupait la majorité des terres émergées il y a environ 300 millions d’années avant sa dislocation ?",
+    "a": "La Pangée",
+    "o": [
+      "La Gondwana seul",
+      "La Rodinia",
+      "La Laurentia"
+    ],
+    "e": "Elle s’est ensuite fragmentée en plusieurs masses continentales (comme la Laurasia et le Gondwana)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel type d’onde sismique est une onde de compression/dilatation, la plus rapide, qui se propage dans les solides comme dans les liquides ?",
+    "a": "Les ondes P (ondes primaires)",
+    "o": [
+      "Les ondes S (ondes secondaires)",
+      "Les ondes de Love",
+      "Les ondes de Rayleigh"
+    ],
+    "e": "Les ondes S ne se propagent pas dans les liquides et arrivent après les ondes P."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on l’usure et la dégradation des roches et des sols sous l’action de l’eau, du vent, du gel, des variations de température ou des êtres vivants ?",
+    "a": "L’altération et l’érosion",
+    "o": [
+      "La subduction",
+      "La fusion nucléaire",
+      "La condensation"
+    ],
+    "e": "Les matériaux arrachés sont transportés puis déposés sous forme de sédiments."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom de la discontinuité géologique qui sépare la croûte terrestre du manteau supérieur ?",
+    "a": "Le Moho (discontinuité de Mohorovičić)",
+    "o": [
+      "La discontinuité de Gutenberg",
+      "La faille de San Andreas",
+      "La fosse des Mariannes"
+    ],
+    "e": "Découverte grâce à l’étude de la propagation des ondes sismiques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type de volcan produit généralement des éruptions explosives avec lave visqueuse, cendres et nuées ardentes ?",
+    "a": "Un volcan explosif (souvent gris ou andésitique)",
+    "o": [
+      "Un volcan bouclier effusif uniquement",
+      "Un geyser d’eau froide",
+      "Un cratère d’impact météoritique"
+    ],
+    "e": "Les volcans effusifs émettent au contraire des laves fluides formant des coulées et des cônes plus doux."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une grande dépression circulaire formée par l’effondrement d’un édifice volcanique après la vidange de sa chambre magmatique ?",
+    "a": "Une caldeira",
+    "o": [
+      "Un fjord",
+      "Une dune",
+      "Un atoll"
+    ],
+    "e": "Le cratère de Santorin en Grèce ou le Crater Lake aux États-Unis sont des exemples de caldeiras."
+  },
+  {
+    "d": "facile",
+    "q": "Quel phénomène correspond à la montée et à la descente périodique du niveau de la mer, dues principalement à l’attraction gravitationnelle de la Lune et du Soleil ?",
+    "a": "Les marées",
+    "o": [
+      "Les courants de convection",
+      "Les éclipses",
+      "Les séismes"
+    ],
+    "e": "Les marées de vive-eau ont une amplitude plus importante lorsque le Soleil, la Lune et la Terre sont alignés."
+  },
+  {
+    "d": "facile",
+    "q": "Quelles sont les trois principales énergies fossiles formées à partir de matière organique enfouie sur des millions d’années ?",
+    "a": "Le charbon, le pétrole et le gaz naturel",
+    "o": [
+      "Le solaire, l’éolien et l’hydraulique",
+      "L’uranium, le thorium et le radium",
+      "Le bois, la paille et le biogaz"
+    ],
+    "e": "Leur combustion libère du dioxyde de carbone."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne l’utilisation de la force de l’eau en mouvement (rivières, barrages, chutes) pour produire de l’électricité ?",
+    "a": "L’hydroélectricité (énergie hydraulique)",
+    "o": [
+      "L’énergie géothermique",
+      "L’énergie éolienne",
+      "L’énergie solaire"
+    ],
+    "e": "C’est l’une des principales sources d’énergie renouvelable dans le monde et en France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne la matière organique d’origine végétale, animale, fongique ou algale utilisée comme source d’énergie ou de matériaux ?",
+    "a": "La biomasse",
+    "o": [
+      "Le basalte",
+      "L’ozone",
+      "Le granite"
+    ],
+    "e": "Inclut le bois-énergie, certains biocarburants et la méthanisation des déchets organiques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel accord international sur le climat a été adopté en décembre 2015 à l’issue de la COP21 pour limiter le réchauffement climatique mondial ?",
+    "a": "L’Accord de Paris",
+    "o": [
+      "Le protocole de Montréal",
+      "Le traité de Kyoto uniquement",
+      "La convention de Ramsar"
+    ],
+    "e": "Il vise à contenir l’élévation de la température moyenne bien en dessous de 2 °C et à poursuivre les efforts vers 1,5 °C."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel protocole international de 1987 a permis de réduire drastiquement la production de substances appauvrissant la couche d’ozone (comme les CFC) ?",
+    "a": "Le protocole de Montréal",
+    "o": [
+      "L’Accord de Paris",
+      "Le traité de Londres",
+      "La charte de la Terre"
+    ],
+    "e": "Il est souvent cité comme un exemple de coopération environnementale internationale efficace."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel gaz est produit par la décomposition anaérobie de matière organique et est aussi le principal composant du gaz naturel ?",
+    "a": "Le méthane (CH4)",
+    "o": [
+      "Le dioxygène (O2)",
+      "Le diazote (N2)",
+      "L’hélium (He)"
+    ],
+    "e": "C’est un gaz à effet de serre puissant sur une échelle de temps de quelques décennies."
+  },
+  {
+    "d": "facile",
+    "q": "Quel terme désigne la diversité de la vie sur Terre, à l’échelle des gènes, des espèces et des écosystèmes ?",
+    "a": "La biodiversité",
+    "o": [
+      "La tectonique",
+      "La météorologie",
+      "L’hydrologie"
+    ],
+    "e": "Elle repose sur les interactions entre espèces et avec leur environnement."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène correspond à la perte progressive de fertilité et de productivité des sols dans les zones arides, semi-arides et subhumides sèches ?",
+    "a": "La désertification",
+    "o": [
+      "La subduction",
+      "La glaciation",
+      "La fossilisation"
+    ],
+    "e": "Liée à des facteurs climatiques et à certaines pratiques d’utilisation des terres."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne la transformation de restes d’organismes vivants en traces ou vestiges conservés dans les roches sédimentaires ?",
+    "a": "La fossilisation",
+    "o": [
+      "La sublimation",
+      "La fusion",
+      "La distillation"
+    ],
+    "e": "Les fossiles aident à reconstituer l’histoire de la vie et des environnements passés."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle ère géologique actuelle, débutée il y a environ 11 700 ans après la dernière glaciation, correspond à la période de développement des sociétés humaines agricoles et urbaines ?",
+    "a": "L’Holocène",
+    "o": [
+      "Le Jurassique",
+      "Le Cambrien",
+      "Le Trias"
+    ],
+    "e": "L’Holocène fait suite au Pléistocène dans l’ère Quaternaire."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle ère géologique de l’histoire de la Terre est célèbre pour l’essor et la domination des dinosaures (Trias, Jurassique, Crétacé) ?",
+    "a": "Le Mésozoïque (ère secondaire)",
+    "o": [
+      "Le Paléozoïque (ère primaire)",
+      "Le Cénozoïque (ère tertiaire/quaternaire)",
+      "L’Archéen"
+    ],
+    "e": "Le Mésozoïque s’est achevé il y a environ 66 millions d’années par une extinction massive."
+  },
+  {
+    "d": "facile",
+    "q": "Quel type de précipitation se forme lorsque des gouttelettes d’eau dans un nuage deviennent trop lourdes pour être maintenues en suspension par les courants ascendants ?",
+    "a": "La pluie",
+    "o": [
+      "La rosée",
+      "Le givre",
+      "La brume"
+    ],
+    "e": "Lorsque la température dans le nuage est suffisamment basse, les précipitations peuvent tomber sous forme de neige ou de grêle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme météorologique désigne un brouillard léger qui réduit la visibilité tout en laissant une visibilité supérieure ou égale à 1 kilomètre (en météo aéronautique/synoptique) ?",
+    "a": "La brume",
+    "o": [
+      "Le blizzard",
+      "La grêle",
+      "Le tsunami"
+    ],
+    "e": "En dessous de 1 km de visibilité horizontale, on parle généralement de brouillard."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle force apparente liée à la rotation de la Terre dévie vers la droite les objets et vents en mouvement dans l’hémisphère Nord, et vers la gauche dans l’hémisphère Sud ?",
+    "a": "La force de Coriolis",
+    "o": [
+      "La poussée d’Archimède",
+      "La force centrifuge d’inertie radiale",
+      "La tension superficielle"
+    ],
+    "e": "Elle joue un rôle déterminant dans la rotation des dépressions, cyclones et grands courants atmosphériques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène correspond à la remontée d’eaux profondes froides et riches en nutriments vers la surface des océans le long de certaines côtes ?",
+    "a": "L’upwelling (remontée d’eau)",
+    "o": [
+      "La subduction",
+      "La marée basse",
+      "L’évaporation"
+    ],
+    "e": "L’upwelling favorise une forte productivité biologique et des zones de pêche riches."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument ou outil permet de s’orienter grâce à une aiguille aimantée qui s’aligne approximativement avec le champ magnétique terrestre ?",
+    "a": "La boussole",
+    "o": [
+      "Le baromètre",
+      "Le sextant",
+      "Le pluviomètre"
+    ],
+    "e": "L’aiguille indique le nord magnétique, proche du nord géographique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type d’eau recouvre la majeure partie de la planète (environ 97 % de l’eau totale de la Terre) ?",
+    "a": "L’eau salée (océans et mers)",
+    "o": [
+      "L’eau douce liquide de surface",
+      "L’eau glaciaire uniquement",
+      "L’eau souterraine potable"
+    ],
+    "e": "Seule une petite fraction de l’eau terrestre est de l’eau douce, dont une grande partie est piégée dans les glaces et glaciers."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne l’ensemble des eaux souterraines contenues dans les pores ou fissures des roches et sédiments perméables ?",
+    "a": "Une nappe phréatique (ou aquifère)",
+    "o": [
+      "Un fjord",
+      "Un estuaire",
+      "Une lagune"
+    ],
+    "e": "Les aquifères alimentent des sources, des puits et soutiennent le débit des cours d’eau."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène correspond à l’augmentation de l’acidité des océans liée à l’absorption d’une partie du dioxyde de carbone (CO2) atmosphérique ?",
+    "a": "L’acidification des océans",
+    "o": [
+      "La salinisation des glaciers",
+      "La subduction thermique",
+      "La photolyse"
+    ],
+    "e": "Elle affecte notamment les organismes qui fabriquent une coquille ou un squelette calcaire (coraux, mollusques)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel tri sélectif ou procédé consiste à récupérer et retraiter des matériaux usagés pour fabriquer de nouveaux produits ?",
+    "a": "Le recyclage",
+    "o": [
+      "La combustion directe",
+      "La déforestation",
+      "L’enfouissement sans traitement"
+    ],
+    "e": "Permet d’économiser des matières premières et de l’énergie (verre, papier/carton, métaux, certains plastiques)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type d’électricité est produit par la conversion directe de la lumière en courant électrique dans des cellules semi-conductrices ?",
+    "a": "L’électricité photovoltaïque",
+    "o": [
+      "L’électricité géothermique profonde",
+      "L’électricité marémotrice",
+      "L’électricité hydraulique gravitaire"
+    ],
+    "e": "Utilisée sur les toitures, centrales solaires et satellites."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène correspond à la réflexion totale ou partielle de la lumière à la surface d’un matériau ou à l’interface entre deux milieux ?",
+    "a": "La réflexion",
+    "o": [
+      "La réfraction",
+      "La diffraction",
+      "L’interférence"
+    ],
+    "e": "Les miroirs fonctionnent principalement par réflexion spéculaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle couche superficielle de la Terre, issue de l’altération des roches et de la décomposition de matière organique, permet la croissance des plantes ?",
+    "a": "Le sol",
+    "o": [
+      "Le noyau",
+      "Le manteau inférieur",
+      "La stratosphère"
+    ],
+    "e": "C’est un milieu vivant riche en micro-organismes, racines, minéraux, eau et air."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel gaz rare, incolore et inodore, produit par la désintégration naturelle de l’uranium et du radium dans les roches, peut s’accumuler dans certains bâtiments mal ventilés ?",
+    "a": "Le radon",
+    "o": [
+      "Le néon",
+      "L’argon",
+      "Le xénon"
+    ],
+    "e": "C’est un gaz radioactif d’origine naturelle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type de nuage élevé, fin et fibreux, composé de cristaux de glace, annonce souvent un changement de temps ?",
+    "a": "Les cirrus",
+    "o": [
+      "Les cumulonimbus",
+      "Les brouillards de vallée",
+      "Les nuages de poussière"
+    ],
+    "e": "Les cumulonimbus sont au contraire des nuages d’orage très développés verticalement."
+  },
+  {
+    "d": "facile",
+    "q": "Quel nuage sombre et imposant, étendu verticalement, est associé aux orages, averses fortes, éclairs et parfois grêle ?",
+    "a": "Le cumulonimbus",
+    "o": [
+      "Le cirrus",
+      "Le nuage lenticulaire",
+      "Le brouillard léger"
+    ],
+    "e": "Son sommet peut atteindre la haute troposphère."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne l’ensemble des mesures et pratiques visant à limiter l’ampleur du changement climatique futur en réduisant les émissions de gaz à effet de serre ?",
+    "a": "L’atténuation (du changement climatique)",
+    "o": [
+      "La tectonique des plaques",
+      "La subduction",
+      "La condensation"
+    ],
+    "e": "Elle complète l’adaptation, qui consiste à ajuster nos sociétés et infrastructures aux impacts déjà présents ou prévus."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel indice synthétique mesure l’empreinte écologique d’une activité ou d’un mode de vie en termes de surface bioproductive nécessaire pour produire les ressources consommées et absorber les déchets ?",
+    "a": "L’empreinte écologique",
+    "o": [
+      "La magnitude de Richter",
+      "L’indice UV maximal",
+      "La pression atmosphérique"
+    ],
+    "e": "Souvent exprimée en hectares globaux (hag)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel processus naturel de dégradation de la matière organique morte par des micro-organismes (bactéries, champignons) recycle les éléments minéraux dans l’écosystème ?",
+    "a": "La décomposition (minéralisation)",
+    "o": [
+      "La photosynthèse",
+      "La fusion nucléaire",
+      "La sublimation"
+    ],
+    "e": "Essentiel au fonctionnement des sols et des forêts."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle planète du système solaire est la plus connue pour ses grands anneaux visibles au télescope ?",
+    "a": "Saturne",
+    "o": [
+      "Mars",
+      "Mercure",
+      "Vénus"
+    ],
+    "e": "Ses anneaux sont formés de milliards de morceaux de glace et de roche."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel scientifique a donné son nom à l’unité de force dans le Système international (N) ?",
+    "a": "Isaac Newton",
+    "o": [
+      "Blaise Pascal",
+      "James Watt",
+      "André-Marie Ampère"
+    ],
+    "e": "1 newton est la force qui communique à une masse de 1 kg une accélération de 1 m/s²."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel physicien français a donné son nom à l’unité de pression dans le Système international (Pa) et a travaillé sur l’hydrostatique ?",
+    "a": "Blaise Pascal",
+    "o": [
+      "Isaac Newton",
+      "Henri Becquerel",
+      "Pierre Curie"
+    ],
+    "e": "Il a également conçu l’une des premières machines à calculer mécaniques (la Pascaline)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel physicien français a découvert la radioactivité naturelle en 1896 en étudiant des sels d’uranium ?",
+    "a": "Henri Becquerel",
+    "o": [
+      "Antoine Lavoisier",
+      "André-Marie Ampère",
+      "Louis Pasteur"
+    ],
+    "e": "Il a partagé le prix Nobel de physique en 1903 avec Pierre et Marie Curie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel physicien français du XIXe siècle a donné son nom à l’unité d’intensité du courant électrique (ampère) ?",
+    "a": "André-Marie Ampère",
+    "o": [
+      "Charles-Augustin de Coulomb",
+      "Georges Ohm",
+      "Michael Faraday"
+    ],
+    "e": "Il a joué un rôle fondamental dans l’électrodynamique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle grandeur physique correspond au quotient de la masse d’un corps par son volume ?",
+    "a": "La masse volumique",
+    "o": [
+      "La puissance électrique",
+      "La fréquence",
+      "La tension"
+    ],
+    "e": "Souvent exprimée en kg/m³ ou en g/cm³."
+  },
+  {
+    "d": "facile",
+    "q": "Pourquoi un glaçon flotte-t-il à la surface de l’eau liquide ?",
+    "a": "Parce que la glace a une masse volumique plus faible que celle de l’eau liquide",
+    "o": [
+      "Parce que la glace est plus chaude que l’eau",
+      "Parce que la glace n’a pas de poids",
+      "Parce que l’eau liquide est toujours plus légère"
+    ],
+    "e": "L’eau est l’un des rares corps dont l’état solide est moins dense que l’état liquide à la transition."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom de la propriété d’un matériau qui se déforme élastiquement sous l’effet d’une contrainte et reprend sa forme initiale lorsque celle-ci cesse ?",
+    "a": "L’élasticité",
+    "o": [
+      "La plasticité permanente",
+      "La fragilité cassante",
+      "La radioactivité"
+    ],
+    "e": "Au-delà de la limite d’élasticité, la déformation peut devenir plastique ou entraîner la rupture."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène physique correspond à la propagation d’une perturbation mécanique ou électromagnétique transportant de l’énergie sans transport net de matière sur de longues distances ?",
+    "a": "Une onde",
+    "o": [
+      "Un précipité chimique",
+      "Un isotope",
+      "Un électrolyte"
+    ],
+    "e": "Exemples : ondes sonores, ondes lumineuses, vagues à la surface de l’eau, ondes sismiques."
+  },
+  {
+    "d": "facile",
+    "q": "Quel type de lentille optique fait converger en un foyer des rayons lumineux parallèles à son axe optique ?",
+    "a": "Une lentille convergente (biconvexe)",
+    "o": [
+      "Une lentille divergente",
+      "Un prisme opaque",
+      "Un miroir noir absorbant"
+    ],
+    "e": "Utilisée dans les loupes, objectifs photographiques et la correction de l’hypermétropie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel instrument optique utilise généralement deux lentilles (objectif et oculaire) pour grossir de très petits objets invisibles à l’œil nu ?",
+    "a": "Le microscope optique",
+    "o": [
+      "Le baromètre",
+      "Le sismographe",
+      "L’anémomètre"
+    ],
+    "e": "Permet d’observer des cellules, bactéries ou micro-structures."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène lumineux décompose la lumière blanche (comme celle du Soleil) en un spectre de couleurs lorsque la lumière traverse un prisme ou des gouttes d’eau ?",
+    "a": "La dispersion de la lumière",
+    "o": [
+      "La réflexion totale interne",
+      "L’absorption pure",
+      "La polarisation rectiligne"
+    ],
+    "e": "L’indice de réfraction varie légèrement selon la longueur d’onde (la couleur) de la lumière."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est l’état physique de la matière lorsque l’eau est sous forme de vapeur ou de nuage invisible d’eau dans l’air ?",
+    "a": "L’état gazeux",
+    "o": [
+      "L’état solide",
+      "L’état liquide",
+      "L’état cristallin"
+    ],
+    "e": "La vapeur d’eau est un gaz invisible ; ce qu’on voit dans un nuage ou au-dessus d’une casserole sont de fines gouttelettes liquides ou des cristaux de glace."
+  },
+  {
+    "d": "facile",
+    "q": "Quel organe du corps humain est responsable de la perception des sons ?",
+    "a": "L’oreille",
+    "o": [
+      "L’œil",
+      "Le nez",
+      "La langue"
+    ],
+    "e": "Elle transforme les vibrations sonores en signaux nerveux transmis au cerveau."
+  },
+  {
+    "d": "facile",
+    "q": "Quel organe sensoriel capte la lumière pour former des images ?",
+    "a": "L’œil",
+    "o": [
+      "L’oreille",
+      "Le nez",
+      "La peau"
+    ],
+    "e": "La lumière traverse la cornée et le cristallin avant d’atteindre la rétine."
+  },
+  {
+    "d": "facile",
+    "q": "Quel organe situé dans la bouche joue un rôle clé dans la mastication, le goût et la parole ?",
+    "a": "La langue",
+    "o": [
+      "Le larynx",
+      "L’épiglotte",
+      "La luette"
+    ],
+    "e": "La langue est un muscle très mobile recouvert de papilles."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle planète du système solaire est la plus grande par sa taille et sa masse ?",
+    "a": "Jupiter",
+    "o": [
+      "Saturne",
+      "Neptune",
+      "Uranus"
+    ],
+    "e": "Jupiter est une géante gazeuse dotée de dizaines de lunes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom de la couche située entre la croûte terrestre et le noyau de la Terre ?",
+    "a": "Le manteau terrestre",
+    "o": [
+      "La lithosphère seule",
+      "L’exosphère",
+      "La ionosphère"
+    ],
+    "e": "Le manteau représente la majeure partie du volume de la Terre."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une roche magmatique volcanique très légère et poreuse, souvent pleine de petites bulles de gaz figées ?",
+    "a": "La pierre ponce",
+    "o": [
+      "Le granite",
+      "Le marbre",
+      "Le calcaire"
+    ],
+    "e": "Certaines pierres ponces flottent même sur l’eau."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une roche volcanique vitreuse noire et brillante formée par un refroidissement très rapide de la lave ?",
+    "a": "L’obsidienne",
+    "o": [
+      "Le grès",
+      "La craie",
+      "Le schiste"
+    ],
+    "e": "Utilisée dès la Préhistoire pour tailler des outils ou pointes tranchantes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel minéral transparent ou translucide très courant dans les roches et le sable est composé de silice (SiO2) ?",
+    "a": "Le quartz",
+    "o": [
+      "Le gypse",
+      "La halite",
+      "La malachite"
+    ],
+    "e": "Le quartz a une dureté de 7 sur l’échelle de Mohs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel minéral blanc ou translucide est utilisé pour fabriquer le plâtre (sulfate de calcium hydraté) ?",
+    "a": "Le gypse",
+    "o": [
+      "Le quartz",
+      "Le talc",
+      "Le diamant"
+    ],
+    "e": "En chauffant le gypse, on obtient le plâtre de Paris."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel minéral très tendre (1 sur l’échelle de Mohs) est utilisé en poudre pour ses propriétés lubrifiantes et absorbantes ?",
+    "a": "Le talc",
+    "o": [
+      "Le diamant",
+      "Le corindon",
+      "La topaze"
+    ],
+    "e": "C’est le minéral de référence le plus tendre de l’échelle de Mohs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel processus biologique permet à une plante de libérer de la vapeur d’eau, principalement par les stomates des feuilles ?",
+    "a": "La transpiration végétale",
+    "o": [
+      "La photosynthèse",
+      "La pollinisation",
+      "La germination"
+    ],
+    "e": "Elle contribue à faire remonter la sève brute et à rafraîchir le feuillage."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le transfert du pollen des étamines vers le pistil d’une fleur, permettant la fécondation chez les plantes à fleurs ?",
+    "a": "La pollinisation",
+    "o": [
+      "La photosynthèse",
+      "La décomposition",
+      "La respiration"
+    ],
+    "e": "Assurée notamment par les insectes, le vent, l’eau ou certains oiseaux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel système de vaisseaux chez l’humain et les vertébrés draine un liquide clair appelé lymphe et participe à la défense immunitaire ?",
+    "a": "Le système lymphatique",
+    "o": [
+      "Le système digestif",
+      "Le système urinaire",
+      "Le système squelettique"
+    ],
+    "e": "Les ganglions lymphatiques filtrent la lymphe et abritent des cellules immunitaires."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel composant du sang transporte principalement le dioxygène vers les tissus ?",
+    "a": "Les globules rouges (hématies)",
+    "o": [
+      "Les plaquettes sanguines",
+      "Les globules blancs",
+      "Les anticorps"
+    ],
+    "e": "Ils contiennent l’hémoglobine."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel type de liaison chimique se forme lorsque deux atomes partagent une ou plusieurs paires d’électrons ?",
+    "a": "Une liaison covalente",
+    "o": [
+      "Une liaison ionique pure",
+      "Une liaison nucléaire",
+      "Une liaison gravitationnelle"
+    ],
+    "e": "Très fréquente dans les molécules organiques et l’eau (H2O)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel scientifique britannique a formulé la loi de l’élasticité des ressorts (proportionnalité entre force et allongement dans le domaine élastique) ?",
+    "a": "Robert Hooke",
+    "o": [
+      "Isaac Newton",
+      "Galilée",
+      "Blaise Pascal"
+    ],
+    "e": "Il a également publié « Micrographia » en 1665 et utilisé le terme « cellule » pour observer le liège."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène ondulatoire se produit lorsque deux ondes de même nature se rencontrent et s’additionnent (interférences constructives ou destructives) ?",
+    "a": "L’interférence",
+    "o": [
+      "La fusion",
+      "La décantation",
+      "La sublimation"
+    ],
+    "e": "Observé avec la lumière, le son ou les vagues."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel gaz noble incolore est le plus abondant parmi les gaz rares dans l’atmosphère terrestre (environ 0,93 %) ?",
+    "a": "L’argon (Ar)",
+    "o": [
+      "Le néon (Ne)",
+      "Le xénon (Xe)",
+      "Le krypton (Kr)"
+    ],
+    "e": "Souvent utilisé pour créer une atmosphère protectrice inerte en soudage ou en conservation."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel nom porte la branche de la physique qui étudie les phénomènes à l’échelle atomique et subatomique où l’énergie est quantifiée ?",
+    "a": "La mécanique quantique (physique quantique)",
+    "o": [
+      "La mécanique céleste",
+      "L’acoustique géométrique",
+      "La géomorphologie"
+    ],
+    "e": "Fondée au début du XXe siècle avec les travaux de Planck, Einstein, Bohr, de Broglie, Schrödinger et Heisenberg."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel type de rayonnement électromagnétique a une longueur d’onde plus courte que la lumière visible et plus longue que les rayons X ?",
+    "a": "Le rayonnement ultraviolet (UV)",
+    "o": [
+      "Le rayonnement infrarouge",
+      "Les ondes radio FM",
+      "Les micro-ondes"
+    ],
+    "e": "L’infrarouge a une longueur d’onde plus longue que le rouge visible."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel type de rayonnement électromagnétique a une longueur d’onde plus longue que la lumière visible et est fortement associé au transfert thermique ?",
+    "a": "Le rayonnement infrarouge",
+    "o": [
+      "Le rayonnement ultraviolet",
+      "Les rayons gamma",
+      "Les rayons X"
+    ],
+    "e": "De nombreux corps chauds émettent un rayonnement infrarouge."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nom porte le point de l’orbite de la Lune le plus proche de la Terre ?",
+    "a": "Le périgée",
+    "o": [
+      "L’apogée",
+      "Le périhélie",
+      "L’aphélie"
+    ],
+    "e": "Lorsqu’une pleine lune coïncide avec un passage proche du périgée, on parle parfois de « super lune »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nom porte le point de l’orbite de la Lune le plus éloigné de la Terre ?",
+    "a": "L’apogée",
+    "o": [
+      "Le périgée",
+      "Le périhélie",
+      "L’aphélie"
+    ],
+    "e": "La distance Terre-Lune varie d’environ 356 000 km au périgée à environ 406 000 km à l’apogée."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de secondes y a-t-il dans une minute ?",
+    "a": "60 secondes",
+    "o": [
+      "30 secondes",
+      "100 secondes",
+      "24 secondes"
+    ],
+    "e": "Et 60 minutes dans une heure."
+  },
+  {
+    "d": "facile",
+    "q": "Combien d’heures y a-t-il dans une journée terrestre standard ?",
+    "a": "24 heures",
+    "o": [
+      "12 heures",
+      "36 heures",
+      "48 heures"
+    ],
+    "e": "Divisée en deux périodes de 12 heures."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel scientifique italien a inventé le baromètre à mercure au XVIIe siècle ?",
+    "a": "Evangelista Torricelli",
+    "o": [
+      "Galilée",
+      "Alessandro Volta",
+      "André-Marie Ampère"
+    ],
+    "e": "En 1643, il a montré que la colonne de mercure était soutenue par la pression atmosphérique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène biologique permet à certaines cellules (comme les levures ou les muscles lors d’un effort intense) de produire de l’énergie sans dioxygène ?",
+    "a": "La fermentation",
+    "o": [
+      "La photosynthèse",
+      "La transpiration",
+      "La pollinisation"
+    ],
+    "e": "La fermentation alcoolique produit de l’éthanol et du CO2 ; la fermentation lactique produit de l’acide lactique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne la capacité d’un corps ou d’un système à effectuer un travail ou à produire de la chaleur ?",
+    "a": "L’énergie",
+    "o": [
+      "La masse",
+      "La pression",
+      "La densité"
+    ],
+    "e": "Elle existe sous diverses formes : cinétique, potentielle, thermique, chimique, électrique, nucléaire, rayonnante."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on l’énergie associée au mouvement d’un corps ?",
+    "a": "L’énergie cinétique",
+    "o": [
+      "L’énergie potentielle élastique",
+      "L’énergie thermique latente",
+      "L’énergie chimique de liaison"
+    ],
+    "e": "Elle dépend de la masse de l’objet et du carré de sa vitesse."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel principe physique stipule que l’énergie totale d’un système isolé se conserve : elle ne peut ni être créée ni être détruite, seulement transformée ?",
+    "a": "Le principe de conservation de l’énergie (premier principe de la thermodynamique)",
+    "o": [
+      "La loi de la gravitation universelle",
+      "L’effet Doppler",
+      "La poussée d’Archimède"
+    ],
+    "e": "Par exemple, une éolienne convertit l’énergie cinétique du vent en énergie électrique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel phénomène atmosphérique produit une décharge électrique lumineuse (éclair) suivie d’une onde sonore (tonnerre) ?",
+    "a": "L’orage",
+    "o": [
+      "Le brouillard",
+      "La rosée",
+      "La marée"
+    ],
+    "e": "Lié à l’accumulation de charges électriques dans les nuages orageux (cumulonimbus)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel élément chimique de symbole C et de numéro atomique 6 est à la base du graphite et du diamant ?",
+    "a": "Le carbone",
+    "o": [
+      "Le silicium",
+      "Le fer",
+      "Le calcium"
+    ],
+    "e": "Le carbone est indispensable à la chimie du vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel élément chimique de symbole Ca et de numéro atomique 20 est un composant essentiel des os et des coquilles calcaires ?",
+    "a": "Le calcium",
+    "o": [
+      "Le potassium",
+      "Le sodium",
+      "Le magnésium"
+    ],
+    "e": "Présent notamment dans les produits laitiers, certains végétaux et eaux minérales."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel instrument scientifique permet d’observer la décomposition de la lumière en différentes longueurs d’onde (spectre) ?",
+    "a": "Un spectroscope (ou spectromètre)",
+    "o": [
+      "Un baromètre",
+      "Un hygromètre",
+      "Un sismographe"
+    ],
+    "e": "Très utilisé en astrophysique pour analyser la composition chimique et le mouvement des étoiles."
+  }
+]
