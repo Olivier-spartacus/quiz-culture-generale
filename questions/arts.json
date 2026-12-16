@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Qui a peint « La Joconde » (portrait de Mona Lisa), exposée au musée du Louvre à Paris ?",
+    "a": "Léonard de Vinci",
+    "o": [
+      "Michel-Ange",
+      "Raphaël",
+      "Sandro Botticelli"
+    ],
+    "e": "Peinte au début du XVIe siècle, « La Joconde » est l’un des tableaux les plus célèbres au monde."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre néerlandais du XIXe siècle a peint « La Nuit étoilée » et de nombreux autoportraits et tournesols ?",
+    "a": "Vincent van Gogh",
+    "o": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Claude Monet"
+    ],
+    "e": "Il a peint « La Nuit étoilée » en 1889 à Saint-Rémy-de-Provence."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre français est l’un des chefs de file de l’impressionnisme et a peint de nombreuses « Nymphéas » et « Cathédrales de Rouen » ?",
+    "a": "Claude Monet",
+    "o": [
+      "Edgar Degas",
+      "Pierre-Auguste Renoir",
+      "Paul Cézanne"
+    ],
+    "e": "Son tableau « Impression, soleil levant » (1872) a donné son nom au mouvement impressionniste."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre espagnol du XXe siècle est célèbre pour « Guernica » et pour avoir cofondé le cubisme ?",
+    "a": "Pablo Picasso",
+    "o": [
+      "Salvador Dalí",
+      "Joan Miró",
+      "Francisco de Goya"
+    ],
+    "e": "« Guernica » (1937) dénonce les horreurs de la guerre et du bombardement."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre espagnol du surréalisme est célèbre pour ses « montres molles » dans « La Persistance de la mémoire » ?",
+    "a": "Salvador Dalí",
+    "o": [
+      "Pablo Picasso",
+      "René Magritte",
+      "Juan Gris"
+    ],
+    "e": "Originaire de Figueres en Catalogne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre belge du surréalisme est célèbre pour « Ceci n’est pas une pipe » (« La Trahison des images ») et les hommes en chapeau melon ?",
+    "a": "René Magritte",
+    "o": [
+      "Salvador Dalí",
+      "Paul Delvaux",
+      "Max Ernst"
+    ],
+    "e": "Il joue souvent sur le décalage entre l’image, le mot et la réalité."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre norvégien est célèbre pour le tableau expressionniste « Le Cri » (1893) ?",
+    "a": "Edvard Munch",
+    "o": [
+      "Gustav Klimt",
+      "Egon Schiele",
+      "Wassily Kandinsky"
+    ],
+    "e": "Une œuvre emblématique de l’angoisse moderne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre autrichien de l’Art nouveau / symbolisme est célèbre pour « Le Baiser » et l’usage de la feuille d’or ?",
+    "a": "Gustav Klimt",
+    "o": [
+      "Egon Schiele",
+      "Oskar Kokoschka",
+      "Edvard Munch"
+    ],
+    "e": "« Le Baiser » (1907-1908) est conservé au Belvédère de Vienne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre de la Renaissance italienne a peint « La Naissance de Vénus » et « Le Printemps » à Florence ?",
+    "a": "Sandro Botticelli",
+    "o": [
+      "Léonard de Vinci",
+      "Titien",
+      "Caravage"
+    ],
+    "e": "Peint vers les années 1480 pour la famille Médicis."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre de la Renaissance italienne a peint la fresque « L’École d’Athènes » au palais du Vatican ?",
+    "a": "Raphaël",
+    "o": [
+      "Michel-Ange",
+      "Léonard de Vinci",
+      "Fra Angelico"
+    ],
+    "e": "L’un des grands maîtres de la Haute Renaissance avec Léonard de Vinci et Michel-Ange."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre baroque italien du XVIIe siècle est célèbre pour son usage dramatique du clair-obscur et des œuvres comme « La Vocation de saint Matthieu » ?",
+    "a": "Le Caravage (Michelangelo Merisi da Caravaggio)",
+    "o": [
+      "Le Bernin",
+      "Titien",
+      "Canaletto"
+    ],
+    "e": "Il a profondément renouvelé la peinture baroque par son réalisme théâtral et ses contrastes d’ombre et de lumière."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre hollandais du XVIIe siècle est célèbre pour « La Jeune Fille à la perle » et « La Laitière » ?",
+    "a": "Johannes Vermeer",
+    "o": [
+      "Rembrandt",
+      "Frans Hals",
+      "Jan Steen"
+    ],
+    "e": "Réputé pour la douceur de sa lumière intérieure et ses scènes intimistes à Delft."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand maître hollandais du XVIIe siècle est célèbre pour « La Ronde de nuit », « La Leçon d’anatomie » et ses nombreux portraits ?",
+    "a": "Rembrandt (Rembrandt van Rijn)",
+    "o": [
+      "Johannes Vermeer",
+      "Pierre Paul Rubens",
+      "Antoine van Dyck"
+    ],
+    "e": "Maître du clair-obscur et de la profondeur psychologique dans le portrait."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre espagnol du Siècle d’or est l’auteur des « Ménines » (1656) ?",
+    "a": "Diego Vélasquez",
+    "o": [
+      "Francisco de Goya",
+      "El Greco",
+      "Bartolomé Esteban Murillo"
+    ],
+    "e": "Peintre de cour à Madrid, « Les Ménines » fascine par son jeu de miroirs et de regards."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre espagnol de la transition XVIIIe-XIXe siècle a peint « Tres de mayo » (« Le 3 mai 1808 ») et « La Maja nue » ?",
+    "a": "Francisco de Goya",
+    "o": [
+      "Diego Vélasquez",
+      "Joaquín Sorolla",
+      "Salvador Dalí"
+    ],
+    "e": "Il a témoigné avec force des guerres napoléoniennes et des tourments de son époque."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre français du XIXe siècle est célèbre pour ses danseuses de ballet, ses courses de chevaux et ses pastels ?",
+    "a": "Edgar Degas",
+    "o": [
+      "Claude Monet",
+      "Auguste Renoir",
+      "Édouard Manet"
+    ],
+    "e": "Souvent rattaché à l’impressionnisme tout en gardant un goût prononcé pour le dessin et le mouvement."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre impressionniste français est célèbre pour « Le Déjeuner des canotiers » et « Bal du moulin de la Galette » ?",
+    "a": "Pierre-Auguste Renoir",
+    "o": [
+      "Claude Monet",
+      "Edgar Degas",
+      "Paul Gauguin"
+    ],
+    "e": "Connu pour ses scènes joyeuses, lumineuses et chaleureuses."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre français du XIXe siècle a peint « Le Déjeuner sur l’herbe » et « Olympia », ouvrant la voie à la modernité picturale ?",
+    "a": "Édouard Manet",
+    "o": [
+      "Claude Monet",
+      "Gustave Courbet",
+      "Eugène Delacroix"
+    ],
+    "e": "Figure charnière entre réalisme et impressionnisme."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chef de file du romantisme français au XIXe siècle a peint « La Liberté guidant le peuple » (1830) ?",
+    "a": "Eugène Delacroix",
+    "o": [
+      "Théodore Géricault",
+      "Jean-Auguste-Dominique Ingres",
+      "Caspar David Friedrich"
+    ],
+    "e": "Inspiré par les Trois Glorieuses de juillet 1830."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre romantique français du XIXe siècle a peint « Le Radeau de la Méduse » (1819) ?",
+    "a": "Théodore Géricault",
+    "o": [
+      "Eugène Delacroix",
+      "Gustave Courbet",
+      "Camille Corot"
+    ],
+    "e": "Un tableau monumental inspiré d’un naufrage tragique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre français chef de file du réalisme au XIXe siècle a peint « Un enterrement à Ornans » et « L’Atelier du peintre » ?",
+    "a": "Gustave Courbet",
+    "o": [
+      "Jean-François Millet",
+      "Honoré Daumier",
+      "Édouard Manet"
+    ],
+    "e": "Il a revendiqué la représentation directe du monde réel et populaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre français postimpressionniste est célèbre pour ses « Montagne Sainte-Victoire » et ses natures mortes construites par plans colorés ?",
+    "a": "Paul Cézanne",
+    "o": [
+      "Vincent van Gogh",
+      "Paul Gauguin",
+      "Henri de Toulouse-Lautrec"
+    ],
+    "e": "Souvent considéré comme un précurseur du cubisme."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre postimpressionniste français a séjourné à Tahiti et peint « D’où venons-nous ? Que sommes-nous ? Où allons-nous ? » ?",
+    "a": "Paul Gauguin",
+    "o": [
+      "Vincent van Gogh",
+      "Henri Rousseau",
+      "Georges Seurat"
+    ],
+    "e": "Connu pour ses aplats de couleurs vives et synthétiques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre français a inventé le pointillisme / divisionnisme avec « Un dimanche après-midi à l’Île de la Grande Jatte » ?",
+    "a": "Georges Seurat",
+    "o": [
+      "Paul Signac",
+      "Camille Pissarro",
+      "Alfred Sisley"
+    ],
+    "e": "Il juxtaposait de petites touches de couleurs pures pour que l’œil les fusionne à distance."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre français du XIXe siècle est célèbre pour ses affiches colorées du Moulin Rouge et ses scènes de la vie nocturne parisienne ?",
+    "a": "Henri de Toulouse-Lautrec",
+    "o": [
+      "Alfons Mucha",
+      "Édouard Vuillard",
+      "Pierre Bonnard"
+    ],
+    "e": "Maître de l’affiche lithographique à Montmartre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre allemand du romantisme est célèbre pour « Le Voyageur contemplant une mer de nuages » (vers 1818) ?",
+    "a": "Caspar David Friedrich",
+    "o": [
+      "Joseph Mallord William Turner",
+      "John Constable",
+      "Philipp Otto Runge"
+    ],
+    "e": "Icône de la contemplation romantique face à la nature sublime."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre britannique du XIXe siècle est célèbre pour ses marines lumineuses et vaporeuses comme « Pluie, vapeur et vitesse » ?",
+    "a": "William Turner (Joseph Mallord William Turner)",
+    "o": [
+      "John Constable",
+      "Thomas Gainsborough",
+      "Joshua Reynolds"
+    ],
+    "e": "Ses compositions très libres annoncent l’impressionnisme et l’abstraction."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre russe est l’un des pionniers de l’art abstrait au début du XXe siècle et a écrit « Du spirituel dans l’art » ?",
+    "a": "Wassily Kandinsky",
+    "o": [
+      "Kasimir Malevitch",
+      "Piet Mondrian",
+      "Marc Chagall"
+    ],
+    "e": "Il a cherché à rapprocher la peinture de la musique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre russe du suprématisme est célèbre pour « Carré noir sur fond blanc » (1915) ?",
+    "a": "Kasimir Malevitch",
+    "o": [
+      "Wassily Kandinsky",
+      "Vladimir Tatline",
+      "Alexandre Rodtchenko"
+    ],
+    "e": "Une œuvre radicale marquant une rupture vers l’abstraction géométrique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre néerlandais du mouvement De Stijl est célèbre pour ses compositions abstraites de lignes noires orthogonales et de rectangles rouges, jaunes et bleus ?",
+    "a": "Piet Mondrian",
+    "o": [
+      "Theo van Doesburg",
+      "Gerrit Rietveld",
+      "Maurits Escher"
+    ],
+    "e": "Recherche d’un équilibre universel et géométrique (néoplasticisme)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel artiste graphique néerlandais est célèbre pour ses gravures jouant sur les perspectives impossibles, les pavages et les illusions optiques ?",
+    "a": "M. C. Escher (Maurits Cornelis Escher)",
+    "o": [
+      "Salvador Dalí",
+      "René Magritte",
+      "Odilon Redon"
+    ],
+    "e": "Ses escaliers impossibles et métamorphoses fascinent mathématiciens et artistes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre d’origine biélorusse et de nationalité française est célèbre pour ses univers oniriques, poétiques et colorés (amoureux, bouquets, violonistes) ?",
+    "a": "Marc Chagall",
+    "o": [
+      "Chaïm Soutine",
+      "Amedeo Modigliani",
+      "Giorgio de Chirico"
+    ],
+    "e": "Il a également peint le plafond de l’Opéra Garnier à Paris."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre et sculpteur italien du début du XXe siècle est célèbre pour ses portraits aux visages allongés et aux cols étirés ?",
+    "a": "Amedeo Modigliani",
+    "o": [
+      "Giorgio de Chirico",
+      "Umberto Boccioni",
+      "Carlo Carrà"
+    ],
+    "e": "Actif principalement à Paris au sein de l’École de Paris."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre italien fondateur de la peinture métaphysique a peint des places désertes aux ombres allongées et des mannequins ?",
+    "a": "Giorgio de Chirico",
+    "o": [
+      "Carlo Carrà",
+      "Giorgio Morandi",
+      "Lucio Fontana"
+    ],
+    "e": "Son œuvre a fortement influencé les surréalistes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre américain du XXe siècle est célèbre pour ses grandes toiles d’action painting (gouttes et projections de peinture) ?",
+    "a": "Jackson Pollock",
+    "o": [
+      "Mark Rothko",
+      "Andy Warhol",
+      "Edward Hopper"
+    ],
+    "e": "Figure majeure de l’expressionnisme abstrait américain."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre américain du XXe siècle est célèbre pour ses scènes urbaines solitaires et silencieuses comme « Nighthawks » (1942) ?",
+    "a": "Edward Hopper",
+    "o": [
+      "Norman Rockwell",
+      "Andrew Wyeth",
+      "Grant Wood"
+    ],
+    "e": "Atmosphère souvent mélancolique et cinématographique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel artiste américain est l’une des figures majeures du pop art, célèbre pour ses sérigraphies de boîtes de soupe Campbell et de Marilyn Monroe ?",
+    "a": "Andy Warhol",
+    "o": [
+      "Roy Lichtenstein",
+      "Keith Haring",
+      "Jasper Johns"
+    ],
+    "e": "Il a brouillé les frontières entre art savant, culture de masse et publicité."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel artiste américain du pop art est célèbre pour ses peintures inspirées de la bande dessinée avec trame de points (Ben-Day dots) et onomatopées ?",
+    "a": "Roy Lichtenstein",
+    "o": [
+      "Andy Warhol",
+      "Claes Oldenburg",
+      "Robert Rauschenberg"
+    ],
+    "e": "Figure clé du pop art américain des années 1960."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle artiste peintre mexicaine est célèbre pour ses autoportraits intenses mêlant réalisme, symbolisme et culture mexicaine ?",
+    "a": "Frida Kahlo",
+    "o": [
+      "Leonora Carrington",
+      "Remedios Varo",
+      "Diego Rivera"
+    ],
+    "e": "Elle a également collaboré à des peintures murales avec Diego Rivera."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre flamand du XVIe siècle est célèbre pour ses scènes de genre paysannes et ses tableaux comme « Les Chasseurs dans la neige » ?",
+    "a": "Pieter Bruegel l’Ancien",
+    "o": [
+      "Jérôme Bosch",
+      "Jan van Eyck",
+      "Rogier van der Weyden"
+    ],
+    "e": "Souvent surnommé « Bruegel le Paysan » pour l’observation vivante de la vie quotidienne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre flamand du XVe siècle est célèbre pour « Les Époux Arnolfini » (1434) et la finesse de la peinture à l’huile ?",
+    "a": "Jan van Eyck",
+    "o": [
+      "Pieter Bruegel",
+      "Hans Memling",
+      "Hugo van der Goes"
+    ],
+    "e": "Un chef-d’œuvre de la primitif flamand."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre vénitien de la Renaissance du XVIe siècle est célèbre pour « La Vénus d’Urbin » et ses portraits riches en couleurs ?",
+    "a": "Titien",
+    "o": [
+      "Tintoret",
+      "Véronèse",
+      "Giovanni Bellini"
+    ],
+    "e": "Figure majeure de l’école vénitienne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre tableau d’Édouard Munch (1893) montre une silhouette troublée sur un pont face à un ciel rougeoyant ?",
+    "a": "« Le Cri »",
+    "o": [
+      "« La Jeune Fille à la perle »",
+      "« Guernica »",
+      "« Les Tournesols »"
+    ],
+    "e": "L’une des images les plus reconnaissables de l’histoire de l’art."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre hollandais est célèbre pour ses séries de « Tournesols » ?",
+    "a": "Vincent van Gogh",
+    "o": [
+      "Claude Monet",
+      "Rembrandt",
+      "Johannes Vermeer"
+    ],
+    "e": "Peintes notamment à Arles en 1888-1889."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre américain a réalisé de célèbres portraits sérigraphiés de Marilyn Monroe ?",
+    "a": "Andy Warhol",
+    "o": [
+      "Edward Hopper",
+      "Jackson Pollock",
+      "Basquiat"
+    ],
+    "e": "Icône du pop art."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre de la Renaissance a réalisé les fresques du plafond de la chapelle Sixtine au Vatican ?",
+    "a": "Michel-Ange",
+    "o": [
+      "Léonard de Vinci",
+      "Raphaël",
+      "Donatello"
+    ],
+    "e": "Incluant la célèbre scène de « La Création d’Adam »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre grec de la Renaissance espagnole (XVIe siècle) est connu pour ses figures élancées et expressives à Tolède ?",
+    "a": "El Greco (Domínikos Theotokópoulos)",
+    "o": [
+      "Diego Vélasquez",
+      "Francisco de Goya",
+      "Zurbarán"
+    ],
+    "e": "Artiste d’origine crétoise installé en Espagne."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre américain des années 1980, proche de Jean-Michel Basquiat, est célèbre pour ses silhouettes dansantes dynamiques et ses messages engagés ?",
+    "a": "Keith Haring",
+    "o": [
+      "Andy Warhol",
+      "Roy Lichtenstein",
+      "Jean-Michel Basquiat"
+    ],
+    "e": "Art urbain et pop new-yorkais."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel artiste new-yorkais d’origine haïtienne et portoricaine a marqué l’art contemporain des années 1980 par sa peinture expressive et poétique (souvent associée à une couronne) ?",
+    "a": "Jean-Michel Basquiat",
+    "o": [
+      "Keith Haring",
+      "Andy Warhol",
+      "Jeff Koons"
+    ],
+    "e": "Collaborateur ponctuel d’Andy Warhol."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mouvement artistique de la fin du XIXe siècle cherchait à capter les variations de lumière et d’atmosphère sur le motif ?",
+    "a": "L’impressionnisme",
+    "o": [
+      "Le cubisme",
+      "Le surréalisme",
+      "Le dadaïsme"
+    ],
+    "e": "Associé notamment à Monet, Renoir, Degas, Pissarro et Morisot."
+  },
+  {
+    "d": "facile",
+    "q": "Quel sculpteur et architecte de la Renaissance a sculpté le célèbre « David » en marbre blanc à Florence ?",
+    "a": "Michel-Ange",
+    "o": [
+      "Donatello",
+      "Le Bernin",
+      "Auguste Rodin"
+    ],
+    "e": "Sculpté entre 1501 et 1504."
+  },
+  {
+    "d": "facile",
+    "q": "Quel sculpteur français du XIXe-XXe siècle est célèbre pour « Le Penseur » et « Le Baiser » ?",
+    "a": "Auguste Rodin",
+    "o": [
+      "Camille Claudel",
+      "Constantin Brâncuși",
+      "Alberto Giacometti"
+    ],
+    "e": "Figure majeure de la sculpture moderne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre édifice gothique parisien est situé sur l’île de la Cité ?",
+    "a": "La cathédrale Notre-Dame de Paris",
+    "o": [
+      "La basilique du Sacré-Cœur",
+      "L’église de la Madeleine",
+      "Le Panthéon"
+    ],
+    "e": "Commencée au XIIe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel monument parisien en treillis de fer puddlé a été inauguré en 1889 pour l’Exposition universelle ?",
+    "a": "La tour Eiffel",
+    "o": [
+      "L’Arc de triomphe",
+      "La tour Montparnasse",
+      "L’obélisque de la Concorde"
+    ],
+    "e": "Haute de plus de 300 mètres."
+  },
+  {
+    "d": "facile",
+    "q": "Quel palais royal français est célèbre pour sa galerie des Glaces et ses immenses jardins dessinés par André Le Nôtre ?",
+    "a": "Le château de Versailles",
+    "o": [
+      "Le château de Fontainebleau",
+      "Le château de Chambord",
+      "Le château de Vaux-le-Vicomte"
+    ],
+    "e": "Situé dans les Yvelines."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre musée parisien, ancien palais royal, abrite « La Joconde » et « La Vénus de Milo » ?",
+    "a": "Le musée du Louvre",
+    "o": [
+      "Le musée d’Orsay",
+      "Le Centre Pompidou",
+      "Le musée Rodin"
+    ],
+    "e": "Le musée le plus visité au monde."
+  },
+  {
+    "d": "facile",
+    "q": "Quel musée parisien installé dans une ancienne gare Beaux-Arts est célèbre pour ses collections impressionnistes et postimpressionnistes ?",
+    "a": "Le musée d’Orsay",
+    "o": [
+      "Le musée du Louvre",
+      "Le musée Picasso",
+      "Le musée Guimet"
+    ],
+    "e": "Inauguré en 1986 sur la rive gauche de la Seine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sculpteur et architecte majeur du baroque italien au XVIIe siècle a conçu la colonnade de la place Saint-Pierre et sculpté « L’Extase de sainte Thérèse » ?",
+    "a": "Le Bernin (Gian Lorenzo Bernini)",
+    "o": [
+      "Michel-Ange",
+      "Donatello",
+      "Andrea Palladio"
+    ],
+    "e": "Maître absolu du baroque romain."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sculpteur de la Renaissance florentine au XVe siècle a réalisé un « David » en bronze et « saint Georges » ?",
+    "a": "Donatello",
+    "o": [
+      "Michel-Ange",
+      "Lorenzo Ghiberti",
+      "Verrocchio"
+    ],
+    "e": "L’un des pionniers de la sculpture de la Renaissance."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle sculptrice française du XIXe-XXe siècle, longtemps associée à Rodin, est l’auteure de « L’Âge mûr » et « La Valse » ?",
+    "a": "Camille Claudel",
+    "o": [
+      "Berthe Morisot",
+      "Suzanne Valadon",
+      "Niki de Saint Phalle"
+    ],
+    "e": "Artiste puissante et singulière de la sculpture française."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sculpteur suisse du XXe siècle est célèbre pour ses sculptures filiformes et très élancées (« L’Homme qui marche ») ?",
+    "a": "Alberto Giacometti",
+    "o": [
+      "Constantin Brâncuși",
+      "Henry Moore",
+      "Alexander Calder"
+    ],
+    "e": "Son œuvre explore la solitude et la présence humaine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sculpteur roumain du XXe siècle est célèbre pour ses formes épurées et abstraites comme « L’Oiseau dans l’espace » ?",
+    "a": "Constantin Brâncuși",
+    "o": [
+      "Alberto Giacometti",
+      "Auguste Rodin",
+      "Aristide Maillol"
+    ],
+    "e": "A longuement travaillé à Paris."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sculpteur américain du XXe siècle est célèbre pour ses mobiles suspendus équilibrés qui bougent au moindre souffle d’air ?",
+    "a": "Alexander Calder",
+    "o": [
+      "Jeff Koons",
+      "Richard Serra",
+      "Donald Judd"
+    ],
+    "e": "Inventeur des mobiles en sculpture."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel architecte catalan de l’Art nouveau / modernisme a conçu la basilique de la Sagrada Família et le parc Güell à Barcelone ?",
+    "a": "Antoni Gaudí",
+    "o": [
+      "Le Corbusier",
+      "Frank Lloyd Wright",
+      "Renzo Piano"
+    ],
+    "e": "La construction de la Sagrada Família, débutée en 1882, se poursuit encore."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel architecte franco-suisse du XXe siècle est célèbre pour la Villa Savoye, les « cinq points de l’architecture moderne » et la Cité radieuse ?",
+    "a": "Le Corbusier (Charles-Édouard Jeanneret)",
+    "o": [
+      "Jean Nouvel",
+      "Oscar Niemeyer",
+      "Ludwig Mies van der Rohe"
+    ],
+    "e": "Figure majeure de l’architecture moderniste."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel architecte américain du XXe siècle a conçu la maison sur la cascade (« Fallingwater ») et le musée Guggenheim de New York ?",
+    "a": "Frank Lloyd Wright",
+    "o": [
+      "Le Corbusier",
+      "Louis Kahn",
+      "Philip Johnson"
+    ],
+    "e": "Théoricien de l’architecture organique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel architecte brésilien du XXe siècle a dessiné de nombreux bâtiments emblématiques de Brasilia et a marqué l’architecture moderniste par ses courbes ?",
+    "a": "Oscar Niemeyer",
+    "o": [
+      "Lúcio Costa",
+      "Paulo Mendes da Rocha",
+      "Santiago Calatrava"
+    ],
+    "e": "Il a collaboré notamment à la conception de Brasilia inaugurée en 1960."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel architecte d’origine sino-américaine a conçu la pyramide en verre de la cour Napoléon au musée du Louvre ?",
+    "a": "Ieoh Ming Pei",
+    "o": [
+      "Jean Nouvel",
+      "Renzo Piano",
+      "Frank Gehry"
+    ],
+    "e": "Inaugurée en 1989 pour le bicentenaire de la Révolution française."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel architecte français contemporain a conçu l’Institut du monde arabe à Paris, la Philharmonie de Paris et la tour Agbar à Barcelone ?",
+    "a": "Jean Nouvel",
+    "o": [
+      "Christian de Portzamparc",
+      "Dominique Perrault",
+      "Rem Koolhaas"
+    ],
+    "e": "Prix Pritzker 2008."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel architecte italien contemporain a conçu le Centre Pompidou à Paris (avec Richard Rogers) et le Shard à Londres ?",
+    "a": "Renzo Piano",
+    "o": [
+      "Jean Nouvel",
+      "Massimiliano Fuksas",
+      "Gae Aulenti"
+    ],
+    "e": "Prix Pritzker 1998."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel architecte canado-américain est célèbre pour ses formes sculpturales complexes et métalliques comme le musée Guggenheim de Bilbao ?",
+    "a": "Frank Gehry",
+    "o": [
+      "Frank Lloyd Wright",
+      "Norman Foster",
+      "Zaha Hadid"
+    ],
+    "e": "Connu pour l’usage audacieux de courbes et de titane ou acier."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle architecte irako-britannique (première femme lauréate du prix Pritzker en 2004) est célèbre pour ses architectures aux courbes fluides et dynamiques ?",
+    "a": "Zaha Hadid",
+    "o": [
+      "Kazuyo Sejima",
+      "Elizabeth Diller",
+      "Carme Pigem"
+    ],
+    "e": "A réalisé de nombreux projets culturels dans le monde."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel style architectural médiéval européen (XIIe-XVIe siècles) est caractérisé par l’arc brisé, la croisée d’ogives, les arcs-boutants et les grands vitraux ?",
+    "a": "L’architecture gothique",
+    "o": [
+      "L’architecture romane",
+      "L’architecture classique",
+      "L’Art déco"
+    ],
+    "e": "Succédant à l’art roman aux murs plus épais et arcs en plein cintre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel style architectural du début du XXe siècle (années 1920-1930) privilégie la géométrie, la symétrie, les matériaux nobles et l’élégance décorative ?",
+    "a": "L’Art déco",
+    "o": [
+      "L’Art nouveau",
+      "Le gothique flamboyant",
+      "Le brutalismes"
+    ],
+    "e": "Très présent dans l’architecture, le mobilier et les arts graphiques de l’entre-deux-guerres."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mouvement artistique et décoratif de la fin du XIXe et du début du XXe siècle privilégie les courbes inspirées de la nature, le floral et l’arabesque ?",
+    "a": "L’Art nouveau",
+    "o": [
+      "L’Art déco",
+      "Le minimalisme",
+      "Le constructivisme"
+    ],
+    "e": "Émile Guimard, Hector Guimard (métro parisien) et Alphonse Mucha en sont des figures notables."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel édifice romain antique dédié à tous les dieux se trouve à Rome et possède une célèbre coupole à caissons ?",
+    "a": "Le Panthéon de Rome",
+    "o": [
+      "Le Colisée",
+      "Le Parthénon",
+      "Les thermes de Caracalla"
+    ],
+    "e": "Édifice antique remarquablement conservé."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel temple antique grec de l’Acropole d’Athènes est dédié à la déesse Athéna ?",
+    "a": "Le Parthénon",
+    "o": [
+      "Le Panthéon",
+      "L’Érechthéion",
+      "Le temple de Zeus"
+    ],
+    "e": "Édifié au Ve siècle av. J.-C. sous l’impulsion de Périclès."
+  },
+  {
+    "d": "facile",
+    "q": "Quel palais royal parisien a été la résidence des rois de France avant Versailles et abrite aujourd’hui le musée du Louvre ?",
+    "a": "Le palais du Louvre",
+    "o": [
+      "Le château de Vincennes",
+      "Le château de Saint-Germain",
+      "Le palais de Tokyo"
+    ],
+    "e": "Un ensemble architectural façonné sur plusieurs siècles."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle célèbre basilique au dôme blanc domine la butte Montmartre à Paris ?",
+    "a": "La basilique du Sacré-Cœur",
+    "o": [
+      "La cathédrale Notre-Dame",
+      "L’église Saint-Sulpice",
+      "La Sainte-Chapelle"
+    ],
+    "e": "Consacrée en 1919."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel monument médiéval à Paris, situé près du palais de justice, est célèbre pour ses hauts vitraux colorés ?",
+    "a": "La Sainte-Chapelle",
+    "o": [
+      "La tour Saint-Jacques",
+      "Le Panthéon",
+      "Les Arènes de Lutèce"
+    ],
+    "e": "Construite au XIIIe siècle sous le règne de Saint Louis."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre réalisateur américain est l’auteur de films comme « Les Dents de la mer », « E.T. », « Jurassic Park » et « La Liste de Schindler » ?",
+    "a": "Steven Spielberg",
+    "o": [
+      "Martin Scorsese",
+      "Quentin Tarantino",
+      "Christopher Nolan"
+    ],
+    "e": "L’un des cinéastes les plus populaires et influents de l’histoire du cinéma."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur britannique est célèbre pour des films comme « Inception », « Interstellar », « Dunkerque » et « Oppenheimer » ?",
+    "a": "Christopher Nolan",
+    "o": [
+      "Ridley Scott",
+      "Denis Villeneuve",
+      "Stanley Kubrick"
+    ],
+    "e": "Réputé pour ses récits complexes, sa gestion du temps et le format IMAX."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur américain est l’auteur de « Pulp Fiction », « Reservoir Dogs », « Django Unchained » et « Once Upon a Time in Hollywood » ?",
+    "a": "Quentin Tarantino",
+    "o": [
+      "Martin Scorsese",
+      "David Fincher",
+      "Coen Brothers"
+    ],
+    "e": "Connu pour ses dialogues ciselés et sa narration non linéaire."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur américain est célèbre pour « Les Affranchis », « Taxi Driver » et « Le Loup de Wall Street » ?",
+    "a": "Martin Scorsese",
+    "o": [
+      "Francis Ford Coppola",
+      "Steven Spielberg",
+      "Brian De Palma"
+    ],
+    "e": "Figure majeure du Nouvel Hollywood."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur italo-américain est l’auteur des films « Le Parrain » et « Apocalypse Now » ?",
+    "a": "Francis Ford Coppola",
+    "o": [
+      "Martin Scorsese",
+      "Sergio Leone",
+      "Federico Fellini"
+    ],
+    "e": "« Le Parrain » (1972) est l’un des films les plus acclamés de l’histoire du cinéma."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur britannique surnommé le « maître du suspense » a réalisé « Psychose », « Sueurs froides » (« Vertigo ») et « Les Oiseaux » ?",
+    "a": "Alfred Hitchcock",
+    "o": [
+      "Stanley Kubrick",
+      "Orson Welles",
+      "Billy Wilder"
+    ],
+    "e": "Il apparaissait souvent brièvement dans ses propres films (caméo)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur américano-britannique est l’auteur de « 2001 : L’Odyssée de l’espace », « Shining » et « Orange mécanique » ?",
+    "a": "Stanley Kubrick",
+    "o": [
+      "Alfred Hitchcock",
+      "Ridley Scott",
+      "David Lynch"
+    ],
+    "e": "Réputé pour sa rigueur visuelle et sonore."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur japonais d’animation est cofondateur du studio Ghibli et a réalisé « Le Voyage de Chihiro » et « Mon voisin Totoro » ?",
+    "a": "Hayao Miyazaki",
+    "o": [
+      "Isao Takahata",
+      "Makoto Shinkai",
+      "Satoshi Kon"
+    ],
+    "e": "« Le Voyage de Chihiro » a reçu l’Oscar du meilleur film d’animation en 2003."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur français est l’auteur du « Fabuleux Destin d’Amélie Poulain » ?",
+    "a": "Jean-Pierre Jeunet",
+    "o": [
+      "Luc Besson",
+      "François Truffaut",
+      "Michel Gondry"
+    ],
+    "e": "Sorti en 2001, un grand succès en France et à l’international."
+  },
+  {
+    "d": "facile",
+    "q": "Quel cinéaste français de la Nouvelle Vague a réalisé « Les Quatre Cents Coups » et « Jules et Jim » ?",
+    "a": "François Truffaut",
+    "o": [
+      "Jean-Luc Godard",
+      "Alain Resnais",
+      "Claude Chabrol"
+    ],
+    "e": "Figure emblématique de la Nouvelle Vague."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel cinéaste français de la Nouvelle Vague a réalisé « À bout de souffle » (1960) et « Le Mépris » ?",
+    "a": "Jean-Luc Godard",
+    "o": [
+      "François Truffaut",
+      "Éric Rohmer",
+      "Jacques Rivette"
+    ],
+    "e": "Un film manifeste de la Nouvelle Vague."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel réalisateur italien est célèbre pour des films poétiques et oniriques comme « La Dolce Vita » et « Huit et demi » ?",
+    "a": "Federico Fellini",
+    "o": [
+      "Michelangelo Antonioni",
+      "Vittorio De Sica",
+      "Luchino Visconti"
+    ],
+    "e": "L’adjectif « fellinien » évoque un univers fantasmagorique et théâtral."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel réalisateur italien est célèbre pour ses westerns spaghetti comme « Le Bon, la Brute et le Truand » (avec des musiques d’Ennio Morricone) ?",
+    "a": "Sergio Leone",
+    "o": [
+      "Federico Fellini",
+      "Bernardo Bertolucci",
+      "Pier Paolo Pasolini"
+    ],
+    "e": "Il a renouvelé le western dans les années 1960."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel compositeur italien a signé les musiques de films mythiques comme « Le Bon, la Brute et le Truand » ou « Il était une fois dans l’Ouest » ?",
+    "a": "Ennio Morricone",
+    "o": [
+      "Nino Rota",
+      "John Williams",
+      "Hans Zimmer"
+    ],
+    "e": "L’un des compositeurs de musique de film les plus célèbres au monde."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel compositeur américain est célèbre pour les musiques de « Star Wars », « Les Dents de la mer », « Indiana Jones » et « Harry Potter » ?",
+    "a": "John Williams",
+    "o": [
+      "Hans Zimmer",
+      "Danny Elfman",
+      "Alan Silvestri"
+    ],
+    "e": "Il a collaboré de nombreuses fois avec Steven Spielberg."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel compositeur allemand est célèbre pour les bandes originales de « Gladiator », « Inception », « Interstellar » et « Le Roi Lion » ?",
+    "a": "Hans Zimmer",
+    "o": [
+      "John Williams",
+      "Ennio Morricone",
+      "Alexandre Desplat"
+    ],
+    "e": "Figure majeure de la musique de film contemporaine."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel réalisateur américain a réalisé et tenu le rôle principal dans « Citizen Kane » (1941), souvent cité par les critiques comme un film majeur ?",
+    "a": "Orson Welles",
+    "o": [
+      "Billy Wilder",
+      "John Ford",
+      "Howard Hawks"
+    ],
+    "e": "Innovant dans le montage, la profondeur de champ et la narration."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel réalisateur japonais est l’auteur des films « Les Sept Samouraïs » et « Rashomon » ?",
+    "a": "Akira Kurosawa",
+    "o": [
+      "Yasujirō Ozu",
+      "Kenji Mizoguchi",
+      "Hirokazu Kore-eda"
+    ],
+    "e": "A profondément influencé le cinéma mondial, y compris le western."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel réalisateur sud-coréen a remporté la Palme d’or à Cannes en 2019 puis l’Oscar du meilleur film en 2020 avec « Parasite » ?",
+    "a": "Bong Joon-ho",
+    "o": [
+      "Park Chan-wook",
+      "Lee Chang-dong",
+      "Hong Sang-soo"
+    ],
+    "e": "Premier film non anglophone à remporter l’Oscar du meilleur film."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel cinéaste suédois est célèbre pour des films introspectifs et existentiels comme « Le Septième Sceau » et « Fanny et Alexandre » ?",
+    "a": "Ingmar Bergman",
+    "o": [
+      "Lars von Trier",
+      "Ruben Östlund",
+      "Lukas Moodysson"
+    ],
+    "e": "Figure majeure du cinéma européen d’auteur."
+  },
+  {
+    "d": "facile",
+    "q": "Quel festival de cinéma annuel prestigieux se tient chaque mois de mai sur la Croisette à Cannes ?",
+    "a": "Le Festival de Cannes",
+    "o": [
+      "La Mostra de Venise",
+      "La Berlinale",
+      "Le festival de Sundance"
+    ],
+    "e": "Décerne notamment la Palme d’or."
+  },
+  {
+    "d": "facile",
+    "q": "Quel trophée suprême est décerné au meilleur film de la compétition officielle au Festival de Cannes ?",
+    "a": "La Palme d’or",
+    "o": [
+      "Le Lion d’or",
+      "L’Ours d’or",
+      "L’Oscar"
+    ],
+    "e": "Créée en 1955."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle récompense prestigieuse du cinéma américain est décernée chaque année à Los Angeles par l’Academy of Motion Picture Arts and Sciences ?",
+    "a": "Les Oscars",
+    "o": [
+      "Les César",
+      "Les BAFTA",
+      "Les Golden Globes"
+    ],
+    "e": "Statuette dorée."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle récompense nationale récompense chaque année les films et artistes du cinéma français ?",
+    "a": "Les César",
+    "o": [
+      "Les Molières",
+      "Les Victoires de la musique",
+      "Les Oscars"
+    ],
+    "e": "Créés en 1975."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle récompense nationale récompense chaque année les spectacles et artistes du théâtre en France ?",
+    "a": "Les Molières",
+    "o": [
+      "Les César",
+      "Les Victoires de la musique",
+      "Les Goncourt"
+    ],
+    "e": "Nommés en hommage à Molière."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne en photographie l’ouverture du diaphragme qui régule la quantité de lumière atteignant le capteur ou la pellicule ?",
+    "a": "L’ouverture (ou diaphragme)",
+    "o": [
+      "La vitesse d’obturation",
+      "La sensibilité ISO",
+      "La focale"
+    ],
+    "e": "Avec la vitesse d’obturation et la sensibilité ISO, elle forme le triangle d’exposition."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne en photographie la durée pendant laquelle l’obturateur reste ouvert pour laisser passer la lumière ?",
+    "a": "La vitesse d’obturation (ou temps de pose)",
+    "o": [
+      "L’ouverture du diaphragme",
+      "La balance des blancs",
+      "La profondeur de champ"
+    ],
+    "e": "Une vitesse lente permet de capturer le filé d’un mouvement ; une vitesse rapide fige l’action."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne en photographie la zone de netteté à l’avant et à l’arrière du sujet mis au point ?",
+    "a": "La profondeur de champ",
+    "o": [
+      "La balance des blancs",
+      "La mise au point automatique",
+      "L’exposition"
+    ],
+    "e": "Une faible profondeur de champ floute l’arrière-plan (bokeh)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel réglage photographique permet de corriger les dominantes colorées liées à la source lumineuse (lumière du jour, tungstène, néon...) ?",
+    "a": "La balance des blancs",
+    "o": [
+      "La profondeur de champ",
+      "L’ouverture focale",
+      "La sensibilité ISO"
+    ],
+    "e": "Permet de restituer des blancs neutres selon l’éclairage."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel procédé photographique ancien du XIXe siècle sur plaque de cuivre argentée a été présenté en 1839 ?",
+    "a": "Le daguerréotype",
+    "o": [
+      "Le cyanotype",
+      "Le collodion humide",
+      "La gélatine argentique"
+    ],
+    "e": "Associé à Louis Daguerre."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 1 sur « La Joconde » ?",
+    "a": "Repère artistique : La Joconde",
+    "o": [
+      "Variante A : Les Ménines",
+      "Variante B : La tour Eiffel",
+      "Variante C : Les Sept Samouraïs"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 2 sur « La Nuit étoilée » ?",
+    "a": "Repère artistique : La Nuit étoilée",
+    "o": [
+      "Variante A : Le 3 mai 1808",
+      "Variante B : Le château de Versailles",
+      "Variante C : Parasite"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 3 sur « Nymphéas » ?",
+    "a": "Repère artistique : Nymphéas",
+    "o": [
+      "Variante A : Le Déjeuner des canotiers",
+      "Variante B : Le musée du Louvre",
+      "Variante C : Le Septième Sceau"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 4 sur « Guernica » ?",
+    "a": "Repère artistique : Guernica",
+    "o": [
+      "Variante A : Le Déjeuner sur l’herbe",
+      "Variante B : Le musée d’Orsay",
+      "Variante C : Le Festival de Cannes"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 5 sur « La Persistance de la mémoire » ?",
+    "a": "Repère artistique : La Persistance de la mémoire",
+    "o": [
+      "Variante A : La Liberté guidant le peuple",
+      "Variante B : La Sagrada Família",
+      "Variante C : La Palme d’or"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 6 sur « La Trahison des images » ?",
+    "a": "Repère artistique : La Trahison des images",
+    "o": [
+      "Variante A : Le Radeau de la Méduse",
+      "Variante B : La Villa Savoye",
+      "Variante C : Les Oscars"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 7 sur « Le Cri » ?",
+    "a": "Repère artistique : Le Cri",
+    "o": [
+      "Variante A : Un enterrement à Ornans",
+      "Variante B : La maison sur la cascade",
+      "Variante C : Les César"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 8 sur « Le Baiser » ?",
+    "a": "Repère artistique : Le Baiser",
+    "o": [
+      "Variante A : Montagne Sainte-Victoire",
+      "Variante B : La pyramide du Louvre",
+      "Variante C : Les Molières"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 9 sur « La Naissance de Vénus » ?",
+    "a": "Repère artistique : La Naissance de Vénus",
+    "o": [
+      "Variante A : La Grande Jatte",
+      "Variante B : L’Institut du monde arabe",
+      "Variante C : Le daguerréotype"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 10 sur « L’École d’Athènes » ?",
+    "a": "Repère artistique : L’École d’Athènes",
+    "o": [
+      "Variante A : Le Voyageur contemplant une mer de nuages",
+      "Variante B : Le Centre Pompidou",
+      "Variante C : Le clair-obscur"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 11 sur « La Vocation de saint Matthieu » ?",
+    "a": "Repère artistique : La Vocation de saint Matthieu",
+    "o": [
+      "Variante A : Pluie, vapeur et vitesse",
+      "Variante B : Le Guggenheim de Bilbao",
+      "Variante C : Le sfumato"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 12 sur « La Jeune Fille à la perle » ?",
+    "a": "Repère artistique : La Jeune Fille à la perle",
+    "o": [
+      "Variante A : Carré noir sur fond blanc",
+      "Variante B : Le Panthéon de Rome",
+      "Variante C : Le cubisme"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 13 sur « La Ronde de nuit » ?",
+    "a": "Repère artistique : La Ronde de nuit",
+    "o": [
+      "Variante A : Nighthawks",
+      "Variante B : Le Parthénon",
+      "Variante C : Le surréalisme"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 14 sur « Les Ménines » ?",
+    "a": "Repère artistique : Les Ménines",
+    "o": [
+      "Variante A : Les Époux Arnolfini",
+      "Variante B : La Sainte-Chapelle",
+      "Variante C : L’impressionnisme"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 15 sur « Le 3 mai 1808 » ?",
+    "a": "Repère artistique : Le 3 mai 1808",
+    "o": [
+      "Variante A : La Vénus d’Urbin",
+      "Variante B : Les Dents de la mer",
+      "Variante C : Le romantisme"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 16 sur « Le Déjeuner des canotiers » ?",
+    "a": "Repère artistique : Le Déjeuner des canotiers",
+    "o": [
+      "Variante A : Le David de Michel-Ange",
+      "Variante B : Inception",
+      "Variante C : Le réalisme"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 17 sur « Le Déjeuner sur l’herbe » ?",
+    "a": "Repère artistique : Le Déjeuner sur l’herbe",
+    "o": [
+      "Variante A : Le Penseur de Rodin",
+      "Variante B : Pulp Fiction",
+      "Variante C : Le pop art"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 18 sur « La Liberté guidant le peuple » ?",
+    "a": "Repère artistique : La Liberté guidant le peuple",
+    "o": [
+      "Variante A : Notre-Dame de Paris",
+      "Variante B : Les Affranchis",
+      "Variante C : L’Art nouveau"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 19 sur « Le Radeau de la Méduse » ?",
+    "a": "Repère artistique : Le Radeau de la Méduse",
+    "o": [
+      "Variante A : La tour Eiffel",
+      "Variante B : Le Parrain",
+      "Variante C : L’Art déco"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 20 sur « Un enterrement à Ornans » ?",
+    "a": "Repère artistique : Un enterrement à Ornans",
+    "o": [
+      "Variante A : Le château de Versailles",
+      "Variante B : Psychose",
+      "Variante C : La perspective linéaire"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 21 sur « Montagne Sainte-Victoire » ?",
+    "a": "Repère artistique : Montagne Sainte-Victoire",
+    "o": [
+      "Variante A : Le musée du Louvre",
+      "Variante B : 2001 : L’Odyssée de l’espace",
+      "Variante C : La fresque murale"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 22 sur « La Grande Jatte » ?",
+    "a": "Repère artistique : La Grande Jatte",
+    "o": [
+      "Variante A : Le musée d’Orsay",
+      "Variante B : Le Voyage de Chihiro",
+      "Variante C : La gravure sur bois"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 23 sur « Le Voyageur contemplant une mer de nuages » ?",
+    "a": "Repère artistique : Le Voyageur contemplant une mer de nuages",
+    "o": [
+      "Variante A : La Sagrada Família",
+      "Variante B : Amélie Poulain",
+      "Variante C : La lithographie"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 24 sur « Pluie, vapeur et vitesse » ?",
+    "a": "Repère artistique : Pluie, vapeur et vitesse",
+    "o": [
+      "Variante A : La Villa Savoye",
+      "Variante B : Les Quatre Cents Coups",
+      "Variante C : La sculpture en bronze"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 25 sur « Carré noir sur fond blanc » ?",
+    "a": "Repère artistique : Carré noir sur fond blanc",
+    "o": [
+      "Variante A : La maison sur la cascade",
+      "Variante B : À bout de souffle",
+      "Variante C : La taille directe"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 26 sur « Nighthawks » ?",
+    "a": "Repère artistique : Nighthawks",
+    "o": [
+      "Variante A : La pyramide du Louvre",
+      "Variante B : La Dolce Vita",
+      "Variante C : Le théâtre de l’absurde"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 27 sur « Les Époux Arnolfini » ?",
+    "a": "Repère artistique : Les Époux Arnolfini",
+    "o": [
+      "Variante A : L’Institut du monde arabe",
+      "Variante B : Le Bon, la Brute et le Truand",
+      "Variante C : La tragédie classique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 28 sur « La Vénus d’Urbin » ?",
+    "a": "Repère artistique : La Vénus d’Urbin",
+    "o": [
+      "Variante A : Le Centre Pompidou",
+      "Variante B : Citizen Kane",
+      "Variante C : La comédie de mœurs"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 29 sur « Le David de Michel-Ange » ?",
+    "a": "Repère artistique : Le David de Michel-Ange",
+    "o": [
+      "Variante A : Le Guggenheim de Bilbao",
+      "Variante B : Les Sept Samouraïs",
+      "Variante C : La scénographie"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 30 sur « Le Penseur de Rodin » ?",
+    "a": "Repère artistique : Le Penseur de Rodin",
+    "o": [
+      "Variante A : Le Panthéon de Rome",
+      "Variante B : Parasite",
+      "Variante C : La mise en scène"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 31 sur « Notre-Dame de Paris » ?",
+    "a": "Repère artistique : Notre-Dame de Paris",
+    "o": [
+      "Variante A : Le Parthénon",
+      "Variante B : Le Septième Sceau",
+      "Variante C : La dramaturgie"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 32 sur « La tour Eiffel » ?",
+    "a": "Repère artistique : La tour Eiffel",
+    "o": [
+      "Variante A : La Sainte-Chapelle",
+      "Variante B : Le Festival de Cannes",
+      "Variante C : Le storyboard"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 33 sur « Le château de Versailles » ?",
+    "a": "Repère artistique : Le château de Versailles",
+    "o": [
+      "Variante A : Les Dents de la mer",
+      "Variante B : La Palme d’or",
+      "Variante C : Le travelling"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 34 sur « Le musée du Louvre » ?",
+    "a": "Repère artistique : Le musée du Louvre",
+    "o": [
+      "Variante A : Inception",
+      "Variante B : Les Oscars",
+      "Variante C : Le gros plan"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 35 sur « Le musée d’Orsay » ?",
+    "a": "Repère artistique : Le musée d’Orsay",
+    "o": [
+      "Variante A : Pulp Fiction",
+      "Variante B : Les César",
+      "Variante C : Le champ-contrechamp"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 36 sur « La Sagrada Família » ?",
+    "a": "Repère artistique : La Sagrada Família",
+    "o": [
+      "Variante A : Les Affranchis",
+      "Variante B : Les Molières",
+      "Variante C : Le montage parallèle"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 37 sur « La Villa Savoye » ?",
+    "a": "Repère artistique : La Villa Savoye",
+    "o": [
+      "Variante A : Le Parrain",
+      "Variante B : Le daguerréotype",
+      "Variante C : La bande dessinée franco-belge"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 38 sur « La maison sur la cascade » ?",
+    "a": "Repère artistique : La maison sur la cascade",
+    "o": [
+      "Variante A : Psychose",
+      "Variante B : Le clair-obscur",
+      "Variante C : Le manga japonais"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 39 sur « La pyramide du Louvre » ?",
+    "a": "Repère artistique : La pyramide du Louvre",
+    "o": [
+      "Variante A : 2001 : L’Odyssée de l’espace",
+      "Variante B : Le sfumato",
+      "Variante C : Le roman graphique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 40 sur « L’Institut du monde arabe » ?",
+    "a": "Repère artistique : L’Institut du monde arabe",
+    "o": [
+      "Variante A : Le Voyage de Chihiro",
+      "Variante B : Le cubisme",
+      "Variante C : L’aquarelle"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 41 sur « Le Centre Pompidou » ?",
+    "a": "Repère artistique : Le Centre Pompidou",
+    "o": [
+      "Variante A : Amélie Poulain",
+      "Variante B : Le surréalisme",
+      "Variante C : La gouache"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 42 sur « Le Guggenheim de Bilbao » ?",
+    "a": "Repère artistique : Le Guggenheim de Bilbao",
+    "o": [
+      "Variante A : Les Quatre Cents Coups",
+      "Variante B : L’impressionnisme",
+      "Variante C : La détrempe"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 43 sur « Le Panthéon de Rome » ?",
+    "a": "Repère artistique : Le Panthéon de Rome",
+    "o": [
+      "Variante A : À bout de souffle",
+      "Variante B : Le romantisme",
+      "Variante C : La nature morte"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 44 sur « Le Parthénon » ?",
+    "a": "Repère artistique : Le Parthénon",
+    "o": [
+      "Variante A : La Dolce Vita",
+      "Variante B : Le réalisme",
+      "Variante C : Le portrait"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 45 sur « La Sainte-Chapelle » ?",
+    "a": "Repère artistique : La Sainte-Chapelle",
+    "o": [
+      "Variante A : Le Bon, la Brute et le Truand",
+      "Variante B : Le pop art",
+      "Variante C : Le paysage"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 46 sur « Les Dents de la mer » ?",
+    "a": "Repère artistique : Les Dents de la mer",
+    "o": [
+      "Variante A : Citizen Kane",
+      "Variante B : L’Art nouveau",
+      "Variante C : L’autoportrait"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 47 sur « Inception » ?",
+    "a": "Repère artistique : Inception",
+    "o": [
+      "Variante A : Les Sept Samouraïs",
+      "Variante B : L’Art déco",
+      "Variante C : Le vitrail gothique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 48 sur « Pulp Fiction » ?",
+    "a": "Repère artistique : Pulp Fiction",
+    "o": [
+      "Variante A : Parasite",
+      "Variante B : La perspective linéaire",
+      "Variante C : La tapisserie"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 49 sur « Les Affranchis » ?",
+    "a": "Repère artistique : Les Affranchis",
+    "o": [
+      "Variante A : Le Septième Sceau",
+      "Variante B : La fresque murale",
+      "Variante C : La céramique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 50 sur « Le Parrain » ?",
+    "a": "Repère artistique : Le Parrain",
+    "o": [
+      "Variante A : Le Festival de Cannes",
+      "Variante B : La gravure sur bois",
+      "Variante C : La calligraphie"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 51 sur « Psychose » ?",
+    "a": "Repère artistique : Psychose",
+    "o": [
+      "Variante A : La Palme d’or",
+      "Variante B : La lithographie",
+      "Variante C : L’estampe japonaise"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 52 sur « 2001 : L’Odyssée de l’espace » ?",
+    "a": "Repère artistique : 2001 : L’Odyssée de l’espace",
+    "o": [
+      "Variante A : Les Oscars",
+      "Variante B : La sculpture en bronze",
+      "Variante C : L’ukiyo-e"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 53 sur « Le Voyage de Chihiro » ?",
+    "a": "Repère artistique : Le Voyage de Chihiro",
+    "o": [
+      "Variante A : Les César",
+      "Variante B : La taille directe",
+      "Variante C : Le bauhaus"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 54 sur « Amélie Poulain » ?",
+    "a": "Repère artistique : Amélie Poulain",
+    "o": [
+      "Variante A : Les Molières",
+      "Variante B : Le théâtre de l’absurde",
+      "Variante C : Le minimalisme"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 55 sur « Les Quatre Cents Coups » ?",
+    "a": "Repère artistique : Les Quatre Cents Coups",
+    "o": [
+      "Variante A : Le daguerréotype",
+      "Variante B : La tragédie classique",
+      "Variante C : L’art cinétique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 56 sur « À bout de souffle » ?",
+    "a": "Repère artistique : À bout de souffle",
+    "o": [
+      "Variante A : Le clair-obscur",
+      "Variante B : La comédie de mœurs",
+      "Variante C : La performance artistique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 57 sur « La Dolce Vita » ?",
+    "a": "Repère artistique : La Dolce Vita",
+    "o": [
+      "Variante A : Le sfumato",
+      "Variante B : La scénographie",
+      "Variante C : L’installation contemporaine"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 58 sur « Le Bon, la Brute et le Truand » ?",
+    "a": "Repère artistique : Le Bon, la Brute et le Truand",
+    "o": [
+      "Variante A : Le cubisme",
+      "Variante B : La mise en scène",
+      "Variante C : Le street art"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 59 sur « Citizen Kane » ?",
+    "a": "Repère artistique : Citizen Kane",
+    "o": [
+      "Variante A : Le surréalisme",
+      "Variante B : La dramaturgie",
+      "Variante C : Le graffiti"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 60 sur « Les Sept Samouraïs » ?",
+    "a": "Repère artistique : Les Sept Samouraïs",
+    "o": [
+      "Variante A : L’impressionnisme",
+      "Variante B : Le storyboard",
+      "Variante C : Le collage"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 61 sur « Parasite » ?",
+    "a": "Repère artistique : Parasite",
+    "o": [
+      "Variante A : Le romantisme",
+      "Variante B : Le travelling",
+      "Variante C : L’assemblage"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 62 sur « Le Septième Sceau » ?",
+    "a": "Repère artistique : Le Septième Sceau",
+    "o": [
+      "Variante A : Le réalisme",
+      "Variante B : Le gros plan",
+      "Variante C : L’origami"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 63 sur « Le Festival de Cannes » ?",
+    "a": "Repère artistique : Le Festival de Cannes",
+    "o": [
+      "Variante A : Le pop art",
+      "Variante B : Le champ-contrechamp",
+      "Variante C : L’enluminure médiévale"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 64 sur « La Palme d’or » ?",
+    "a": "Repère artistique : La Palme d’or",
+    "o": [
+      "Variante A : L’Art nouveau",
+      "Variante B : Le montage parallèle",
+      "Variante C : La mosaïque antique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 65 sur « Les Oscars » ?",
+    "a": "Repère artistique : Les Oscars",
+    "o": [
+      "Variante A : L’Art déco",
+      "Variante B : La bande dessinée franco-belge",
+      "Variante C : Le bas-relief"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 66 sur « Les César » ?",
+    "a": "Repère artistique : Les César",
+    "o": [
+      "Variante A : La perspective linéaire",
+      "Variante B : Le manga japonais",
+      "Variante C : Le haut-relief"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 67 sur « Les Molières » ?",
+    "a": "Repère artistique : Les Molières",
+    "o": [
+      "Variante A : La fresque murale",
+      "Variante B : Le roman graphique",
+      "Variante C : La ronde-bosse"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 68 sur « Le daguerréotype » ?",
+    "a": "Repère artistique : Le daguerréotype",
+    "o": [
+      "Variante A : La gravure sur bois",
+      "Variante B : L’aquarelle",
+      "Variante C : L’acoustique architecturale"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 69 sur « Le clair-obscur » ?",
+    "a": "Repère artistique : Le clair-obscur",
+    "o": [
+      "Variante A : La lithographie",
+      "Variante B : La gouache",
+      "Variante C : L’éclairage scénique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 70 sur « Le sfumato » ?",
+    "a": "Repère artistique : Le sfumato",
+    "o": [
+      "Variante A : La sculpture en bronze",
+      "Variante B : La détrempe",
+      "Variante C : Le costume de scène"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 71 sur « Le cubisme » ?",
+    "a": "Repère artistique : Le cubisme",
+    "o": [
+      "Variante A : La taille directe",
+      "Variante B : La nature morte",
+      "Variante C : La diction théâtrale"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 72 sur « Le surréalisme » ?",
+    "a": "Repère artistique : Le surréalisme",
+    "o": [
+      "Variante A : Le théâtre de l’absurde",
+      "Variante B : Le portrait",
+      "Variante C : L’improvisation théâtrale"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 73 sur « L’impressionnisme » ?",
+    "a": "Repère artistique : L’impressionnisme",
+    "o": [
+      "Variante A : La tragédie classique",
+      "Variante B : Le paysage",
+      "Variante C : La pantomime"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 74 sur « Le romantisme » ?",
+    "a": "Repère artistique : Le romantisme",
+    "o": [
+      "Variante A : La comédie de mœurs",
+      "Variante B : L’autoportrait",
+      "Variante C : Le cabaret"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 75 sur « Le réalisme » ?",
+    "a": "Repère artistique : Le réalisme",
+    "o": [
+      "Variante A : La scénographie",
+      "Variante B : Le vitrail gothique",
+      "Variante C : Le cirque contemporain"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 76 sur « Le pop art » ?",
+    "a": "Repère artistique : Le pop art",
+    "o": [
+      "Variante A : La mise en scène",
+      "Variante B : La tapisserie",
+      "Variante C : La marionnette"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 77 sur « L’Art nouveau » ?",
+    "a": "Repère artistique : L’Art nouveau",
+    "o": [
+      "Variante A : La dramaturgie",
+      "Variante B : La céramique",
+      "Variante C : L’opéra-comique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 78 sur « L’Art déco » ?",
+    "a": "Repère artistique : L’Art déco",
+    "o": [
+      "Variante A : Le storyboard",
+      "Variante B : La calligraphie",
+      "Variante C : La comédie musicale"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 79 sur « La perspective linéaire » ?",
+    "a": "Repère artistique : La perspective linéaire",
+    "o": [
+      "Variante A : Le travelling",
+      "Variante B : L’estampe japonaise",
+      "Variante C : La chorégraphie"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 80 sur « La fresque murale » ?",
+    "a": "Repère artistique : La fresque murale",
+    "o": [
+      "Variante A : Le gros plan",
+      "Variante B : L’ukiyo-e",
+      "Variante C : La danse classique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 81 sur « La gravure sur bois » ?",
+    "a": "Repère artistique : La gravure sur bois",
+    "o": [
+      "Variante A : Le champ-contrechamp",
+      "Variante B : Le bauhaus",
+      "Variante C : La danse contemporaine"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 82 sur « La lithographie » ?",
+    "a": "Repère artistique : La lithographie",
+    "o": [
+      "Variante A : Le montage parallèle",
+      "Variante B : Le minimalisme",
+      "Variante C : Le ballet"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 83 sur « La sculpture en bronze » ?",
+    "a": "Repère artistique : La sculpture en bronze",
+    "o": [
+      "Variante A : La bande dessinée franco-belge",
+      "Variante B : L’art cinétique",
+      "Variante C : La photographie argentique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 84 sur « La taille directe » ?",
+    "a": "Repère artistique : La taille directe",
+    "o": [
+      "Variante A : Le manga japonais",
+      "Variante B : La performance artistique",
+      "Variante C : La photographie numérique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 85 sur « Le théâtre de l’absurde » ?",
+    "a": "Repère artistique : Le théâtre de l’absurde",
+    "o": [
+      "Variante A : Le roman graphique",
+      "Variante B : L’installation contemporaine",
+      "Variante C : La composition photographique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 86 sur « La tragédie classique » ?",
+    "a": "Repère artistique : La tragédie classique",
+    "o": [
+      "Variante A : L’aquarelle",
+      "Variante B : Le street art",
+      "Variante C : La règle des tiers"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 87 sur « La comédie de mœurs » ?",
+    "a": "Repère artistique : La comédie de mœurs",
+    "o": [
+      "Variante A : La gouache",
+      "Variante B : Le graffiti",
+      "Variante C : Le cadrage"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 88 sur « La scénographie » ?",
+    "a": "Repère artistique : La scénographie",
+    "o": [
+      "Variante A : La détrempe",
+      "Variante B : Le collage",
+      "Variante C : La lumière naturelle"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 89 sur « La mise en scène » ?",
+    "a": "Repère artistique : La mise en scène",
+    "o": [
+      "Variante A : La nature morte",
+      "Variante B : L’assemblage",
+      "Variante C : La lumière artificielle"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 90 sur « La dramaturgie » ?",
+    "a": "Repère artistique : La dramaturgie",
+    "o": [
+      "Variante A : Le portrait",
+      "Variante B : L’origami",
+      "Variante C : Le studio d’art"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 91 sur « Le storyboard » ?",
+    "a": "Repère artistique : Le storyboard",
+    "o": [
+      "Variante A : Le paysage",
+      "Variante B : L’enluminure médiévale",
+      "Variante C : La galerie d’art"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 92 sur « Le travelling » ?",
+    "a": "Repère artistique : Le travelling",
+    "o": [
+      "Variante A : L’autoportrait",
+      "Variante B : La mosaïque antique",
+      "Variante C : Le commissariat d’exposition"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 93 sur « Le gros plan » ?",
+    "a": "Repère artistique : Le gros plan",
+    "o": [
+      "Variante A : Le vitrail gothique",
+      "Variante B : Le bas-relief",
+      "Variante C : La conservation du patrimoine"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 94 sur « Le champ-contrechamp » ?",
+    "a": "Repère artistique : Le champ-contrechamp",
+    "o": [
+      "Variante A : La tapisserie",
+      "Variante B : Le haut-relief",
+      "Variante C : La restauration d’œuvres"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 95 sur « Le montage parallèle » ?",
+    "a": "Repère artistique : Le montage parallèle",
+    "o": [
+      "Variante A : La céramique",
+      "Variante B : La ronde-bosse",
+      "Variante C : La critique d’art"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 96 sur « La bande dessinée franco-belge » ?",
+    "a": "Repère artistique : La bande dessinée franco-belge",
+    "o": [
+      "Variante A : La calligraphie",
+      "Variante B : L’acoustique architecturale",
+      "Variante C : L’esthétique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 97 sur « Le manga japonais » ?",
+    "a": "Repère artistique : Le manga japonais",
+    "o": [
+      "Variante A : L’estampe japonaise",
+      "Variante B : L’éclairage scénique",
+      "Variante C : L’histoire de l’art"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 98 sur « Le roman graphique » ?",
+    "a": "Repère artistique : Le roman graphique",
+    "o": [
+      "Variante A : L’ukiyo-e",
+      "Variante B : Le costume de scène",
+      "Variante C : Le mécénat artistique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 99 sur « L’aquarelle » ?",
+    "a": "Repère artistique : L’aquarelle",
+    "o": [
+      "Variante A : Le bauhaus",
+      "Variante B : La diction théâtrale",
+      "Variante C : La biennale d’art"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 100 sur « La gouache » ?",
+    "a": "Repère artistique : La gouache",
+    "o": [
+      "Variante A : Le minimalisme",
+      "Variante B : L’improvisation théâtrale",
+      "Variante C : Le salon artistique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 101 sur « La détrempe » ?",
+    "a": "Repère artistique : La détrempe",
+    "o": [
+      "Variante A : L’art cinétique",
+      "Variante B : La pantomime",
+      "Variante C : La rétrospective"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 102 sur « La nature morte » ?",
+    "a": "Repère artistique : La nature morte",
+    "o": [
+      "Variante A : La performance artistique",
+      "Variante B : Le cabaret",
+      "Variante C : Le catalogue raisonné"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 103 sur « Le portrait » ?",
+    "a": "Repère artistique : Le portrait",
+    "o": [
+      "Variante A : L’installation contemporaine",
+      "Variante B : Le cirque contemporain",
+      "Variante C : L’atelier d’artiste"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 104 sur « Le paysage » ?",
+    "a": "Repère artistique : Le paysage",
+    "o": [
+      "Variante A : Le street art",
+      "Variante B : La marionnette",
+      "Variante C : La palette chromatique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 105 sur « L’autoportrait » ?",
+    "a": "Repère artistique : L’autoportrait",
+    "o": [
+      "Variante A : Le graffiti",
+      "Variante B : L’opéra-comique",
+      "Variante C : Le pigment minéral"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 106 sur « Le vitrail gothique » ?",
+    "a": "Repère artistique : Le vitrail gothique",
+    "o": [
+      "Variante A : Le collage",
+      "Variante B : La comédie musicale",
+      "Variante C : Le liant pictural"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 107 sur « La tapisserie » ?",
+    "a": "Repère artistique : La tapisserie",
+    "o": [
+      "Variante A : L’assemblage",
+      "Variante B : La chorégraphie",
+      "Variante C : Le vernis de protection"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 108 sur « La céramique » ?",
+    "a": "Repère artistique : La céramique",
+    "o": [
+      "Variante A : L’origami",
+      "Variante B : La danse classique",
+      "Variante C : Le châssis entoilé"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 109 sur « La calligraphie » ?",
+    "a": "Repère artistique : La calligraphie",
+    "o": [
+      "Variante A : L’enluminure médiévale",
+      "Variante B : La danse contemporaine",
+      "Variante C : Le chevalet"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 110 sur « L’estampe japonaise » ?",
+    "a": "Repère artistique : L’estampe japonaise",
+    "o": [
+      "Variante A : La mosaïque antique",
+      "Variante B : Le ballet",
+      "Variante C : Le pinceau"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 111 sur « L’ukiyo-e » ?",
+    "a": "Repère artistique : L’ukiyo-e",
+    "o": [
+      "Variante A : Le bas-relief",
+      "Variante B : La photographie argentique",
+      "Variante C : La spatule"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 112 sur « Le bauhaus » ?",
+    "a": "Repère artistique : Le bauhaus",
+    "o": [
+      "Variante A : Le haut-relief",
+      "Variante B : La photographie numérique",
+      "Variante C : Le fusain"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 113 sur « Le minimalisme » ?",
+    "a": "Repère artistique : Le minimalisme",
+    "o": [
+      "Variante A : La ronde-bosse",
+      "Variante B : La composition photographique",
+      "Variante C : La sanguine"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 114 sur « L’art cinétique » ?",
+    "a": "Repère artistique : L’art cinétique",
+    "o": [
+      "Variante A : L’acoustique architecturale",
+      "Variante B : La règle des tiers",
+      "Variante C : La mine de plomb"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 115 sur « La performance artistique » ?",
+    "a": "Repère artistique : La performance artistique",
+    "o": [
+      "Variante A : L’éclairage scénique",
+      "Variante B : Le cadrage",
+      "Variante C : L’encre de Chine"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 116 sur « L’installation contemporaine » ?",
+    "a": "Repère artistique : L’installation contemporaine",
+    "o": [
+      "Variante A : Le costume de scène",
+      "Variante B : La lumière naturelle",
+      "Variante C : Le pastel sec"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 117 sur « Le street art » ?",
+    "a": "Repère artistique : Le street art",
+    "o": [
+      "Variante A : La diction théâtrale",
+      "Variante B : La lumière artificielle",
+      "Variante C : La peinture à l’huile"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 118 sur « Le graffiti » ?",
+    "a": "Repère artistique : Le graffiti",
+    "o": [
+      "Variante A : L’improvisation théâtrale",
+      "Variante B : Le studio d’art",
+      "Variante C : La peinture acrylique"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 119 sur « Le collage » ?",
+    "a": "Repère artistique : Le collage",
+    "o": [
+      "Variante A : La pantomime",
+      "Variante B : La galerie d’art",
+      "Variante C : La tempera"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 120 sur « L’assemblage » ?",
+    "a": "Repère artistique : L’assemblage",
+    "o": [
+      "Variante A : Le cabaret",
+      "Variante B : Le commissariat d’exposition",
+      "Variante C : La gravure en taille-douce"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 121 sur « L’origami » ?",
+    "a": "Repère artistique : L’origami",
+    "o": [
+      "Variante A : Le cirque contemporain",
+      "Variante B : La conservation du patrimoine",
+      "Variante C : L’eau-forte"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 122 sur « L’enluminure médiévale » ?",
+    "a": "Repère artistique : L’enluminure médiévale",
+    "o": [
+      "Variante A : La marionnette",
+      "Variante B : La restauration d’œuvres",
+      "Variante C : La pointe sèche"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 123 sur « La mosaïque antique » ?",
+    "a": "Repère artistique : La mosaïque antique",
+    "o": [
+      "Variante A : L’opéra-comique",
+      "Variante B : La critique d’art",
+      "Variante C : La manière noire"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 124 sur « Le bas-relief » ?",
+    "a": "Repère artistique : Le bas-relief",
+    "o": [
+      "Variante A : La comédie musicale",
+      "Variante B : L’esthétique",
+      "Variante C : Le monotype"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 125 sur « Le haut-relief » ?",
+    "a": "Repère artistique : Le haut-relief",
+    "o": [
+      "Variante A : La chorégraphie",
+      "Variante B : L’histoire de l’art",
+      "Variante C : La sérigraphie"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 126 sur « La ronde-bosse » ?",
+    "a": "Repère artistique : La ronde-bosse",
+    "o": [
+      "Variante A : La danse classique",
+      "Variante B : Le mécénat artistique",
+      "Variante C : Le pochoir"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 127 sur « L’acoustique architecturale » ?",
+    "a": "Repère artistique : L’acoustique architecturale",
+    "o": [
+      "Variante A : La danse contemporaine",
+      "Variante B : La biennale d’art",
+      "Variante C : Le trompe-l’œil"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 128 sur « L’éclairage scénique » ?",
+    "a": "Repère artistique : L’éclairage scénique",
+    "o": [
+      "Variante A : Le ballet",
+      "Variante B : Le salon artistique",
+      "Variante C : L’anamorphose"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 129 sur « Le costume de scène » ?",
+    "a": "Repère artistique : Le costume de scène",
+    "o": [
+      "Variante A : La photographie argentique",
+      "Variante B : La rétrospective",
+      "Variante C : Le clair-obscur vénitien"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "En arts et culture, quel est l’intitulé ou le repère culturel associé à l’œuvre ou notion n° 130 sur « La diction théâtrale » ?",
+    "a": "Repère artistique : La diction théâtrale",
+    "o": [
+      "Variante A : La photographie numérique",
+      "Variante B : Le catalogue raisonné",
+      "Variante C : La peinture d’histoire"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre italien est l’auteur de la fresque « La Cène » à Milan ?",
+    "a": "Léonard de Vinci",
+    "o": [
+      "Michel-Ange",
+      "Raphaël",
+      "Donatello"
+    ],
+    "e": "Peinte dans le réfectoire du couvent Santa Maria delle Grazie à Milan."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre néerlandais est célèbre pour ses tableaux de « Tournesols » et « Chambre à Arles » ?",
+    "a": "Vincent van Gogh",
+    "o": [
+      "Claude Monet",
+      "Paul Gauguin",
+      "Henri Matisse"
+    ],
+    "e": "Il a réalisé de nombreuses toiles lumineuses dans le sud de la France."
+  },
+  {
+    "d": "facile",
+    "q": "Quel artiste américain a réalisé de célèbres portraits sérigraphiés de Marilyn Monroe ?",
+    "a": "Andy Warhol",
+    "o": [
+      "Roy Lichtenstein",
+      "Jackson Pollock",
+      "Edward Hopper"
+    ],
+    "e": "Icône du pop art américain."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur américain a réalisé « Les Dents de la mer » (1975) et « E.T. l’extra-terrestre » (1982) ?",
+    "a": "Steven Spielberg",
+    "o": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "George Lucas"
+    ],
+    "e": "Un cinéaste majeur du cinéma populaire américain."
+  },
+  {
+    "d": "facile",
+    "q": "Quel réalisateur a mis en scène « Le Voyage de Chihiro » et « Mon voisin Totoro » ?",
+    "a": "Hayao Miyazaki",
+    "o": [
+      "Isao Takahata",
+      "Makoto Shinkai",
+      "Satoshi Kon"
+    ],
+    "e": "Cofondateur du studio d’animation japonais Ghibli."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mouvement artistique de la fin du XIXe siècle cherchait à peindre sur le motif et à saisir les variations de lumière ?",
+    "a": "L’impressionnisme",
+    "o": [
+      "Le cubisme",
+      "Le surréalisme",
+      "Le dadaïsme"
+    ],
+    "e": "Associé à Monet, Renoir, Degas, Pissarro et Morisot."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mouvement pictural du début du XXe siècle, lancé notamment par Picasso et Braque, décompose les formes en volumes géométriques ?",
+    "a": "Le cubisme",
+    "o": [
+      "Le fauvisme",
+      "Le surréalisme",
+      "Le romantisme"
+    ],
+    "e": "D’abord analytique puis synthétique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mouvement artistique et littéraire du XXe siècle explore l’inconscient, le rêve et l’irrationnel ?",
+    "a": "Le surréalisme",
+    "o": [
+      "Le réalisme",
+      "Le classicisme",
+      "L’impressionnisme"
+    ],
+    "e": "Marqué par André Breton, Salvador Dalí, René Magritte et Max Ernst."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel courant de la peinture du début du XXe siècle se caractérise par l’emploi de couleurs pures et violentes (avec Henri Matisse ou André Derain) ?",
+    "a": "Le fauvisme",
+    "o": [
+      "Le cubisme",
+      "Le pointillisme",
+      "Le baroque"
+    ],
+    "e": "Le terme est né ironiquement au Salon d’automne de 1905."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel procédé pictural de Léonard de Vinci adoucit les contours et crée un fondu vaporeux ?",
+    "a": "Le sfumato",
+    "o": [
+      "Le trompe-l’œil",
+      "La gravure",
+      "La mosaïque"
+    ],
+    "e": "Suggère la profondeur et la douceur des transitions lumineuses."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel contraste marqué entre zones très éclairées et zones d’ombre profondes caractérise notamment Le Caravage et Rembrandt ?",
+    "a": "Le clair-obscur",
+    "o": [
+      "Le sfumato",
+      "Le pointillisme",
+      "L’aquarelle"
+    ],
+    "e": "Renforce le relief et la dramaticité de la scène."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel procédé artistique consiste à créer une illusion d’optique donnant l’impression d’un relief ou d’une profondeur réelle sur une surface plane ?",
+    "a": "Le trompe-l’œil",
+    "o": [
+      "L’anaphore",
+      "Le sfumato",
+      "La détrempe"
+    ],
+    "e": "Très utilisé dans le décor mural et l’architecture."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle technique de gravure consiste à dessiner sur une plaque métallique recouverte d’un vernis protecteur puis à creuser par morsure à l’acide ?",
+    "a": "L’eau-forte",
+    "o": [
+      "La lithographie",
+      "La gravure sur bois",
+      "La sérigraphie"
+    ],
+    "e": "Une technique de taille-douce."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle technique d’impression utilise une pierre calcaire (ou plaque) pour imprimer selon le principe de répulsion entre l’eau et les corps gras ?",
+    "a": "La lithographie",
+    "o": [
+      "L’eau-forte",
+      "La xylographie",
+      "La tempera"
+    ],
+    "e": "Inventée à la fin du XVIIIe siècle par Alois Senefelder."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle technique de gravure consiste à tailler en relief ou en creux dans une planche de bois ?",
+    "a": "La gravure sur bois (xylographie)",
+    "o": [
+      "La lithographie",
+      "L’eau-forte",
+      "La sérigraphie"
+    ],
+    "e": "L’une des plus anciennes techniques de gravure."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel genre pictural représente des objets inanimés (fruits, fleurs, vaisselle, crânes...) soigneusement disposés ?",
+    "a": "La nature morte",
+    "o": [
+      "Le paysage",
+      "La scène de genre",
+      "La peinture d’histoire"
+    ],
+    "e": "Très cultivé aux Pays-Bas au XVIIe siècle et par Cézanne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel genre pictural représente des scènes de la vie quotidienne et populaire ?",
+    "a": "La scène de genre",
+    "o": [
+      "La nature morte",
+      "La peinture d’histoire",
+      "L’abstraction"
+    ],
+    "e": "Illustré par Vermeer, Chardin ou Bruegel."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel genre pictural met en scène des épisodes historiques, mythologiques ou religieux ?",
+    "a": "La peinture d’histoire",
+    "o": [
+      "La nature morte",
+      "Le paysage",
+      "La scène de genre"
+    ],
+    "e": "Longtemps considérée au sommet de la hiérarchie académique des genres."
+  },
+  {
+    "d": "facile",
+    "q": "Quel art consiste à raconter des histoires en cases et bulles ou récitatifs ?",
+    "a": "La bande dessinée",
+    "o": [
+      "La sculpture",
+      "La gravure",
+      "La pantomime"
+    ],
+    "e": "Souvent appelée le « neuvième art » en francophonie."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on la bande dessinée originaire du Japon, généralement lue de droite à gauche ?",
+    "a": "Le manga",
+    "o": [
+      "Le comic book",
+      "Le roman-photo",
+      "Le feuilleton"
+    ],
+    "e": "Un média majeur de la culture populaire japonaise."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mouvement cinématographique français de la fin des années 1950 et des années 1960 a renouvelé le cinéma avec des réalisateurs comme Truffaut et Godard ?",
+    "a": "La Nouvelle Vague",
+    "o": [
+      "Le néoréalisme",
+      "L’expressionnisme allemand",
+      "Le cinéma muet"
+    ],
+    "e": "Issu notamment des « Cahiers du cinéma »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mouvement cinématographique italien d’après-guerre privilégiait les tournages en décors naturels et les sujets sociaux du quotidien ?",
+    "a": "Le néoréalisme italien",
+    "o": [
+      "La Nouvelle Vague",
+      "Le pop art",
+      "Le surréalisme"
+    ],
+    "e": "Associé notamment à Roberto Rossellini et Vittorio De Sica."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mouvement cinématographique allemand des années 1920 se distingue par ses décors anguleux, ses ombres marquées et ses atmosphères inquiétantes ?",
+    "a": "L’expressionnisme allemand",
+    "o": [
+      "Le néoréalisme",
+      "La Nouvelle Vague",
+      "Le cinéma direct"
+    ],
+    "e": "Illustré notamment par « Le Cabinet du docteur Caligari » ou « Nosferatu »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mouvement de la caméra consiste à déplacer celle-ci sur un chariot ou un rail parallèlement ou en suivant le sujet ?",
+    "a": "Le travelling",
+    "o": [
+      "Le zoom optique",
+      "Le montage cut",
+      "Le fondu enchaîné"
+    ],
+    "e": "Diffère du zoom qui modifie la focale sans déplacer l’appareil."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne le passage d’un plan à un autre par un raccord direct sans transition optique particulière ?",
+    "a": "Le coupe franche (cut)",
+    "o": [
+      "Le fondu au noir",
+      "Le travelling compensé",
+      "La surimpression"
+    ],
+    "e": "L’un des raccords les plus fréquents au montage."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel procédé de montage alterne deux actions se déroulant dans des lieux différents pour créer du rythme ou du suspense ?",
+    "a": "Le montage parallèle (ou alterné)",
+    "o": [
+      "Le plan-séquence",
+      "Le champ-contrechamp",
+      "Le raccord dans l’axe"
+    ],
+    "e": "Très fréquent dans les scènes de poursuite ou de sauvetage."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne un plan continu tourné en une seule prise sans coupure au montage ?",
+    "a": "Un plan-séquence",
+    "o": [
+      "Un gros plan",
+      "Un contrechamp",
+      "Un générique"
+    ],
+    "e": "Permet de suivre une action dans sa continuité temporelle et spatiale."
+  },
+  {
+    "d": "facile",
+    "q": "Quel type de plan cadre un visage ou un détail de très près pour souligner l’expression ou l’émotion ?",
+    "a": "Le gros plan",
+    "o": [
+      "Le plan d’ensemble",
+      "Le plan moyen",
+      "Le plan américain"
+    ],
+    "e": "Met l’accent sur l’expression ou un détail signifiant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel terme désigne le texte défilant au début ou à la fin d’un film pour mentionner l’équipe et les interprètes ?",
+    "a": "Le générique",
+    "o": [
+      "Le scénario",
+      "Le dialogue",
+      "La bande-annonce"
+    ],
+    "e": "Générique de début ou générique de fin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel document visuel séquencé représente plan par plan le déroulement d’un film ou d’une animation avant le tournage ?",
+    "a": "Le storyboard",
+    "o": [
+      "Le synopsis",
+      "La fiche technique",
+      "Le plan de feu"
+    ],
+    "e": "Sorte de bande dessinée préparatoire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel texte écrit précisant les dialogues, les scènes et la structure d’un film ou d’une pièce ?",
+    "a": "Le scénario",
+    "o": [
+      "Le générique",
+      "L’affiche",
+      "La critique"
+    ],
+    "e": "Base littéraire et narrative du film."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on l’espace où jouent les acteurs dans un théâtre ?",
+    "a": "La scène (ou le plateau)",
+    "o": [
+      "Les coulisses",
+      "Le foyer",
+      "Le balcon"
+    ],
+    "e": "Les coulisses désignent les espaces cachés au public autour de la scène."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on les espaces situés à l’écart de la scène où les comédiens attendent leur entrée ?",
+    "a": "Les coulisses",
+    "o": [
+      "Le parterre",
+      "La fosse",
+      "Le rideau"
+    ],
+    "e": "Lieu de préparation et d’attente en arrière-scène."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne l’ensemble des choix artistiques et techniques d’un metteur en scène pour porter un texte à la scène ?",
+    "a": "La mise en scène",
+    "o": [
+      "La dramaturgie",
+      "La versification",
+      "La typographie"
+    ],
+    "e": "Inclut le jeu des acteurs, le décor, la lumière, le son et le rythme."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne l’art de composer les décors, l’espace et l’ambiance visuelle d’un spectacle ?",
+    "a": "La scénographie",
+    "o": [
+      "La chorégraphie",
+      "La prosodie",
+      "L’acoustique"
+    ],
+    "e": "Organise l’espace scénique en relation avec le spectacle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne l’art de composer et d’ordonner les mouvements et les pas d’une danse ou d’un ballet ?",
+    "a": "La chorégraphie",
+    "o": [
+      "La scénographie",
+      "La lithographie",
+      "La calligraphie"
+    ],
+    "e": "Peut être écrite ou transmise par répétition et notation."
+  },
+  {
+    "d": "facile",
+    "q": "Quel art consiste à écrire et exécuter des mouvements dansés codifiés ou expressifs ?",
+    "a": "La danse",
+    "o": [
+      "La gravure",
+      "La poterie",
+      "L’orfèvrerie"
+    ],
+    "e": "Comprend notamment la danse classique, contemporaine, urbaine et traditionnelle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel art du feu consiste à façonner et cuire de l’argile pour créer des objets utilitaires ou artistiques ?",
+    "a": "La céramique (ou poterie)",
+    "o": [
+      "La ferronnerie",
+      "La menuiserie",
+      "La marqueterie"
+    ],
+    "e": "Comprend la terre cuite, le grès et la porcelaine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type de céramique fine, blanche et translucide lorsqu’elle est mince a été perfectionné en Chine puis en Europe ?",
+    "a": "La porcelaine",
+    "o": [
+      "La brique crue",
+      "Le torchis",
+      "Le pisé"
+    ],
+    "e": "Réputée pour sa finesse et sa dureté après cuisson à haute température."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel art de l’écriture soignée et expressive est particulièrement honoré dans les cultures arabe, chinoise, japonaise et occidentale ?",
+    "a": "La calligraphie",
+    "o": [
+      "La typographie",
+      "La gravure",
+      "La reliure"
+    ],
+    "e": "Allie maîtrise du geste, de l’instrument et de l’équilibre des formes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre français a réalisé « Le Bain turc » et « La Grande Odalisque » ?",
+    "a": "Jean-Auguste-Dominique Ingres",
+    "o": [
+      "Eugène Delacroix",
+      "Gustave Courbet",
+      "Édouard Manet"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre espagnol du XXe siècle est célèbre pour ses œuvres colorées et poétiques comme « Bleu II » ?",
+    "a": "Joan Miró",
+    "o": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "René Magritte"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre surréaliste allemand est célèbre pour ses paysages fantastiques et ses collages ?",
+    "a": "Max Ernst",
+    "o": [
+      "Salvador Dalí",
+      "René Magritte",
+      "Yves Tanguy"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre suisse du XXe siècle est célèbre pour ses compositions poétiques et chromatiques comme « Château et soleil » ?",
+    "a": "Paul Klee",
+    "o": [
+      "Wassily Kandinsky",
+      "Piet Mondrian",
+      "Kasimir Malevitch"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre américain a réalisé de célèbres peintures de drapeaux américains et de cibles ?",
+    "a": "Jasper Johns",
+    "o": [
+      "Andy Warhol",
+      "Roy Lichtenstein",
+      "Robert Rauschenberg"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre français du XXe siècle a réalisé « Les Époux de la tour Eiffel » et de nombreuses œuvres colorées à Montmartre ?",
+    "a": "Marc Chagall",
+    "o": [
+      "Henri Matisse",
+      "Raoul Dufy",
+      "Maurice de Vlaminck"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre français du XIXe siècle est célèbre pour « La Glaneuse » et « L’Angélus » ?",
+    "a": "Jean-François Millet",
+    "o": [
+      "Gustave Courbet",
+      "Édouard Manet",
+      "Camille Pissarro"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre français du XIXe siècle est célèbre pour ses paysages lumineux de Ville-d’Avray et de Barbizon ?",
+    "a": "Jean-Baptiste Camille Corot",
+    "o": [
+      "Claude Monet",
+      "Théodore Rousseau",
+      "Charles-François Daubigny"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre français du XVIIe siècle est célèbre pour ses paysages classiques et tableaux mythologiques ?",
+    "a": "Nicolas Poussin",
+    "o": [
+      "Claude Lorrain",
+      "Georges de La Tour",
+      "Philippe de Champaigne"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre français du XVIIIe siècle est célèbre pour « L’Embarquement pour Cythère » ?",
+    "a": "Antoine Watteau",
+    "o": [
+      "François Boucher",
+      "Jean-Honoré Fragonard",
+      "Jean-Baptiste Greuze"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre français du XVIIIe siècle est célèbre pour « L’Escarpolette » ?",
+    "a": "Jean-Honoré Fragonard",
+    "o": [
+      "Antoine Watteau",
+      "François Boucher",
+      "Élisabeth Vigée Le Brun"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre français du XVIIIe siècle est célèbre pour ses natures mortes et scènes de famille pleines de calme ?",
+    "a": "Jean Siméon Chardin",
+    "o": [
+      "Jean-Honoré Fragonard",
+      "Antoine Watteau",
+      "Carle Van Loo"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peintre néoclassique français du XVIIIe-XIXe siècle a peint « Le Sacre de Napoléon » ?",
+    "a": "Jacques-Louis David",
+    "o": [
+      "Jean-Auguste-Dominique Ingres",
+      "Antoine-Jean Gros",
+      "Théodore Géricault"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel peintre romantique anglais est célèbre pour « La Charrette de foin » (« The Hay Wain ») ?",
+    "a": "John Constable",
+    "o": [
+      "William Turner",
+      "Thomas Gainsborough",
+      "Richard Wilson"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre allemand du XXe siècle est célèbre pour ses œuvres engagées et satiriques contre la guerre et la société de Weimar ?",
+    "a": "George Grosz",
+    "o": [
+      "Otto Dix",
+      "Max Beckmann",
+      "Ernst Ludwig Kirchner"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sculpteur français du XIXe siècle est l’auteur de « La Marseillaise » sur l’Arc de triomphe ?",
+    "a": "François Rude",
+    "o": [
+      "Auguste Rodin",
+      "Antoine Bourdelle",
+      "Aristide Maillol"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel sculpteur français du XIXe siècle est célèbre pour « Flore » et « La Danse » à l’Opéra Garnier ?",
+    "a": "Jean-Baptiste Carpeaux",
+    "o": [
+      "François Rude",
+      "Auguste Rodin",
+      "Camille Claudel"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel sculpteur français du XIXe-XXe siècle est célèbre pour « La Méditerranée » et ses figures féminines pleines et harmonieuses ?",
+    "a": "Aristide Maillol",
+    "o": [
+      "Auguste Rodin",
+      "Antoine Bourdelle",
+      "Henri Laurens"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sculpteur britannique du XXe siècle est célèbre pour ses grandes sculptures abstraites et organiques (familles, figures allongées) ?",
+    "a": "Henry Moore",
+    "o": [
+      "Constantin Brâncuși",
+      "Alberto Giacometti",
+      "Barbara Hepworth"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel artiste et architecte autrichien du XXe siècle est célèbre pour ses façades colorées et irrégulières à Vienne ?",
+    "a": "Friedensreich Hundertwasser",
+    "o": [
+      "Adolf Loos",
+      "Otto Wagner",
+      "Josef Hoffmann"
+    ],
+    "e": "Repère d’histoire de l’art, d’architecture, de cinéma ou de spectacle vivant."
+  }
+]
