@@ -1,0 +1,3522 @@
+[
+  {
+    "d": "facile",
+    "q": "Quel est le plus grand mammifère terrestre actuel ?",
+    "a": "L’éléphant de savane d’Afrique",
+    "o": [
+      "Le rhinocéros blanc",
+      "L’hippopotame",
+      "La girafe"
+    ],
+    "e": "Un mâle adulte peut peser plus de 6 tonnes et mesurer 4 mètres au garrot."
+  },
+  {
+    "d": "facile",
+    "q": "Quel grand singe africain est le plus proche génétiquement de l’être humain (avec le bonobo) ?",
+    "a": "Le chimpanzé",
+    "o": [
+      "Le gorille",
+      "L’orang-outan",
+      "Le gibbon"
+    ],
+    "e": "Nous partageons près de 98 à 99 % de notre ADN avec le chimpanzé et le bonobo."
+  },
+  {
+    "d": "facile",
+    "q": "Quel félin est le plus grand et le plus lourd de tous les félins sauvages ?",
+    "a": "Le tigre",
+    "o": [
+      "Le lion",
+      "Le jaguar",
+      "Le léopard"
+    ],
+    "e": "Le tigre de Sibérie peut dépasser les 300 kg."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mammifère noir et blanc de Chine se nourrit presque exclusivement de bambou ?",
+    "a": "Le panda géant",
+    "o": [
+      "Le panda roux",
+      "L’ours à lunettes",
+      "Le tapir malais"
+    ],
+    "e": "Il consomme jusqu’à 20 kg de bambou par jour."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mammifère australien se déplace en bondissant et porte son petit dans une poche ventrale ?",
+    "a": "Le kangourou",
+    "o": [
+      "Le koala",
+      "Le wombat",
+      "Le diable de Tasmanie"
+    ],
+    "e": "Le kangourou roux peut faire des bonds de plus de 8 mètres de long."
+  },
+  {
+    "d": "facile",
+    "q": "Quel équidé sauvage d’Afrique est reconnaissable à sa robe couverte de rayures noires et blanches ?",
+    "a": "Le zèbre",
+    "o": [
+      "L’okapi",
+      "L’âne sauvage",
+      "Le gnou"
+    ],
+    "e": "Chaque zèbre possède un motif de rayures unique, comme une empreinte digitale."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mammifère semi-aquatique d’Afrique passe la journée dans l’eau pour se protéger du soleil et possède une mâchoire gigantesque ?",
+    "a": "L’hippopotame",
+    "o": [
+      "Le rhinocéros",
+      "Le buffle d’Afrique",
+      "Le lamantin"
+    ],
+    "e": "Malgré son allure placide, l’hippopotame est l’un des animaux les plus dangereux d’Afrique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel animal de la forêt est reconnaissable à son masque noir autour des yeux et à sa queue annelée ?",
+    "a": "Le raton laveur",
+    "o": [
+      "Le blaireau",
+      "La martre",
+      "Le putois"
+    ],
+    "e": "Originaire d’Amérique du Nord, il trempe parfois ses aliments dans l’eau pour les palper."
+  },
+  {
+    "d": "facile",
+    "q": "Quel grand mammifère blanc vit sur la banquise arctique et chasse principalement les phoques ?",
+    "a": "L’ours polaire",
+    "o": [
+      "Le renard arctique",
+      "Le loup arctique",
+      "Le harfang des neiges"
+    ],
+    "e": "L’ours polaire est un excellent nageur capable de parcourir des dizaines de kilomètres en mer."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit mammifère insectivore se met en boule hérissée de piquants lorsqu’il se sent menacé ?",
+    "a": "Le hérisson",
+    "o": [
+      "Le porc-épic",
+      "La taupe",
+      "La musaraigne"
+    ],
+    "e": "Un hérisson d’Europe adulte possède entre 5 000 et 7 000 piquants."
+  },
+  {
+    "d": "facile",
+    "q": "Quel rongeur construit des barrages en bois sur les rivières pour protéger sa hutte ?",
+    "a": "Le castor",
+    "o": [
+      "La loutre",
+      "Le ragondin",
+      "Le rat musqué"
+    ],
+    "e": "Ses incisives orangées poussent continuellement tout au long de sa vie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mammifère d’Amérique du Sud est célèbre pour sa lenteur extrême et sa vie suspendue aux branches ?",
+    "a": "Le paresseux",
+    "o": [
+      "Le fourmilier",
+      "Le tatou",
+      "Le coati"
+    ],
+    "e": "Le paresseux ne descend de son arbre qu’environ une fois par semaine."
+  },
+  {
+    "d": "facile",
+    "q": "Quel grand félin d’Amérique du Sud possède la morsure la plus puissante de tous les félins ?",
+    "a": "Le jaguar",
+    "o": [
+      "Le puma",
+      "L’ocelot",
+      "Le léopard"
+    ],
+    "e": "Le jaguar est capable de percer la carapace des tortues et le crâne des caïmans."
+  },
+  {
+    "d": "facile",
+    "q": "Quel animal des montagnes d’Amérique du Sud est domestiqué pour sa laine et célèbre pour cracher lorsqu’il est contrarié ?",
+    "a": "Le lama",
+    "o": [
+      "Le yack",
+      "Le chameau",
+      "Le bouquetin"
+    ],
+    "e": "Le lama appartient à la famille des camélidés, comme l’alpaga et la vigogne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mammifère fouisseur presque aveugle creuse des galeries souterraines en formant des monticules de terre dans les jardins ?",
+    "a": "La taupe",
+    "o": [
+      "Le campagnol",
+      "Le mulot",
+      "Le loir"
+    ],
+    "e": "Ses pattes antérieures larges en forme de pelles sont adaptées au creusement."
+  },
+  {
+    "d": "facile",
+    "q": "Quel canidé sauvage européen au pelage roux et à la queue touffue est réputé pour sa ruse ?",
+    "a": "Le renard roux",
+    "o": [
+      "Le loup gris",
+      "Le chacal doré",
+      "Le lynx boréal"
+    ],
+    "e": "C’est le carnivore sauvage le plus répandu dans l’hémisphère Nord."
+  },
+  {
+    "d": "facile",
+    "q": "Quel animal des déserts d’Afrique du Nord possède de très grandes oreilles pour évacuer la chaleur ?",
+    "a": "Le fennec",
+    "o": [
+      "Le suricate",
+      "La gerboise",
+      "Le caracal"
+    ],
+    "e": "Le fennec est le plus petit renard du monde."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit mammifère d’Afrique australe vit en colonie et se dresse sur ses pattes arrière pour monter la garde ?",
+    "a": "Le suricate",
+    "o": [
+      "La mangouste",
+      "Le fennec",
+      "Le daman"
+    ],
+    "e": "Le suricate appartient à la famille des mangoustes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel grand singe au pelage roux vit uniquement dans les forêts de Bornéo et de Sumatra ?",
+    "a": "L’orang-outan",
+    "o": [
+      "Le gorille",
+      "Le mandrill",
+      "Le nasique"
+    ],
+    "e": "Son nom vient du malais et signifie « homme de la forêt »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel félin sauvage d’Europe se reconnaît à ses pinceaux de poils noirs au bout des oreilles et à sa queue courte ?",
+    "a": "Le lynx",
+    "o": [
+      "Le chat forestier",
+      "La genette",
+      "Le glouton"
+    ],
+    "e": "Le lynx boréal a été réintroduit dans les Vosges et le Jura."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère africain est le plus proche parent vivant de la girafe, avec des rayures sur les pattes ?",
+    "a": "L’okapi",
+    "o": [
+      "Le zèbre",
+      "Le koudou",
+      "L’oryx"
+    ],
+    "e": "L’okapi vit uniquement dans les forêts tropicales denses de République démocratique du Congo."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le seul mammifère entièrement recouvert d’écailles dures en kératine (et très menacé par le braconnage) ?",
+    "a": "Le pangolin",
+    "o": [
+      "Le tatou",
+      "L’échidné",
+      "Le porc-épic"
+    ],
+    "e": "Le pangolin se roule en boule impénétrable face aux prédateurs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère australien proche du koala creuse des terriers et produit des excréments de forme cubique ?",
+    "a": "Le wombat",
+    "o": [
+      "Le wallaby",
+      "Le quokka",
+      "Le bandicoot"
+    ],
+    "e": "La forme cubique empêche ses crottes de rouler sur les rochers utilisés pour marquer son territoire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit marsupial australien de l’île de Rottnest est surnommé « l’animal le plus heureux du monde » pour son air souriant ?",
+    "a": "Le quokka",
+    "o": [
+      "Le koala",
+      "Le numbat",
+      "Le phalanger"
+    ],
+    "e": "Le quokka est un petit macropode herbivore très peu farouche."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand carnivore terrestre actuel (à égalité avec le kodiak) ?",
+    "a": "L’ours polaire",
+    "o": [
+      "Le tigre de Sibérie",
+      "Le lion d’Afrique",
+      "L’ours noir"
+    ],
+    "e": "Un ours polaire mâle peut atteindre 700 à 800 kg."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère africain nocturne au long museau tubulaire et aux grandes oreilles se nourrit de termites et de fourmis ?",
+    "a": "L’oryctérope (cochon de terre)",
+    "o": [
+      "Le tamanoir",
+      "Le pangolin",
+      "Le tapir"
+    ],
+    "e": "En anglais, il s’appelle « aardvark »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand singe africain vit en groupes dirigés par un mâle dominant appelé « dos argenté » ?",
+    "a": "Le gorille",
+    "o": [
+      "Le chimpanzé",
+      "Le babouin",
+      "Le mandrill"
+    ],
+    "e": "Le pelage du dos des mâles devient gris argenté vers l’âge de 12-13 ans."
+  },
+  {
+    "d": "moyen",
+    "q": "De quelle matière est constituée la corne du rhinocéros ?",
+    "a": "De kératine (comme les ongles et les cheveux)",
+    "o": [
+      "D’ivoire",
+      "D’os pur",
+      "De cartilage calcifié"
+    ],
+    "e": "Contrairement aux défenses d’éléphant (ivoire), la corne de rhinocéros n’est pas fixée au crâne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel canidé sauvage d’Afrique au pelage tacheté de noir, blanc et ocre est l’un des chasseurs en meute les plus efficaces ?",
+    "a": "Le lycaon (chien sauvage d’Afrique)",
+    "o": [
+      "L’hyène tachetée",
+      "Le chacal à chabraque",
+      "Le dingo"
+    ],
+    "e": "Le taux de réussite de chasse des meutes de lycaons dépasse souvent 70 %."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère carnivore d’Amérique du Nord est célèbre pour le liquide nauséabond qu’il projette pour se défendre ?",
+    "a": "La mouffette (ou sconse)",
+    "o": [
+      "Le blaireau",
+      "Le glouton",
+      "Le vison"
+    ],
+    "e": "Ses glandes anales peuvent projeter ce liquide jusqu’à 3 mètres."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère des Andes possède la laine la plus fine et la plus chère au monde ?",
+    "a": "La vigogne",
+    "o": [
+      "Le lama",
+      "Le guanaco",
+      "Le mouflon"
+    ],
+    "e": "La vigogne est l’ancêtre sauvage probable de l’alpaga."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand félin des montagnes d’Asie centrale au pelage gris clair tacheté est surnommé le « fantôme des montagnes » ?",
+    "a": "La panthère des neiges (once)",
+    "o": [
+      "Le lynx du Canada",
+      "Le puma",
+      "La panthère nébuleuse"
+    ],
+    "e": "Elle vit entre 3 000 et 5 500 mètres d’altitude dans l’Himalaya et l’Altaï."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère d’Amérique centrale et du Sud possède une petite trompe préhensile et un corps massif ?",
+    "a": "Le tapir",
+    "o": [
+      "Le pécaris",
+      "Le capybara",
+      "Le fourmilier"
+    ],
+    "e": "Les tapirs sont des cousins lointains des chevaux et des rhinocéros."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel animal d’Afrique appelé « ratel » (blaireau à miel) est réputé pour sa témérité face aux lions et aux cobras ?",
+    "a": "Le ratel",
+    "o": [
+      "Le glouton",
+      "Le serval",
+      "La civette"
+    ],
+    "e": "Sa peau très épaisse et lâche le protège des morsures et des piqûres d’abeilles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère d’Europe hiberne profondément en abaissant sa température corporelle et pousse un sifflement d’alerte en montagne ?",
+    "a": "La marmotte",
+    "o": [
+      "Le chamois",
+      "L’écureuil roux",
+      "Le lérot"
+    ],
+    "e": "Les marmottes alpines hibernent près de six mois par an."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel singe d’Afrique centrale est le plus grand des singes (hors grands singes) et porte un museau bleu et rouge très coloré ?",
+    "a": "Le mandrill",
+    "o": [
+      "Le babouin hamadryas",
+      "Le macaque japonais",
+      "Le colobe"
+    ],
+    "e": "Rafiki dans « Le Roi Lion » s’inspire du mandrill."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel marsupial carnivore d’Australie (Tasmanie) au pelage noir possède une morsure très puissante et des cris stridents ?",
+    "a": "Le diable de Tasmanie",
+    "o": [
+      "Le thylacine",
+      "Le quoll",
+      "Le numbat"
+    ],
+    "e": "Il vit à l’état sauvage uniquement sur l’île de Tasmanie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère ongulé des montagnes d’Europe se distingue par ses grandes cornes annelées recourbées vers l’arrière ?",
+    "a": "Le bouquetin",
+    "o": [
+      "Le chamois",
+      "Le chevreuil",
+      "Le daim"
+    ],
+    "e": "Le chamois a quant à lui de petites cornes fines en crochet."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand cervidé vivant sur Terre ?",
+    "a": "L’élan (orignal)",
+    "o": [
+      "Le cerf élaphe",
+      "Le wapiti",
+      "Le renne"
+    ],
+    "e": "Un élan mâle peut mesurer plus de 2 mètres au garrot et peser 700 kg."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans quelle espèce de cervidés les femelles portent-elles aussi des bois, contrairement aux autres cervidés ?",
+    "a": "Le renne (caribou)",
+    "o": [
+      "Le cerf élaphe",
+      "Le chevreuil",
+      "Le daim"
+    ],
+    "e": "Les femelles rennes gardent même leurs bois en hiver pour défendre l’accès à la nourriture."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mammifère souterrain d’Afrique de l’Est vit en colonie eusociale avec une reine (comme les abeilles) et résiste au cancer ?",
+    "a": "Le rat-taupe nu",
+    "o": [
+      "La taupe dorée",
+      "Le daman des rochers",
+      "Le tenrec"
+    ],
+    "e": "Le rat-taupe nu peut vivre plus de 30 ans, un record pour un rongeur de cette taille."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel petit primate nocturne de Madagascar possède un troisième doigt extrêmement fin et allongé pour extraire les larves des arbres ?",
+    "a": "L’aye-aye",
+    "o": [
+      "Le maki catta",
+      "Le tarsier",
+      "Le loris lent"
+    ],
+    "e": "L’aye-aye tapote le bois pour repérer les galeries d’insectes par écholocation acoustique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le seul primate venimeux connu au monde ?",
+    "a": "Le loris lent",
+    "o": [
+      "Le tarsier",
+      "Le capucin",
+      "Le gibbon"
+    ],
+    "e": "Il sécrète une toxine au niveau du coude qu’il mélange à sa salive en se léchant."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mammifère carnivore de la famille des mustélidés, vivant dans la taïga boréale, est appelé « carcajou » au Québec ?",
+    "a": "Le glouton",
+    "o": [
+      "Le pékan",
+      "La martre des pins",
+      "Le blaireau américain"
+    ],
+    "e": "Très puissant pour sa taille, le glouton peut tenir tête à des loups ou des ours."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel petit mammifère d’Asie du Sud-Est, proche des musaraignes, est le plus petit mammifère du monde en poids (environ 2 g) ?",
+    "a": "La pachyure étrusque (ou la chauve-souris bourdon)",
+    "o": [
+      "La souris pygmée",
+      "Le microcèbe",
+      "Le campagnol nain"
+    ],
+    "e": "La chauve-souris bourdon (Kitti) et la pachyure étrusque pèsent toutes deux moins de 2 grammes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel grand félidé d’Amérique du Nord et du Sud porte aussi les noms de couguar et de lion de montagne ?",
+    "a": "Le puma",
+    "o": [
+      "Le jaguar",
+      "Le lynx roux",
+      "Le jaguarondi"
+    ],
+    "e": "Le puma ne peut pas rugir mais il peut ronronner."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mammifère ongulé d’Afrique, malgré sa ressemblance avec un gros rongeur, est un proche cousin évolutif de l’éléphant ?",
+    "a": "Le daman des rochers",
+    "o": [
+      "Le capybara",
+      "Le lièvre sauteur",
+      "La marmotte"
+    ],
+    "e": "Les damans partagent des caractéristiques dentaires et osseuses avec les éléphants et les lamantins."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel canidé d’Amérique du Sud aux très longues pattes fines et au pelage roux ressemble à un renard sur échasses ?",
+    "a": "Le loup à crinière",
+    "o": [
+      "Le coyote",
+      "Le dhole",
+      "Le chien des buissons"
+    ],
+    "e": "C’est le plus grand canidé d’Amérique du Sud ; son régime est à moitié composé de fruits."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel carnivore de Madagascar, le plus grand prédateur de l’île, ressemble à un petit puma mais est cousin des mangoustes ?",
+    "a": "Le fossa",
+    "o": [
+      "La civette",
+      "Le binturong",
+      "La genette"
+    ],
+    "e": "Le fossa chasse notamment les lémuriens dans les arbres."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mammifère d’Asie du Sud-Est, appelé aussi « chat-ours », dégage une odeur naturelle de pop-corn beurré ?",
+    "a": "Le binturong",
+    "o": [
+      "Le panda roux",
+      "Le chevrotain",
+      "Le couscous"
+    ],
+    "e": "Cette odeur est due à la molécule 2-acétyl-1-pyrroline présente dans son urine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand singe d’Afrique centrale est célèbre pour résoudre les conflits par des interactions sociales pacifiques plutôt que par la violence ?",
+    "a": "Le bonobo",
+    "o": [
+      "Le chimpanzé commun",
+      "Le gorille des plaines",
+      "Le babouin"
+    ],
+    "e": "Le bonobo vit exclusivement en République démocratique du Congo, au sud du fleuve Congo."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère carnivore d’Afrique est plus proche des chats et des mangoustes que des chiens, malgré son apparence ?",
+    "a": "L’hyène",
+    "o": [
+      "Le lycaon",
+      "Le chacal",
+      "Le fennec"
+    ],
+    "e": "Les hyènes appartiennent au sous-ordre des féliformes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel animal d’Afrique possède une trompe composée de dizaines de milliers de muscles et sans aucun os ?",
+    "a": "L’éléphant",
+    "o": [
+      "Le tapir",
+      "Le fourmilier",
+      "Le sanglier"
+    ],
+    "e": "Sa trompe lui sert à respirer, boire, sentir et saisir des objets très fins."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mammifère volant utilise l’écholocation (ultrasons) pour se repérer et chasser les insectes dans le noir ?",
+    "a": "La chauve-souris",
+    "o": [
+      "L’écureuil volant",
+      "La chouette",
+      "Le galago"
+    ],
+    "e": "Ses cris ultrasonores rebondissent sur les obstacles et les proies."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère d’Australie et de Nouvelle-Guinée pond des œufs comme l’ornithorynque, mais possède des piquants ?",
+    "a": "L’échidné",
+    "o": [
+      "Le porc-épic",
+      "Le tenrec",
+      "Le hérisson"
+    ],
+    "e": "L’ornithorynque et les quatre espèces d’échidnés sont les seuls mammifères monotrèmes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère marin ou fluvial d’Asie et d’Afrique est à l’origine du mythe des sirènes chez les marins ?",
+    "a": "Le lamantin (ou le dugong)",
+    "o": [
+      "Le phoque moine",
+      "L’otarie",
+      "Le béluga"
+    ],
+    "e": "Les lamantins et dugongs appartiennent précisément à l’ordre des siréniens."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand bovidé velu aux longues cornes recourbées vit sur les hauts plateaux de l’Himalaya et du Tibet ?",
+    "a": "Le yack",
+    "o": [
+      "Le bison",
+      "Le buffle d’eau",
+      "Le bœuf musqué"
+    ],
+    "e": "Le yack domestique fournit lait, laine, viande et sert d’animal de bât."
+  },
+  {
+    "d": "facile",
+    "q": "Quel animal de la savane africaine effectue chaque année une grande migration par centaines de milliers entre le Serengeti et le Masaï Mara ?",
+    "a": "Le gnou",
+    "o": [
+      "Le rhinocéros",
+      "La girafe",
+      "L’hippopotame"
+    ],
+    "e": "Ils sont accompagnés de centaines de milliers de zèbres et de gazelles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel rongeur arboricole d’Europe cache des noisettes et des glands pour l’hiver mais n’hiberne pas vraiment ?",
+    "a": "L’écureuil roux",
+    "o": [
+      "Le loir",
+      "Le muscardin",
+      "La marmotte"
+    ],
+    "e": "Il entre simplement en périodes de repos prolongé par grand froid et puise dans ses réserves."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mammifère disparu de Tasmanie (dernier individu mort en zoo en 1936) était surnommé le « tigre de Tasmanie » ?",
+    "a": "Le thylacine",
+    "o": [
+      "Le quagga",
+      "Le dodo",
+      "Le smilodon"
+    ],
+    "e": "C’était le plus grand marsupial carnivore de l’époque moderne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau rose sur une patte doit sa couleur aux pigments caroténoïdes contenus dans les crustacés et algues qu’il mange ?",
+    "a": "Le flamant rose",
+    "o": [
+      "La spatule blanche",
+      "L’ibis rouge",
+      "Le héron cendré"
+    ],
+    "e": "Les poussins de flamant rose naissent gris-blanc."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau nocturne possède des aigrettes de plumes sur la tête ressemblant à des oreilles (à la différence de la chouette) ?",
+    "a": "Le hibou",
+    "o": [
+      "La chouette effraie",
+      "Le faucon",
+      "L’engoulevent"
+    ],
+    "e": "Les aigrettes du hibou ne sont pas des oreilles : ses orifices auditifs sont cachés sur les côtés de la tête."
+  },
+  {
+    "d": "facile",
+    "q": "Quel grand oiseau blanc aux pattes rouges et au long bec construit d’immenses nids sur les cheminées en Alsace ?",
+    "a": "La cigogne blanche",
+    "o": [
+      "La grue cendrée",
+      "Le héron",
+      "Le cygne"
+    ],
+    "e": "La cigogne blanche est un oiseau migrateur qui passe l’hiver en Afrique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau noir et blanc est réputé pour son attirance supposée pour les objets brillants et son cri jacassant ?",
+    "a": "La pie bavarde",
+    "o": [
+      "Le corbeau",
+      "Le merle noir",
+      "L’étourneau"
+    ],
+    "e": "En réalité, des études scientifiques ont montré que les pies sont plutôt méfiantes envers les objets brillants inconnus."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau d’Amérique du Sud possède un immense bec coloré très léger ?",
+    "a": "Le toucan",
+    "o": [
+      "Le perroquet ara",
+      "Le calao",
+      "Le pélican"
+    ],
+    "e": "Son grand bec creux lui sert aussi à réguler sa température corporelle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau de basse-cour mâle déploie sa spectaculaire queue ocellée en éventail pour faire la roue ?",
+    "a": "Le paon",
+    "o": [
+      "Le dindon",
+      "Le faisan",
+      "Le coq"
+    ],
+    "e": "C’est en réalité la traîne (plumes du dos) qui se déploie, soutenue par la vraie queue."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit oiseau migrateur à la queue fourchue annonce traditionnellement le retour du printemps en Europe ?",
+    "a": "L’hirondelle",
+    "o": [
+      "Le rouge-gorge",
+      "La mésange bleue",
+      "Le moineau"
+    ],
+    "e": "Les hirondelles parcourent des milliers de kilomètres depuis l’Afrique subsaharienne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau aquatique possède une grande poche extensible sous le bec pour pêcher des poissons ?",
+    "a": "Le pélican",
+    "o": [
+      "Le cormoran",
+      "L’albatros",
+      "Le fou de Bassan"
+    ],
+    "e": "La poche du pélican peut contenir jusqu’à trois fois plus d’eau que son estomac."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau gris des forêts européennes pond ses œufs dans le nid d’autres espèces pour leur faire élever son petit ?",
+    "a": "Le coucou gris",
+    "o": [
+      "Le pic vert",
+      "La tourterelle",
+      "Le geai des chênes"
+    ],
+    "e": "On parle de parasitisme de couvée."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit oiseau des jardins européens est facilement reconnaissable à sa poitrine orange-rouge ?",
+    "a": "Le rouge-gorge familier",
+    "o": [
+      "Le chardonneret élégant",
+      "Le pinson des arbres",
+      "La bergeronnette"
+    ],
+    "e": "Le rouge-gorge est très territorial et défend son secteur même en hiver."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau forestier tambourine sur les troncs d’arbres avec son bec pour déloger des insectes et creuser sa loge ?",
+    "a": "Le pic (pic épeiche, pic vert...)",
+    "o": [
+      "La sittelle torchepot",
+      "Le geai",
+      "La huppe fasciée"
+    ],
+    "e": "Son crâne possède une structure osseuse spéciale qui absorbe les chocs."
+  },
+  {
+    "d": "facile",
+    "q": "Quel grand rapace diurne est l’emblème national des États-Unis ?",
+    "a": "Le pygargue à tête blanche",
+    "o": [
+      "L’aigle royal",
+      "Le condor de Californie",
+      "Le faucon crécerelle"
+    ],
+    "e": "Souvent traduit à tort par « aigle à tête blanche », c’est un pygargue (aigle pêcheur)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau blanc des régions arctiques est le compagnon emblématique de Harry Potter (Hedwige) ?",
+    "a": "Le harfang des neiges",
+    "o": [
+      "La chouette hulotte",
+      "Le grand-duc",
+      "Le lagopède"
+    ],
+    "e": "C’est une grande chouette diurne adaptée à la toundra arctique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau marin possède la plus grande envergure de tous les oiseaux vivants (jusqu’à 3,50 mètres) ?",
+    "a": "L’albatros hurleur",
+    "o": [
+      "Le condor des Andes",
+      "Le pélican blanc",
+      "Le cygne tuberculé"
+    ],
+    "e": "L’albatros peut planer pendant des heures sans battre des ailes grâce aux vents marins."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau marin effectue la plus longue migration animale connue (jusqu’à 70 000 km par an entre l’Arctique et l’Antarctique) ?",
+    "a": "La sterne arctique",
+    "o": [
+      "L’albatros",
+      "La cigogne blanche",
+      "Le puffin fuligineux"
+    ],
+    "e": "Elle voit ainsi deux étés chaque année."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau nocturne de Nouvelle-Zélande, incapable de voler, a donné son surnom aux habitants du pays ?",
+    "a": "Le kiwi",
+    "o": [
+      "Le kakapo",
+      "Le kea",
+      "Le casoar"
+    ],
+    "e": "Le kiwi pond un œuf gigantesque pouvant atteindre 20 % du poids de la femelle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau marin de l’Atlantique Nord au bec triangulaire très coloré est surnommé le « perroquet de mer » ?",
+    "a": "Le macareux moine",
+    "o": [
+      "Le guillemot de Troïl",
+      "Le fou de Bassan",
+      "Le pingouin torda"
+    ],
+    "e": "Il niche notamment sur les falaises d’Islande et en Bretagne (archipel des Sept-Îles)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau bleu turquoise et orange plonge en flèche dans les rivières pour capturer de petits poissons ?",
+    "a": "Le martin-pêcheur d’Europe",
+    "o": [
+      "Le guêpier d’Europe",
+      "Le rollier d’Europe",
+      "La bergeronnette"
+    ],
+    "e": "Son vol rapide au ras de l’eau ressemble à un éclair bleu."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau africain aux longues pattes tue les serpents venimeux en les piétinant violemment ?",
+    "a": "Le messager sagittaire (secrétaire)",
+    "o": [
+      "Le marabout",
+      "La grue couronnée",
+      "L’outarde"
+    ],
+    "e": "Son nom vient des longues plumes derrière sa tête évoquant les plumes d’oie des anciens secrétaires."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand vautour d’Amérique du Sud possède l’une des plus grandes envergures parmi les rapaces (plus de 3 mètres) ?",
+    "a": "Le condor des Andes",
+    "o": [
+      "La harpie féroce",
+      "Le gypaète barbu",
+      "L’aigle royal"
+    ],
+    "e": "Il utilise les courants thermiques ascendants pour planer en haute montagne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand rapace des Pyrénées et des Alpes laisse tomber des os sur les rochers pour les briser et en manger la moelle ?",
+    "a": "Le gypaète barbu",
+    "o": [
+      "Le vautour fauve",
+      "Le percnoptère",
+      "Le milan royal"
+    ],
+    "e": "Il est surnommé le « casseur d’os »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau d’Océanie et de Nouvelle-Guinée, grand coureur coiffé d’un casque corné, est considéré comme l’oiseau le plus dangereux au monde ?",
+    "a": "Le casoar à casque",
+    "o": [
+      "L’émeu",
+      "L’autruche",
+      "Le nandou"
+    ],
+    "e": "Ses pattes puissantes portent une griffe interne en forme de poignard de 12 cm."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit oiseau noir et gris passe presque toute sa vie en vol, dormant et s’accouplant dans les airs ?",
+    "a": "Le martinet noir",
+    "o": [
+      "L’hirondelle de fenêtre",
+      "L’alouette des champs",
+      "Le gobemouche"
+    ],
+    "e": "Le martinet noir peut rester plus de 10 mois sans jamais se poser."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau australien de la famille des martins-pêcheurs pousse un cri ressemblant à un rire humain éclatant ?",
+    "a": "Le kookaburra (martin-chasseur géant)",
+    "o": [
+      "L’oiseau-lyre",
+      "Le cacatoès",
+      "Le casoar"
+    ],
+    "e": "Il est emblématique de la faune australienne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau australien est un imitateur hors pair capable de reproduire le bruit d’une tronçonneuse ou d’un appareil photo ?",
+    "a": "L’oiseau-lyre superbe",
+    "o": [
+      "Le mainate",
+      "Le perroquet gris du Gabon",
+      "Le geai bleu"
+    ],
+    "e": "Le mâle imite des dizaines de sons lors de sa parade nuptiale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau africain géant au bec massif en forme de sabot chasse les poissons-chats dans les marais ?",
+    "a": "Le bec-en-sabot du Nil",
+    "o": [
+      "Le marabout d’Afrique",
+      "Le pélican gris",
+      "L’ombrette"
+    ],
+    "e": "Il reste immobile pendant de longues minutes avant de fondre sur sa proie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau de l’île Maurice, incapable de voler, s’est éteint au XVIIe siècle et est devenu le symbole des espèces disparues ?",
+    "a": "Le dodo",
+    "o": [
+      "Le grand pingouin",
+      "La tourte voyageuse",
+      "Le moa"
+    ],
+    "e": "Sa disparition rapide est due à la chasse et aux espèces introduites par l’homme."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel perroquet africain est considéré comme l’un des oiseaux les plus intelligents et les plus doués pour la parole ?",
+    "a": "Le gris du Gabon",
+    "o": [
+      "L’ara macao",
+      "La perruche ondulée",
+      "L’amazone à front bleu"
+    ],
+    "e": "Le célèbre perroquet Alex a démontré des capacités cognitives remarquables."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand manchot d’Antarctique couve son unique œuf en équilibre sur ses pieds pendant l’hiver polaire ?",
+    "a": "Le manchot empereur",
+    "o": [
+      "Le manchot Adélie",
+      "Le manchot royal",
+      "Le manchot de Humboldt"
+    ],
+    "e": "C’est le mâle qui jeûne pendant plus de deux mois pour couver l’œuf à -40 °C."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau d’Europe à la crête de plumes orange et noire en éventail est reconnaissable à son chant « houp-houp-houp » ?",
+    "a": "La huppe fasciée",
+    "o": [
+      "Le loriot d’Europe",
+      "Le guêpier",
+      "Le geai des chênes"
+    ],
+    "e": "Elle sonde le sol avec son long bec courbé pour attraper des insectes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau rapace plane sur place face au vent en battant rapidement des ailes (vol du Saint-Esprit) ?",
+    "a": "Le faucon crécerelle",
+    "o": [
+      "La buse variable",
+      "L’épervier d’Europe",
+      "Le busard Saint-Martin"
+    ],
+    "e": "Cette technique lui permet de repérer les campagnols dans les prairies."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau de la famille des corvidés est capable de fabriquer des crochets avec des brindilles pour attraper des larves ?",
+    "a": "Le corbeau de Nouvelle-Calédonie",
+    "o": [
+      "Le choucas des tours",
+      "Le freux",
+      "La corneille noire"
+    ],
+    "e": "Son intelligence est souvent comparée à celle des grands singes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus petit oiseau du monde (environ 5 cm pour moins de 2 grammes) ?",
+    "a": "Le colibri d’Hélène (colibri abeille)",
+    "o": [
+      "Le roitelet huppé",
+      "Le troglodyte mignon",
+      "Le souimanga"
+    ],
+    "e": "Il vit uniquement à Cuba."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel perroquet nocturne de Nouvelle-Zélande, lourd et incapable de voler, est en danger critique d’extinction ?",
+    "a": "Le kakapo (strigops kakapo)",
+    "o": [
+      "Le kéa",
+      "Le loriquet",
+      "Le cacatoès noir"
+    ],
+    "e": "C’est le seul perroquet au monde incapable de voler."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel oiseau sud-américain possède des griffes au bout des ailes lorsqu’il est poussin pour grimper dans les branches ?",
+    "a": "L’hoazin huppé",
+    "o": [
+      "Le quetzal resplendissant",
+      "Le kamichi",
+      "Le cariama"
+    ],
+    "e": "Il fermente les feuilles dans son jabot comme une vache, d’où son surnom d’« oiseau-vache »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel oiseau d’Amérique centrale aux longues plumes vert émeraude a donné son nom à la monnaie du Guatemala ?",
+    "a": "Le quetzal resplendissant",
+    "o": [
+      "Le toucan toco",
+      "Le motmot",
+      "Le trogon"
+    ],
+    "e": "Il était sacré chez les Mayas et les Aztèques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel oiseau marin de l’hémisphère Nord, proche du pingouin actuel mais incapable de voler, s’est éteint en 1844 ?",
+    "a": "Le grand pingouin",
+    "o": [
+      "Le macareux",
+      "Le cormoran de Pallas",
+      "Le pétrel"
+    ],
+    "e": "Son nom scientifique (Pinguinus impennis) est à l’origine de la confusion avec les manchots en anglais (penguin)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel oiseau d’Afrique guide parfois les humains et les ratels vers les ruches sauvages pour profiter de la cire et des larves ?",
+    "a": "Le grand indicateur",
+    "o": [
+      "Le pique-bœuf",
+      "Le tisserin",
+      "Le drongo"
+    ],
+    "e": "C’est l’un des très rares cas connus de coopération mutuelle entre humains et oiseaux sauvages."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel oiseau d’Australie et de Nouvelle-Guinée construit une tonnelle décorée d’objets bleus ou brillants pour séduire les femelles ?",
+    "a": "Le jardinier satiné (oiseau à berceau)",
+    "o": [
+      "Le paradisier",
+      "L’oiseau-lyre",
+      "Le mérion superbe"
+    ],
+    "e": "La tonnelle ne sert pas de nid : c’est uniquement un décor de séduction."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la poche située dans l’œsophage de nombreux oiseaux où la nourriture est stockée avant la digestion ?",
+    "a": "Le jabot",
+    "o": [
+      "Le gésier",
+      "Le bréchet",
+      "Le cloaque"
+    ],
+    "e": "Le gésier est quant à lui l’estomac musculaire qui broie les graines."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau blanc est universellement associé au symbole de la paix ?",
+    "a": "La colombe",
+    "o": [
+      "La mouette",
+      "Le cygne",
+      "La cigogne"
+    ],
+    "e": "Popularisée notamment par les dessins de Pablo Picasso."
+  },
+  {
+    "d": "facile",
+    "q": "Quel oiseau domestique mâle pousse son chant matinal « cocorico » ?",
+    "a": "Le coq",
+    "o": [
+      "Le jars",
+      "Le dindon",
+      "Le canard"
+    ],
+    "e": "Le coq est aussi l’un des emblèmes traditionnels de la France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel rapace nocturne au visage blanc en forme de cœur niche souvent dans les clochers et les granges ?",
+    "a": "L’effraie des clochers (chouette effraie)",
+    "o": [
+      "La chouette chevêche",
+      "La chouette hulotte",
+      "Le hibou moyen-duc"
+    ],
+    "e": "Son vol est presque totalement silencieux grâce aux franges de ses plumes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand oiseau migrateur gris vole en formation en V en poussant des cris trompettants au-dessus de la France ?",
+    "a": "La grue cendrée",
+    "o": [
+      "Le héron cendré",
+      "La cigogne noire",
+      "Le grand cormoran"
+    ],
+    "e": "Le vol en V permet aux oiseaux de profiter de l’aspiration de celui qui les précède."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand aigle des forêts tropicales d’Amérique du Sud, capable de capturer des singes et des paresseux ?",
+    "a": "La harpie féroce",
+    "o": [
+      "L’aigle royal",
+      "L’aigle martial",
+      "Le pygargue"
+    ],
+    "e": "Ses serres sont aussi grandes que les griffes d’un grizzli."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit oiseau d’Europe porte un masque facial rouge, blanc et noir et des ailes jaunes et noires ?",
+    "a": "Le chardonneret élégant",
+    "o": [
+      "Le verdier d’Europe",
+      "Le bouvreuil pivoine",
+      "Le tarin des aulnes"
+    ],
+    "e": "Il raffole des graines de chardons."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau d’Afrique se perche sur le dos des rhinocéros et des buffles pour manger leurs tiques et parasites ?",
+    "a": "Le pique-bœuf",
+    "o": [
+      "Le héron garde-bœufs",
+      "Le tisserin",
+      "Le guêpier"
+    ],
+    "e": "Il alerte aussi son hôte par des cris en cas d’approche d’un prédateur."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel oiseau de Nouvelle-Zélande est le seul perroquet alpin au monde, célèbre pour sa curiosité envers les voitures et sacs des randonneurs ?",
+    "a": "Le kéa",
+    "o": [
+      "Le kakapo",
+      "Le kiwi",
+      "Le takahe"
+    ],
+    "e": "Le kéa vit dans les Alpes du Sud néo-zélandaises."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on l’organe vocal propre aux oiseaux qui leur permet de chanter et parfois d’émettre deux notes simultanées ?",
+    "a": "La syrinx",
+    "o": [
+      "Le larynx",
+      "Le gésier",
+      "Le bréchet"
+    ],
+    "e": "La syrinx est située à la base de la trachée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel oiseau marin plonge à près de 100 km/h en repliant ses ailes comme une flèche pour pêcher des maquereaux ?",
+    "a": "Le fou de Bassan",
+    "o": [
+      "Le goéland argenté",
+      "Le cormoran",
+      "L’albatros"
+    ],
+    "e": "Des sacs aériens sous sa peau amortissent le choc violent à l’entrée dans l’eau."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le plus grand poisson vivant actuellement dans les océans (inoffensif, mangeur de plancton) ?",
+    "a": "Le requin-baleine",
+    "o": [
+      "Le grand requin blanc",
+      "La raie manta",
+      "Le requin-pèlerin"
+    ],
+    "e": "Le requin-baleine peut atteindre 12 à 18 mètres de long."
+  },
+  {
+    "d": "facile",
+    "q": "Quel cétacé noir et blanc, le plus grand membre de la famille des dauphins, est surnommé « baleine tueuse » ?",
+    "a": "L’orque (épaulard)",
+    "o": [
+      "Le cachalot",
+      "Le globicéphale",
+      "Le narval"
+    ],
+    "e": "Les orques vivent en groupes familiaux matriarcaux très soudés."
+  },
+  {
+    "d": "facile",
+    "q": "Quel cétacé de l’Arctique possède une longue défense spiralée pouvant mesurer près de 3 mètres (à l’origine du mythe de la licorne) ?",
+    "a": "Le narval",
+    "o": [
+      "Le béluga",
+      "Le morse",
+      "L’orque"
+    ],
+    "e": "Cette défense est en réalité une canine supérieure gauche qui pousse à travers la lèvre."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quel poisson marin est-ce le mâle qui porte les œufs dans une poche ventrale et « accouche » des petits ?",
+    "a": "L’hippocampe",
+    "o": [
+      "Le poisson-clown",
+      "Le poisson-lune",
+      "La murène"
+    ],
+    "e": "La femelle dépose ses œufs dans la poche incubatrice du mâle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel poisson orange à bandes blanches vit en symbiose au milieu des tentacules urticants des anémones de mer ?",
+    "a": "Le poisson-clown",
+    "o": [
+      "Le poisson-chirurgien",
+      "Le poisson-papillon",
+      "Le poisson-lion"
+    ],
+    "e": "Un mucus protecteur l’empêche d’être piqué par l’anémone."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de bras (tentacules) possède une pieuvre ?",
+    "a": "8 bras",
+    "o": [
+      "6 bras",
+      "10 bras",
+      "12 bras"
+    ],
+    "e": "C’est un octopode ; les calmars et seiches possèdent quant à eux 10 appendices (8 bras + 2 tentacules)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel poisson migrateur naît en eau douce, grandit en mer et remonte les rivières à contre-courant pour se reproduire ?",
+    "a": "Le saumon",
+    "o": [
+      "L’anguille",
+      "La truite arc-en-ciel",
+      "Le brochet"
+    ],
+    "e": "Il retrouve sa rivière natale grâce à son odorat exceptionnel."
+  },
+  {
+    "d": "facile",
+    "q": "Quel grand requin prédateur est le héros terrifiant du film « Les Dents de la mer » ?",
+    "a": "Le grand requin blanc",
+    "o": [
+      "Le requin-tigre",
+      "Le requin-marteau",
+      "Le requin-bouledogue"
+    ],
+    "e": "Il possède plusieurs rangées de dents triangulaires qui se renouvellent toute sa vie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel animal marin en forme d’étoile possède généralement 5 bras et peut régénérer un bras coupé ?",
+    "a": "L’étoile de mer",
+    "o": [
+      "L’oursin",
+      "L’anémone de mer",
+      "Le concombre de mer"
+    ],
+    "e": "Certaines espèces d’étoiles de mer peuvent même avoir jusqu’à 40 bras."
+  },
+  {
+    "d": "facile",
+    "q": "Quel invertébré marin translucide en forme d’ombrelle est composé à plus de 95 % d’eau ?",
+    "a": "La méduse",
+    "o": [
+      "La seiche",
+      "L’éponge de mer",
+      "Le nautile"
+    ],
+    "e": "Les méduses n’ont ni cerveau, ni cœur, ni os."
+  },
+  {
+    "d": "facile",
+    "q": "Quel cétacé blanc de l’Arctique est surnommé le « canari des mers » en raison de ses nombreux sifflements et chants ?",
+    "a": "Le béluga",
+    "o": [
+      "Le narval",
+      "Le dauphin rose",
+      "Le marsouin"
+    ],
+    "e": "Le béluga possède une bosse frontale souple appelée melon."
+  },
+  {
+    "d": "facile",
+    "q": "Quel grand poisson cartilagineux plat en forme de losange semble « voler » sous l’eau avec ses immenses nageoires pectorales ?",
+    "a": "La raie manta",
+    "o": [
+      "La sole",
+      "Le turbot",
+      "Le poisson-lune"
+    ],
+    "e": "La raie manta géante peut dépasser 7 mètres d’envergure."
+  },
+  {
+    "d": "facile",
+    "q": "Quel crustacé marin est célèbre pour se déplacer principalement en marchant de côté ?",
+    "a": "Le crabe",
+    "o": [
+      "Le homard",
+      "La langouste",
+      "La crevette"
+    ],
+    "e": "L’articulation de ses pattes rend la marche latérale plus rapide et efficace."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mammifère marin de l’Arctique se reconnaît à ses deux longues défenses en ivoire et à ses moustaches épaisses ?",
+    "a": "Le morse",
+    "o": [
+      "Le phoque commun",
+      "L’éléphant de mer",
+      "L’otarie"
+    ],
+    "e": "Ses défenses l’aident notamment à se hisser sur la banquise."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le poisson le plus rapide des océans, capable de pointes à plus de 100 km/h ?",
+    "a": "Le voilier (espadon-voilier)",
+    "o": [
+      "Le thon rouge",
+      "Le requin mako",
+      "Le barracuda"
+    ],
+    "e": "Il déploie sa grande nageoire dorsale en forme de voile pour rabattre les bancs de poissons."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poisson d’eau douce d’Europe accomplit la migration inverse du saumon : il grandit en rivière et va pondre dans la mer des Sargasses ?",
+    "a": "L’anguille d’Europe",
+    "o": [
+      "La lamproie",
+      "L’esturgeon",
+      "La carpe"
+    ],
+    "e": "Les larves (leptocéphales) dérivent ensuite pendant des mois grâce au Gulf Stream."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poisson japonais très prisé en cuisine (fugu) contient un poison mortel, la tétrodotoxine, et se gonfle d’eau en cas de danger ?",
+    "a": "Le poisson-globe (tétraodon)",
+    "o": [
+      "Le poisson-pierre",
+      "La rascasse volante",
+      "Le poisson-coffre"
+    ],
+    "e": "Au Japon, sa préparation nécessite une licence spéciale de cuisinier."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le poisson osseux le plus lourd du monde (pouvant dépasser les 2 tonnes), reconnaissable à son corps plat et rond ?",
+    "a": "Le poisson-lune (môle)",
+    "o": [
+      "L’esturgeon béluga",
+      "Le thon rouge",
+      "Le mérou géant"
+    ],
+    "e": "Il aime parfois se laisser flotter sur le côté à la surface pour se réchauffer."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poisson d’Amérique du Sud est capable de produire des décharges électriques de plus de 600 volts pour étourdir ses proies ?",
+    "a": "L’anguille électrique (gymnote)",
+    "o": [
+      "Le piranha",
+      "La raie torpille",
+      "Le silure"
+    ],
+    "e": "Malgré son nom, ce n’est pas une vraie anguille mais un gymnote."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on les grands requins qui doivent nager en permanence (ou presque) pour faire circuler l’eau sur leurs branchies et respirer ?",
+    "a": "La ventilation dynamique (ex. grand requin blanc, requin mako)",
+    "o": [
+      "La respiration cutanée",
+      "La respiration pulmonaire",
+      "L’osmose branchiale"
+    ],
+    "e": "Contrairement aux poissons osseux, les requins n’ont pas d’opercule pour pomper l’eau facilement."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la principale différence visuelle entre une otarie et un phoque ?",
+    "a": "L’otarie a des pavillons d’oreilles externes et marche sur ses nageoires, pas le phoque",
+    "o": [
+      "Le phoque vit uniquement en eau douce",
+      "L’otarie a des défenses",
+      "Le phoque n’a pas de moustaches"
+    ],
+    "e": "Les phoques rampent sur le ventre sur terre tandis que les otaries se dressent sur leurs nageoires."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mollusque céphalopode possède un « os » interne calcaire léger et change instantanément de couleur et de texture ?",
+    "a": "La seiche",
+    "o": [
+      "Le poulpe",
+      "Le nautile",
+      "L’ormeau"
+    ],
+    "e": "Les os de seiche sont souvent donnés aux oiseaux en cage comme apport en calcium."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel crustacé vit dans une coquille vide de gastéropode qu’il change à mesure qu’il grandit ?",
+    "a": "Le bernard-l’ermite",
+    "o": [
+      "La langoustine",
+      "L’araignée de mer",
+      "La cigale de mer"
+    ],
+    "e": "Les bernard-l’ermite forment parfois des « files d’attente » par ordre de taille pour échanger leurs coquilles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poisson venimeux de l’océan Indo-Pacifique se camoufle parfaitement en rocher et possède le venin le plus dangereux chez les poissons ?",
+    "a": "Le poisson-pierre",
+    "o": [
+      "La murène",
+      "Le poisson-clown",
+      "Le requin-tapis"
+    ],
+    "e": "Ses épines dorsales injectent un venin extrêmement douloureux et potentiellement mortel."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel cétacé à fanons est célèbre pour ses sauts spectaculaires hors de l’eau et ses longs chants complexes ?",
+    "a": "La baleine à bosse",
+    "o": [
+      "Le rorqual commun",
+      "La baleine franche",
+      "Le cachalot"
+    ],
+    "e": "Les baleines à bosse ont de très longues nageoires pectorales blanches."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appellent les lames cornées qui remplacent les dents chez les baleines pour filtrer le krill et le plancton ?",
+    "a": "Les fanons",
+    "o": [
+      "Les branchies",
+      "Les barbules",
+      "Les opercules"
+    ],
+    "e": "Les fanons sont constitués de kératine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mollusque marin à coquille spiralée chambrée est un « fossile vivant » cousin des pieuvres et des calmars ?",
+    "a": "Le nautile",
+    "o": [
+      "L’ammonite",
+      "L’ormeau",
+      "Le bigorneau"
+    ],
+    "e": "Le nautile ajuste sa flottabilité en remplissant ou vidant de gaz les chambres de sa coquille."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère marin d’eau douce vit dans le bassin de l’Amazone et possède une couleur rosée à l’âge adulte ?",
+    "a": "Le boto (dauphin rose de l’Amazone)",
+    "o": [
+      "Le lamantin",
+      "La loutre géante",
+      "Le marsouin"
+    ],
+    "e": "Il est très souple car ses vertèbres cervicales ne sont pas soudées."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand poisson d’eau douce d’Europe, parfois long de plus de 2,5 mètres, est le plus grand poisson de nos fleuves (Rhône, Loire, Seine) ?",
+    "a": "Le silure glane",
+    "o": [
+      "Le brochet",
+      "L’esturgeon",
+      "La carpe commune"
+    ],
+    "e": "Originaire d’Europe de l’Est, le silure est reconnaissable à ses longs barbillons."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poisson d’eau salée et d’eau douce produit les œufs utilisés pour le véritable caviar ?",
+    "a": "L’esturgeon",
+    "o": [
+      "Le saumon",
+      "La lompe",
+      "Le hareng"
+    ],
+    "e": "Les esturgeons sont des poissons très anciens aujourd’hui protégés et élevés en pisciculture."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel crustacé marin frappe ses proies avec ses pattes ravisseuses à une vitesse telle que l’eau entre en cavitation (et brise parfois des vitres d’aquarium) ?",
+    "a": "La crevette-mante (squille)",
+    "o": [
+      "La crevette pistolet",
+      "Le homard bleu",
+      "Le crabe-araignée"
+    ],
+    "e": "Elle possède aussi l’un des systèmes visuels les plus complexes du règne animal."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle espèce de requin des eaux glaciales de l’Atlantique Nord détient le record de longévité chez les vertébrés (jusqu’à 400 ans) ?",
+    "a": "Le requin du Groenland",
+    "o": [
+      "Le requin-baleine",
+      "Le requin-pèlerin",
+      "Le requin-lutin"
+    ],
+    "e": "Il n’atteint sa maturité sexuelle que vers l’âge de 150 ans."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle petite méduse est surnommée la « méduse immortelle » car elle peut revenir à son stade juvénile de polype en cas de stress ?",
+    "a": "Turritopsis dohrnii",
+    "o": [
+      "La physalie",
+      "La cuboméduse",
+      "L’aurélie"
+    ],
+    "e": "Ce processus biologique s’appelle la transdifférenciation cellulaire."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel arthropode marin au sang bleu (utilisé en médecine pour tester les vaccins) est surnommé « crabe fer à cheval » ?",
+    "a": "La limule",
+    "o": [
+      "Le trilobite",
+      "Le krill",
+      "Le crabe royal"
+    ],
+    "e": "Son sang est bleu car il utilise du cuivre (hémocyanine) plutôt que du fer pour transporter l’oxygène."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel poisson des abysses, redécouvert vivant en 1938 au large de l’Afrique du Sud, était cru éteint depuis 66 millions d’années ?",
+    "a": "Le cœlacanthe",
+    "o": [
+      "La chimère",
+      "Le régalec",
+      "La baudroie abyssale"
+    ],
+    "e": "Le cœlacanthe possède des nageoires charnues lobées."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le plus grand invertébré connu sur Terre, vivant dans les profondeurs de l’océan Austral (jusqu’à 500 kg) ?",
+    "a": "Le calmar colossal",
+    "o": [
+      "La pieuvre géante du Pacifique",
+      "Le crabe-araignée géant",
+      "La méduse à crinière de lion"
+    ],
+    "e": "Il possède les plus grands yeux du règne animal (jusqu’à 27 cm de diamètre)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel poisson abyssal femelle attire ses proies dans le noir grâce à un leurre bioluminescent suspendu devant sa gueule ?",
+    "a": "La baudroie abyssale (poisson-lanterne)",
+    "o": [
+      "Le poisson-vipère",
+      "Le blobfish",
+      "Le poisson-ogre"
+    ],
+    "e": "La lumière est produite par des bactéries symbiotiques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel poisson rubané géant des profondeurs (jusqu’à 11 mètres) est probablement à l’origine des légendes de « serpents de mer » ?",
+    "a": "Le régalec (roi des harengs)",
+    "o": [
+      "La murène géante",
+      "Le congre",
+      "L’espadon"
+    ],
+    "e": "C’est le plus long poisson osseux connu."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on les organes sensoriels situés sur le museau des requins leur permettant de détecter les champs électriques de leurs proies ?",
+    "a": "Les ampoules de Lorenzini",
+    "o": [
+      "La ligne latérale",
+      "Les barbillons",
+      "Les otolithes"
+    ],
+    "e": "Ils peuvent détecter le battement de cœur d’un poisson caché sous le sable."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la méduse la plus venimeuse du monde, vivant dans les eaux tropicales d’Australie (guêpe de mer) ?",
+    "a": "La cuboméduse (Chironex fleckeri)",
+    "o": [
+      "La méduse lune",
+      "La méduse pélagique",
+      "La méduse crinière de lion"
+    ],
+    "e": "Son venin peut provoquer un arrêt cardiaque en quelques minutes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère marin des côtes du Pacifique Nord utilise des cailloux posés sur son ventre comme enclumes pour casser des oursins ?",
+    "a": "La loutre de mer",
+    "o": [
+      "Le phoque veau-marin",
+      "Le lion de mer",
+      "Le castor"
+    ],
+    "e": "Elle s’enroule dans des algues (kelp) pour ne pas dériver en dormant."
+  },
+  {
+    "d": "facile",
+    "q": "Quel poisson plat marin possède ses deux yeux situés du même côté du corps à l’âge adulte ?",
+    "a": "La sole (ou la plie / le turbot)",
+    "o": [
+      "La raie",
+      "La sardine",
+      "Le maquereau"
+    ],
+    "e": "À la naissance, la larve a un œil de chaque côté, puis un œil migre au cours de sa croissance."
+  },
+  {
+    "d": "facile",
+    "q": "Quel poisson carnivore d’eau douce d’Amérique du Sud est célèbre pour ses dents triangulaires très tranchantes ?",
+    "a": "Le piranha",
+    "o": [
+      "Le barracuda",
+      "Le brochet",
+      "La murène"
+    ],
+    "e": "En réalité, de nombreuses espèces de piranhas sont surtout charognardes ou omnivores."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poisson marin possède un long rostre pointu en forme d’épée représentant près d’un tiers de sa longueur ?",
+    "a": "L’espadon",
+    "o": [
+      "Le requin-scie",
+      "Le barracuda",
+      "Le thon albacore"
+    ],
+    "e": "L’espadon utilise son rostre pour frapper et étourdir les poissons dans les bancs."
+  },
+  {
+    "d": "moyen",
+    "q": "De quelle famille zoologique font partie les coraux qui construisent les récifs tropicaux ?",
+    "a": "Des animaux (cnidaires, cousins des méduses et anémones)",
+    "o": [
+      "Des végétaux marins",
+      "Des champignons marins",
+      "Des minéraux purs"
+    ],
+    "e": "Un récif corallien est bâti par des milliards de petits polypes animaux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel poisson est capable de planer hors de l’eau sur plusieurs dizaines de mètres grâce à ses grandes nageoires pectorales ?",
+    "a": "Le poisson volant (exocet)",
+    "o": [
+      "Le saumon",
+      "Le mulet",
+      "La daurade"
+    ],
+    "e": "Il utilise cette technique pour échapper aux prédateurs comme les dorades coryphènes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère marin possède le plus grand dimorphisme sexuel chez les mammifères (le mâle pèse jusqu’à 4 tonnes, 4 fois plus que la femelle) ?",
+    "a": "L’éléphant de mer",
+    "o": [
+      "Le morse",
+      "L’orque",
+      "Le phoque léopard"
+    ],
+    "e": "Le mâle possède une courte trompe gonflable qui amplifie ses rugissements."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel poisson gélatineux des grands fonds australiens a été élu « animal le plus laid du monde » en 2013 ?",
+    "a": "Le blobfish (Psychrolutes marcidus)",
+    "o": [
+      "La baudroie",
+      "Le poisson-lune",
+      "La lamproie"
+    ],
+    "e": "Dans son habitat naturel sous forte pression, il a en réalité une apparence de poisson tout à fait normale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère marin est le seul dauphin à posséder une nageoire dorsale totalement absente et un cou flexible (en plus du boto) ?",
+    "a": "Le béluga",
+    "o": [
+      "Le grand dauphin",
+      "L’orque",
+      "Le dauphin commun"
+    ],
+    "e": "L’absence de nageoire dorsale lui facilite la nage juste sous la banquise."
+  },
+  {
+    "d": "facile",
+    "q": "Quel coquillage bivalve d’eau de mer est capable de fabriquer des perles de nacre autour d’un grain irritant ?",
+    "a": "L’huître perlière",
+    "o": [
+      "La moule",
+      "La coquille Saint-Jacques",
+      "Le bulot"
+    ],
+    "e": "La nacre est sécrétée en couches concentriques pour isoler le corps étranger."
+  },
+  {
+    "d": "facile",
+    "q": "Quel reptile est célèbre pour sa capacité à changer rapidement de couleur et pour ses yeux capables de bouger indépendamment ?",
+    "a": "Le caméléon",
+    "o": [
+      "Le gecko",
+      "L’iguane vert",
+      "Le varan"
+    ],
+    "e": "Le caméléon change de couleur surtout selon son humeur, la température et pour communiquer."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le plus grand lézard vivant sur Terre (pouvant atteindre 3 mètres de long), originaire d’Indonésie ?",
+    "a": "Le dragon de Komodo",
+    "o": [
+      "L’iguane marin",
+      "Le varan du Nil",
+      "Le monstre de Gila"
+    ],
+    "e": "Sa morsure injecte un venin anticoagulant qui affaiblit rapidement ses proies."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le plus long serpent venimeux du monde, capable de dresser son capuchon en Asie ?",
+    "a": "Le cobra royal",
+    "o": [
+      "Le mamba noir",
+      "La vipère aspic",
+      "Le crotale diamantin"
+    ],
+    "e": "Le cobra royal peut mesurer jusqu’à 5,5 mètres de long."
+  },
+  {
+    "d": "facile",
+    "q": "Quel serpent géant constricteur d’Amérique du Sud est le plus lourd du monde ?",
+    "a": "L’anaconda vert",
+    "o": [
+      "Le python réticulé",
+      "Le boa constrictor",
+      "Le python royal"
+    ],
+    "e": "Un anaconda vert adulte peut dépasser les 200 kg."
+  },
+  {
+    "d": "facile",
+    "q": "Quel serpent d’Amérique possède des anneaux cornés au bout de la queue qu’il fait vibrer pour avertir d’un danger ?",
+    "a": "Le serpent à sonnette (crotale)",
+    "o": [
+      "Le cobra",
+      "La couleuvre à collier",
+      "Le mamba vert"
+    ],
+    "e": "La « sonnette » s’allonge d’un anneau à chaque mue."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on le stade larvaire aquatique de la grenouille et du crapaud ?",
+    "a": "Le têtard",
+    "o": [
+      "La nymphe",
+      "L’alevin",
+      "La larve"
+    ],
+    "e": "Le têtard respire d’abord par des branchies avant sa métamorphose en adulte pulmoné."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la plus grande tortue marine du monde, reconnaissable à sa carapace souple sans écailles dures ?",
+    "a": "La tortue luth",
+    "o": [
+      "La tortue verte",
+      "La tortue caouanne",
+      "La tortue imbriquée"
+    ],
+    "e": "La tortue luth peut peser plus de 500 kg et se nourrit principalement de méduses."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle île d’Équateur vivent les célèbres tortues géantes étudiées par Charles Darwin ?",
+    "a": "Les îles Galápagos",
+    "o": [
+      "Madagascar",
+      "Les îles Canaries",
+      "La Réunion"
+    ],
+    "e": "Les tortues géantes des Galápagos peuvent vivre plus de 150 ans."
+  },
+  {
+    "d": "facile",
+    "q": "Quel reptile d’Afrique et d’Asie, grand prédateur des rivières, est souvent confondu avec l’alligator ?",
+    "a": "Le crocodile",
+    "o": [
+      "Le caméléon",
+      "Le varan",
+      "L’iguane"
+    ],
+    "e": "Chez le crocodile, la quatrième dent inférieure reste visible même gueule fermée."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit lézard nocturne des régions chaudes peut marcher à l’envers sur les plafonds et les vitres ?",
+    "a": "Le gecko",
+    "o": [
+      "L’orvet",
+      "Le lézard vert",
+      "Le scinque"
+    ],
+    "e": "Ses pattes sont couvertes de millions de poils microscopiques (setae) utilisant les forces de van der Waals."
+  },
+  {
+    "d": "facile",
+    "q": "Quel amphibien noir tacheté de jaune vif vit dans les forêts humides d’Europe ?",
+    "a": "La salamandre tachetée",
+    "o": [
+      "Le triton alpestre",
+      "La rainette verte",
+      "L’axolotl"
+    ],
+    "e": "Sa coloration vive (aposématisme) avertit les prédateurs que sa peau sécrète des toxines."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel serpent d’Afrique subsaharienne, au nom trompeur car sa peau est grise, doit son nom à l’intérieur noir de sa gueule ?",
+    "a": "Le mamba noir",
+    "o": [
+      "Le cobra cracheur",
+      "La vipère du Gabon",
+      "Le boomslang"
+    ],
+    "e": "C’est l’un des serpents les plus rapides (jusqu’à 20 km/h) et les plus venimeux d’Afrique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le serpent le plus venimeux au monde (goutte pour goutte), vivant dans les zones arides d’Australie ?",
+    "a": "Le taïpan du désert",
+    "o": [
+      "Le mamba noir",
+      "Le cobra royal",
+      "Le serpent tigre"
+    ],
+    "e": "Très discret, il est heureusement rarement en contact avec l’homme."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand reptile vivant sur Terre en taille et en poids (jusqu’à 6 mètres et 1 tonne) ?",
+    "a": "Le crocodile marin",
+    "o": [
+      "Le crocodile du Nil",
+      "L’alligator d’Amérique",
+      "Le gavial du Gange"
+    ],
+    "e": "Il vit de l’Inde jusqu’au nord de l’Australie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel crocodilien d’Inde et du Népal se reconnaît immédiatement à son museau très long et extrêmement fin adapté à la pêche ?",
+    "a": "Le gavial du Gange",
+    "o": [
+      "Le caïman noir",
+      "Le crocodile américain",
+      "L’alligator de Chine"
+    ],
+    "e": "Son museau étroit réduit la résistance dans l’eau lorsqu’il attrape des poissons."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel animal sans pattes vivant en France ressemble à un petit serpent cuivré mais est en réalité un lézard inoffensif ?",
+    "a": "L’orvet fragile",
+    "o": [
+      "La couleuvre vipérine",
+      "La vipère péliade",
+      "L’amphisbène"
+    ],
+    "e": "Contrairement aux serpents, l’orvet possède des paupières mobiles et peut perdre sa queue."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment distingue-t-on généralement la pupille d’une vipère européenne de celle d’une couleuvre ?",
+    "a": "La vipère a une pupille verticale fendue, la couleuvre a une pupille ronde",
+    "o": [
+      "La vipère n’a pas de pupille",
+      "La couleuvre a une pupille horizontale",
+      "La vipère a les yeux rouges"
+    ],
+    "e": "La vipère a aussi une tête triangulaire couverte de petites écailles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel facteur détermine le sexe des embryons chez la plupart des tortues et des crocodiles ?",
+    "a": "La température d’incubation des œufs",
+    "o": [
+      "Le chromosome Y du père",
+      "La durée d’ensoleillement",
+      "Le poids de l’œuf"
+    ],
+    "e": "Chez les tortues marines, des températures plus chaudes donnent majoritairement des femelles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel lézard d’Amérique centrale est surnommé « lézard Jésus-Christ » car il peut courir sur l’eau grâce à ses pattes palmées ?",
+    "a": "Le basilic vert (basilic à plumes)",
+    "o": [
+      "L’iguane marin",
+      "Le dragon volant",
+      "Le moloch"
+    ],
+    "e": "Il frappe la surface de l’eau très vite avant de couler."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelles petites grenouilles aux couleurs fluorescentes d’Amérique centrale et du Sud produisent l’un des poisons les plus puissants de la nature ?",
+    "a": "Les dendrobates (grenouilles flèches empoisonnées)",
+    "o": [
+      "Les rainettes arboricoles",
+      "Les grenouilles taureaux",
+      "Les sonneurs à ventre jaune"
+    ],
+    "e": "Leur toxine provient des fourmis et coléoptères toxiques qu’elles mangent dans la nature."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus long serpent du monde (record officiel dépassant 7 à 9 mètres), originaire d’Asie du Sud-Est ?",
+    "a": "Le python réticulé",
+    "o": [
+      "L’anaconda vert",
+      "Le boa constrictor",
+      "Le python birman"
+    ],
+    "e": "Il est plus long que l’anaconda vert, mais moins lourd et moins massif."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel reptile marin des îles Galápagos est le seul lézard au monde capable de plonger en mer pour brouter des algues ?",
+    "a": "L’iguane marin",
+    "o": [
+      "Le varan des mangroves",
+      "Le basilic vert",
+      "Le gecko diurne"
+    ],
+    "e": "Il éternue régulièrement du sel pour évacuer l’excès de sel marin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence de peau principale entre une grenouille et un crapaud commun ?",
+    "a": "La grenouille a la peau lisse et humide, le crapaud a la peau sèche et verruqueuse",
+    "o": [
+      "Le crapaud a des écailles",
+      "La grenouille n’a pas de pattes arrière palmées",
+      "Le crapaud vit uniquement sous l’eau"
+    ],
+    "e": "Les crapauds communs se déplacent plutôt en marchant qu’en faisant de grands bonds."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le renouvellement complet de la peau morte chez les serpents ?",
+    "a": "La mue (exuvie)",
+    "o": [
+      "La métamorphose",
+      "L’estivation",
+      "La diapause"
+    ],
+    "e": "Le serpent retire son ancienne peau d’un seul tenant, comme une chaussette retournée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel lézard d’Australie déploie une large collerette spectaculaire autour de son cou pour impressionner ses ennemis ?",
+    "a": "Le lézard à collerette (chlamydosaure)",
+    "o": [
+      "L’agame barbu",
+      "Le moloch hérissé",
+      "Le scinque à langue bleue"
+    ],
+    "e": "Il peut aussi s’enfuir en courant uniquement sur ses deux pattes arrière."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment les serpents « sentent-ils » les odeurs dans l’air lorsqu’ils sortent leur langue fourchue ?",
+    "a": "En transférant les molécules odorantes à l’organe de Jacobson situé au palais",
+    "o": [
+      "Grâce à des récepteurs au bout de la queue",
+      "Par leurs écailles ventrales",
+      "Par leurs narines internes uniquement"
+    ],
+    "e": "La langue fourchue leur permet même de déterminer si l’odeur vient de gauche ou de droite."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand amphibien vivant actuellement sur Terre (jusqu’à 1,80 mètre) ?",
+    "a": "La salamandre géante de Chine",
+    "o": [
+      "La grenouille Goliath",
+      "Le crapaud buffle",
+      "L’axolotl"
+    ],
+    "e": "Elle vit dans les rivières fraîches et rocheuses de montagne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la plus grande grenouille du monde (pouvant dépasser 30 cm et 3 kg), vivant au Cameroun et en Guinée équatoriale ?",
+    "a": "La grenouille Goliath",
+    "o": [
+      "La grenouille taureau",
+      "La grenouille léopard",
+      "Le crapaud géant"
+    ],
+    "e": "Elle construit de petits bassins de pierres dans les rivières pour protéger ses œufs."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel reptile de Nouvelle-Zélande ressemblant à un lézard est le seul survivant de l’ordre des rhynchocéphales et possède un « troisième œil » pariétal ?",
+    "a": "Le tuatara (sphénodon)",
+    "o": [
+      "Le varan de Perentie",
+      "Le monstre de Gila",
+      "L’iguane des Fidji"
+    ],
+    "e": "Son troisième œil sur le sommet du crâne est sensible à la lumière chez les jeunes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quels sont les deux seuls grands lézards venimeux d’Amérique du Nord (à la peau perlée noire et orange) ?",
+    "a": "Le monstre de Gila et le lézard perlé du Mexique",
+    "o": [
+      "L’iguane vert et le chuckwalla",
+      "Le téju et l’anolis",
+      "Le scinque et le gecko léopard"
+    ],
+    "e": "Leur venin a permis de développer des médicaments contre le diabète de type 2."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel serpent d’Afrique possède les plus longs crochets à venin de tous les serpents (jusqu’à 5 cm) ?",
+    "a": "La vipère du Gabon",
+    "o": [
+      "Le mamba noir",
+      "Le cobra royal",
+      "Le fer-de-lance"
+    ],
+    "e": "Son camouflage géométrique parfait la rend quasi invisible sur les feuilles mortes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel amphibien sans pattes, vivant sous terre dans les régions tropicales, ressemble à un gros ver de terre ?",
+    "a": "La cécilie (gymnophione)",
+    "o": [
+      "L’orvet",
+      "La lamproie",
+      "La sangsue"
+    ],
+    "e": "Les cécilies forment le troisième ordre des amphibiens avec les anoures (grenouilles) et les urodèles (salamandres)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel amphibien cavernicole dépigmenté et aveugle des grottes karstiques de Slovénie peut vivre près de 100 ans ?",
+    "a": "Le protée anguillard",
+    "o": [
+      "L’axolotl",
+      "Le triton crêté",
+      "Le necture"
+    ],
+    "e": "Autrefois surnommé « bébé dragon » dans le folklore slovène."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on l’organe thermosensible situé entre l’œil et la narine chez les crotales et certains boas pour « voir » la chaleur de leurs proies ?",
+    "a": "La fossette loréale",
+    "o": [
+      "L’organe de Jacobson",
+      "La ligne latérale",
+      "La glande parotoïde"
+    ],
+    "e": "Ils détectent des variations de température de quelques millièmes de degré."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel crapaud d’Europe mâle porte les chapelets d’œufs enroulés autour de ses pattes arrière jusqu’à leur éclosion ?",
+    "a": "L’alyte accoucheur (crapaud accoucheur)",
+    "o": [
+      "Le crapaud calamite",
+      "Le sonneur à ventre jaune",
+      "Le pélobate cultripède"
+    ],
+    "e": "On entend son chant flûté très pur (« tuuu... tuuu... ») les soirs d’été."
+  },
+  {
+    "d": "facile",
+    "q": "Une tortue peut-elle sortir complètement de sa carapace pour en changer ?",
+    "a": "Non, sa carapace est soudée à sa colonne vertébrale et à ses côtes",
+    "o": [
+      "Oui, une fois par an",
+      "Oui, uniquement les tortues marines",
+      "Oui, lorsqu’elle grandit"
+    ],
+    "e": "La carapace fait partie intégrante du squelette de la tortue."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit serpent gris ou brun d’Europe possède un collier jaune ou blanc derrière la tête et nage très bien ?",
+    "a": "La couleuvre à collier (couleuvre helvétique)",
+    "o": [
+      "La vipère aspic",
+      "Le python royal",
+      "La couleuvre de Montpellier"
+    ],
+    "e": "Totalement inoffensive, elle fait parfois semblant d’être morte en tirant la langue si on la dérange."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel lézard d’Australie couvert d’épines coniques capte la rosée du désert grâce à de minuscules rainures sur sa peau ?",
+    "a": "Le moloch hérissé (diable épineux)",
+    "o": [
+      "L’agame barbu",
+      "Le dragon d’eau",
+      "Le lézard ocellé"
+    ],
+    "e": "L’eau circule par capillarité jusqu’aux commissures de sa bouche."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand lézard d’Europe, reconnaissable à ses taches bleues sur les flancs ?",
+    "a": "Le lézard ocellé",
+    "o": [
+      "Le lézard vert occidental",
+      "Le lézard des murailles",
+      "Le psammodrome"
+    ],
+    "e": "Il peut atteindre 60 à 70 cm (queue comprise) dans le sud de la France et en Espagne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel amphibien vert vif des mares européennes possède des ventouses au bout des doigts pour grimper dans les roseaux ?",
+    "a": "La rainette verte",
+    "o": [
+      "La grenouille rousse",
+      "Le crapaud commun",
+      "Le triton palmé"
+    ],
+    "e": "Le mâle possède un gros sac vocal sous la gorge qui amplifie son chant."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on un serpent qui tue ses proies par étouffement en s’enroulant autour d’elles plutôt que par venin ?",
+    "a": "Un serpent constricteur",
+    "o": [
+      "Un serpent solénoglyphe",
+      "Un serpent venimeux",
+      "Un serpent fouisseur"
+    ],
+    "e": "Boas, pythons et anacondas sont des serpents constricteurs."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel serpent d’Asie du Sud-Est est capable de planer d’un arbre à l’autre sur plusieurs dizaines de mètres en aplatissant son corps ?",
+    "a": "Le serpent volant (Chrysopelea)",
+    "o": [
+      "Le cobra cracheur",
+      "Le bongare",
+      "Le python vert"
+    ],
+    "e": "Il ondule dans les airs en forme de S pour contrôler sa descente."
+  },
+  {
+    "d": "moyen",
+    "q": "De quel continent l’alligator d’Amérique est-il originaire (notamment en Floride et en Louisiane) ?",
+    "a": "L’Amérique du Nord",
+    "o": [
+      "L’Afrique",
+      "L’Australie",
+      "L’Amérique du Sud"
+    ],
+    "e": "Il existe seulement deux espèces d’alligators : celui d’Amérique et celui de Chine."
+  },
+  {
+    "d": "facile",
+    "q": "Quel grand lézard herbivore vert à crête dorsale est originaire d’Amérique centrale et du Sud ?",
+    "a": "L’iguane vert",
+    "o": [
+      "Le caméléon panthère",
+      "Le varan des savanes",
+      "Le gecko léopard"
+    ],
+    "e": "Il peut mesurer plus d’1,50 mètre queue comprise."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle grenouille nord-américaine peut survivre en gelant presque entièrement pendant l’hiver grâce au glucose antigel dans son sang ?",
+    "a": "La grenouille des bois (Lithobates sylvaticus)",
+    "o": [
+      "La grenouille taureau",
+      "La rainette verte",
+      "La grenouille agile"
+    ],
+    "e": "Son cœur s’arrête même de battre pendant plusieurs semaines avant de repartir au dégel."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de pattes possède un insecte adulte ?",
+    "a": "6 pattes",
+    "o": [
+      "4 pattes",
+      "8 pattes",
+      "10 pattes"
+    ],
+    "e": "Le corps d’un insecte est divisé en trois parties : tête, thorax (qui porte les 6 pattes) et abdomen."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de pattes possède une araignée (ou un scorpion) ?",
+    "a": "8 pattes",
+    "o": [
+      "6 pattes",
+      "10 pattes",
+      "12 pattes"
+    ],
+    "e": "Les araignées, scorpions, acariens et tiques appartiennent à la classe des arachnides."
+  },
+  {
+    "d": "facile",
+    "q": "Quel insecte rouge à points noirs est l’allié précieux des jardiniers car il dévore les pucerons ?",
+    "a": "La coccinelle",
+    "o": [
+      "Le gendarme",
+      "Le doryphore",
+      "Le scarabée"
+    ],
+    "e": "Une seule larve de coccinelle peut manger jusqu’à 150 pucerons par jour."
+  },
+  {
+    "d": "facile",
+    "q": "Quel insecte vert aux pattes avant repliées en position de prière est un redoutable prédateur ?",
+    "a": "La mante religieuse",
+    "o": [
+      "Le phasme",
+      "La sauterelle verte",
+      "La cigale"
+    ],
+    "e": "La femelle dévore parfois le mâle pendant ou après l’accouplement."
+  },
+  {
+    "d": "facile",
+    "q": "Quel insecte coléoptère produit une lumière froide (bioluminescence) dans la nuit d’été pour attirer un partenaire ?",
+    "a": "La luciole (ou le ver luisant)",
+    "o": [
+      "Le hanneton",
+      "Le capricorne",
+      "Le charançon"
+    ],
+    "e": "Cette lumière est produite par une réaction chimique entre la luciférine et la luciférase."
+  },
+  {
+    "d": "facile",
+    "q": "Quel insecte des régions méditerranéennes produit son chant strident en été grâce à des membranes vibrantes (cymbales) sur son abdomen ?",
+    "a": "La cigale",
+    "o": [
+      "Le grillon",
+      "Le criquet",
+      "La sauterelle"
+    ],
+    "e": "Seuls les mâles cigales chantent pour attirer les femelles."
+  },
+  {
+    "d": "facile",
+    "q": "Quel insecte se camoufle parfaitement en prenant l’apparence d’une brindille ou d’une feuille ?",
+    "a": "Le phasme",
+    "o": [
+      "La courtilière",
+      "Le perce-oreille",
+      "Le moustique"
+    ],
+    "e": "Certains phasmes géants dépassent les 50 cm de long."
+  },
+  {
+    "d": "facile",
+    "q": "Quel insecte pique les humains uniquement chez les femelles, qui ont besoin de sang pour développer leurs œufs ?",
+    "a": "Le moustique",
+    "o": [
+      "La guêpe",
+      "Le frelon",
+      "La fourmi rouge"
+    ],
+    "e": "Les moustiques mâles se nourrissent exclusivement de nectar de fleurs."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on l’enveloppe protectrice dans laquelle la chenille se transforme en papillon ?",
+    "a": "La chrysalide (ou le cocon)",
+    "o": [
+      "La mue",
+      "L’oothèque",
+      "L’alvéole"
+    ],
+    "e": "Chez les papillons de jour, on parle de chrysalide ; les vers à soie tissent un cocon de soie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel insecte aquatique à quatre longues ailes transparentes est un chasseur hors pair capable de voler dans toutes les directions ?",
+    "a": "La libellule",
+    "o": [
+      "L’éphémère",
+      "Le taon",
+      "La tipule"
+    ],
+    "e": "Les libellules ont un taux de réussite de chasse supérieur à 90 %."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arachnide possède une queue segmentée terminée par un aiguillon venimeux et deux pinces à l’avant ?",
+    "a": "Le scorpion",
+    "o": [
+      "La mygale",
+      "Le faucheux",
+      "La tique"
+    ],
+    "e": "Les scorpions deviennent fluorescents sous lumière ultraviolette."
+  },
+  {
+    "d": "facile",
+    "q": "Quel insecte social construit des termitières géantes en terre pouvant dépasser 5 mètres de haut en Afrique et en Australie ?",
+    "a": "Le termite",
+    "o": [
+      "La fourmi légionnaire",
+      "La guêpe maçonne",
+      "Le frelon"
+    ],
+    "e": "Malgré leur surnom de « fourmis blanches », les termites sont en réalité cousins des blattes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel papillon orange et noir d’Amérique du Nord effectue une migration spectaculaire de 4 000 km jusqu’au Mexique sur plusieurs générations ?",
+    "a": "Le monarque",
+    "o": [
+      "Le machaon",
+      "Le paon-du-jour",
+      "Le morpho bleu"
+    ],
+    "e": "Les papillons hivernent par millions dans les forêts de sapins du Michoacán."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel coléoptère est capable de pousser ou tirer une charge représentant plus de 1 000 fois son propre poids ?",
+    "a": "Le bousier (Onthophagus taurus)",
+    "o": [
+      "Le lucane cerf-volant",
+      "Le scarabée rhinocéros",
+      "Le hanneton"
+    ],
+    "e": "Il fait rouler des boules d’excréments pour nourrir ses larves."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la plus grande espèce de coléoptère d’Europe, dont le mâle porte d’impressionnantes mandibules en forme de bois de cerf ?",
+    "a": "Le lucane cerf-volant",
+    "o": [
+      "Le grand capricorne",
+      "La cétoine dorée",
+      "Le carabe doré"
+    ],
+    "e": "Ses larves se développent pendant 3 à 5 ans dans le bois mort de chêne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle araignée noire portant un sablier rouge sous l’abdomen est célèbre pour son venin neurotoxique ?",
+    "a": "La veuve noire",
+    "o": [
+      "L’épeire diadème",
+      "La tégénaire",
+      "L’argiope frelon"
+    ],
+    "e": "Son venin est environ 15 fois plus puissant que celui d’un serpent à sonnette, bien qu’injecté en très faible quantité."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle espèce invasive arrivée en France en 2004 (dans le Lot-et-Garonne) s’attaque aux ruches d’abeilles domestiques ?",
+    "a": "Le frelon asiatique (à pattes jaunes)",
+    "o": [
+      "Le frelon européen",
+      "La guêpe germanique",
+      "Le bourdon terrestre"
+    ],
+    "e": "Il pratique le vol stationnaire devant l’entrée des ruches pour capturer les abeilles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel coléoptère rayé de jaune et de noir, venu d’Amérique du Nord, est un célèbre ravageur des feuilles de pommes de terre ?",
+    "a": "Le doryphore",
+    "o": [
+      "Le hanneton",
+      "Le charançon",
+      "Le bupreste"
+    ],
+    "e": "Son nom vient du grec et signifie « porteur de lance »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel insecte noir et rouge très commun sur les troncs de tilleuls est surnommé « gendarme » ou « cherche-midi » ?",
+    "a": "Le pyrrhocore",
+    "o": [
+      "La coccinelle asiatique",
+      "La punaise verte",
+      "Le clairon des abeilles"
+    ],
+    "e": "C’est une punaise totalement inoffensive qui se nourrit surtout de graines de tilleul et de mauve."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel insecte d’Amérique du Sud, célèbre pour son venin extrêmement douloureux (n° 1 sur l’échelle de Schmidt), est appelé « fourmi balle de fusil » ?",
+    "a": "Paraponera clavata",
+    "o": [
+      "La fourmi de feu",
+      "La fourmi magnan",
+      "La fourmi coupe-feuille"
+    ],
+    "e": "La douleur de sa piqûre est comparée à celle d’un coup de feu et dure près de 24 heures."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien d’yeux possèdent la grande majorité des araignées ?",
+    "a": "8 yeux",
+    "o": [
+      "2 yeux",
+      "4 yeux",
+      "12 yeux"
+    ],
+    "e": "Certaines espèces en ont 6 ou moins, mais la grande majorité en compte 8."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit insecte parasite sauteur est capable de bondir à plus de 100 fois sa propre taille ?",
+    "a": "La puce",
+    "o": [
+      "Le pou",
+      "La punaise de lit",
+      "Le criquet"
+    ],
+    "e": "La puce stocke l’énergie de son saut dans une protéine très élastique appelée résiline."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel insecte à la vie adulte extrêmement brève (souvent quelques heures à un jour) a donné son nom à ce qui ne dure pas ?",
+    "a": "L’éphémère",
+    "o": [
+      "La cigale",
+      "La mouche de mai",
+      "Le moucheron"
+    ],
+    "e": "À l’état adulte, l’éphémère n’a même pas de bouche fonctionnelle et ne se nourrit pas."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la fonction principale des fourmis coupe-feuilles d’Amérique tropicale lorsqu’elles découpent des morceaux de feuilles ?",
+    "a": "Cultiver un champignon souterrain dont elles se nourrissent",
+    "o": [
+      "Construire un toit étanche",
+      "Manger directement les feuilles",
+      "Chauffer la fourmilière"
+    ],
+    "e": "Elles pratiquent une véritable agriculture fongique depuis des millions d’années."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel papillon nocturne géant d’Asie du Sud-Est possède une envergure pouvant atteindre 25 à 30 cm ?",
+    "a": "L’Attacus atlas (papillon Atlas)",
+    "o": [
+      "Le grand paon de nuit",
+      "Le sphinx tête-de-mort",
+      "Le morpho bleu"
+    ],
+    "e": "C’est l’un des plus grands papillons du monde en surface alaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand papillon d’Europe (jusqu’à 15 cm d’envergure), de mœurs nocturnes ?",
+    "a": "Le grand paon de nuit",
+    "o": [
+      "Le machaon",
+      "Le flambé",
+      "Le vulcain"
+    ],
+    "e": "Ses quatre ailes portent chacune un grand ocelle ressemblant à un œil."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel papillon de nuit européen porte sur le thorax un dessin jaune ressemblant étrangement à un crâne humain ?",
+    "a": "Le sphinx tête-de-mort",
+    "o": [
+      "Le bombyx du mûrier",
+      "La noctuelle",
+      "La pyrale du buis"
+    ],
+    "e": "Il est aussi capable d’émettre un petit couinement et de voler du miel dans les ruches."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence entre un grillon et un criquet concernant leurs antennes ?",
+    "a": "Le grillon (et la sauterelle) a de longues antennes fines, le criquet a des antennes courtes",
+    "o": [
+      "Le criquet n’a pas d’antennes",
+      "Le grillon a des antennes plumeuses",
+      "Le criquet a des antennes deux fois plus longues que son corps"
+    ],
+    "e": "Les criquets sont aussi presque exclusivement herbivores."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel arachnide aux pattes extrêmement longues et fines, souvent appelé « faucheux » ou « araignée-faucheuse », n’est pas une vraie araignée ?",
+    "a": "L’opilion",
+    "o": [
+      "La pholque",
+      "La tégénaire",
+      "L’épeire"
+    ],
+    "e": "Contrairement aux araignées, l’opilion ne fabrique pas de soie, n’a pas de venin et son corps est en un seul bloc."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel insecte de la famille des hyménoptères fabrique du papier mâché à partir de fibres de bois pour bâtir son nid ?",
+    "a": "La guêpe (et le frelon)",
+    "o": [
+      "L’abeille domestique",
+      "Le bourdon",
+      "La fourmi rousse"
+    ],
+    "e": "Les abeilles utilisent de la cire qu’elles sécrètent, tandis que les guêpes fabriquent une pâte de papier."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel coléoptère se défend en projetant un liquide chimique bouillant (à 100 °C) par l’extrémité de son abdomen ?",
+    "a": "Le scarabée bombardier",
+    "o": [
+      "Le scarabée Goliath",
+      "Le carabe",
+      "Le capricorne"
+    ],
+    "e": "Deux réactifs stockés séparément se mélangent dans une chambre de réaction explosive."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la plus grande araignée du monde en masse (jusqu’à 170 g et 30 cm d’envergure), vivant en Amazonie ?",
+    "a": "La mygale Goliath (Theraphosa blondi)",
+    "o": [
+      "L’araignée-banane",
+      "L’araignée-chasseuse géante",
+      "La néphile dorée"
+    ],
+    "e": "Malgré son surnom d’« araignée mangeuse d’oiseaux », elle chasse surtout des invertébrés, grenouilles et petits rongeurs."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel insecte d’Amérique du Sud (et du monde entier) est responsable du plus grand nombre de décès humains par an en transmettant des maladies (paludisme, dengue...) ?",
+    "a": "Le moustique",
+    "o": [
+      "La mouche tsé-tsé",
+      "La punaise triatome",
+      "La puce de rat"
+    ],
+    "e": "Les moustiques (notamment Anopheles et Aedes) causent plusieurs centaines de milliers de morts par an."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel crustacé terrestre gris à 14 pattes, vivant sous les pierres humides, se roule parfois en boule et est souvent confondu avec un insecte ?",
+    "a": "Le cloporte",
+    "o": [
+      "Le mille-pattes",
+      "Le perce-oreille",
+      "Le poisson d’argent"
+    ],
+    "e": "Le cloporte est un crustacé isopode qui respire encore à l’aide de branchies modifiées."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle mouche d’Afrique subsaharienne transmet la maladie du sommeil (trypanosomiase) ?",
+    "a": "La mouche tsé-tsé (glossine)",
+    "o": [
+      "Le taon",
+      "La mouche domestique",
+      "Le phlébotome"
+    ],
+    "e": "Elle se nourrit exclusivement de sang chez les deux sexes."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on l’élevage des vers à soie (chenilles du bombyx du mûrier) pour produire la soie ?",
+    "a": "La sériciculture",
+    "o": [
+      "L’apiculture",
+      "L’héliciculture",
+      "La mytiliculture"
+    ],
+    "e": "Originaire de Chine, la sériciculture remonte à plus de 4 500 ans."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle araignée d’Europe vit presque toute sa vie sous l’eau en emprisonnant une bulle d’air dans une cloche de soie ?",
+    "a": "L’argyronète",
+    "o": [
+      "La dolomède",
+      "L’épeire des roseaux",
+      "La lycose"
+    ],
+    "e": "Elle renouvelle l’air de sa « cloche de plongée » en remontant piéger des bulles dans ses poils."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel insecte coléoptère d’Afrique est l’un des insectes les plus lourds du monde (jusqu’à 100 g à l’état larvaire) ?",
+    "a": "Le scarabée Goliath",
+    "o": [
+      "Le scarabée Hercule",
+      "Le lucane",
+      "Le hanneton commun"
+    ],
+    "e": "Ses larves géantes se développent dans le bois pourri riche en protéines."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la science zoologique consacrée spécifiquement à l’étude des insectes ?",
+    "a": "L’entomologie",
+    "o": [
+      "L’ornithologie",
+      "L’herpétologie",
+      "L’ichtyologie"
+    ],
+    "e": "L’ornithologie étudie les oiseaux, l’herpétologie les reptiles/amphibiens et l’ichtyologie les poissons."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit insecte argenté sans ailes aime les pièces humides des maisons (salles de bain) et les vieux papiers ?",
+    "a": "Le poisson d’argent (lépisme)",
+    "o": [
+      "La mite alimentaire",
+      "Le charançon",
+      "Le perce-oreille"
+    ],
+    "e": "Malgré son nom, c’est un insecte primitif totalement inoffensif."
+  },
+  {
+    "d": "facile",
+    "q": "Quel insecte est surnommé « perce-oreille » en raison des deux pinces (cerques) situées au bout de son abdomen ?",
+    "a": "Le forficule",
+    "o": [
+      "Le staphylin",
+      "La blatte",
+      "Le grillon"
+    ],
+    "e": "Contrairement à la légende, il ne perce pas les tympans."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle araignée sauteuse très mignonne, de quelques millimètres, chasse à vue sans tisser de toile grâce à ses deux gros yeux frontaux ?",
+    "a": "La saltique (araignée sauteuse)",
+    "o": [
+      "La tégénaire",
+      "L’épeire diadème",
+      "La pholque"
+    ],
+    "e": "Les saltiques ont une excellente vision en couleurs et peuvent sauter à 20 fois leur taille."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel insecte de la famille des abeilles, rond et très velu, est capable de voler par temps frais et de polliniser les tomates par vibration ?",
+    "a": "Le bourdon",
+    "o": [
+      "La guêpe poliste",
+      "Le frelon",
+      "Le syrphe"
+    ],
+    "e": "Le bourdon pratique la pollinisation vibratile (« buzz pollination »)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel insecte de l’ordre des diptères imite les rayures noires et jaunes des guêpes pour décourager les prédateurs mais est totalement inoffensif ?",
+    "a": "Le syrphe",
+    "o": [
+      "Le taon",
+      "Le frelon",
+      "L’abeille charpentière"
+    ],
+    "e": "Les syrphes pratiquent le vol stationnaire devant les fleurs comme des petits hélicoptères."
+  },
+  {
+    "d": "difficile",
+    "q": "De quel ordre d’insectes font partie les papillons ?",
+    "a": "Les lépidoptères",
+    "o": [
+      "Les coléoptères",
+      "Les diptères",
+      "Les hyménoptères"
+    ],
+    "e": "« Lépidoptère » signifie « ailes à écailles » en grec."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle race de chien d’origine britannique est reconnaissable à sa robe blanche tachetée de noir (célèbre grâce aux « 101... ») ?",
+    "a": "Le dalmatien",
+    "o": [
+      "Le border collie",
+      "Le beagle",
+      "Le pointer"
+    ],
+    "e": "Les chiots dalmatiens naissent entièrement blancs ; leurs taches apparaissent après quelques semaines."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle race de chien de berger noir et blanc est réputée comme la race la plus intelligente pour l’obéissance et le troupeau ?",
+    "a": "Le border collie",
+    "o": [
+      "Le berger australien",
+      "Le bouvier bernois",
+      "Le boxer"
+    ],
+    "e": "Le border collie excelle en agility et au travail sur troupeaux de moutons."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle race de chien suisse massive, à poil long ou court, est célèbre pour le sauvetage en haute montagne ?",
+    "a": "Le saint-bernard",
+    "o": [
+      "Le terre-neuve",
+      "Le husky sibérien",
+      "Le patou"
+    ],
+    "e": "Son nom vient de l’hospice du col du Grand-Saint-Bernard dans les Alpes."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle race de chat originaire du Canada est célèbre pour être presque entièrement dépourvue de poils ?",
+    "a": "Le sphynx",
+    "o": [
+      "Le siamois",
+      "Le persan",
+      "Le chartreux"
+    ],
+    "e": "Sa peau chaude a une texture rappelant celle d’une pêche."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle race de chat géant originaire des États-Unis est l’une des plus grandes races de chats domestiques ?",
+    "a": "Le maine coon",
+    "o": [
+      "Le bengal",
+      "Le birman",
+      "L’abyssin"
+    ],
+    "e": "Un mâle maine coon peut mesurer plus d’un mètre du museau à la queue et peser 10 kg."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle race de chien de traîneau aux yeux souvent bleus ou vairons est originaire de Sibérie ?",
+    "a": "Le husky sibérien",
+    "o": [
+      "Le samoyède",
+      "Le malamute d’Alaska",
+      "Le berger blanc suisse"
+    ],
+    "e": "Très endurant, le husky a été élevé par le peuple Tchouktche."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle race de vache blanche très musclée est originaire de Bourgogne (Saône-et-Loire) ?",
+    "a": "La charolaise",
+    "o": [
+      "La normande",
+      "La prim’holstein",
+      "La salers"
+    ],
+    "e": "C’est la première race bovine allaitante en France."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle race de vache noire et blanche est la principale race laitière en France et dans le monde ?",
+    "a": "La prim’holstein",
+    "o": [
+      "La limousine",
+      "La blonde d’Aquitaine",
+      "La charolaise"
+    ],
+    "e": "Une vache prim’holstein peut produire plus de 9 000 litres de lait par an."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on un cheval mâle castré ?",
+    "a": "Un hongre",
+    "o": [
+      "Un étalon",
+      "Un poulain",
+      "Un mulet"
+    ],
+    "e": "Un mâle reproducteur non castré s’appelle un étalon, et la femelle une jument."
+  },
+  {
+    "d": "facile",
+    "q": "De quel croisement naît un mulet (ou une mule) ?",
+    "a": "D’un âne et d’une jument",
+    "o": [
+      "D’un cheval et d’une ânesse",
+      "D’un zèbre et d’une jument",
+      "D’un poney et d’une ânesse"
+    ],
+    "e": "Le croisement inverse (étalon + ânesse) donne un bardot."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de chien de petite taille originaire du Mexique est la plus petite race de chien du monde ?",
+    "a": "Le chihuahua",
+    "o": [
+      "Le yorkshire terrier",
+      "Le spitz nain",
+      "Le bichon maltais"
+    ],
+    "e": "Il porte le nom de l’État mexicain de Chihuahua."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de chien chinois à la langue naturellement bleu-noir ressemble à un petit lion en peluche ?",
+    "a": "Le chow-chow",
+    "o": [
+      "Le shar-peï",
+      "Le pékinois",
+      "Le shih tzu"
+    ],
+    "e": "Le shar-peï possède également une langue bleu-noir."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de chien japonais rendue célèbre par l’histoire fidèle de Hachikō appartient au groupe des spitz ?",
+    "a": "L’akita inu",
+    "o": [
+      "Le shiba inu",
+      "Le samoyède",
+      "Le spitz japonais"
+    ],
+    "e": "Une statue de Hachikō trône devant la gare de Shibuya à Tokyo."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de chat gris-bleu aux yeux jaune cuivre est l’une des plus anciennes races naturelles de France ?",
+    "a": "Le chartreux",
+    "o": [
+      "Le bleu russe",
+      "Le british shorthair",
+      "Le korat"
+    ],
+    "e": "Il est réputé pour sa robustesse et son tempérament calme."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de chien de chasse allemand au corps très allongé et aux pattes courtes a été sélectionnée pour déloger les blaireaux dans leurs terriers ?",
+    "a": "Le teckel",
+    "o": [
+      "Le beagle",
+      "Le basset hound",
+      "Le jack russell"
+    ],
+    "e": "Son nom allemand « Dachshund » signifie littéralement « chien à blaireau »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de cheval de trait français gris pommelé, originaire du Perche, est célèbre dans le monde entier pour sa puissance ?",
+    "a": "Le percheron",
+    "o": [
+      "Le camargue",
+      "Le selle français",
+      "Le pur-sang arabe"
+    ],
+    "e": "Le percheron a été massivement exporté aux États-Unis et au Japon au XIXe siècle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de chien de montagne blanc à poil long, appelé « patou », protège les troupeaux de moutons contre les loups dans les Pyrénées et les Alpes ?",
+    "a": "Le chien de montagne des Pyrénées",
+    "o": [
+      "Le berger des Pyrénées",
+      "Le berger de Beauce",
+      "Le berger de Brie"
+    ],
+    "e": "C’est le chien emblématique de « Belle et Sébastien »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de chien de course est la plus rapide du monde (pointes à près de 70 km/h) ?",
+    "a": "Le lévrier greyhound",
+    "o": [
+      "Le whippet",
+      "Le malinois",
+      "Le doberman"
+    ],
+    "e": "Le greyhound est taillé pour le sprint sur courte distance."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien d’estomacs (ou plus exactement de compartiments stomacaux) possède une vache ruminante ?",
+    "a": "4 compartiments (panse, bonnet, feuillet, caillette)",
+    "o": [
+      "1 seul estomac",
+      "2 compartiments",
+      "3 compartiments"
+    ],
+    "e": "La rumination permet de digérer la cellulose de l’herbe grâce aux micro-organismes de la panse (rumen)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de chat d’origine écossaise est reconnaissable à ses oreilles repliées vers l’avant ?",
+    "a": "Le scottish fold",
+    "o": [
+      "Le devon rex",
+      "Le ragdoll",
+      "Le persan"
+    ],
+    "e": "Cette particularité est liée à une mutation génétique affectant le cartilage."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de chien de sauvetage aquatique noire et massive, aux pattes palmées, est originaire du Canada ?",
+    "a": "Le terre-neuve",
+    "o": [
+      "Le labrador",
+      "Le leonberg",
+      "Le bouvier des Flandres"
+    ],
+    "e": "Son sous-poil imperméable lui permet de nager longtemps dans l’eau glacée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de vache rustique à robe acajou et longues cornes en lyre est originaire du Cantal en Auvergne ?",
+    "a": "La salers",
+    "o": [
+      "La montbéliarde",
+      "L’aubrac",
+      "L’abondance"
+    ],
+    "e": "Son lait sert notamment à fabriquer les fromages AOP Salers et Cantal."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de cheval semi-sauvage à robe blanche à l’âge adulte vit dans les marais du delta du Rhône ?",
+    "a": "Le cheval camargue",
+    "o": [
+      "Le poney landais",
+      "Le merens",
+      "Le lusitanien"
+    ],
+    "e": "Les poulains camargues naissent foncés (bai ou gris) et blanchissent en vieillissant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle race de lapin domestique est célèbre pour ses très longues oreilles tombantes ?",
+    "a": "Le lapin bélier",
+    "o": [
+      "Le lapin angora",
+      "Le géant des Flandres",
+      "Le lapin rex"
+    ],
+    "e": "Il existe aussi une version miniature appelée lapin bélier nain."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle race de chien africain (République démocratique du Congo) a la particularité unique de ne pas aboyer mais d’émettre une sorte de yodel ?",
+    "a": "Le basenji",
+    "o": [
+      "Le rhodesian ridgeback",
+      "Le sloughi",
+      "L’azawakh"
+    ],
+    "e": "Le basenji fait aussi sa toilette à la manière d’un chat."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle race de chat est née du croisement entre un chat domestique et un chat-léopard du Bengale, lui donnant une robe tachetée sauvage ?",
+    "a": "Le bengal",
+    "o": [
+      "Le savannah",
+      "L’ocicat",
+      "Le mau égyptien"
+    ],
+    "e": "Le savannah est quant à lui issu d’un croisement avec le serval."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle race de cheval noir originaire de l’Ariège dans les Pyrénées est surnommée le « prince noir d’Ariège » ?",
+    "a": "Le cheval de Mérens",
+    "o": [
+      "Le frison",
+      "Le comtois",
+      "Le boulonnais"
+    ],
+    "e": "C’est une race rustique au pied très sûr en montagne."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la robe d’un cheval qui présente deux couleurs en grandes taches bien délimitées (souvent blanc et marron ou blanc et noir) ?",
+    "a": "Pie",
+    "o": [
+      "Alezan",
+      "Isabelle",
+      "Rouan"
+    ],
+    "e": "On parle par exemple de pie noir ou de pie bai."
+  },
+  {
+    "d": "facile",
+    "q": "Combien de mois environ dure la gestation d’une chatte ou d’une chienne ?",
+    "a": "Environ 2 mois (63 jours)",
+    "o": [
+      "1 mois",
+      "4 mois",
+      "6 mois"
+    ],
+    "e": "Soit environ 9 semaines."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit rongeur domestique originaire des Andes, appelé aussi « cochon d’Inde », ne synthétise pas la vitamine C (comme l’humain) ?",
+    "a": "Le cobaye",
+    "o": [
+      "Le hamster doré",
+      "La gerbille",
+      "Le chinchilla"
+    ],
+    "e": "Il doit donc recevoir quotidiennement de la vitamine C dans son alimentation."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle la femelle du sanglier ?",
+    "a": "La laie",
+    "o": [
+      "La truie",
+      "La hase",
+      "La biche"
+    ],
+    "e": "Le petit du sanglier s’appelle le marcassin (à rayures longitudinales) puis la bête rousse."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle le petit de la brebis et du bélier ?",
+    "a": "L’agneau",
+    "o": [
+      "Le chevreau",
+      "Le veau",
+      "Le faon"
+    ],
+    "e": "Le chevreau est le petit de la chèvre et du bouc."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle le cri de l’éléphant ?",
+    "a": "Le barrissement (il barrit)",
+    "o": [
+      "Le brame",
+      "Le rugissement",
+      "Le beuglement"
+    ],
+    "e": "Le brame est le cri du cerf."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle le cri du cheval ?",
+    "a": "Le hennissement (il hennit)",
+    "o": [
+      "Le braiment",
+      "Le meuglement",
+      "Le bêlement"
+    ],
+    "e": "Le braiment est le cri de l’âne."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle le cri du cerf durant la saison des amours en automne ?",
+    "a": "Le brame (il brame)",
+    "o": [
+      "Le barrissement",
+      "Le glapissement",
+      "Le feulement"
+    ],
+    "e": "Le brame du cerf retentit dans les forêts entre mi-septembre et mi-octobre."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle la femelle du lièvre ?",
+    "a": "La hase",
+    "o": [
+      "La lapine",
+      "La levrette",
+      "La laie"
+    ],
+    "e": "Le petit du lièvre s’appelle le levraut."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le nom du mâle de l’oie ?",
+    "a": "Le jars",
+    "o": [
+      "Le canard",
+      "Le dindon",
+      "Le chapon"
+    ],
+    "e": "Le petit de l’oie s’appelle l’oison."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle le petit de la biche et du cerf ?",
+    "a": "Le faon",
+    "o": [
+      "Le chevreuil",
+      "Le cabri",
+      "Le marcassin"
+    ],
+    "e": "Son pelage est parsemé de taches blanches qui le camouflent dans les sous-bois."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le cri du corbeau ?",
+    "a": "Le croassement (il croasse)",
+    "o": [
+      "Le coassement",
+      "Le piaillement",
+      "Le gloussement"
+    ],
+    "e": "Attention à ne pas confondre : le corbeau croasse (avec un r), la grenouille coasse (sans r)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le cri de la grenouille ?",
+    "a": "Le coassement (elle coasse)",
+    "o": [
+      "Le croassement",
+      "Le sifflement",
+      "Le caquètement"
+    ],
+    "e": "Croasser = corbeau ; coasser = grenouille."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelle la femelle du chevreuil ?",
+    "a": "La chevrette",
+    "o": [
+      "La biche",
+      "La chèvre",
+      "La daine"
+    ],
+    "e": "Le mâle du chevreuil s’appelle le brocard (ou simplement le chevreuil)."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelle le cri du tigre, de la panthère ou du guépard ?",
+    "a": "Le feulement (il feule)",
+    "o": [
+      "Le glapissement",
+      "Le rugissement uniquement",
+      "Le grognement"
+    ],
+    "e": "Le tigre rugit aussi, mais le feulement est typique de nombreux félins en colère."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelle le cri du renard ?",
+    "a": "Le glapissement (il glapit ou jappe)",
+    "o": [
+      "Le hurlement",
+      "Le brame",
+      "Le feulement"
+    ],
+    "e": "Le renard émet aussi des aboiements brefs et rauques."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelle le cri de la cigogne lorsqu’elle fait claquer son long bec ?",
+    "a": "Le craquètement (elle craquette)",
+    "o": [
+      "Le caquètement",
+      "Le roucoulement",
+      "Le chuintement"
+    ],
+    "e": "Les cigognes n’ayant presque pas de muscles vocaux dans la syrinx, elles communiquent en claquant du bec."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelle le cri du chameau et du dromadaire ?",
+    "a": "Le blatèrement (il blatère)",
+    "o": [
+      "Le braiment",
+      "Le barrissement",
+      "Le bêlement"
+    ],
+    "e": "Le bélier et le mouton peuvent aussi blatérer dans certains usages anciens, mais le terme s’applique surtout aux camélidés."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelle la femelle du singe ?",
+    "a": "La guenon",
+    "o": [
+      "La singesse",
+      "La macaque",
+      "La babouine"
+    ],
+    "e": "Le terme « guenon » désigne la femelle de n’importe quel singe."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelle la femelle du perroquet ?",
+    "a": "La perruche (ou la femelle perroquet)",
+    "o": [
+      "La perroquette",
+      "La cacatoèse",
+      "La mainate"
+    ],
+    "e": "Dans la langue courante, « perruche » désigne aussi les petits perroquets à longue queue."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère détient le record de la plus longue période de gestation du règne animal (environ 22 mois) ?",
+    "a": "L’éléphant",
+    "o": [
+      "La baleine bleue",
+      "La girafe",
+      "Le rhinocéros blanc"
+    ],
+    "e": "Un éléphanteau pèse déjà près de 100 kg à la naissance."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mammifère possède la gestation la plus courte (seulement 12 à 13 jours) ?",
+    "a": "L’opossum de Virginie (ou le bandicoot)",
+    "o": [
+      "La souris",
+      "Le hamster",
+      "Le lapin"
+    ],
+    "e": "Comme tous les marsupiaux, le petit naît à l’état d’embryon et finit son développement dans la poche."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel animal terrestre possède la langue la plus longue proportionnellement à son corps (jusqu’à 2 fois sa longueur) ?",
+    "a": "Le caméléon",
+    "o": [
+      "Le fourmilier géant",
+      "La girafe",
+      "Le pic vert"
+    ],
+    "e": "Chez certains petits caméléons, la langue projetée dépasse deux fois la taille du corps."
+  },
+  {
+    "d": "moyen",
+    "q": "De quelle couleur est la langue de la girafe (longue d’environ 45 cm) ?",
+    "a": "Bleu-noir (violacée)",
+    "o": [
+      "Rose vif",
+      "Blanche",
+      "Jaune"
+    ],
+    "e": "Cette pigmentation foncée riche en mélanine la protège des coups de soleil lorsqu’elle attrape les feuilles d’acacia."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel animal est capable de dormir avec un seul hémisphère cérébral à la fois (sommeil unihémisphérique) pour continuer à respirer ?",
+    "a": "Le dauphin (et certains oiseaux migrateurs)",
+    "o": [
+      "L’ours brun",
+      "Le lion",
+      "Le paresseux"
+    ],
+    "e": "L’autre moitié du cerveau reste éveillée pour remonter respirer à la surface et surveiller les prédateurs."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien d’estomacs possède une abeille domestique ?",
+    "a": "2 (un estomac digestif et un jabot social pour transporter le nectar)",
+    "o": [
+      "1 seul",
+      "3",
+      "4"
+    ],
+    "e": "Le nectar stocké dans le jabot est ensuite régurgité dans la ruche pour être transformé en miel."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel animal produit le son le plus puissant du règne animal (jusqu’à 230 décibels sous l’eau) ?",
+    "a": "Le cachalot (et la baleine bleue)",
+    "o": [
+      "Le lion d’Afrique",
+      "Le singe hurleur",
+      "L’éléphant d’Afrique"
+    ],
+    "e": "Les clics d’écholocation du cachalot sont les sons biologiques les plus intenses mesurés."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel animal terrestre produit le cri le plus puissant audible jusqu’à 5 km dans la forêt tropicale ?",
+    "a": "Le singe hurleur",
+    "o": [
+      "Le lion",
+      "L’éléphant",
+      "Le gorille"
+    ],
+    "e": "Un os hyoïde élargi dans sa gorge agit comme une caisse de résonance."
+  },
+  {
+    "d": "moyen",
+    "q": "Combien d’heures par jour dort en moyenne un lion adulte ?",
+    "a": "16 à 20 heures",
+    "o": [
+      "4 à 6 heures",
+      "8 à 10 heures",
+      "10 à 12 heures"
+    ],
+    "e": "Les grands félins économisent leur énergie pour les chasses intenses, surtout crépusculaires et nocturnes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel animal possède la meilleure vue diurne connue, capable de repérer un lapin à plus de 3 kilomètres ?",
+    "a": "L’aigle (ex. aigle royal)",
+    "o": [
+      "Le guépard",
+      "Le loup",
+      "Le cheval"
+    ],
+    "e": "L’acuité visuelle de l’aigle est environ 4 à 8 fois supérieure à celle de l’humain."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du petit de la baleine ?",
+    "a": "Le baleineau",
+    "o": [
+      "Le cétacineau",
+      "Le balénon",
+      "Le veau marin"
+    ],
+    "e": "Un baleineau bleu boit plus de 200 litres de lait maternel par jour et prend environ 90 kg par jour."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment s’appelle le petit de la chauve-souris ?",
+    "a": "Le chauve-souriceau (ou simplement le petit)",
+    "o": [
+      "Le chiroptéreau",
+      "Le souriceau",
+      "Le volereau"
+    ],
+    "e": "La mère allaite son unique petit et le transporte parfois accroché à sa fourrure."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment s’appelle le cri du paon ?",
+    "a": "Le braillement (il braille ou criaille)",
+    "o": [
+      "Le gloussement",
+      "Le roucoulement",
+      "Le piaillement"
+    ],
+    "e": "Son cri très puissant (« léon ! léon ! ») s’entend de très loin."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment s’appelle le cri de l’aigle ?",
+    "a": "Le glatissement (il glatit)",
+    "o": [
+      "Le hululement",
+      "Le croassement",
+      "Le piaillement"
+    ],
+    "e": "Le verbe « glatir » s’emploie spécifiquement pour le cri de l’aigle."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment s’appelle la femelle du daim ?",
+    "a": "La daine",
+    "o": [
+      "La biche",
+      "La chevrette",
+      "La hase"
+    ],
+    "e": "Le daim se distingue du cerf par ses bois aplatis en forme de pelle et sa robe souvent tachetée."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel animal possède le plus grand nombre de dents chez les mammifères (jusqu’à 250 dents coniques chez certaines espèces) ?",
+    "a": "Le dauphin (notamment le dauphin à long bec)",
+    "o": [
+      "Le cachalot",
+      "Le requin blanc",
+      "Le crocodile"
+    ],
+    "e": "Le requin et le crocodile ne sont pas des mammifères ; parmi les mammifères terrestres, le tatou géant atteint 100 dents."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mollusque gastéropode possède plusieurs milliers de dents microscopiques sur sa râpe buccale appelée radula ?",
+    "a": "L’escargot (et la limace / la patelle)",
+    "o": [
+      "La moule",
+      "L’huître",
+      "La méduse"
+    ],
+    "e": "Les dents de la patelle (bernique) sont constituées d’un des matériaux biologiques les plus résistants connus."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on un animal dont la température corporelle varie selon celle du milieu extérieur (comme les reptiles et poissons) ?",
+    "a": "Un animal ectotherme (ou poïkilotherme)",
+    "o": [
+      "Un animal endotherme",
+      "Un animal homéotherme",
+      "Un animal néoténique"
+    ],
+    "e": "Les mammifères et les oiseaux sont quant à eux endothermes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel petit vertébré est capable d’ouvrir sa mâchoire à plus de 150 degrés et d’avaler une proie plus large que sa propre tête ?",
+    "a": "Le serpent (ex. python, serpent mangeur d’œufs)",
+    "o": [
+      "Le crocodile",
+      "Le varan",
+      "La grenouille"
+    ],
+    "e": "Les deux moitiés de la mâchoire inférieure du serpent ne sont pas soudées mais reliées par un ligament élastique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel animal marin est capable de survivre à des températures dépassant 80 °C près des cheminées hydrothermales abyssales ?",
+    "a": "Le ver de Pompéi (Alvinella pompejana)",
+    "o": [
+      "Le poisson-clown",
+      "Le corail rouge",
+      "La crevette grise"
+    ],
+    "e": "Des bactéries filamenteuses recouvrent son dos comme une toison isolante."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle le cri du chat lorsqu’il est détendu et content ?",
+    "a": "Le ronronnement",
+    "o": [
+      "Le miaulement",
+      "Le feulement",
+      "Le glapissement"
+    ],
+    "e": "Le ronronnement sert aussi au chat à s’apaiser lorsqu’il est stressé ou blessé."
+  },
+  {
+    "d": "facile",
+    "q": "Comment s’appelle le petit de la vache et du taureau ?",
+    "a": "Le veau",
+    "o": [
+      "L’agneau",
+      "Le poulain",
+      "Le porcelet"
+    ],
+    "e": "Une jeune vache qui n’a pas encore vêlé s’appelle une génisse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel animal est le plus lent des mammifères terrestres (vitesse moyenne de 0,25 km/h au sol) ?",
+    "a": "Le paresseux à trois doigts",
+    "o": [
+      "La tortue géante",
+      "Le koala",
+      "L’escargot"
+    ],
+    "e": "Le paresseux est en revanche un nageur étonnamment rapide (3 fois plus vite dans l’eau que sur terre)."
+  }
+]
