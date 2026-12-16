@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la France ?",
+    "a": "Paris",
+    "o": [
+      "Lyon",
+      "Marseille",
+      "Bordeaux"
+    ],
+    "e": "Paris est située au cœur du bassin parisien, traversée par la Seine."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de l’Espagne ?",
+    "a": "Madrid",
+    "o": [
+      "Barcelone",
+      "Séville",
+      "Valence"
+    ],
+    "e": "Madrid est située au centre de la péninsule Ibérique, sur le plateau de la Meseta."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de l’Italie ?",
+    "a": "Rome",
+    "o": [
+      "Milan",
+      "Naples",
+      "Florence"
+    ],
+    "e": "Rome se trouve dans le Latium, traversée par le Tibre."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de l’Allemagne ?",
+    "a": "Berlin",
+    "o": [
+      "Munich",
+      "Hambourg",
+      "Francfort"
+    ],
+    "e": "Berlin est devenue la capitale de l’Allemagne réunifiée en 1990."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale du Royaume-Uni ?",
+    "a": "Londres",
+    "o": [
+      "Manchester",
+      "Édimbourg",
+      "Birmingham"
+    ],
+    "e": "Londres est traversée par la Tamise."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale du Portugal ?",
+    "a": "Lisbonne",
+    "o": [
+      "Porto",
+      "Faro",
+      "Coimbra"
+    ],
+    "e": "Lisbonne est située près de l’embouchure du Tage sur l’océan Atlantique."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la Belgique ?",
+    "a": "Bruxelles",
+    "o": [
+      "Anvers",
+      "Gand",
+      "Liège"
+    ],
+    "e": "Bruxelles est aussi l’un des principaux sièges des institutions européennes."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale des Pays-Bas ?",
+    "a": "Amsterdam (capitale constitutionnelle)",
+    "o": [
+      "Rotterdam",
+      "La Haye",
+      "Utrecht"
+    ],
+    "e": "La Haye est le siège du gouvernement et du Parlement néerlandais."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la Grèce ?",
+    "a": "Athènes",
+    "o": [
+      "Thessalonique",
+      "Sparte",
+      "Patras"
+    ],
+    "e": "Berceau de la civilisation grecque antique, dominée par l’Acropole."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale des États-Unis ?",
+    "a": "Washington, D.C.",
+    "o": [
+      "New York",
+      "Los Angeles",
+      "Chicago"
+    ],
+    "e": "Le District de Columbia est distinct de l’État de Washington."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale du Canada ?",
+    "a": "Ottawa",
+    "o": [
+      "Toronto",
+      "Montréal",
+      "Vancouver"
+    ],
+    "e": "Ottawa se situe en Ontario, à la frontière du Québec."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale du Japon ?",
+    "a": "Tokyo",
+    "o": [
+      "Kyoto",
+      "Osaka",
+      "Hiroshima"
+    ],
+    "e": "Située sur l’île de Honshu, c’est l’une des plus grandes aires urbaines au monde."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la Chine ?",
+    "a": "Pékin (Beijing)",
+    "o": [
+      "Shanghai",
+      "Hong Kong",
+      "Canton"
+    ],
+    "e": "Pékin abrite notamment la Cité interdite et la place Tian’anmen."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale du Brésil ?",
+    "a": "Brasilia",
+    "o": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "e": "Inaugurée en 1960 et dessinée par Lúcio Costa et Oscar Niemeyer."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de l’Argentine ?",
+    "a": "Buenos Aires",
+    "o": [
+      "Córdoba",
+      "Rosario",
+      "Mendoza"
+    ],
+    "e": "Située sur les rives du Río de la Plata."
+  },
+  {
+    "d": "facile",
+    "q": "Combien existe-t-il de continents traditionnellement reconnus dans le modèle à 7 continents ?",
+    "a": "7 continents",
+    "o": [
+      "5 continents",
+      "6 continents",
+      "8 continents"
+    ],
+    "e": "Afrique, Amérique du Nord, Amérique du Sud, Antarctique, Asie, Europe et Océanie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le plus grand continent du monde par sa superficie et sa population ?",
+    "a": "L’Asie",
+    "o": [
+      "L’Afrique",
+      "L’Amérique du Nord",
+      "L’Europe"
+    ],
+    "e": "L’Asie couvre environ 30 % des terres émergées."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le plus petit continent du monde par sa superficie ?",
+    "a": "L’Océanie (Australie)",
+    "o": [
+      "L’Europe",
+      "L’Antarctique",
+      "L’Amérique du Sud"
+    ],
+    "e": "L’Australie forme la masse continentale principale de l’Océanie."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quel pays se trouve le Machu Picchu, célèbre cité inca perchée dans les montagnes ?",
+    "a": "Le Pérou",
+    "o": [
+      "La Bolivie",
+      "Le Chili",
+      "La Colombie"
+    ],
+    "e": "Perché à plus de 2 400 mètres d’altitude dans la vallée sacrée."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pays occupe à lui seul un continent entier ?",
+    "a": "L’Australie",
+    "o": [
+      "La Nouvelle-Zélande",
+      "Le Japon",
+      "L’Islande"
+    ],
+    "e": "L’Australie est à la fois un pays et la masse continentale de l’Océanie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Corée du Sud ?",
+    "a": "Séoul",
+    "o": [
+      "Busan",
+      "Incheon",
+      "Daegu"
+    ],
+    "e": "Séoul est traversée par le fleuve Han."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Égypte ?",
+    "a": "Le Caire",
+    "o": [
+      "Alexandrie",
+      "Louxor",
+      "Gizeh"
+    ],
+    "e": "Située dans le delta du Nil, c’est la plus grande ville du monde arabe et d’Afrique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale du Maroc ?",
+    "a": "Rabat",
+    "o": [
+      "Casablanca",
+      "Marrakech",
+      "Fès"
+    ],
+    "e": "Casablanca est la plus grande ville économique du pays, mais Rabat est la capitale officielle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Turquie ?",
+    "a": "Ankara",
+    "o": [
+      "Istanbul",
+      "Izmir",
+      "Antalya"
+    ],
+    "e": "Istanbul est la plus grande ville, mais Ankara est la capitale depuis 1923."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Suisse ?",
+    "a": "Berne",
+    "o": [
+      "Zurich",
+      "Genève",
+      "Bâle"
+    ],
+    "e": "Berne est la « ville fédérale » de la Suisse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Autriche ?",
+    "a": "Vienne",
+    "o": [
+      "Salzbourg",
+      "Graz",
+      "Innsbruck"
+    ],
+    "e": "Traversée par le Danube, Vienne fut la capitale de l’Empire d’Autriche-Hongrie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Pologne ?",
+    "a": "Varsovie",
+    "o": [
+      "Cracovie",
+      "Gdańsk",
+      "Wrocław"
+    ],
+    "e": "Située sur la Vistule."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Suède ?",
+    "a": "Stockholm",
+    "o": [
+      "Göteborg",
+      "Malmö",
+      "Uppsala"
+    ],
+    "e": "Construite sur quatorze îles reliées par plus de cinquante ponts."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Norvège ?",
+    "a": "Oslo",
+    "o": [
+      "Bergen",
+      "Trondheim",
+      "Stavanger"
+    ],
+    "e": "Située au fond de l’Oslofjord."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Finlande ?",
+    "a": "Helsinki",
+    "o": [
+      "Turku",
+      "Tampere",
+      "Espoo"
+    ],
+    "e": "Baignée par le golfe de Finlande en mer Baltique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Irlande ?",
+    "a": "Dublin",
+    "o": [
+      "Cork",
+      "Galway",
+      "Belfast"
+    ],
+    "e": "Belfast est la capitale de l’Irlande du Nord (Royaume-Uni)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays d’Amérique du Sud a pour langue officielle le portugais ?",
+    "a": "Le Brésil",
+    "o": [
+      "L’Argentine",
+      "Le Chili",
+      "La Colombie"
+    ],
+    "e": "Le Brésil est le seul pays lusophone des Amériques."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays d’Amérique du Sud s’étire sur plus de 4 200 km du nord au sud entre la cordillère des Andes et l’océan Pacifique ?",
+    "a": "Le Chili",
+    "o": [
+      "Le Pérou",
+      "L’Équateur",
+      "L’Uruguay"
+    ],
+    "e": "Sa largeur moyenne est d’environ 180 km."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays d’Afrique est surnommé la « nation arc-en-ciel » ?",
+    "a": "L’Afrique du Sud",
+    "o": [
+      "Le Kenya",
+      "Le Ghana",
+      "La Tanzanie"
+    ],
+    "e": "Expression popularisée par Desmond Tutu et Nelson Mandela après la fin de l’apartheid."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel archipel d’Asie compte plus de 17 000 îles et est le pays musulman le plus peuplé au monde ?",
+    "a": "L’Indonésie",
+    "o": [
+      "Les Philippines",
+      "La Malaisie",
+      "Le Brunei"
+    ],
+    "e": "Jakarta et la future capitale Nusantara se situent en Indonésie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays d’Asie centrale est le plus vaste pays enclavé du monde (sans accès direct à la mer) ?",
+    "a": "Le Kazakhstan",
+    "o": [
+      "L’Ouzbékistan",
+      "La Mongolie",
+      "Le Turkménistan"
+    ],
+    "e": "Sa capitale est Astana."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays est entièrement entouré par l’Afrique du Sud (en plus du Lesotho) ?",
+    "a": "Aucun autre État indépendant (seul le Lesotho est totalement enclavé dans l’Afrique du Sud)",
+    "o": [
+      "L’Eswatini",
+      "La Namibie",
+      "Le Botswana"
+    ],
+    "e": "L’Eswatini (ancien Swaziland) est bordé à la fois par l’Afrique du Sud et le Mozambique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale du Sri Lanka sur le plan administratif et législatif ?",
+    "a": "Sri Jayawardenapura Kotte",
+    "o": [
+      "Colombo",
+      "Kandy",
+      "Galle"
+    ],
+    "e": "Colombo reste la capitale commerciale et judiciaire principale."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel petit État d’Europe est l’un des plus anciens États souverains du monde (fondé selon la tradition au IVe siècle par saint Marin) ?",
+    "a": "Saint-Marin",
+    "o": [
+      "Andorre",
+      "Monaco",
+      "Le Liechtenstein"
+    ],
+    "e": "Enclavé dans le centre-nord de l’Italie, près de Rimini."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle principauté des Pyrénées située entre la France et l’Espagne a deux coprinces (le président français et l’évêque d’Urgell) ?",
+    "a": "Andorre",
+    "o": [
+      "Monaco",
+      "Saint-Marin",
+      "Gibraltar"
+    ],
+    "e": "Sa capitale est Andorre-la-Vieille."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays d’Amérique du Sud possède deux capitales officielles : La Paz (siège du gouvernement) et Sucre (capitale constitutionnelle) ?",
+    "a": "La Bolivie",
+    "o": [
+      "Le Paraguay",
+      "L’Équateur",
+      "Le Suriname"
+    ],
+    "e": "La Paz est la capitale administrative la plus haute du monde (environ 3 640 m)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays d’Afrique de l’Ouest possède pour capitale officielle Yamoussoukro, tandis qu’Abidjan reste le poumon économique ?",
+    "a": "La Côte d’Ivoire",
+    "o": [
+      "Le Bénin",
+      "Le Togo",
+      "Le Sénégal"
+    ],
+    "e": "Yamoussoukro est devenue la capitale officielle en 1983."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays d’Océanie est composé de deux îles principales (île du Nord et île du Sud) et de nombreuses îles secondaires ?",
+    "a": "La Nouvelle-Zélande",
+    "o": [
+      "La Papouasie-Nouvelle-Guinée",
+      "Fidji",
+      "Les Samoa"
+    ],
+    "e": "En maori, la Nouvelle-Zélande est appelée Aotearoa."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays d’Europe compte le plus grand nombre d’îles (plus de 180 000 à 250 000 îles selon les critères) ?",
+    "a": "La Suède (ou la Finlande / la Norvège selon le comptage)",
+    "o": [
+      "L’Italie",
+      "La Grèce",
+      "Le Royaume-Uni"
+    ],
+    "e": "Les pays nordiques possèdent des archipels côtiers et lacustres immenses."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le seul pays d’Amérique du Sud qui n’ait ni frontière avec le Brésil ni avec le Chili ?",
+    "a": "L’Équateur",
+    "o": [
+      "L’Uruguay",
+      "Le Suriname",
+      "La Guyane"
+    ],
+    "e": "L’Équateur est bordé par la Colombie, le Pérou et l’océan Pacifique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays d’Afrique du Nord est le plus vaste du continent africain par sa superficie ?",
+    "a": "L’Algérie",
+    "o": [
+      "La République démocratique du Congo",
+      "Le Soudan",
+      "La Libye"
+    ],
+    "e": "L’Algérie couvre environ 2,38 millions de km²."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel pays d’Afrique est le plus peuplé du continent ?",
+    "a": "Le Nigeria",
+    "o": [
+      "L’Éthiopie",
+      "L’Égypte",
+      "La République démocratique du Congo"
+    ],
+    "e": "Sa capitale est Abuja et sa plus grande ville est Lagos."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pays d’Europe du Nord est formé d’une péninsule et de centaines d’îles dont l’île de Seeland où se trouve Copenhague ?",
+    "a": "Le Danemark",
+    "o": [
+      "La Suède",
+      "La Norvège",
+      "L’Islande"
+    ],
+    "e": "Le Groenland et les îles Féroé font partie du royaume du Danemark."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pays d’Europe occidentale est surnommé l’« Hexagone » en raison de sa forme géométrique approximative ?",
+    "a": "La France",
+    "o": [
+      "L’Espagne",
+      "L’Allemagne",
+      "L’Italie"
+    ],
+    "e": "Ce surnom est souvent utilisé pour désigner la France métropolitaine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Hongrie, formée de deux rives autrefois distinctes reliées par le Danube ?",
+    "a": "Budapest",
+    "o": [
+      "Prague",
+      "Bratislava",
+      "Bucarest"
+    ],
+    "e": "Née de l’union de Buda et Pest en 1873."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la République tchèque ?",
+    "a": "Prague",
+    "o": [
+      "Brno",
+      "Ostrava",
+      "Pilsen"
+    ],
+    "e": "Traversée par la Vltava, souvent surnommée la « ville aux cent clochers »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Roumanie ?",
+    "a": "Bucarest",
+    "o": [
+      "Cluj-Napoca",
+      "Timișoara",
+      "Constanța"
+    ],
+    "e": "Située dans le sud-est du pays, en Valachie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Ukraine ?",
+    "a": "Kiev (Kyiv)",
+    "o": [
+      "Kharkiv",
+      "Odessa",
+      "Lviv"
+    ],
+    "e": "Traversée par le fleuve Dniepr."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel pays est le plus petit d’Amérique du Sud par sa superficie ?",
+    "a": "Le Suriname",
+    "o": [
+      "L’Uruguay",
+      "L’Équateur",
+      "La Guyane"
+    ],
+    "e": "Le Suriname a pour capitale Paramaribo."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quel pays se trouve la ville de Rio de Janeiro et son célèbre pain de sucre ?",
+    "a": "Le Brésil",
+    "o": [
+      "L’Argentine",
+      "Le Portugal",
+      "La Colombie"
+    ],
+    "e": "Rio de Janeiro a été la capitale du Brésil jusqu’en 1960."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le plus long fleuve d’Afrique ?",
+    "a": "Le Nil",
+    "o": [
+      "Le Congo",
+      "Le Niger",
+      "Le Zambèze"
+    ],
+    "e": "Le Nil s’écoule du sud vers le nord et se jette dans la mer Méditerranée."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le plus long fleuve de France ?",
+    "a": "La Loire",
+    "o": [
+      "Le Rhône",
+      "La Seine",
+      "La Garonne"
+    ],
+    "e": "La Loire mesure un peu plus de 1 000 km de sa source au mont Gerbier-de-Jonc jusqu’à l’Atlantique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fleuve français traverse Paris ?",
+    "a": "La Seine",
+    "o": [
+      "La Loire",
+      "Le Rhône",
+      "La Marne"
+    ],
+    "e": "La Marne rejoint la Seine à Charenton-le-Pont, aux portes de Paris."
+  },
+  {
+    "d": "facile",
+    "q": "Quel océan est le plus vaste et le plus profond de la planète ?",
+    "a": "L’océan Pacifique",
+    "o": [
+      "L’océan Atlantique",
+      "L’océan Indien",
+      "L’océan Arctique"
+    ],
+    "e": "Il couvre environ un tiers de la surface terrestre."
+  },
+  {
+    "d": "facile",
+    "q": "Quel océan borde les côtes ouest de la France et de l’Afrique ?",
+    "a": "L’océan Atlantique",
+    "o": [
+      "L’océan Indien",
+      "L’océan Pacifique",
+      "L’océan Austral"
+    ],
+    "e": "Il sépare notamment l’Europe et l’Afrique des Amériques."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle chaîne de montagnes sépare naturellement la France de l’Espagne ?",
+    "a": "Les Pyrénées",
+    "o": [
+      "Les Alpes",
+      "Le Massif central",
+      "Le Jura"
+    ],
+    "e": "Elles s’étendent de l’océan Atlantique à la mer Méditerranée."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le point culminant de l’Europe occidentale et des Alpes (environ 4 800 m) ?",
+    "a": "Le mont Blanc",
+    "o": [
+      "Le Cervin",
+      "Le mont Rose",
+      "La Jungfrau"
+    ],
+    "e": "Situé entre la Haute-Savoie (France) et la Vallée d’Aoste (Italie)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle mer intérieure entoure l’Italie, la Grèce et l’Espagne ?",
+    "a": "La mer Méditerranée",
+    "o": [
+      "La mer Noire",
+      "La mer Rouge",
+      "La mer Caspienne"
+    ],
+    "e": "Reliée à l’Atlantique par le détroit de Gibraltar."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fleuve d’Europe centrale et de l’Est est le deuxième plus long fleuve d’Europe après la Volga ?",
+    "a": "Le Danube",
+    "o": [
+      "Le Rhin",
+      "La Vistule",
+      "L’Elbe"
+    ],
+    "e": "Il se jette dans la mer Noire."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le plus long fleuve d’Europe ?",
+    "a": "La Volga",
+    "o": [
+      "Le Danube",
+      "L’Oural",
+      "Le Dniepr"
+    ],
+    "e": "Elle coule en Russie et se jette dans la mer Caspienne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus long fleuve de Chine et d’Asie (troisième plus long fleuve du monde) ?",
+    "a": "Le Yangtsé (Fleuve Bleu)",
+    "o": [
+      "Le fleuve Jaune (Huang He)",
+      "Le Mékong",
+      "Le Gange"
+    ],
+    "e": "Il mesure environ 6 300 km et traverse notamment Wuhan et Shanghai."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fleuve sacré d’Inde traverse Bénarès (Varanasi) et se jette dans le golfe du Bengale ?",
+    "a": "Le Gange",
+    "o": [
+      "L’Indus",
+      "Le Brahmapoutre",
+      "La Godavari"
+    ],
+    "e": "Il forme avec le Brahmapoutre un vaste delta."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus long fleuve d’Amérique du Nord (avec son affluent le Missouri) ?",
+    "a": "Le Mississippi",
+    "o": [
+      "Le Saint-Laurent",
+      "Le Colorado",
+      "Le Río Grande"
+    ],
+    "e": "Il se jette dans le golfe du Mexique près de La Nouvelle-Orléans."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle rivière célèbre d’Amérique du Nord a creusé le Grand Canyon en Arizona ?",
+    "a": "Le fleuve Colorado",
+    "o": [
+      "Le Columbia",
+      "Le Snake",
+      "Le Hudson"
+    ],
+    "e": "Un canyon spectaculaire long de plus de 400 km."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chaîne de montagnes longe la côte ouest de l’Amérique du Sud sur plus de 7 000 km ?",
+    "a": "La cordillère des Andes",
+    "o": [
+      "Les montagnes Rocheuses",
+      "Les Appalaches",
+      "La Sierra Madre"
+    ],
+    "e": "Elle s’étend du Venezuela jusqu’à la Terre de Feu."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle grande chaîne de montagnes d’Amérique du Nord s’étend du Canada jusqu’au Nouveau-Mexique ?",
+    "a": "Les montagnes Rocheuses",
+    "o": [
+      "Les Appalaches",
+      "La chaîne Côtière",
+      "La cordillère des Andes"
+    ],
+    "e": "Les Appalaches sont plus anciennes et plus basses, dans l’est de l’Amérique du Nord."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand lac d’eau douce du monde en superficie (situé entre le Canada et les États-Unis) ?",
+    "a": "Le lac Supérieur",
+    "o": [
+      "Le lac Victoria",
+      "Le lac Baïkal",
+      "Le lac Tanganyika"
+    ],
+    "e": "C’est le plus vaste des cinq Grands Lacs d’Amérique du Nord."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel lac de Sibérie (Russie) est le lac le plus profond du monde (plus de 1 600 m) et contient environ 20 % de l’eau douce liquide de surface ?",
+    "a": "Le lac Baïkal",
+    "o": [
+      "Le lac Ladoga",
+      "Le lac Balkhach",
+      "Le lac Titicaca"
+    ],
+    "e": "Il abrite une biodiversité endémique remarquable, dont le phoque du Baïkal."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel lac d’altitude (environ 3 812 m) se situe à la frontière entre le Pérou et la Bolivie dans les Andes ?",
+    "a": "Le lac Titicaca",
+    "o": [
+      "Le lac Poopó",
+      "Le lac Maracaibo",
+      "Le lac Nicaragua"
+    ],
+    "e": "C’est le plus grand lac navigable d’Amérique du Sud à haute altitude."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle mer située entre l’Égypte et la péninsule Arabique est reliée au canal de Suez ?",
+    "a": "La mer Rouge",
+    "o": [
+      "La mer Noire",
+      "La mer Caspienne",
+      "Le golfe Persique"
+    ],
+    "e": "Célèbre pour ses récifs coralliens et sa salinité élevée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle étendue d’eau salée bordée par la Russie, l’Iran, le Kazakhstan, l’Azerbaïdjan et le Turkménistan est en réalité un lac endoréique géant ?",
+    "a": "La mer Caspienne",
+    "o": [
+      "La mer Noire",
+      "La mer d’Aral",
+      "La mer de Marmara"
+    ],
+    "e": "C’est la plus grande masse d’eau continentale fermée au monde."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel détroit relie la mer Noire à la mer de Marmara au cœur d’Istanbul ?",
+    "a": "Le détroit du Bosphore",
+    "o": [
+      "Le détroit des Dardanelles",
+      "Le détroit d’Ormuz",
+      "Le détroit de Béring"
+    ],
+    "e": "Le Bosphore sépare traditionnellement la rive européenne de la rive asiatique d’Istanbul."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel détroit sépare la Russie de l’Alaska (États-Unis) entre l’océan Arctique et l’océan Pacifique ?",
+    "a": "Le détroit de Béring",
+    "o": [
+      "Le détroit de Davis",
+      "Le détroit de Malacca",
+      "Le détroit de Magellan"
+    ],
+    "e": "Il ne mesure qu’environ 82 km de large entre le cap Dejnev et le cap Prince-de-Galles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel détroit majeur entre la péninsule Malaise et Sumatra est l’un des passages maritimes les plus fréquentés au monde ?",
+    "a": "Le détroit de Malacca",
+    "o": [
+      "Le détroit de la Sonde",
+      "Le détroit de Formose",
+      "Le détroit de Bass"
+    ],
+    "e": "Il relie l’océan Indien à la mer de Chine méridionale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel désert froid d’Asie centrale s’étend sur le sud de la Mongolie et le nord de la Chine ?",
+    "a": "Le désert de Gobi",
+    "o": [
+      "Le désert du Taklamakan",
+      "Le désert du Thar",
+      "Le Rub al-Khali"
+    ],
+    "e": "Contrairement aux clichés, le désert de Gobi comporte beaucoup de graviers et de roches en plus des dunes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel désert côtier d’Amérique du Sud, situé au Chili et au Pérou, est réputé comme l’un des déserts non polaires les plus arides du monde ?",
+    "a": "Le désert d’Atacama",
+    "o": [
+      "Le désert de Patagonie",
+      "Le désert d’Sechura",
+      "Le gran Chaco"
+    ],
+    "e": "Certaines stations météorologiques y ont enregistré des décennies sans pluie notable."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fleuve d’Europe occidentale prend sa source en Suisse, traverse l’Allemagne et se jette aux Pays-Bas dans la mer du Nord ?",
+    "a": "Le Rhin",
+    "o": [
+      "Le Rhône",
+      "L’Elbe",
+      "Le Danube"
+    ],
+    "e": "Il forme une partie de la frontière franco-allemande en Alsace."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fleuve français prend sa source en Suisse près du glacier du Rhône, traverse le lac Léman puis Lyon et se jette en Méditerranée ?",
+    "a": "Le Rhône",
+    "o": [
+      "La Loire",
+      "La Garonne",
+      "La Meuse"
+    ],
+    "e": "Il forme un delta en Camargue avant d’atteindre la mer Méditerranée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fleuve du Sud-Ouest de la France naît dans les Pyrénées espagnoles (val d’Aran), traverse Toulouse et Bordeaux et forme la Gironde avec la Dordogne ?",
+    "a": "La Garonne",
+    "o": [
+      "La Loire",
+      "Le Tarn",
+      "L’Adour"
+    ],
+    "e": "L’estuaire de la Gironde est le plus vaste estuaire d’Europe occidentale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel volcan japonais au cône symétrique enneigé culmine à 3 776 mètres et est un symbole national du Japon ?",
+    "a": "Le mont Fuji (Fujisan)",
+    "o": [
+      "Le mont Aso",
+      "Le mont Ontake",
+      "Le mont Hokkaido"
+    ],
+    "e": "Situé à une centaine de kilomètres au sud-ouest de Tokyo."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le point le plus bas à la surface des terres émergées (environ -430 m sous le niveau de la mer) ?",
+    "a": "La mer Morte",
+    "o": [
+      "La vallée de la Mort",
+      "Le lac Assal",
+      "La dépression de Tourfan"
+    ],
+    "e": "Sa très forte salinité permet d’y flotter sans effort."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel lac de la corne de l’Afrique (à Djibouti) est le point le plus bas d’Afrique (environ -155 m) et l’un des plans d’eau les plus salés au monde ?",
+    "a": "Le lac Assal",
+    "o": [
+      "Le lac Turkana",
+      "Le lac Natron",
+      "Le lac Kivu"
+    ],
+    "e": "Situé dans le rift africain."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le plus grand lac d’Afrique en superficie (partagé entre l’Ouganda, le Kenya et la Tanzanie) ?",
+    "a": "Le lac Victoria",
+    "o": [
+      "Le lac Tanganyika",
+      "Le lac Malawi",
+      "Le lac Albert"
+    ],
+    "e": "C’est le plus grand lac tropical du monde."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fleuve d’Afrique centrale et occidentale décrit une immense courbe en forme d’arc de cercle à travers l’Afrique de l’Ouest avant de se jeter dans le golfe de Guinée ?",
+    "a": "Le Niger",
+    "o": [
+      "Le Nil",
+      "Le Congo",
+      "Le Sénégal"
+    ],
+    "e": "Il forme un delta intérieur au Mali."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fleuve d’Afrique centrale possède le deuxième bassin versant au monde après l’Amazone et traverse Kinshasa et Brazzaville ?",
+    "a": "Le fleuve Congo",
+    "o": [
+      "Le Zambèze",
+      "Le Limpopo",
+      "L’Ogooué"
+    ],
+    "e": "Il coupe deux fois l’équateur et est le plus profond des grands fleuves du monde (plus de 200 m)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel détroit relie le golfe Persique au golfe d’Oman et constitue un passage clé pour le transport mondial de pétrole ?",
+    "a": "Le détroit d’Ormuz",
+    "o": [
+      "Le détroit de Bab-el-Mandeb",
+      "Le détroit de Gibraltar",
+      "Le détroit de Palk"
+    ],
+    "e": "Situé entre l’Iran et Oman/Émirats arabes unis."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel détroit sépare la mer Rouge du golfe d’Aden entre l’Afrique de l’Est (Djibouti, Érythrée) et le Yémen ?",
+    "a": "Le détroit de Bab-el-Mandeb",
+    "o": [
+      "Le détroit d’Ormuz",
+      "Le détroit de Messine",
+      "Le détroit d’Otrante"
+    ],
+    "e": "Son nom signifie « porte des lamentations » en arabe."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle chaîne de montagnes sépare traditionnellement l’Europe de l’Asie en Russie ?",
+    "a": "Les monts Oural",
+    "o": [
+      "Les monts Altaï",
+      "Les Carpates",
+      "Les monts Zagros"
+    ],
+    "e": "Elle s’étend de l’océan Arctique jusqu’au nord du Kazakhstan."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel haut plateau d’Asie est surnommé le « toit du monde » en raison de son altitude moyenne élevée (plus de 4 500 m) ?",
+    "a": "Le plateau tibétain",
+    "o": [
+      "Le plateau du Deccan",
+      "L’Anatolie",
+      "Le plateau de Lorraine"
+    ],
+    "e": "Bordé au sud par l’Himalaya."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel volcan d’Indonésie a provoqué en 1883 l’une des éruptions les plus bruyantes et meurtrières de l’Histoire moderne ?",
+    "a": "Le Krakatoa",
+    "o": [
+      "Le Tambora",
+      "Le Pinatubo",
+      "Le Merapi"
+    ],
+    "e": "Situé dans le détroit de la Sonde entre Java et Sumatra."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle île de la Méditerranée est située au sud de la botte italienne, face à la Calabre ?",
+    "a": "La Sicile",
+    "o": [
+      "La Sardaigne",
+      "La Corse",
+      "Crète"
+    ],
+    "e": "Abritant l’Etna et Palerme, c’est la plus grande île de la Méditerranée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle île française de la Méditerranée est surnommée l’« île de Beauté » ?",
+    "a": "La Corse",
+    "o": [
+      "Porquerolles",
+      "L’île d’Oléron",
+      "Belle-Île-en-Mer"
+    ],
+    "e": "Divisée en deux départements : la Haute-Corse et la Corse-du-Sud."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle île de l’océan Atlantique Nord est célèbre pour ses volcans, ses geysers et ses sources chaudes ?",
+    "a": "L’Islande",
+    "o": [
+      "L’Irlande",
+      "Madagascar",
+      "Malte"
+    ],
+    "e": "Sa capitale est Reykjavik."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle grande île de l’océan Indien se trouve au sud-est de l’Afrique, face au Mozambique ?",
+    "a": "Madagascar",
+    "o": [
+      "Maurice",
+      "La Réunion",
+      "Sri Lanka"
+    ],
+    "e": "Sa capitale est Antananarivo."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel désert couvre une grande partie du sud-ouest des États-Unis et du nord du Mexique (avec les célèbres saguaros) ?",
+    "a": "Le désert de Sonora (ou des Mojaves)",
+    "o": [
+      "Le désert d’Atacama",
+      "Le désert du Kalahari",
+      "Le désert de Gibson"
+    ],
+    "e": "Réputé pour sa biodiversité désertique et ses grands cactus."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel désert d’Afrique australe s’étend sur le Botswana, la Namibie et l’Afrique du Sud ?",
+    "a": "Le désert du Kalahari",
+    "o": [
+      "Le Sahara",
+      "Le désert libyque",
+      "Le Danakil"
+    ],
+    "e": "C’est un vaste bassin sableux semi-aride."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle ligne imaginaire entoure la Terre à égale distance des pôles Nord et Sud ?",
+    "a": "L’équateur",
+    "o": [
+      "Le méridien de Greenwich",
+      "Le tropique du Cancer",
+      "Le cercle polaire"
+    ],
+    "e": "La latitude à l’équateur est de 0°."
+  },
+  {
+    "d": "facile",
+    "q": "Quel méridien de référence (0° de longitude) passe notamment par un observatoire près de Londres ?",
+    "a": "Le méridien de Greenwich",
+    "o": [
+      "Le méridien de Paris",
+      "Le méridien de Rome",
+      "L’équateur"
+    ],
+    "e": "Il sert de base pour la longitude et les fuseaux horaires internationaux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quels sont les deux tropiques principaux qui encadrent la zone intertropicale de part et d’autre de l’équateur ?",
+    "a": "Le tropique du Cancer (au nord) et le tropique du Capricorne (au sud)",
+    "o": [
+      "Le tropique du Bélier et du Lion",
+      "Le tropique d’été et d’hiver",
+      "Le cercle arctique et antarctique"
+    ],
+    "e": "Ils correspondent aux latitudes où le Soleil atteint le zénith au solstice d’été ou d’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel océan entoure le continent de l’Antarctique ?",
+    "a": "L’océan Austral (océan Glacial Antarctique)",
+    "o": [
+      "L’océan Arctique",
+      "L’océan Indien",
+      "L’océan Atlantique"
+    ],
+    "e": "Il est défini par les eaux entourant l’Antarctique au sud du 60e parallèle sud."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel courant marin chaud de l’Atlantique Nord contribue à adoucir le climat de l’Europe occidentale ?",
+    "a": "Le Gulf Stream (dérive nord-atlantique)",
+    "o": [
+      "Le courant de Humboldt",
+      "Le courant du Benguela",
+      "Le courant d’Oyashio"
+    ],
+    "e": "Il transporte des eaux chaudes depuis le golfe du Mexique vers l’Atlantique Nord."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel courant marin froid remonte le long des côtes pacifiques du Pérou et du Chili ?",
+    "a": "Le courant de Humboldt (courant du Pérou)",
+    "o": [
+      "Le Gulf Stream",
+      "Le courant des Aiguilles",
+      "Le courant de Floride"
+    ],
+    "e": "Il favorise la richesse halieutique de ces eaux et l’aridité côtière."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle mer borde le nord de la Russie, la Scandinavie, la Pologne et les États baltes ?",
+    "a": "La mer Baltique",
+    "o": [
+      "La mer Blanche",
+      "La mer de Barents",
+      "La mer Noire"
+    ],
+    "e": "Reliée à la mer du Nord par les détroits danois."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle mer bordée notamment par l’Ukraine, la Roumanie, la Bulgarie, la Turquie et la Géorgie est reliée à la Méditerranée ?",
+    "a": "La mer Noire",
+    "o": [
+      "La mer Caspienne",
+      "La mer Rouge",
+      "La mer d’Azov"
+    ],
+    "e": "Elle communique avec la mer de Marmara puis la Méditerranée."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quel océan se situe l’archipel d’Hawaï ?",
+    "a": "L’océan Pacifique",
+    "o": [
+      "L’océan Atlantique",
+      "L’océan Indien",
+      "L’océan Arctique"
+    ],
+    "e": "Hawaï est un État des États-Unis formé d’îles volcaniques."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quel océan se trouvent l’île de La Réunion et l’île Maurice ?",
+    "a": "L’océan Indien",
+    "o": [
+      "L’océan Atlantique",
+      "L’océan Pacifique",
+      "La mer Méditerranée"
+    ],
+    "e": "Ce sont des îles volcaniques situées à l’est de Madagascar."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel archipel situé dans l’océan Pacifique à l’ouest de l’Équateur est célèbre pour sa faune unique et ses tortues géantes ?",
+    "a": "Les îles Galápagos",
+    "o": [
+      "Les Açores",
+      "Les îles Fidji",
+      "Les Maldives"
+    ],
+    "e": "Appartenant à l’Équateur, l’archipel est classé au patrimoine mondial de l’UNESCO."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel archipel portugais de l’océan Atlantique est situé au large du Portugal continental ?",
+    "a": "Les Açores (et Madère)",
+    "o": [
+      "Les îles Baléares",
+      "Les îles Canaries",
+      "Les îles Lofoten"
+    ],
+    "e": "Les îles Canaries appartiennent quant à elles à l’Espagne."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel archipel espagnol de la Méditerranée comprend Majorque, Minorque, Ibiza et Formentera ?",
+    "a": "Les îles Baléares",
+    "o": [
+      "Les îles Canaries",
+      "Les Cyclades",
+      "Les îles Éoliennes"
+    ],
+    "e": "Palma est la principale ville de Majorque."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel archipel grec de la mer Égée comprend notamment Santorin et Mykonos ?",
+    "a": "Les Cyclades",
+    "o": [
+      "Les îles Ioniennes",
+      "Le Dodécanèse",
+      "Les Sporades"
+    ],
+    "e": "Santorin est connue pour sa caldeira volcanique et ses villages blancs."
+  },
+  {
+    "d": "facile",
+    "q": "Combien la France métropolitaine compte-t-elle de régions administratives depuis la réforme territoriale de 2016 ?",
+    "a": "13 régions",
+    "o": [
+      "12 régions",
+      "18 régions",
+      "22 régions"
+    ],
+    "e": "Auxquelles s’ajoutent 5 régions/départements d’outre-mer (DROM)."
+  },
+  {
+    "d": "facile",
+    "q": "Combien la France compte-t-elle de départements au total (métropole et outre-mer) ?",
+    "a": "101 départements",
+    "o": [
+      "95 départements",
+      "96 départements",
+      "105 départements"
+    ],
+    "e": "96 en France métropolitaine et 5 départements d’outre-mer (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département de Paris ?",
+    "a": "75",
+    "o": [
+      "92",
+      "93",
+      "94"
+    ],
+    "e": "Paris est le département 75."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département des Bouches-du-Rhône (Marseille) ?",
+    "a": "13",
+    "o": [
+      "06",
+      "34",
+      "83"
+    ],
+    "e": "Le département 13 correspond aux Bouches-du-Rhône."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département du Rhône (Lyon) ?",
+    "a": "69",
+    "o": [
+      "38",
+      "42",
+      "01"
+    ],
+    "e": "Le département 69 correspond au Rhône."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département de la Gironde (Bordeaux) ?",
+    "a": "33",
+    "o": [
+      "64",
+      "40",
+      "24"
+    ],
+    "e": "Le département 33 correspond à la Gironde."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département du Nord (Lille) ?",
+    "a": "59",
+    "o": [
+      "62",
+      "80",
+      "02"
+    ],
+    "e": "Le département 59 correspond au Nord."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département de la Haute-Garonne (Toulouse) ?",
+    "a": "31",
+    "o": [
+      "34",
+      "65",
+      "81"
+    ],
+    "e": "Le département 31 correspond à la Haute-Garonne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel département français d’outre-mer est situé en Amérique du Sud et partage une longue frontière avec le Brésil et le Suriname ?",
+    "a": "La Guyane",
+    "o": [
+      "La Martinique",
+      "La Guadeloupe",
+      "Mayotte"
+    ],
+    "e": "Sa préfecture est Cayenne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel département français d’outre-mer est situé dans l’océan Indien à l’est de Madagascar ?",
+    "a": "La Réunion",
+    "o": [
+      "La Martinique",
+      "La Guadeloupe",
+      "La Guyane"
+    ],
+    "e": "Sa préfecture est Saint-Denis."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle ville de l’Est de la France accueille le siège officiel du Parlement européen ?",
+    "a": "Strasbourg",
+    "o": [
+      "Metz",
+      "Nancy",
+      "Colmar"
+    ],
+    "e": "Bruxelles et Luxembourg abritent également d’autres instances et sessions européennes."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle grande ville portuaire de l’Ouest de la France est située sur l’estuaire de la Loire ?",
+    "a": "Nantes",
+    "o": [
+      "Brest",
+      "Rennes",
+      "La Rochelle"
+    ],
+    "e": "Chef-lieu de la Loire-Atlantique (44) et de la région Pays de la Loire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le point culminant du Massif central en France ?",
+    "a": "Le puy de Sancy (1 885 m)",
+    "o": [
+      "Le plomb du Cantal",
+      "Le mont Lozère",
+      "Le puy de Dôme"
+    ],
+    "e": "Situé dans les monts Dore (Puy-de-Dôme)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le point culminant des Pyrénées (côté français ou espagnol) ?",
+    "a": "L’Aneto (3 404 m, en Espagne ; Vignemale 3 298 m côté français)",
+    "o": [
+      "Le pic du Midi de Bigorre",
+      "La Rhune",
+      "Le mont Canigou"
+    ],
+    "e": "L’Aneto est le plus haut sommet des Pyrénées, en Aragon."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le point culminant du massif des Vosges ?",
+    "a": "Le Grand Ballon (1 424 m)",
+    "o": [
+      "Le Hohneck",
+      "Le Donon",
+      "Le ballon d’Alsace"
+    ],
+    "e": "Culminant à 1 424 mètres dans le Haut-Rhin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le point culminant du massif du Jura ?",
+    "a": "Le crêt de la Neige (1 720 m)",
+    "o": [
+      "Le mont Tendre",
+      "Le Reculet",
+      "Le Grand Colombier"
+    ],
+    "e": "Situé dans l’Ain, à la frontière suisse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel département français d’outre-mer est composé de deux îles principales reliées par un pont : Grande-Terre et Basse-Terre ?",
+    "a": "La Guadeloupe",
+    "o": [
+      "La Martinique",
+      "Mayotte",
+      "La Réunion"
+    ],
+    "e": "Sa préfecture est Basse-Terre et sa plus grande agglomération est Pointe-à-Pitre."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel département d’outre-mer de l’océan Indien est devenu le 101e département français en 2011 ?",
+    "a": "Mayotte",
+    "o": [
+      "La Réunion",
+      "Saint-Pierre-et-Miquelon",
+      "Wallis-et-Futuna"
+    ],
+    "e": "Sa préfecture est Mamoudzou."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle collectivité d’outre-mer française de l’Atlantique Nord est située au sud de Terre-Neuve (Canada) ?",
+    "a": "Saint-Pierre-et-Miquelon",
+    "o": [
+      "Saint-Barthélemy",
+      "Saint-Martin",
+      "Wallis-et-Futuna"
+    ],
+    "e": "Elle se compose principalement de deux îles habitées : Saint-Pierre et Miquelon."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle collectivité d’outre-mer française du Pacifique Sud est célèbre pour ses lagons et ses îles comme Tahiti ou Bora-Bora ?",
+    "a": "La Polynésie française",
+    "o": [
+      "La Nouvelle-Calédonie",
+      "Wallis-et-Futuna",
+      "Clipperton"
+    ],
+    "e": "Sa capitale est Papeete, sur l’île de Tahiti."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel archipel ou collectivité française du Pacifique Sud est réputé pour son lagon classé à l’UNESCO et ses réserves de nickel ?",
+    "a": "La Nouvelle-Calédonie",
+    "o": [
+      "La Polynésie française",
+      "Wallis-et-Futuna",
+      "Vanuatu"
+    ],
+    "e": "Sa ville principale est Nouméa."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la préfecture de la région Bretagne ?",
+    "a": "Rennes",
+    "o": [
+      "Brest",
+      "Quimper",
+      "Lorient"
+    ],
+    "e": "Rennes est le chef-lieu de l’Ille-et-Vilaine (35) et de la région Bretagne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la préfecture de la région Grand Est ?",
+    "a": "Strasbourg",
+    "o": [
+      "Reims",
+      "Metz",
+      "Nancy"
+    ],
+    "e": "Strasbourg se situe dans le Bas-Rhin (67)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la préfecture de la région Bourgogne-Franche-Comté ?",
+    "a": "Dijon",
+    "o": [
+      "Besançon",
+      "Auxerre",
+      "Mâcon"
+    ],
+    "e": "Dijon est située en Côte-d’Or (21)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la préfecture de la région Normandie ?",
+    "a": "Rouen",
+    "o": [
+      "Caen",
+      "Le Havre",
+      "Cherbourg"
+    ],
+    "e": "Rouen est située dans la Seine-Maritime (76)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom de la petite couronne parisienne composée des trois départements limitrophes de Paris ?",
+    "a": "Les Hauts-de-Seine (92), la Seine-Saint-Denis (93) et le Val-de-Marne (94)",
+    "o": [
+      "Les Yvelines, l’Essonne et le Val-d’Oise",
+      "La Seine-et-Marne, les Yvelines et l’Essonne",
+      "La Marne, l’Oise et l’Eure"
+    ],
+    "e": "Ces trois départements entourent directement Paris."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ville française est surnommée la « capitale des Gaules » ?",
+    "a": "Lyon",
+    "o": [
+      "Paris",
+      "Vienne",
+      "Clermont-Ferrand"
+    ],
+    "e": "Au confluent du Rhône et de la Saône."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ville française est surnommée la « Ville rose » en raison de la couleur de ses briques de terre cuite ?",
+    "a": "Toulouse",
+    "o": [
+      "Montpellier",
+      "Perpignan",
+      "Albi"
+    ],
+    "e": "Située sur la Garonne, c’est aussi un pôle majeur de l’aéronautique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le point le plus oriental de la France métropolitaine (en Corse) ?",
+    "a": "La pointe d’Alistro (en Haute-Corse)",
+    "o": [
+      "Le cap Corse",
+      "L’île de Beauté",
+      "Lauterbourg en Alsace"
+    ],
+    "e": "Située sur la côte orientale de la Haute-Corse, à l’est du continent."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle commune du Jura est le point le plus froid jamais officiellement relevé en France métropolitaine (-41 °C en 1968) ?",
+    "a": "Mouthe",
+    "o": [
+      "Chamonix",
+      "Briançon",
+      "Pontarlier"
+    ],
+    "e": "Surnommée la « petite Sibérie », située dans un secteur propice aux inversions thermiques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel massif calcaire d’Occitanie est célèbre pour ses gorges creusées par le Tarn et la Jonte et ses vastes plateaux arides ?",
+    "a": "Les Grands Causses (causse Méjean, causse Noir, Larzac...)",
+    "o": [
+      "Le Vercors",
+      "La Chartreuse",
+      "Le Morvan"
+    ],
+    "e": "Les causses et les Cévennes sont inscrits au patrimoine mondial de l’UNESCO."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel massif montagneux de l’Est de la France est situé entre le Rhône, l’Isère et la Drôme et célèbre pour ses falaises (« mur de la Chartreuse » / plateau du Vercors) ?",
+    "a": "Le Vercors (ou la Chartreuse)",
+    "o": [
+      "Les Vosges",
+      "Le Morvan",
+      "L’Aubrac"
+    ],
+    "e": "Les massifs préalpins comprennent notamment le Chablais, les Bornes, les Bauges, la Chartreuse et le Vercors."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel parc naturel marin ou national français est le plus vaste de France (incluant les Terres australes et antarctiques françaises) ?",
+    "a": "Le parc naturel marin des Terres australes françaises (ou le parc national de Guyane en forêt)",
+    "o": [
+      "Le parc national des Cévennes",
+      "Le parc national de la Vanoise",
+      "Le parc national des Calanques"
+    ],
+    "e": "La France possède le deuxième plus grand domaine maritime mondial grâce à l’outre-mer."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fleuve frontalier sépare en partie la France de l’Allemagne dans le Nord-Est ?",
+    "a": "Le Rhin",
+    "o": [
+      "La Moselle",
+      "La Meuse",
+      "Le Doubs"
+    ],
+    "e": "Le Rhin coule du sud vers le nord le long de l’Alsace et du pays de Bade."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel plateau granitique du sud du Massif central est célèbre pour ses pâturages d’altitude, ses vaches et ses couteaux ?",
+    "a": "L’Aubrac",
+    "o": [
+      "Le Livradois",
+      "Le Limousin",
+      "Le Ségala"
+    ],
+    "e": "À cheval sur l’Aveyron, le Cantal et la Lozère."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle baie de Bretagne est réputée pour l’une des plus grandes amplitudes de marées d’Europe ?",
+    "a": "La baie du Mont-Saint-Michel (et la baie de Saint-Malo / Cancale)",
+    "o": [
+      "La baie de Somme",
+      "Le bassin d’Arcachon",
+      "La rade de Toulon"
+    ],
+    "e": "Les marées peuvent dépasser 13 à 14 mètres de marnage lors des grandes marées d’équinoxe."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus grand lac naturel entièrement situé en France métropolitaine ?",
+    "a": "Le lac du Bourget (en Savoie)",
+    "o": [
+      "Le lac Léman",
+      "Le lac d’Annecy",
+      "Le lac de Serre-Ponçon"
+    ],
+    "e": "Le lac Léman est plus grand mais partagé entre la France et la Suisse."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle ville française est le premier port maritime de France et est traversée par la Seine avant son embouchure ?",
+    "a": "Le Havre (Grand port maritime du Havre / HAROPA)",
+    "o": [
+      "Marseille-Fos",
+      "Dunkerque",
+      "Bordeaux"
+    ],
+    "e": "Le Havre est situé dans la Seine-Maritime (76) à l’embouchure de la Seine."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle région française est bordée à la fois par la Manche et par l’océan Atlantique ?",
+    "a": "La Bretagne (et la Normandie)",
+    "o": [
+      "L’Occitanie",
+      "La Nouvelle-Aquitaine",
+      "Les Hauts-de-France"
+    ],
+    "e": "La Bretagne est une péninsule entourée sur trois côtés par la Manche et l’océan Atlantique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chaîne de volcans endormis se trouve en Auvergne, à l’ouest de Clermont-Ferrand ?",
+    "a": "La chaîne des Puys",
+    "o": [
+      "Les volcans du Velay",
+      "Les monts du Cantal",
+      "Les volcans d’Agde"
+    ],
+    "e": "Inscrite au patrimoine mondial de l’UNESCO, elle compte environ 80 édifices volcaniques dont le puy de Dôme."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel département français est le seul dont le nom commence par la lettre « Y » ?",
+    "a": "Les Yvelines (78)",
+    "o": [
+      "L’Yonne (89)",
+      "Aucun autre département",
+      "L’Indre"
+    ],
+    "e": "Les Yvelines portent le numéro 78."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel département français est le seul dont le nom commence par la lettre « Z » ?",
+    "a": "Aucun département français ne commence par la lettre Z",
+    "o": [
+      "La Lozère (48)",
+      "La Corrèze (19)",
+      "Le Loir-et-Cher (41)"
+    ],
+    "e": "Aucun des 101 départements français ne commence par Z."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle région française se trouve la ville de Lille ?",
+    "a": "Les Hauts-de-France",
+    "o": [
+      "Le Grand Est",
+      "La Normandie",
+      "L’Île-de-France"
+    ],
+    "e": "Lille est le chef-lieu de la région Hauts-de-France et du département du Nord."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle région française se trouve la ville de Marseille ?",
+    "a": "Provence-Alpes-Côte d’Azur (PACA)",
+    "o": [
+      "Occitanie",
+      "Auvergne-Rhône-Alpes",
+      "Nouvelle-Aquitaine"
+    ],
+    "e": "Marseille est le chef-lieu de la région Provence-Alpes-Côte d’Azur."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom de la zone humide et du delta situé à l’embouchure du Rhône, célèbre pour ses chevaux, taureaux et flamants roses ?",
+    "a": "La Camargue",
+    "o": [
+      "Les marais poitevins",
+      "La Brière",
+      "La Sologne"
+    ],
+    "e": "Située principalement dans les Bouches-du-Rhône et le Gard."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la Russie ?",
+    "a": "Moscou",
+    "o": [
+      "Saint-Pétersbourg",
+      "Novossibirsk",
+      "Kazan"
+    ],
+    "e": "Moscou est située sur la rivière Moskova dans la partie européenne de la Russie."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de l’Inde ?",
+    "a": "New Delhi",
+    "o": [
+      "Bombay (Mumbai)",
+      "Calcutta (Kolkata)",
+      "Bangalore"
+    ],
+    "e": "New Delhi est le siège du gouvernement indien depuis 1931."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale du Mexique ?",
+    "a": "Mexico",
+    "o": [
+      "Guadalajara",
+      "Monterrey",
+      "Cancún"
+    ],
+    "e": "Mexico est bâtie sur l’emplacement de l’ancienne cité aztèque de Tenochtitlan."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale du Maroc ou de la Tunisie ? Non : quelle est la capitale de la Tunisie ?",
+    "a": "Tunis",
+    "o": [
+      "Sfax",
+      "Sousse",
+      "Kairouan"
+    ],
+    "e": "Tunis est située au bord du lac de Tunis, près de la Méditerranée."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale du Sénégal ?",
+    "a": "Dakar",
+    "o": [
+      "Saint-Louis",
+      "Thiès",
+      "Touba"
+    ],
+    "e": "Située sur la presqu’île du Cap-Vert, c’est le point le plus occidental de l’Afrique continentale."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la Côte d’Ivoire (capitale économique et administrative principale) ?",
+    "a": "Abidjan (Yamoussoukro étant la capitale officielle)",
+    "o": [
+      "Bouaké",
+      "San-Pédro",
+      "Korhogo"
+    ],
+    "e": "Abidjan est l’une des plus grandes métropoles d’Afrique de l’Ouest."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de l’Algérie ?",
+    "a": "Alger",
+    "o": [
+      "Oran",
+      "Constantine",
+      "Annaba"
+    ],
+    "e": "Alger est surnommée « Alger la Blanche » en raison de ses façades blanches face à la Méditerranée."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la Croatie ?",
+    "a": "Zagreb",
+    "o": [
+      "Split",
+      "Dubrovnik",
+      "Rijeka"
+    ],
+    "e": "Zagreb est située dans le nord-ouest du pays, au pied du massif de la Medvednica."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale du Danemark ?",
+    "a": "Copenhague",
+    "o": [
+      "Aarhus",
+      "Odense",
+      "Aalborg"
+    ],
+    "e": "Copenhague est reliée à Malmö en Suède par le pont de l’Øresund."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de l’Irlande du Nord ?",
+    "a": "Belfast",
+    "o": [
+      "Cork",
+      "Galway",
+      "Limerick"
+    ],
+    "e": "Belfast est la capitale de l’Irlande du Nord, au sein du Royaume-Uni."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Indonésie ?",
+    "a": "Jakarta (avec Nusantara en cours de développement)",
+    "o": [
+      "Surabaya",
+      "Bandung",
+      "Denpasar"
+    ],
+    "e": "Jakarta est située sur l’île de Java."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Thaïlande ?",
+    "a": "Bangkok",
+    "o": [
+      "Chiang Mai",
+      "Phuket",
+      "Pattaya"
+    ],
+    "e": "En thaï, Bangkok est connue sous le nom cérémoniel le plus long du monde."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale du Vietnam ?",
+    "a": "Hanoï",
+    "o": [
+      "Hô Chi Minh-Ville (Saïgon)",
+      "Da Nang",
+      "Huế"
+    ],
+    "e": "Hanoï est située dans le nord du Vietnam, sur le fleuve Rouge."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale des Philippines ?",
+    "a": "Manille",
+    "o": [
+      "Cebu",
+      "Davao",
+      "Quezon City"
+    ],
+    "e": "Manille se situe sur l’île de Luçon."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Malaisie ?",
+    "a": "Kuala Lumpur",
+    "o": [
+      "George Town",
+      "Johor Bahru",
+      "Malacca"
+    ],
+    "e": "Putrajaya abrite le centre administratif fédéral malaisien."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale du Kenya ?",
+    "a": "Nairobi",
+    "o": [
+      "Mombasa",
+      "Kisumu",
+      "Nakuru"
+    ],
+    "e": "Nairobi est située à environ 1 700 m d’altitude."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Éthiopie ?",
+    "a": "Addis-Abeba",
+    "o": [
+      "Gondar",
+      "Dire Dawa",
+      "Mekele"
+    ],
+    "e": "Addis-Abeba signifie « nouvelle fleur » en amharique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale du Ghana ?",
+    "a": "Accra",
+    "o": [
+      "Kumasi",
+      "Tamale",
+      "Takoradi"
+    ],
+    "e": "Accra est située sur le golfe de Guinée."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de Madagascar ?",
+    "a": "Antananarivo",
+    "o": [
+      "Toamasina",
+      "Mahajanga",
+      "Fianarantsoa"
+    ],
+    "e": "Également appelée Tananarive, située sur les hauts plateaux centraux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale du Cameroun ?",
+    "a": "Yaoundé",
+    "o": [
+      "Douala",
+      "Garoua",
+      "Bamenda"
+    ],
+    "e": "Douala est le principal port et la plus grande ville du pays."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Colombie ?",
+    "a": "Bogota",
+    "o": [
+      "Medellín",
+      "Cali",
+      "Carthagène"
+    ],
+    "e": "Bogota culmine à plus de 2 600 mètres d’altitude dans la cordillère des Andes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale du Chili ?",
+    "a": "Santiago (Santiago du Chili)",
+    "o": [
+      "Valparaíso",
+      "Concepción",
+      "Antofagasta"
+    ],
+    "e": "Située dans une vallée fertile entre la cordillère des Andes et la cordillère côtière."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Équateur ?",
+    "a": "Quito",
+    "o": [
+      "Guayaquil",
+      "Cuenca",
+      "Manta"
+    ],
+    "e": "Quito est située près de l’équateur à plus de 2 800 mètres d’altitude."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Uruguay ?",
+    "a": "Montevideo",
+    "o": [
+      "Punta del Este",
+      "Salto",
+      "Paysandú"
+    ],
+    "e": "Située sur la rive nord du Río de la Plata."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Slovaquie ?",
+    "a": "Bratislava",
+    "o": [
+      "Košice",
+      "Žilina",
+      "Prešov"
+    ],
+    "e": "Bratislava est située sur le Danube, à proximité de Vienne et de la frontière hongroise."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Serbie ?",
+    "a": "Belgrade",
+    "o": [
+      "Novi Sad",
+      "Niš",
+      "Kragujevac"
+    ],
+    "e": "Située au confluent de la Save et du Danube."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Bulgarie ?",
+    "a": "Sofia",
+    "o": [
+      "Plovdiv",
+      "Varna",
+      "Bourgas"
+    ],
+    "e": "Située au pied du massif du Vitocha."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Iran ?",
+    "a": "Téhéran",
+    "o": [
+      "Ispahan",
+      "Chiraz",
+      "Tabriz"
+    ],
+    "e": "Téhéran s’étend au pied de la chaîne de l’Elbourz."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de l’Arabie saoudite ?",
+    "a": "Riyad",
+    "o": [
+      "Djeddah",
+      "La Mecque",
+      "Médine"
+    ],
+    "e": "Riyad est située au centre du pays, sur le plateau du Nedjd."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale des Émirats arabes unis ?",
+    "a": "Abou Dabi",
+    "o": [
+      "Dubaï",
+      "Charjah",
+      "Ajman"
+    ],
+    "e": "Abou Dabi est la capitale fédérale des Émirats arabes unis."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de la Mongolie ?",
+    "a": "Oulan-Bator",
+    "o": [
+      "Erdenet",
+      "Darkhan",
+      "Mörön"
+    ],
+    "e": "Située dans le centre-nord du pays sur la rivière Tuul."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale du Népal ?",
+    "a": "Katmandou",
+    "o": [
+      "Pokhara",
+      "Lalitpur",
+      "Bhaktapur"
+    ],
+    "e": "Située dans une vallée himalayenne à environ 1 400 m d’altitude."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de l’Ouzbékistan ?",
+    "a": "Tachkent",
+    "o": [
+      "Samarcande",
+      "Boukhara",
+      "Khiva"
+    ],
+    "e": "Tachkent est la plus grande ville d’Asie centrale."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de la Géorgie ?",
+    "a": "Tbilissi",
+    "o": [
+      "Batoumi",
+      "Koutaïssi",
+      "Gori"
+    ],
+    "e": "Traversée par la Koura."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de l’Arménie ?",
+    "a": "Erevan",
+    "o": [
+      "Gyumri",
+      "Vanadzor",
+      "Etchmiadzin"
+    ],
+    "e": "L’une des plus anciennes villes habitées en continu."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de l’Azerbaïdjan ?",
+    "a": "Bakou",
+    "o": [
+      "Gandja",
+      "Sumqayıt",
+      "Choucha"
+    ],
+    "e": "Située sur la côte occidentale de la mer Caspienne."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de l’Estonie ?",
+    "a": "Tallinn",
+    "o": [
+      "Tartu",
+      "Narva",
+      "Pärnu"
+    ],
+    "e": "Située sur le golfe de Finlande en mer Baltique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de la Lettonie ?",
+    "a": "Riga",
+    "o": [
+      "Daugavpils",
+      "Liepāja",
+      "Jūrmala"
+    ],
+    "e": "Située à l’embouchure de la Daugava."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de la Lituanie ?",
+    "a": "Vilnius",
+    "o": [
+      "Kaunas",
+      "Klaipėda",
+      "Šiauliai"
+    ],
+    "e": "Située au confluent de la Neris et de la Vilnia."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de la Slovénie ?",
+    "a": "Ljubljana",
+    "o": [
+      "Maribor",
+      "Celje",
+      "Koper"
+    ],
+    "e": "Traversée par la rivière Ljubljanica."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de l’Albanie ?",
+    "a": "Tirana",
+    "o": [
+      "Durrës",
+      "Vlorë",
+      "Shkodër"
+    ],
+    "e": "Tirana est la capitale de l’Albanie depuis 1920."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale du Botswana ?",
+    "a": "Gaborone",
+    "o": [
+      "Francistown",
+      "Maun",
+      "Kasane"
+    ],
+    "e": "Gaborone est située dans le sud-est du Botswana."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de la Namibie ?",
+    "a": "Windhoek",
+    "o": [
+      "Walvis Bay",
+      "Swakopmund",
+      "Rundu"
+    ],
+    "e": "Windhoek se situe sur le plateau central namibien."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de la Zambie ?",
+    "a": "Lusaka",
+    "o": [
+      "Kitwe",
+      "Ndola",
+      "Livingstone"
+    ],
+    "e": "Lusaka se situe sur le plateau central de la Zambie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale du Zimbabwe ?",
+    "a": "Harare",
+    "o": [
+      "Bulawayo",
+      "Mutare",
+      "Gweru"
+    ],
+    "e": "Autrefois appelée Salisbury."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de l’Ouganda ?",
+    "a": "Kampala",
+    "o": [
+      "Entebbe",
+      "Gulu",
+      "Mbarara"
+    ],
+    "e": "Située près des rives nord du lac Victoria."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale du Rwanda ?",
+    "a": "Kigali",
+    "o": [
+      "Butare (Huye)",
+      "Gisenyi (Rubavu)",
+      "Ruhengeri (Musanze)"
+    ],
+    "e": "Kigali est située au centre du Rwanda."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de la Tanzanie sur le plan administratif et législatif ?",
+    "a": "Dodoma",
+    "o": [
+      "Dar es Salam",
+      "Arusha",
+      "Mwanza"
+    ],
+    "e": "Dar es Salam reste la plus grande ville et le principal centre économique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale du Bénin sur le plan officiel ?",
+    "a": "Porto-Novo",
+    "o": [
+      "Cotonou",
+      "Parakou",
+      "Abomey"
+    ],
+    "e": "Cotonou est le siège effectif du gouvernement et le principal pôle économique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale du Mali ?",
+    "a": "Bamako",
+    "o": [
+      "Tombouctou",
+      "Gao",
+      "Sikasso"
+    ],
+    "e": "Bamako est traversée par le fleuve Niger."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale du Burkina Faso ?",
+    "a": "Ouagadougou",
+    "o": [
+      "Bobo-Dioulasso",
+      "Koudougou",
+      "Banfora"
+    ],
+    "e": "Ouagadougou est le centre administratif et culturel du Burkina Faso."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale de la Jordanie ?",
+    "a": "Amman",
+    "o": [
+      "Pétra",
+      "Aqaba",
+      "Jerash"
+    ],
+    "e": "Amman est bâtie sur sept collines."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale du Liban ?",
+    "a": "Beyrouth",
+    "o": [
+      "Tripoli",
+      "Byblos",
+      "Tyr"
+    ],
+    "e": "Beyrouth est située sur une péninsule méditerranéenne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la capitale du Paraguay ?",
+    "a": "Asuncion",
+    "o": [
+      "Ciudad del Este",
+      "Encarnación",
+      "Luque"
+    ],
+    "e": "Située sur les rives du fleuve Paraguay."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument météorologique mesure la pression atmosphérique ?",
+    "a": "Le baromètre",
+    "o": [
+      "L’anémomètre",
+      "L’hygromètre",
+      "Le pluviomètre"
+    ],
+    "e": "Une baisse de pression atmosphérique annonce souvent l’arrivée d’une perturbation ou de la pluie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument mesure la vitesse du vent ?",
+    "a": "L’anémomètre",
+    "o": [
+      "Le baromètre",
+      "Le sismographe",
+      "Le luxmètre"
+    ],
+    "e": "Souvent équipé de coupelles tournantes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument mesure le taux d’humidité de l’air ?",
+    "a": "L’hygromètre",
+    "o": [
+      "Le baromètre",
+      "L’anémomètre",
+      "Le pyromètre"
+    ],
+    "e": "L’hygrométrie s’exprime généralement en pourcentage d’humidité relative."
+  },
+  {
+    "d": "facile",
+    "q": "Quel instrument mesure la quantité de pluie tombée pendant une période donnée ?",
+    "a": "Le pluviomètre",
+    "o": [
+      "L’anémomètre",
+      "Le baromètre",
+      "L’altimètre"
+    ],
+    "e": "La pluviométrie se mesure en millimètres (1 mm d’eau = 1 litre par mètre carré)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel phénomène climatique périodique du Pacifique équatorial réchauffe les eaux de surface et modifie la météo mondiale ?",
+    "a": "El Niño",
+    "o": [
+      "Le mistral",
+      "La tramontane",
+      "Le sirocco"
+    ],
+    "e": "Son pendant froid est appelé La Niña."
+  },
+  {
+    "d": "facile",
+    "q": "Quel vent froid et sec souffle depuis la vallée du Rhône vers la Méditerranée ?",
+    "a": "Le mistral",
+    "o": [
+      "La tramontane",
+      "L’autan",
+      "Le foehn"
+    ],
+    "e": "La tramontane souffle plutôt dans le Languedoc et le Roussillon."
+  },
+  {
+    "d": "facile",
+    "q": "Quel type de climat caractérise le pourtour méditerranéen (étés chauds et secs, hivers doux et humides) ?",
+    "a": "Le climat méditerranéen",
+    "o": [
+      "Le climat polaire",
+      "Le climat équatorial",
+      "Le climat continental"
+    ],
+    "e": "Marqué notamment par le maquis et la garrigue."
+  },
+  {
+    "d": "facile",
+    "q": "Quel biome forestier dense, chaud et humide s’étend autour de l’équateur (bassin de l’Amazone, bassin du Congo, Asie du Sud-Est) ?",
+    "a": "La forêt tropicale humide (ou équatoriale)",
+    "o": [
+      "La toundra",
+      "La steppe",
+      "La taïga"
+    ],
+    "e": "Elle abrite une biodiversité exceptionnelle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel biome de hautes latitudes (nord de la Russie, Canada, Scandinavie) est formé d’immenses forêts de conifères boréales ?",
+    "a": "La taïga (forêt boréale)",
+    "o": [
+      "La toundra",
+      "La savane",
+      "La pampa"
+    ],
+    "e": "Au nord de la taïga s’étend la toundra, où le sol gelé en profondeur s’appelle le pergélisol."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le sol gelé en permanence pendant au moins deux années consécutives dans les régions froides ?",
+    "a": "Le pergélisol (permafrost)",
+    "o": [
+      "La banquise",
+      "Le glacier",
+      "La moraine"
+    ],
+    "e": "La banquise est de l’eau de mer gelée flottant à la surface de l’océan."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence entre la banquise et un iceberg ?",
+    "a": "La banquise se forme par gel de l’eau de mer, tandis qu’un iceberg est un bloc d’eau douce détaché d’un glacier ou d’une calotte",
+    "o": [
+      "Un iceberg est toujours salé et la banquise est d’eau douce",
+      "La banquise n’existe qu’en été",
+      "Un iceberg est formé de neige compactée sans glace"
+    ],
+    "e": "Lorsqu’un iceberg d’eau douce fond, il ne modifie pas directement le niveau des océans contrairement à la fonte des glaces continentales."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène saisonnier d’inversion des vents en Asie du Sud et du Sud-Est apporte de très fortes pluies estivales ?",
+    "a": "La mousson",
+    "o": [
+      "L’alizé",
+      "Le chinook",
+      "L’harmattan"
+    ],
+    "e": "Essentielle pour l’agriculture mais parfois source d’inondations majeures."
+  },
+  {
+    "d": "moyen",
+    "q": "Quels vents réguliers soufflent des zones subtropicales vers l’équateur et ont guidé les navigateurs à voile ?",
+    "a": "Les alizés",
+    "o": [
+      "Les moussons",
+      "Les fœhns",
+      "Les brises thermiques"
+    ],
+    "e": "Ils soufflent du nord-est dans l’hémisphère Nord et du sud-est dans l’hémisphère Sud."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel type de végétation basse sans arbres caractérise la toundra arctique ?",
+    "a": "Mousses, lichens, herbes basses et petits arbustes nains",
+    "o": [
+      "Immenses forêts de chênes",
+      "Palmiers et cocotiers",
+      "Mangroves tropicales"
+    ],
+    "e": "La saison végétative y est très courte."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nom porte la vaste plaine herbeuse tempérée d’Argentine et d’Uruguay ?",
+    "a": "La pampa",
+    "o": [
+      "La savane",
+      "Le veldt",
+      "Le bush"
+    ],
+    "e": "En Amérique du Nord on parle plutôt de grandes plaines / prairies, et en Asie centrale de steppes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne une ville qui concentre une part très importante de la population et des activités d’un pays (comme Paris en France) ?",
+    "a": "Une ville macrocéphale (ou primatiale)",
+    "o": [
+      "Une ville nouvelle",
+      "Une ville dortoir",
+      "Une ville frontière"
+    ],
+    "e": "La métropole parisienne concentre un poids démographique et économique majeur en France."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on le déplacement de populations des campagnes vers les villes ?",
+    "a": "L’exode rural",
+    "o": [
+      "L’émigration",
+      "La transhumance",
+      "La sédentarisation"
+    ],
+    "e": "Un mouvement important lié à l’industrialisation et à l’urbanisation."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nom porte le déplacement saisonnier des troupeaux et des bergers entre les pâturages de plaine et d’altitude ?",
+    "a": "La transhumance",
+    "o": [
+      "Le nomadisme",
+      "L’exode rural",
+      "La migration pendulaire"
+    ],
+    "e": "Pratiquée notamment dans les Alpes, les Pyrénées et le Massif central."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel vent chaud et sec descend sous le vent d’une montagne (comme dans les Alpes ou les Pyrénées) après que l’air a perdu son humidité en montant ?",
+    "a": "L’effet de foehn",
+    "o": [
+      "Le mistral",
+      "La bise",
+      "L’harmattan"
+    ],
+    "e": "Il provoque un réchauffement rapide et un assèchement de l’air sur le versant sous le vent."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel vent sec et poussiéreux souffle d’Afrique de l’Ouest vers le golfe de Guinée pendant la saison sèche ?",
+    "a": "L’harmattan",
+    "o": [
+      "Le mistral",
+      "La tramontane",
+      "Le zéphyr"
+    ],
+    "e": "Il transporte parfois de fines poussières du Sahara jusqu’à l’Atlantique."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on une zone hydrographique dont les rivières ne rejoignent jamais un océan et se jettent dans un lac intérieur ou s’évaporent dans un bassin fermé ?",
+    "a": "Un bassin endoréique",
+    "o": [
+      "Un estuaire",
+      "Un delta",
+      "Un affluent"
+    ],
+    "e": "Le bassin de la mer Caspienne ou du lac Tchad en sont des exemples."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la différence principale entre un estuaire et un delta à l’embouchure d’un fleuve ?",
+    "a": "Un estuaire est une embouchure large et évasée soumise aux marées, tandis qu’un delta est un réseau de bras alluviaux avancés en mer",
+    "o": [
+      "Un delta n’existe que dans les lacs",
+      "Un estuaire est toujours sans marée",
+      "Il n’y a aucune différence géomorphologique"
+    ],
+    "e": "La Seine et la Gironde forment des estuaires ; le Nil et le Rhône forment des deltas."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel cercle polaire se situe à environ 66° 33’ de latitude nord ?",
+    "a": "Le cercle polaire arctique",
+    "o": [
+      "Le cercle polaire antarctique",
+      "Le tropique du Cancer",
+      "Le méridien de Greenwich"
+    ],
+    "e": "Au-delà de ce cercle, le Soleil ne se couche pas pendant au moins 24 heures autour du solstice d’été (soleil de minuit)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme géographique désigne l’étude de la répartition des populations humaines et de leurs dynamiques (natalité, mortalité, migrations) ?",
+    "a": "La démographie (géographie de la population)",
+    "o": [
+      "La pétrologie",
+      "La glaciologie",
+      "La limnologie"
+    ],
+    "e": "Elle analyse notamment le vieillissement démographique, la densité et l’urbanisation."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la ligne de latitude située à 0° ?",
+    "a": "L’équateur",
+    "o": [
+      "Le méridien de Greenwich",
+      "Le tropique du Cancer",
+      "Le cercle arctique"
+    ],
+    "e": "Elle divise la Terre en deux hémisphères : nord et sud."
+  },
+  {
+    "d": "facile",
+    "q": "Quel point cardinal est opposé au nord ?",
+    "a": "Le sud",
+    "o": [
+      "L’est",
+      "L’ouest",
+      "Le nord-est"
+    ],
+    "e": "L’est est opposé à l’ouest."
+  },
+  {
+    "d": "moyen",
+    "q": "Sur une carte géographique, quel terme désigne le rapport entre une distance mesurée sur la carte et la distance réelle sur le terrain ?",
+    "a": "L’échelle",
+    "o": [
+      "La légende",
+      "L’azimut",
+      "L’isobare"
+    ],
+    "e": "Une échelle au 1/25 000 signifie que 1 cm sur la carte représente 25 000 cm (250 m) sur le terrain."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne une ligne reliant des points de même altitude sur une carte topographique ?",
+    "a": "Une courbe de niveau",
+    "o": [
+      "Une isobare",
+      "Un méridien",
+      "Un parallèle"
+    ],
+    "e": "Plus les courbes de niveau sont serrées, plus la pente est raide."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel système de coordonnées terrestres mesure la position est-ouest par rapport au méridien d’origine (de 0° à 180° est ou ouest) ?",
+    "a": "La longitude",
+    "o": [
+      "La latitude",
+      "L’altitude",
+      "L’azimut"
+    ],
+    "e": "La latitude mesure la position nord-sud par rapport à l’équateur (de 0° à 90°)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel continent ne compte aucun pays souverain permanent et est consacré principalement à la recherche scientifique internationale ?",
+    "a": "L’Antarctique",
+    "o": [
+      "L’Océanie",
+      "L’Arctique",
+      "L’Amérique du Sud"
+    ],
+    "e": "Régime encadré par le traité sur l’Antarctique."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quel hémisphère se trouve la totalité de la France métropolitaine ?",
+    "a": "L’hémisphère nord",
+    "o": [
+      "L’hémisphère sud",
+      "À cheval sur l’équateur",
+      "Dans l’hémisphère austral"
+    ],
+    "e": "La France métropolitaine est située aux latitudes moyennes de l’hémisphère nord."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel phénomène météorologique correspond à un tourbillon de vent très violent et localisé sous un cumulonimbus touchant le sol ?",
+    "a": "Une tornade",
+    "o": [
+      "Un front chaud",
+      "Une brise de mer",
+      "Un brouillard d’advection"
+    ],
+    "e": "Les tornades sont particulièrement fréquentes dans les grandes plaines d’Amérique du Nord."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne les tempêtes tropicales violentes dans l’océan Atlantique Nord et le Pacifique Nord-Est ?",
+    "a": "Les ouragans (hurricanes)",
+    "o": [
+      "Les typhons",
+      "Les cyclones tropicaux",
+      "Les moussons"
+    ],
+    "e": "On parle de typhons dans le Pacifique Nord-Ouest et de cyclones tropicaux dans l’océan Indien et le Pacifique Sud."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la zone de transition climatique et écologique située entre le désert du Sahara au nord et la savane plus humide au sud en Afrique ?",
+    "a": "Le Sahel",
+    "o": [
+      "Le Maghreb",
+      "La Corne de l’Afrique",
+      "Le Karoo"
+    ],
+    "e": "Le Sahel s’étend d’ouest en est de l’Atlantique à la mer Rouge."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le nom de la mer située entre la France métropolitaine (notamment la Normandie et la Bretagne) et l’Angleterre ?",
+    "a": "La Manche",
+    "o": [
+      "La mer du Nord",
+      "La mer Celtique",
+      "La mer d’Irlande"
+    ],
+    "e": "Reliée à la mer du Nord par le détroit du pas de Calais."
+  },
+  {
+    "d": "facile",
+    "q": "Quel massif montagneux français abrite la station de Chamonix et la vallée de la Tarentaise ?",
+    "a": "Les Alpes",
+    "o": [
+      "Les Pyrénées",
+      "Les Vosges",
+      "Le Jura"
+    ],
+    "e": "Les Alpes françaises comptent de nombreux hauts sommets et grands domaines skiables."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle grande ville de l’Ouest de la France est située à l’extrême pointe de la Bretagne ?",
+    "a": "Brest",
+    "o": [
+      "Nantes",
+      "Rennes",
+      "Vannes"
+    ],
+    "e": "Grand port militaire et maritime de la pointe bretonne."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle ville du Sud-Est de la France est située sur la Côte d’Azur et accueille chaque année le célèbre Festival de cinéma ?",
+    "a": "Cannes",
+    "o": [
+      "Nice",
+      "Antibes",
+      "Menton"
+    ],
+    "e": "Située dans les Alpes-Maritimes (06)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle ville française est célèbre pour sa cathédrale gothique et le sacre des rois de France ?",
+    "a": "Reims",
+    "o": [
+      "Chartres",
+      "Amiens",
+      "Bourges"
+    ],
+    "e": "Située dans la Marne (51), au cœur de la Champagne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département des Alpes-Maritimes (Nice, Cannes) ?",
+    "a": "06",
+    "o": [
+      "13",
+      "83",
+      "84"
+    ],
+    "e": "Le département 06 correspond aux Alpes-Maritimes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département du Bas-Rhin (Strasbourg) ?",
+    "a": "67",
+    "o": [
+      "68",
+      "57",
+      "54"
+    ],
+    "e": "Le département 67 correspond au Bas-Rhin (68 pour le Haut-Rhin)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département de l’Hérault (Montpellier) ?",
+    "a": "34",
+    "o": [
+      "30",
+      "11",
+      "66"
+    ],
+    "e": "Le département 34 correspond à l’Hérault."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le numéro de département de la Loire-Atlantique (Nantes) ?",
+    "a": "44",
+    "o": [
+      "35",
+      "49",
+      "85"
+    ],
+    "e": "Le département 44 correspond à la Loire-Atlantique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ville est la préfecture de la région Auvergne-Rhône-Alpes ?",
+    "a": "Lyon",
+    "o": [
+      "Clermont-Ferrand",
+      "Grenoble",
+      "Saint-Étienne"
+    ],
+    "e": "Lyon est le chef-lieu de la région Auvergne-Rhône-Alpes."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ville est la préfecture de la région Occitanie ?",
+    "a": "Toulouse",
+    "o": [
+      "Montpellier",
+      "Nîmes",
+      "Perpignan"
+    ],
+    "e": "Toulouse est le chef-lieu de la région Occitanie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ville est la préfecture de la région Nouvelle-Aquitaine ?",
+    "a": "Bordeaux",
+    "o": [
+      "Limoges",
+      "Poitiers",
+      "Pau"
+    ],
+    "e": "Bordeaux est le chef-lieu de la région Nouvelle-Aquitaine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ville est la préfecture de la région Hauts-de-France ?",
+    "a": "Lille",
+    "o": [
+      "Amiens",
+      "Arras",
+      "Lens"
+    ],
+    "e": "Lille est le chef-lieu de la région Hauts-de-France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ville est la préfecture de la région Centre-Val de Loire ?",
+    "a": "Orléans",
+    "o": [
+      "Tours",
+      "Bourges",
+      "Chartres"
+    ],
+    "e": "Orléans est située sur la Loire dans le Loiret (45)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le numéro de département de la Haute-Savoie (Annecy, Chamonix) ?",
+    "a": "74",
+    "o": [
+      "73",
+      "38",
+      "01"
+    ],
+    "e": "Le département 74 correspond à la Haute-Savoie (73 pour la Savoie)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le numéro de département du Finistère (Brest, Quimper) ?",
+    "a": "29",
+    "o": [
+      "22",
+      "35",
+      "56"
+    ],
+    "e": "Le département 29 correspond au Finistère."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le numéro de département de La Réunion ?",
+    "a": "974",
+    "o": [
+      "971",
+      "972",
+      "973"
+    ],
+    "e": "971 = Guadeloupe, 972 = Martinique, 973 = Guyane, 974 = La Réunion, 976 = Mayotte."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le numéro de département de la Martinique ?",
+    "a": "972",
+    "o": [
+      "971",
+      "973",
+      "974"
+    ],
+    "e": "Sa préfecture est Fort-de-France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du massif forestier et sablonneux du Sud-Ouest de la France, bordant l’Atlantique au sud de Bordeaux ?",
+    "a": "La forêt des Landes (massif landais)",
+    "o": [
+      "La forêt de Fontainebleau",
+      "La forêt de Brocéliande",
+      "La forêt d’Orléans"
+    ],
+    "e": "C’est le plus grand massif forestier artificiel d’Europe occidentale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du plateau ou massif granitique situé entre la Loire et la Seine, réputé pour ses forêts et ses lacs ?",
+    "a": "Le Morvan",
+    "o": [
+      "Le Vercors",
+      "Les Cévennes",
+      "L’Aubrac"
+    ],
+    "e": "Situé en Bourgogne, c’est un parc naturel régional."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fleuve français prend sa source sur le plateau de Langres (Haute-Marne) et se jette dans la Manche au Havre ?",
+    "a": "La Seine",
+    "o": [
+      "La Marne",
+      "L’Aube",
+      "L’Oise"
+    ],
+    "e": "Elle traverse notamment Troyes, Paris et Rouen."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel affluent majeur de la Loire prend sa source dans le Massif central et rejoint la Loire près de Tours ?",
+    "a": "Le Cher (ou l’Allier / la Vienne)",
+    "o": [
+      "La Moselle",
+      "L’Ill",
+      "La Saône"
+    ],
+    "e": "L’Allier et le Cher sont d’importants affluents de la Loire."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fleuve du Nord-Est de la France prend sa source sur le plateau de Langres, traverse Metz et Thionville puis rejoint le Rhin en Allemagne ?",
+    "a": "La Moselle",
+    "o": [
+      "La Meuse",
+      "La Somme",
+      "L’Aa"
+    ],
+    "e": "Elle passe également à Nancy via la Meurthe."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel fleuve européen prend sa source en France (en Haute-Marne), traverse la Belgique et les Pays-Bas et se jette dans la mer du Nord ?",
+    "a": "La Meuse",
+    "o": [
+      "La Moselle",
+      "L’Escaut",
+      "Le Rhin"
+    ],
+    "e": "Elle passe notamment par Verdun, Charleville-Mézières, Namur, Liège et Rotterdam."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom du plus haut sommet du Massif central après le puy de Sancy (1 855 m) ?",
+    "a": "Le plomb du Cantal",
+    "o": [
+      "Le puy de Dôme",
+      "Le mont Lozère",
+      "Le mont Aigoual"
+    ],
+    "e": "Situé dans les monts du Cantal."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle île de l’océan Atlantique au large de La Rochelle appartient au département de la Charente-Maritime ?",
+    "a": "L’île d’Oléron (ou l’île de Ré)",
+    "o": [
+      "L’île d’Yeu",
+      "Noirmoutier",
+      "Groix"
+    ],
+    "e": "Oléron est la plus grande île française de la côte atlantique après la Corse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom de la chaîne de montagnes ou de collines située au nord de la France et en Belgique, connue pour ses schistes et forêts ?",
+    "a": "L’Ardenne (le massif ardennais)",
+    "o": [
+      "Le Jura",
+      "Les Cévennes",
+      "Le Pilat"
+    ],
+    "e": "S’étend sur le nord-est de la France, la Belgique et le Luxembourg."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle région française se trouve la ville de Rennes ?",
+    "a": "La Bretagne",
+    "o": [
+      "Les Pays de la Loire",
+      "La Normandie",
+      "Le Centre-Val de Loire"
+    ],
+    "e": "Rennes est le chef-lieu de la région Bretagne."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle région française se trouve la ville de Bordeaux ?",
+    "a": "La Nouvelle-Aquitaine",
+    "o": [
+      "L’Occitanie",
+      "Les Pays de la Loire",
+      "Le Centre-Val de Loire"
+    ],
+    "e": "Bordeaux est située sur la Garonne, à proximité de l’estuaire de la Gironde."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du massif montagneux du sud du Massif central, inscrit au patrimoine mondial de l’UNESCO avec les Causses ?",
+    "a": "Les Cévennes",
+    "o": [
+      "Le Morvan",
+      "Les Vosges",
+      "Le Mercantour"
+    ],
+    "e": "Connues pour leurs vallées encaissées, leurs châtaigneraies et leurs drailles."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom du point culminant du département de l’Hérault ou du massif de l’Espinouse / Caroux ?",
+    "a": "Le mont Caroux (ou l’Espinouse, environ 1 091 m / 1 124 m)",
+    "o": [
+      "Le pic du Midi",
+      "Le mont Ventoux",
+      "Le puy Mary"
+    ],
+    "e": "Situé dans le Haut-Languedoc."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la Suède, bâtie sur quatorze îles reliées par plus de cinquante ponts ?",
+    "a": "Stockholm",
+    "o": [
+      "Göteborg",
+      "Malmö",
+      "Uppsala"
+    ],
+    "e": "Stockholm est située sur quatorze îles reliées par plus de cinquante ponts."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de l’Autriche, traversée par le Danube ?",
+    "a": "Vienne",
+    "o": [
+      "Salzbourg",
+      "Graz",
+      "Linz"
+    ],
+    "e": "Vienne est située sur le Danube."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la Pologne, située sur la Vistule ?",
+    "a": "Varsovie",
+    "o": [
+      "Cracovie",
+      "Gdańsk",
+      "Poznań"
+    ],
+    "e": "Varsovie est la capitale de la Pologne."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la capitale de la Grèce, dominée par l’Acropole ?",
+    "a": "Athènes",
+    "o": [
+      "Thessalonique",
+      "Patras",
+      "Héraklion"
+    ],
+    "e": "Athènes est la capitale de la Grèce."
+  },
+  {
+    "d": "facile",
+    "q": "Quel océan borde la côte est de l’Afrique et le sud de l’Asie ?",
+    "a": "L’océan Indien",
+    "o": [
+      "L’océan Atlantique",
+      "L’océan Pacifique",
+      "L’océan Austral"
+    ],
+    "e": "L’océan Indien est le troisième plus vaste océan du monde."
+  },
+  {
+    "d": "facile",
+    "q": "Quel massif montagneux français s’étend entre la Savoie, la Haute-Savoie, l’Isère et les Hautes-Alpes ?",
+    "a": "Les Alpes",
+    "o": [
+      "Les Pyrénées",
+      "Le Massif central",
+      "Les Vosges"
+    ],
+    "e": "Les Alpes forment une grande chaîne de montagnes d’Europe."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom de la mer située au nord de l’Écosse et à l’ouest de la Norvège ?",
+    "a": "La mer du Nord (et l’océan Atlantique Nord)",
+    "o": [
+      "La mer Méditerranée",
+      "La mer Noire",
+      "La mer Adriatique"
+    ],
+    "e": "La mer du Nord est bordée notamment par le Royaume-Uni, la Norvège, le Danemark, l’Allemagne, les Pays-Bas et la Belgique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle mer bordée par l’Italie à l’ouest et les Balkans (Croatie, Monténégro, Albanie) à l’est prolonge la Méditerranée ?",
+    "a": "La mer Adriatique",
+    "o": [
+      "La mer Égée",
+      "La mer Tyrrhénienne",
+      "La mer Ionienne"
+    ],
+    "e": "Venise est située au nord de la mer Adriatique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle mer bordée par la Grèce et la Turquie sépare la péninsule grecque de l’Asie Mineure ?",
+    "a": "La mer Égée",
+    "o": [
+      "La mer Adriatique",
+      "La mer Caspienne",
+      "La mer Baltique"
+    ],
+    "e": "Elle abrite de nombreuses îles dont les Cyclades et la Crète."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel fleuve européen prend sa source en Allemagne (Forêt-Noire) et se jette en mer Noire après avoir traversé plusieurs capitales ?",
+    "a": "Le Danube",
+    "o": [
+      "Le Rhin",
+      "L’Elbe",
+      "L’Oder"
+    ],
+    "e": "Vienne, Bratislava, Budapest et Belgrade sont situées sur le Danube."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du détroit qui sépare l’Angleterre de la France au niveau de Calais et Douvres ?",
+    "a": "Le pas de Calais (détroit de Douvres)",
+    "o": [
+      "Le détroit de Gibraltar",
+      "Le détroit de Béring",
+      "Le détroit d’Ormuz"
+    ],
+    "e": "Reliant la Manche à la mer du Nord, large d’environ 34 km au plus étroit."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle chaîne de montagnes s’étend sur environ 2 400 km à l’ouest de l’Himalaya, en Asie centrale ?",
+    "a": "Les monts Tian (ou Pamir / Hindou Kouch)",
+    "o": [
+      "Les monts Oural",
+      "Les montagnes Rocheuses",
+      "Les Appalaches"
+    ],
+    "e": "L’Asie centrale et méridionale concentrent les plus hauts massifs montagneux du globe."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du point culminant de l’Afrique (environ 5 895 m), un volcan situé en Tanzanie près de la frontière du Kenya ?",
+    "a": "Le Kilimandjaro",
+    "o": [
+      "Le mont Kenya",
+      "Le mont Cameroun",
+      "Le Karisimbi"
+    ],
+    "e": "Le Kilimandjaro est un volcan endormi coiffé de neiges et glaciers d’altitude."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le nom du plus haut sommet d’Amérique du Nord (environ 6 190 m), situé en Alaska ?",
+    "a": "Le mont Denali (anciennement mont McKinley)",
+    "o": [
+      "Le mont Logan",
+      "Le pic d’Orizaba",
+      "Le mont Whitney"
+    ],
+    "e": "Le Denali culmine à plus de 6 190 mètres d’altitude."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le plus haut sommet d’Amérique du Sud et de la cordillère des Andes (environ 6 961 m), situé en Argentine ?",
+    "a": "L’Aconcagua",
+    "o": [
+      "Le Chimborazo",
+      "Le Huascarán",
+      "Le Cotopaxi"
+    ],
+    "e": "L’Aconcagua est aussi le plus haut sommet d’Amérique et de l’hémisphère Sud."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel volcan d’Équateur est le point de la surface terrestre le plus éloigné du centre de la Terre en raison du renflement équatorial ?",
+    "a": "Le Chimborazo",
+    "o": [
+      "Le Cotopaxi",
+      "Le Tungurahua",
+      "Le Sangay"
+    ],
+    "e": "Bien que moins haut que l’Everest au-dessus du niveau de la mer, son sommet proche de l’équateur est plus éloigné du centre de la Terre."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel lac salé d’Asie centrale, situé entre le Kazakhstan et l’Ouzbékistan, a fortement rétréci au cours des dernières décennies ?",
+    "a": "La mer d’Aral",
+    "o": [
+      "Le lac Balkhach",
+      "Le lac Issyk-Koul",
+      "Le lac Van"
+    ],
+    "e": "Un exemple majeur de transformation hydrographique liée aux détournements d’irrigation."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom du détroit qui sépare l’île de Sumatra de l’île de Java en Indonésie ?",
+    "a": "Le détroit de la Sonde",
+    "o": [
+      "Le détroit de Malacca",
+      "Le détroit de Lombok",
+      "Le détroit de Makassar"
+    ],
+    "e": "Le volcan Krakatoa s’y trouve."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom de la vaste région désertique qui occupe le quart sud de la péninsule Arabique ?",
+    "a": "Le Rub al-Khali (le Quart Vide)",
+    "o": [
+      "Le désert du Néguev",
+      "Le désert du Karakoum",
+      "Le désert de Gibson"
+    ],
+    "e": "C’est l’un des plus grands déserts de sable continus au monde."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le nom du fleuve qui forme une partie de la frontière entre les États-Unis et le Mexique ?",
+    "a": "Le Río Grande (Río Bravo)",
+    "o": [
+      "Le fleuve Colorado",
+      "Le fleuve Columbia",
+      "Le fleuve Hudson"
+    ],
+    "e": "Il se jette dans le golfe du Mexique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée en Océanie ?",
+    "a": "Port Moresby",
+    "o": [
+      "Suva",
+      "Honiara",
+      "Nuku’alofa"
+    ],
+    "e": "La Papouasie-Nouvelle-Guinée occupe la moitié orientale de l’île de Nouvelle-Guinée."
+  }
+]
