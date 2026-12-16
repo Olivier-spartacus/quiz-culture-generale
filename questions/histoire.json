@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quelle civilisation antique égyptienne a construit les grandes pyramides de Gizeh ?",
+    "a": "Les anciens Égyptiens",
+    "o": [
+      "Les Romains",
+      "Les Grecs anciens",
+      "Les Phéniciens"
+    ],
+    "e": "Érigées sous l’Ancien Empire (notamment pour Khéops, Khéphren et Mykérinos)."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle ville italienne se trouve le Colisée, célèbre amphithéâtre de la Rome antique ?",
+    "a": "Rome",
+    "o": [
+      "Florence",
+      "Naples",
+      "Milan"
+    ],
+    "e": "Inauguré en 80 apr. J.-C. sous l’empereur Titus."
+  },
+  {
+    "d": "facile",
+    "q": "Quel général carthaginois a traversé les Alpes avec des éléphants pour affronter Rome pendant la deuxième guerre punique ?",
+    "a": "Hannibal Barca",
+    "o": [
+      "Scipion l’Africain",
+      "Pompée",
+      "Mithridate"
+    ],
+    "e": "Il a infligé de sévères défaites aux Romains, notamment à Cannes en 216 av. J.-C."
+  },
+  {
+    "d": "facile",
+    "q": "Qui fut le premier empereur romain à la fin du Ier siècle av. J.-C. ?",
+    "a": "Auguste (Octave)",
+    "o": [
+      "Jules César",
+      "Néron",
+      "Caligula"
+    ],
+    "e": "Jules César fut dictateur, mais c’est son fils adoptif Octave devenu Auguste qui inaugura l’Empire romain en 27 av. J.-C."
+  },
+  {
+    "d": "facile",
+    "q": "Quel philosophe grec fut le précepteur d’Alexandre le Grand ?",
+    "a": "Aristote",
+    "o": [
+      "Socrate",
+      "Platon",
+      "Épicure"
+    ],
+    "e": "Aristote avait lui-même été l’élève de Platon à l’Académie d’Athènes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel roi de Macédoine a bâti l’un des plus vastes empires de l’Antiquité avant sa mort à 32 ans à Babylone ?",
+    "a": "Alexandre le Grand",
+    "o": [
+      "Philippe II",
+      "Léonidas",
+      "Xerxès"
+    ],
+    "e": "Il a conquis un territoire s’étendant de la Grèce jusqu’aux confins de l’Inde."
+  },
+  {
+    "d": "facile",
+    "q": "Quel chef gaulois a mené la coalition des peuples gaulois contre Jules César en 52 av. J.-C. ?",
+    "a": "Vercingétorix",
+    "o": [
+      "Brennus",
+      "Ambiorix",
+      "Dumnorix"
+    ],
+    "e": "Chef des Arvernes, il s’est illustré à Gergovie avant de déposer les armes à Alésia."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle célèbre reine d’Égypte de la dynastie ptolémaïque a entretenu des alliances politiques et amoureuses avec Jules César puis Marc Antoine ?",
+    "a": "Cléopâtre VII",
+    "o": [
+      "Néfertiti",
+      "Hatchepsout",
+      "Bérénice"
+    ],
+    "e": "Sa mort en 30 av. J.-C. marque la fin de l’Égypte hellénistique et son annexion par Rome."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle ville antique de Grèce sont nés les Jeux olympiques antiques ?",
+    "a": "Olympie",
+    "o": [
+      "Sparte",
+      "Delphes",
+      "Corinthe"
+    ],
+    "e": "Organisés tous les quatre ans en l’honneur de Zeus."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle cité grecque antique était réputée pour son éducation militaire stricte et ses guerriers hoplites ?",
+    "a": "Sparte",
+    "o": [
+      "Athènes",
+      "Thèbes",
+      "Éphèse"
+    ],
+    "e": "Sparte s’opposa longuement à Athènes, notamment lors de la guerre du Péloponnèse."
+  },
+  {
+    "d": "facile",
+    "q": "Quel volcan a enseveli les cités romaines de Pompéi et d’Herculanum en 79 apr. J.-C. ?",
+    "a": "Le Vésuve",
+    "o": [
+      "L’Etna",
+      "Le Stromboli",
+      "Le Santorin"
+    ],
+    "e": "Les cendres volcaniques ont figé les bâtiments et les objets du quotidien dans un état remarquable."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre gladiateur thrace a mené une grande révolte d’esclaves en Italie contre Rome entre 73 et 71 av. J.-C. ?",
+    "a": "Spartacus",
+    "o": [
+      "Crixus",
+      "Gannicus",
+      "Oenomaüs"
+    ],
+    "e": "La révolte fut finalement écrasée par Crassus et Pompée."
+  },
+  {
+    "d": "facile",
+    "q": "Quel système d’écriture pictographique et phonétique était utilisé dans l’Égypte antique ?",
+    "a": "Les hiéroglyphes",
+    "o": [
+      "Le cunéiforme",
+      "Le linéaire B",
+      "Le sanskrit"
+    ],
+    "e": "Déchiffrés en 1822 par Jean-François Champollion grâce à la pierre de Rosette."
+  },
+  {
+    "d": "facile",
+    "q": "Quel empire précolombien a construit le Machu Picchu dans les Andes au XVe siècle ?",
+    "a": "L’Empire inca",
+    "o": [
+      "L’Empire aztèque",
+      "La civilisation maya",
+      "L’Empire olmèque"
+    ],
+    "e": "Sa capitale était Cuzco, dans l’actuel Pérou."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle civilisation mésoaméricaine avait pour capitale Tenochtitlan, sur l’emplacement de l’actuelle Mexico ?",
+    "a": "Les Aztèques",
+    "o": [
+      "Les Incas",
+      "Les Mayas",
+      "Les Toltèques"
+    ],
+    "e": "Tenochtitlan était bâtie sur une île au milieu du lac Texcoco."
+  },
+  {
+    "d": "moyen",
+    "q": "En quelle année Jules César a-t-il été assassiné au Sénat de Rome lors des ides de mars ?",
+    "a": "44 av. J.-C.",
+    "o": [
+      "52 av. J.-C.",
+      "27 av. J.-C.",
+      "14 apr. J.-C."
+    ],
+    "e": "Assassiné le 15 mars 44 av. J.-C. par un groupe de sénateurs mené par Brutus et Cassius."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel empereur romain a fait construire le mur qui porte son nom dans le nord de l’Angleterre vers 122 apr. J.-C. ?",
+    "a": "Hadrien",
+    "o": [
+      "Trajan",
+      "Marc Aurèle",
+      "Constantin"
+    ],
+    "e": "Le mur d’Hadrien marquait la frontière septentrionale de la province romaine de Bretagne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel empereur romain philosophe stoïcien a écrit les « Méditations » (« Pensées pour moi-même ») ?",
+    "a": "Marc Aurèle",
+    "o": [
+      "Tibère",
+      "Claude",
+      "Domitien"
+    ],
+    "e": "Il a régné de 161 à 180 apr. J.-C., souvent considéré comme le dernier des « cinq bons empereurs »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel empereur romain a légalisé le christianisme dans l’Empire par l’édit de Milan en 313 et fondé Constantinople ?",
+    "a": "Constantin Ier",
+    "o": [
+      "Dioclétien",
+      "Théodose Ier",
+      "Julien"
+    ],
+    "e": "Constantinople (ancienne Byzance) est devenue la nouvelle capitale impériale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle bataille de 480 av. J.-C. a opposé une force grecque menée par le roi spartiate Léonidas à l’armée perse de Xerxès ?",
+    "a": "La bataille des Thermopyles",
+    "o": [
+      "La bataille de Marathon",
+      "La bataille de Salamine",
+      "La bataille de Platées"
+    ],
+    "e": "Le même jour ou presque eut lieu la victoire navale grecque de Salamine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel traité ou événement marque traditionnellement le début de l’écriture de l’Histoire en Mésopotamie et en Égypte vers 3300-3200 av. J.-C. ?",
+    "a": "L’invention de l’écriture (cunéiforme et hiéroglyphes)",
+    "o": [
+      "La construction des aqueducs romains",
+      "La fondation d’Athènes",
+      "La naissance de la monnaie"
+    ],
+    "e": "L’apparition de l’écriture sépare la Préhistoire de l’Histoire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre code de lois babylonien du XVIIIe siècle av. J.-C. est gravé sur une stèle de basalte noir ?",
+    "a": "Le Code d’Hammurabi",
+    "o": [
+      "La loi des Douze Tables",
+      "Les édits d’Ashoka",
+      "La Charte de Cyrus"
+    ],
+    "e": "Il est célèbre pour la formule du talion (« œil pour œil, dent pour dent »)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel roi perse du VIe siècle av. J.-C. a fondé l’Empire achéménide et libéré les Juifs de l’exil de Babylone ?",
+    "a": "Cyrus le Grand",
+    "o": [
+      "Darius Ier",
+      "Xerxès Ier",
+      "Cambyse II"
+    ],
+    "e": "Il est réputé pour sa politique de tolérance religieuse et culturelle."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle civilisation antique de la Méditerranée orientale (Tyr, Sidon, Byblos) était célèbre pour ses marins, son commerce et l’alphabet phonétique ?",
+    "a": "Les Phéniciens",
+    "o": [
+      "Les Hittites",
+      "Les Étrusques",
+      "Les Parthes"
+    ],
+    "e": "L’alphabet phénicien a inspiré les alphabets grec puis latin."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle pierre gravée en trois écritures (hiéroglyphes, démotique et grec ancien) a permis de déchiffrer les hiéroglyphes égyptiens ?",
+    "a": "La pierre de Rosette",
+    "o": [
+      "La stèle de Narmer",
+      "L’obélisque de Louxor",
+      "Le disque de Phaistos"
+    ],
+    "e": "Découverte en 1799 en Égypte lors de la campagne de Napoléon."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre historien grec du Ve siècle av. J.-C. est surnommé le « père de l’Histoire » pour ses « Enquêtes » sur les guerres médiques ?",
+    "a": "Hérodote",
+    "o": [
+      "Thucydide",
+      "Xénophon",
+      "Polybe"
+    ],
+    "e": "Thucydide a quant à lui écrit l’histoire de la guerre du Péloponnèse."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’Antiquité romaine, quel était le nom de la tunique portée par les citoyens romains lors des cérémonies officielles ?",
+    "a": "La toge",
+    "o": [
+      "La chlamyde",
+      "Le péplos",
+      "Le himation"
+    ],
+    "e": "Le port de la toge était un privilège réservé aux citoyens romains."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre pharaon égyptien du Nouvel Empire (XIIIe siècle av. J.-C.) a régné pendant 66 ans et fait édifier Abou Simbel ?",
+    "a": "Ramsès II",
+    "o": [
+      "Toutânkhamon",
+      "Akhenaton",
+      "Thoutmôsis III"
+    ],
+    "e": "Il a également signé le premier traité de paix connu de l’Histoire avec les Hittites (traité de Qadesh)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle reine pharaon d’Égypte a gouverné avec les attributs royaux au XVe siècle av. J.-C. et mené des expéditions commerciales vers le pays de Pount ?",
+    "a": "Hatchepsout",
+    "o": [
+      "Cléopâtre",
+      "Néfertiti",
+      "Tiyi"
+    ],
+    "e": "Son temple funéraire à Deir el-Bahari est l’un des plus spectaculaires d’Égypte."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peuple précolombien a développé une écriture hiéroglyphique complexe, un système mathématique incluant le zéro et un calendrier astronomique très précis ?",
+    "a": "Les Mayas",
+    "o": [
+      "Les Incas",
+      "Les Aztèques",
+      "Les Moches"
+    ],
+    "e": "La civilisation maya a prospéré en Mésoamérique (Mexique, Guatemala, Belize, Honduras)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chef gaulois a pillé et incendié Rome vers 390 av. J.-C., prononçant selon la légende « Vae victis » (« Malheur aux vaincus ») ?",
+    "a": "Brennus",
+    "o": [
+      "Vercingétorix",
+      "Dumnorix",
+      "Orgétorix"
+    ],
+    "e": "Un épisode traumatisant qui a durablement marqué la mémoire romaine."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel général romain a vaincu Hannibal lors de la bataille de Zama en 202 av. J.-C., mettant fin à la deuxième guerre punique ?",
+    "a": "Scipion l’Africain",
+    "o": [
+      "Fabius Maximus",
+      "Marius",
+      "Sylla"
+    ],
+    "e": "Son surnom « l’Africain » commémore sa victoire en Afrique du Nord."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle bataille de 490 av. J.-C. a vu les Athéniens repousser une première invasion perse, inspirant la course du messager ?",
+    "a": "La bataille de Marathon",
+    "o": [
+      "La bataille de Salamine",
+      "La bataille des Thermopyles",
+      "La bataille de Chéronée"
+    ],
+    "e": "Elle a donné son nom à l’épreuve d’athlétisme du marathon."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle bataille navale de 31 av. J.-C. a vu Octave (futur Auguste) vaincre Marc Antoine et Cléopâtre ?",
+    "a": "La bataille d’Actium",
+    "o": [
+      "La bataille de Pharsale",
+      "La bataille de Philippes",
+      "La bataille de Mylae"
+    ],
+    "e": "Elle a ouvert la voie à la domination unique d’Octave sur Rome."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel empereur romain de la fin du IIIe siècle a instauré la tétrarchie (partage du pouvoir entre quatre dirigeants) ?",
+    "a": "Dioclétien",
+    "o": [
+      "Aurélien",
+      "Gallien",
+      "Maxence"
+    ],
+    "e": "Il a également réorganisé profondément l’administration et la fiscalité de l’Empire."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel roi de Lydie au VIe siècle av. J.-C. était si riche que son nom est devenu synonyme d’opulence ?",
+    "a": "Crésus",
+    "o": [
+      "Midas",
+      "Gygès",
+      "Alyatte"
+    ],
+    "e": "La Lydie a également joué un rôle clé dans l’essor de la monnaie frappée."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel souverain de l’Empire maurya en Inde (IIIe siècle av. J.-C.) s’est converti au bouddhisme après la sanglante conquête du Kalinga et a fait graver des édits sur la pierre ?",
+    "a": "Ashoka (Açoka)",
+    "o": [
+      "Chandragupta Maurya",
+      "Kanishka",
+      "Harsha"
+    ],
+    "e": "Ses piliers et rochers gravés prônent la non-violence (ahimsa) et la tolérance."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel premier empereur de Chine unifiée (IIIe siècle av. J.-C.) a fait édifier les premiers tronçons de la Grande Muraille et enterrer l’armée de terre cuite à Xi’an ?",
+    "a": "Qin Shi Huang",
+    "o": [
+      "Han Wudi",
+      "Kubilaï Khan",
+      "Tang Taizong"
+    ],
+    "e": "Il a uniformisé l’écriture, les poids et mesures et la largeur des essieux de chars."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre philosophe et stratège chinois du VIe siècle av. J.-C. est l’auteur présumé de « L’Art de la guerre » ?",
+    "a": "Sun Tzu",
+    "o": [
+      "Confucius",
+      "Lao Tseu",
+      "Mencius"
+    ],
+    "e": "Un traité fondamental sur la stratégie militaire et l’analyse des rapports de force."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelait-on dans la Rome antique le magistrat élu chargé de défendre les intérêts de la plèbe et disposant du droit de veto ?",
+    "a": "Le tribun de la plèbe",
+    "o": [
+      "Le censeur",
+      "L’édile",
+      "Le questeur"
+    ],
+    "e": "Sa personne était déclarée sacrosainte et inviolable."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nom les Romains donnaient-ils à l’actuelle Grande-Bretagne ?",
+    "a": "Britannia",
+    "o": [
+      "Hibernia",
+      "Caledonia",
+      "Lusitania"
+    ],
+    "e": "L’Irlande était appelée Hibernia et l’Écosse en partie Caledonia."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel nom les Romains donnaient-ils à l’actuelle Espagne et au Portugal réunis ?",
+    "a": "Hispania (et Lusitania)",
+    "o": [
+      "Gallia",
+      "Germania",
+      "Illyria"
+    ],
+    "e": "La Lusitanie correspondait approximativement au Portugal actuel."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle cité antique fondée par les Phéniciens en Tunisie fut la grande rivale de Rome en Méditerranée ?",
+    "a": "Carthage",
+    "o": [
+      "Syracuse",
+      "Alexandrie",
+      "Massalia"
+    ],
+    "e": "Détruite par Rome en 146 av. J.-C. à l’issue de la troisième guerre punique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre phare de l’Antiquité, l’une des Sept Merveilles du monde, guidait les navires vers le port d’Alexandrie ?",
+    "a": "Le phare d’Alexandrie",
+    "o": [
+      "Le colosse de Rhodes",
+      "Le mausolée d’Halicarnasse",
+      "Le temple d’Artémis"
+    ],
+    "e": "Construit au IIIe siècle av. J.-C. sous les Ptolémées."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’Antiquité romaine, quel était le nom des combats organisés dans les arènes entre des hommes armés ou contre des fauves ?",
+    "a": "Les jeux du cirque / combats de gladiateurs",
+    "o": [
+      "Les joutes équestres",
+      "Les tournois de chevalerie",
+      "Les régates"
+    ],
+    "e": "Ils servaient notamment à distraire le peuple romain (« panem et circenses »)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel monument antique de Rome est un ancien temple dédié à tous les dieux, célèbre pour sa immense coupole percée d’un oculus ?",
+    "a": "Le Panthéon de Rome",
+    "o": [
+      "Le Parthénon",
+      "La Maison Carrée",
+      "L’arc de Constantin"
+    ],
+    "e": "Reconstruit sous Hadrien au IIe siècle apr. J.-C., sa coupole en béton romain reste immense."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel peuple d’Italie centrale a précédé l’essor de Rome et laissé de nombreuses tombes peintes et sculptures en terre cuite ?",
+    "a": "Les Étrusques",
+    "o": [
+      "Les Samnites",
+      "Les Sabins",
+      "Les Ombriens"
+    ],
+    "e": "La civilisation étrusque a fortement influencé les débuts de Rome."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chef germain a déposé le dernier empereur romain d’Occident, Romulus Augustule, en 476 apr. J.-C. ?",
+    "a": "Odoacre",
+    "o": [
+      "Alaric",
+      "Attila",
+      "Théodoric"
+    ],
+    "e": "Cette date est traditionnellement retenue pour marquer la fin de l’Antiquité en Occident."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel chef des Huns surnommé le « Fléau de Dieu » a mené des raids en Gaule et en Italie au Ve siècle apr. J.-C. ?",
+    "a": "Attila",
+    "o": [
+      "Genséric",
+      "Clovis",
+      "Gengis Khan"
+    ],
+    "e": "Il fut stoppé en Gaule en 451 lors de la bataille des champs Catalauniques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle célèbre bibliothèque de l’Antiquité, symbole du savoir hellénistique, se trouvait en Égypte ?",
+    "a": "La bibliothèque d’Alexandrie",
+    "o": [
+      "La bibliothèque de Pergame",
+      "La bibliothèque d’Éphèse",
+      "La maison de la Sagesse de Bagdad"
+    ],
+    "e": "Fondée sous les Ptolémées, elle visait à réunir tout le savoir du monde connu."
+  },
+  {
+    "d": "facile",
+    "q": "Quel métal précieux et quel métal moins noble étaient les plus utilisés pour frapper les monnaies dans l’Antiquité ?",
+    "a": "L’or et l’argent (ainsi que le bronze)",
+    "o": [
+      "Le titane et le cobalt",
+      "Le lithium et le sodium",
+      "Le platine et l’iridium"
+    ],
+    "e": "Les pièces romaines courants étaient souvent en denier d’argent ou en sesterce/as de bronze."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre orateur et homme politique romain du Ier siècle av. J.-C. a déjoué la conjuration de Catilina et prononcé les Philippiques ?",
+    "a": "Cicéron",
+    "o": [
+      "Sénèque",
+      "Catulle",
+      "Ovide"
+    ],
+    "e": "Ses discours et traités ont exercé une influence majeure sur la pensée politique et rhétorique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mathématicien grec de Syracuse (IIIe siècle av. J.-C.) est célèbre pour le principe d’hydrostatique et son cri « Eurêka ! » ?",
+    "a": "Archimède",
+    "o": [
+      "Euclide",
+      "Pythagore",
+      "Thalès"
+    ],
+    "e": "Il a également conçu de nombreuses machines de siège pour défendre Syracuse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mathématicien grec de l’Antiquité est l’auteur des « Éléments », ouvrage fondamental de géométrie ?",
+    "a": "Euclide",
+    "o": [
+      "Archimède",
+      "Ératosthène",
+      "Ptolémée"
+    ],
+    "e": "La géométrie euclidienne a servi de référence pendant plus de deux millénaires."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel savant grec d’Alexandrie (IIIe siècle av. J.-C.) a calculé la circonférence de la Terre avec une précision remarquable grâce à l’ombre à Syène et Alexandrie ?",
+    "a": "Ératosthène",
+    "o": [
+      "Hipparque",
+      "Aristarque",
+      "Strabon"
+    ],
+    "e": "Il a aussi dirigé la bibliothèque d’Alexandrie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel roi des Francs a été sacré empereur d’Occident en l’an 800 à Rome et a favorisé le développement des écoles ?",
+    "a": "Charlemagne",
+    "o": [
+      "Clovis",
+      "Hugues Capet",
+      "Pépin le Bref"
+    ],
+    "e": "Couronné le 25 décembre 800 par le pape Léon III."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle jeune héroïne française a mené la levée du siège d’Orléans en 1429 pendant la guerre de Cent Ans ?",
+    "a": "Jeanne d’Arc",
+    "o": [
+      "Aliénor d’Aquitaine",
+      "Catherine de Médicis",
+      "Anne de Bretagne"
+    ],
+    "e": "Elle a ensuite permis le sacre de Charles VII à Reims."
+  },
+  {
+    "d": "facile",
+    "q": "Quel peintre, sculpteur et inventeur de la Renaissance a peint « La Joconde » et « La Cène » ?",
+    "a": "Léonard de Vinci",
+    "o": [
+      "Michel-Ange",
+      "Raphaël",
+      "Donatello"
+    ],
+    "e": "Invité en France par François Ier, il s’est éteint au Clos Lucé à Amboise en 1519."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre artiste de la Renaissance italienne a peint le plafond de la chapelle Sixtine et sculpté le « David » à Florence ?",
+    "a": "Michel-Ange",
+    "o": [
+      "Léonard de Vinci",
+      "Botticelli",
+      "Caravage"
+    ],
+    "e": "Il a travaillé sur la chapelle Sixtine entre 1508 et 1512."
+  },
+  {
+    "d": "facile",
+    "q": "Quel système politique et social du Moyen Âge repose sur le lien entre un seigneur et un vassal et le travail des paysans sur les terres ?",
+    "a": "La féodalité (le système féodal)",
+    "o": [
+      "La démocratie directe",
+      "Le mercantilisme",
+      "Le jacobinisme"
+    ],
+    "e": "Le seigneur accorde un fief (souvent une terre) en échange de fidélité et d’aide militaire."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on les expéditions militaires chrétiennes organisées entre les XIe et XIIIe siècles pour reprendre Jérusalem et l’Orient ?",
+    "a": "Les croisades",
+    "o": [
+      "Les guerres de Religion",
+      "Les guerres puniques",
+      "Les guerres d’Italie"
+    ],
+    "e": "La première croisade a abouti à la prise de Jérusalem en 1099."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle épidémie dévastatrice venue d’Asie a décimé environ un tiers de la population européenne au milieu du XIVe siècle (1347-1351) ?",
+    "a": "La peste noire",
+    "o": [
+      "Le choléra",
+      "La variole",
+      "La grippe espagnole"
+    ],
+    "e": "Elle a profondément bouleversé la société et l’économie médiévales."
+  },
+  {
+    "d": "facile",
+    "q": "Quel explorateur portugais a mené la première expédition maritime européenne à atteindre l’Inde en contournant l’Afrique en 1498 ?",
+    "a": "Vasco de Gama",
+    "o": [
+      "Christophe Colomb",
+      "Bartolomeu Dias",
+      "Pedro Álvares Cabral"
+    ],
+    "e": "Il a ouvert une route maritime directe entre l’Europe et l’Asie par l’océan Indien."
+  },
+  {
+    "d": "facile",
+    "q": "Quel navigateur dont l’expédition a accompli le premier tour du monde maritime (achevé en 1522 par Juan Sebastián Elcano) a donné son nom au détroit au sud du Chili ?",
+    "a": "Fernand de Magellan",
+    "o": [
+      "Amerigo Vespucci",
+      "Jacques Cartier",
+      "James Cook"
+    ],
+    "e": "Magellan est tué en 1521 aux Philippines avant la fin du voyage."
+  },
+  {
+    "d": "facile",
+    "q": "Quel roi de France de la Renaissance (1515-1547) a fait construire le château de Chambord et développé les arts et les lettres ?",
+    "a": "François Ier",
+    "o": [
+      "Henri IV",
+      "Louis XI",
+      "Charles VIII"
+    ],
+    "e": "Il est notamment connu pour avoir instauré l’ordonnance de Villers-Cotterêts (1539)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle ordonnance royale signée par François Ier en 1539 a imposé l’usage du français dans les actes officiels et de justice à la place du latin ?",
+    "a": "L’ordonnance de Villers-Cotterêts",
+    "o": [
+      "L’édit de Nantes",
+      "La Pragmatique Sanction",
+      "L’ordonnance de Blois"
+    ],
+    "e": "Elle a joué un rôle déterminant dans l’unification linguistique de la France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement de 1517, lorsque Martin Luther affiche ses 95 thèses à Wittenberg, marque le début de la Réforme protestante ?",
+    "a": "La Réforme luthérienne",
+    "o": [
+      "La Contre-Réforme",
+      "Le schisme d’Orient",
+      "La guerre de Trente Ans"
+    ],
+    "e": "Elle remet en cause certaines pratiques de l’Église catholique et favorise la lecture directe de la Bible."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement tragique de la nuit du 23 au 24 août 1572 a vu le massacre de milliers de protestants (huguenots) à Paris ?",
+    "a": "Le massacre de la Saint-Barthélemy",
+    "o": [
+      "La journée des Tuileries",
+      "La Fronde",
+      "La bataille de Pavie"
+    ],
+    "e": "Il s’inscrit dans le contexte des guerres de Religion en France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel roi de France issu de la branche des Bourbons a mis fin aux guerres de Religion et proclamé « Paris vaut bien une messe » ?",
+    "a": "Henri IV",
+    "o": [
+      "Henri III",
+      "Louis XIII",
+      "François II"
+    ],
+    "e": "Né protestant, il se convertit au catholicisme en 1593 avant d’être sacré à Chartres."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel empereur mongol du XIIIe siècle a fondé le plus vaste empire territorial contigu de l’Histoire en Asie et en Europe de l’Est ?",
+    "a": "Gengis Khan (Temüdjin)",
+    "o": [
+      "Kubilaï Khan",
+      "Tamerlan",
+      "Attila"
+    ],
+    "e": "Ses descendants ont ensuite étendu l’Empire mongol vers la Chine (dynastie Yuan) et le Moyen-Orient."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel marchand vénitien du XIIIe siècle a séjourné pendant de longues années en Chine à la cour de Kubilaï Khan et dicté le « Livre des merveilles » ?",
+    "a": "Marco Polo",
+    "o": [
+      "Ibn Battuta",
+      "Jean de Plan Carpin",
+      "Odoric de Pordenone"
+    ],
+    "e": "Son récit a longtemps fasciné l’Europe sur les richesses et les coutumes de l’Asie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel voyageur et explorateur tangérois du XIVe siècle a parcouru près de 120 000 km à travers l’Afrique, le Moyen-Orient, l’Inde et la Chine ?",
+    "a": "Ibn Battuta",
+    "o": [
+      "Al-Idrissi",
+      "Léon l’Africain",
+      "Zheng He"
+    ],
+    "e": "Son récit de voyage (« Rihla ») est une source précieuse sur le monde médiéval."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand explorateur chinois du début du XVe siècle a commandé d’immenses flottes (« flottes du Trésor ») dans l’océan Indien ?",
+    "a": "Zheng He",
+    "o": [
+      "Kubilaï Khan",
+      "Sun Yat-sen",
+      "Lin Zexu"
+    ],
+    "e": "Sous la dynastie Ming, ses navires ont atteint l’Arabie et la côte orientale de l’Afrique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel roi d’Angleterre a rompu avec Rome au XVIe siècle pour créer l’Église anglicane et épouser Anne Boleyn ?",
+    "a": "Henri VIII",
+    "o": [
+      "Édouard VI",
+      "Henri VII",
+      "Jacques Ier"
+    ],
+    "e": "Il a eu six épouses au cours de son règne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle reine d’Angleterre (1558-1603), fille d’Henri VIII et d’Anne Boleyn, a présidé à un âge d’or culturel et maritime (« ère élisabéthaine ») ?",
+    "a": "Élisabeth Ière",
+    "o": [
+      "Marie Tudor",
+      "Victoria",
+      "Anne Stuart"
+    ],
+    "e": "Sous son règne, la flotte anglaise a repoussé l’Invincible Armada espagnole en 1588."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel conflit européen majeur (1618-1648), né dans le Saint-Empire, a ravagé l’Europe centrale avant les traités de Westphalie ?",
+    "a": "La guerre de Trente Ans",
+    "o": [
+      "La guerre de Succession d’Espagne",
+      "La guerre de Sept Ans",
+      "La guerre de Cent Ans"
+    ],
+    "e": "Les traités de Westphalie (1648) ont redessiné l’équilibre politique européen."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel principal ministre de Louis XIII a renforcé l’autorité royale en France et lutté contre l’influence des grands nobles et des Habsbourg ?",
+    "a": "Le cardinal de Richelieu",
+    "o": [
+      "Le cardinal Mazarin",
+      "Colbert",
+      "Sully"
+    ],
+    "e": "Il a fondé l’Académie française en 1635."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel ministre des Finances de Louis XIV a réformé l’économie française, encouragé les manufactures et développé la marine ?",
+    "a": "Jean-Baptiste Colbert",
+    "o": [
+      "Nicolas Fouquet",
+      "Sully",
+      "Turgot"
+    ],
+    "e": "Le « colbertisme » désigne une politique économique interventionniste et protectionniste."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel palais royal situé à quelques kilomètres de Paris a été aménagé par Louis XIV pour devenir le siège du pouvoir et de la cour ?",
+    "a": "Le château de Versailles",
+    "o": [
+      "Le château de Fontainebleau",
+      "Le château du Louvre",
+      "Le château de Blois"
+    ],
+    "e": "Louis XIV y a installé officiellement le gouvernement et la cour en 1682."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel souverain de l’Empire du Mali au XIVe siècle est célèbre pour son pèlerinage fastueux à La Mecque qui a marqué les esprits par l’abondance d’or ?",
+    "a": "Mansa Moussa",
+    "o": [
+      "Soundiata Keïta",
+      "Askia Mohammed",
+      "Sunni Ali"
+    ],
+    "e": "L’Empire du Mali était alors l’un des principaux producteurs d’or du monde."
+  },
+  {
+    "d": "difficile",
+    "q": "En quelle année Constantinople est-elle tombée aux mains des Ottomans menés par Mehmed II, mettant fin à l’Empire byzantin ?",
+    "a": "1453",
+    "o": [
+      "1204",
+      "1389",
+      "1492"
+    ],
+    "e": "Constantinople devient alors la capitale de l’Empire ottoman (future Istanbul)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel texte fondamental des libertés en Angleterre, arraché au roi Jean sans Terre en 1215, limite le pouvoir royal ?",
+    "a": "La Magna Carta (Grande Charte)",
+    "o": [
+      "Le Bill of Rights",
+      "L’Habeas Corpus",
+      "La Petition of Right"
+    ],
+    "e": "Elle pose le principe que le roi lui-même est soumis à certaines règles et garanties juridiques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel roi de France du XIIIe siècle a été canonisé sous le nom de Saint Louis et a mené deux croisades ?",
+    "a": "Louis IX",
+    "o": [
+      "Philippe Auguste",
+      "Philippe IV le Bel",
+      "Louis VI"
+    ],
+    "e": "La tradition le représente rendant la justice sous un chêne à Vincennes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel conflit de révoltes nobiliaires et parlementaires a secoué la France pendant la minorité de Louis XIV (1648-1653) ?",
+    "a": "La Fronde",
+    "o": [
+      "La Jacquerie",
+      "La guerre des Trois Henri",
+      "La Ligue"
+    ],
+    "e": "Elle a laissé un souvenir durable au jeune Louis XIV et renforcé sa volonté d’affirmer l’absolutisme."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle bataille de 1346 (pendant la guerre de Cent Ans) a vu les archers anglais triompher de la chevalerie française ?",
+    "a": "La bataille de Crécy",
+    "o": [
+      "La bataille de Poitiers",
+      "La bataille d’Azincourt",
+      "La bataille de Castillon"
+    ],
+    "e": "Crécy (1346), Poitiers (1356) et Azincourt (1415) sont trois grandes défaites françaises de ce conflit."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel souverain aztèque régnait sur Tenochtitlan lorsque Hernán Cortés est arrivé au Mexique en 1519 ?",
+    "a": "Moctezuma II",
+    "o": [
+      "Cuauhtémoc",
+      "Atahualpa",
+      "Pacal"
+    ],
+    "e": "Atahualpa était quant à lui souverain inca lors de l’arrivée de Francisco Pizarro au Pérou."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concile œcuménique de l’Église catholique (1545-1563) a organisé la Contre-Réforme face au protestantisme ?",
+    "a": "Le concile de Trente",
+    "o": [
+      "Le concile de Nicée",
+      "Le concile de Constance",
+      "Vatican I"
+    ],
+    "e": "Il a clarifié la doctrine catholique et réformé la formation du clergé."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre écrivain humaniste français de la Renaissance a écrit « Gargantua » et « Pantagruel » ?",
+    "a": "François Rabelais",
+    "o": [
+      "Michel de Montaigne",
+      "Pierre de Ronsard",
+      "Joachim du Bellay"
+    ],
+    "e": "Célèbre pour son humour, sa richesse verbale et son goût du savoir (« Science sans conscience n’est que ruine de l’âme »)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel philosophe et écrivain français du XVIe siècle a inventé l’essai moderne avec ses « Essais » rédigés dans sa tour en Périgord ?",
+    "a": "Michel de Montaigne",
+    "o": [
+      "François Rabelais",
+      "Étienne de La Boétie",
+      "Jean Bodin"
+    ],
+    "e": "Sa devise était « Que sais-je ? »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel souverain ottoman du XVIe siècle (1520-1566), surnommé « le Magnifique » en Europe et « le Législateur » dans son empire, a étendu l’Empire ottoman jusqu’aux portes de Vienne ?",
+    "a": "Soliman le Magnifique",
+    "o": [
+      "Mehmed II",
+      "Sélim Ier",
+      "Murad IV"
+    ],
+    "e": "L’Empire ottoman a atteint alors son apogée territorial, culturel et militaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand navigateur portugais ou espagnol a dirigé la première expédition ayant franchi le détroit qui relie l’Atlantique au Pacifique en 1520 ?",
+    "a": "Fernand de Magellan",
+    "o": [
+      "Vasco da Gama",
+      "Juan Ponce de León",
+      "Hernando de Soto"
+    ],
+    "e": "Il a baptisé cet océan « Pacifique » en raison de ses eaux calmes rencontrées à ce moment-là."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle bataille de 711 a marqué le début de la conquête musulmane de la péninsule Ibérique ?",
+    "a": "La bataille du Guadalete",
+    "o": [
+      "La bataille de Las Navas de Tolosa",
+      "La bataille de Covadonga",
+      "La bataille de Roncevaux"
+    ],
+    "e": "La reconquête chrétienne (Reconquista) s’est étalée sur près de huit siècles jusqu’en 1492."
+  },
+  {
+    "d": "moyen",
+    "q": "En quelle année Grenade, dernier royaume musulman de la péninsule Ibérique, a-t-elle été prise par les Rois catholiques ?",
+    "a": "1492",
+    "o": [
+      "1453",
+      "1469",
+      "1512"
+    ],
+    "e": "La même année que le premier voyage de Christophe Colomb vers les Amériques."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre château de la Loire a été commencé sous François Ier au XVIe siècle avec son célèbre escalier à double révolution ?",
+    "a": "Le château de Chambord",
+    "o": [
+      "Le château de Chenonceau",
+      "Le château d’Azay-le-Rideau",
+      "Le château de Villandry"
+    ],
+    "e": "Léonard de Vinci a influencé la conception de cet escalier où deux personnes peuvent monter et descendre sans jamais se croiser."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre château de la Loire enjambe le Cher et a été marqué notamment par Diane de Poitiers et Catherine de Médicis ?",
+    "a": "Le château de Chenonceau",
+    "o": [
+      "Le château de Chambord",
+      "Le château d’Amboise",
+      "Le château de Saumur"
+    ],
+    "e": "Surnommé le « château des Dames »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre écrivain anglais de la fin du XVIe et du début du XVIIe siècle est l’auteur d’« Hamlet », « Roméo et Juliette » et « Macbeth » ?",
+    "a": "William Shakespeare",
+    "o": [
+      "Christopher Marlowe",
+      "Ben Jonson",
+      "Geoffrey Chaucer"
+    ],
+    "e": "Il a joué et écrit pour la troupe du théâtre du Globe à Londres."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel écrivain espagnol de la Renaissance a publié « Don Quichotte » au début du XVIIe siècle (1605 et 1615) ?",
+    "a": "Miguel de Cervantes",
+    "o": [
+      "Lope de Vega",
+      "Calderón de la Barca",
+      "Garcilaso de la Vega"
+    ],
+    "e": "Considéré comme l’un des romans fondateurs de la littérature moderne."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre compositeur du XVIIIe siècle (1685-1750) a marqué l’apogée de la musique baroque avec ses concertos brandebourgeois et ses cantates ?",
+    "a": "Jean-Sébastien Bach",
+    "o": [
+      "Georg Friedrich Haendel",
+      "Antonio Vivaldi",
+      "Henry Purcell"
+    ],
+    "e": "Il a travaillé de longues années à Leipzig comme cantor à l’église Saint-Thomas."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne en Europe au Moyen Âge une personne travaillant la terre sous la dépendance d’un seigneur, sans être totalement libre de quitter le domaine ?",
+    "a": "Un serf",
+    "o": [
+      "Un bourgeois",
+      "Un chevalier",
+      "Un clerc"
+    ],
+    "e": "Le servage a progressivement reculé en Europe occidentale entre le XIIe et le XVe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle célèbre forteresse médiévale perchée sur un rocher domine la baie en Normandie et a accueilli des pèlerins pendant des siècles ?",
+    "a": "Le Mont-Saint-Michel",
+    "o": [
+      "Le château de Pierrefonds",
+      "La cité de Carcassonne",
+      "Le château de Vincennes"
+    ],
+    "e": "L’abbaye bénédictine a été construite à partir du Moyen Âge."
+  },
+  {
+    "d": "facile",
+    "q": "Quel métal précieux les alchimistes du Moyen Âge cherchaient-ils notamment à obtenir à partir de métaux communs grâce à la « pierre philosophale » ?",
+    "a": "L’or",
+    "o": [
+      "L’aluminium",
+      "Le radium",
+      "Le platine"
+    ],
+    "e": "L’alchimie mêlait recherche expérimentale, symbolisme et philosophie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel roi d’Angleterre a remporté la victoire d’Azincourt en 1415 contre l’armée française pendant la guerre de Cent Ans ?",
+    "a": "Henri V",
+    "o": [
+      "Richard Cœur de Lion",
+      "Édouard III",
+      "Henri VI"
+    ],
+    "e": "Une bataille célèbre immortalisée par Shakespeare."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement de 1492 a entraîné l’expulsion d’Espagne des Juifs refusant la conversion sous les Rois catholiques Isabelle et Ferdinand ?",
+    "a": "L’édit de l’Alhambra",
+    "o": [
+      "L’édit de Nantes",
+      "La paix d’Augsbourg",
+      "L’édit de Fontainebleau"
+    ],
+    "e": "Un événement majeur de l’histoire de la diaspora séfarade."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel système de comptabilité à partie double, codifié à la fin du XVe siècle par Luca Pacioli à Venise, a soutenu l’essor du grand commerce et de la banque ?",
+    "a": "La comptabilité en partie double",
+    "o": [
+      "Le troc direct",
+      "La lettre de change",
+      "Le papier-monnaie"
+    ],
+    "e": "Elle permet de suivre rigoureusement débits et crédits ainsi que les résultats."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel navigateur génois au service de l’Angleterre a exploré les côtes d’Amérique du Nord à partir de 1497 (Terre-Neuve) ?",
+    "a": "Jean Cabot (Giovanni Caboto)",
+    "o": [
+      "Henry Hudson",
+      "Walter Raleigh",
+      "Francis Drake"
+    ],
+    "e": "Ses voyages ont fondé les premières revendications anglaises en Amérique du Nord."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel souverain de Castille et d’Aragon a financé le premier voyage de Christophe Colomb en 1492 ?",
+    "a": "Isabelle Ire de Castille (et Ferdinand II d’Aragon)",
+    "o": [
+      "Charles Quint",
+      "Philippe II",
+      "Henri le Navigateur"
+    ],
+    "e": "L’union matrimoniale d’Isabelle et Ferdinand a unifié les principales couronnes espagnoles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel explorateur français du XVIe siècle a remonté le fleuve Saint-Laurent et pris possession du Canada au nom de François Ier en 1534 ?",
+    "a": "Jacques Cartier",
+    "o": [
+      "Samuel de Champlain",
+      "René Robert Cavelier de La Salle",
+      "Pierre Dugua de Mons"
+    ],
+    "e": "Samuel de Champlain fondera Québec en 1608."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle grande période historique européenne (XIVe-XVIe siècles) est marquée par le renouveau des arts, des sciences et la redécouverte de l’Antiquité ?",
+    "a": "La Renaissance",
+    "o": [
+      "L’Antiquité tardive",
+      "La Belle Époque",
+      "L’ère industrielle"
+    ],
+    "e": "Elle débute en Italie (Florence, Venise, Rome) avant de rayonner dans toute l’Europe."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle invention du XVe siècle a permis de diffuser massivement les livres et les idées en Europe ?",
+    "a": "L’imprimerie à caractères mobiles (Gutenberg)",
+    "o": [
+      "La machine à vapeur",
+      "Le télégraphe optique",
+      "La photographie"
+    ],
+    "e": "La multiplication des livres a accéléré l’alphabétisation et la circulation des savoirs."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel conflit entre la France et les Habsbourg (Espagne et Autriche) a dominé la première moitié du XVIe siècle en Italie ?",
+    "a": "Les guerres d’Italie",
+    "o": [
+      "La guerre de Succession d’Autriche",
+      "La guerre de Dévolution",
+      "La guerre de Hollande"
+    ],
+    "e": "De Charles VIII à Henri II, les rois de France ont tenté d’affirmer leurs droits en Italie."
+  },
+  {
+    "d": "facile",
+    "q": "Quel texte fondamental adopté le 26 août 1789 proclame la liberté, l’égalité en droits et la souveraineté nationale en France ?",
+    "a": "La Déclaration des droits de l’homme et du citoyen",
+    "o": [
+      "Le Code civil",
+      "La Charte constitutionnelle",
+      "L’édit de Nantes"
+    ],
+    "e": "Adoptée par l’Assemblée nationale constituante au début de la Révolution française."
+  },
+  {
+    "d": "facile",
+    "q": "Quel roi de France a été guillotiné en janvier 1793 sous la Première République ?",
+    "a": "Louis XVI",
+    "o": [
+      "Louis XV",
+      "Louis XVIII",
+      "Charles X"
+    ],
+    "e": "Exécuté place de la Révolution (actuelle place de la Concorde) à Paris le 21 janvier 1793."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle reine de France, épouse de Louis XVI, a été guillotinée en octobre 1793 ?",
+    "a": "Marie-Antoinette",
+    "o": [
+      "Marie Leszczyńska",
+      "Joséphine de Beauharnais",
+      "Eugénie de Montijo"
+    ],
+    "e": "Née archiduchesse d’Autriche, elle fut jugée par le Tribunal révolutionnaire."
+  },
+  {
+    "d": "facile",
+    "q": "En quelle année Napoléon Bonaparte a-t-il été sacré empereur des Français à Notre-Dame de Paris ?",
+    "a": "1804",
+    "o": [
+      "1799",
+      "1814",
+      "1815"
+    ],
+    "e": "Après le coup d’État du 18 Brumaire (1799) et la période du Consulat."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle bataille de juin 1815 marque la défaite définitive de Napoléon Ier face aux armées coalisées ?",
+    "a": "La bataille de Waterloo",
+    "o": [
+      "La bataille d’Austerlitz",
+      "La bataille de Marengo",
+      "La bataille de Leipzig"
+    ],
+    "e": "Elle précède son second exil à Sainte-Hélène."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle grande victoire militaire de décembre 1805 a consacré la puissance de Napoléon Ier face aux armées russe et autrichienne ?",
+    "a": "La bataille d’Austerlitz",
+    "o": [
+      "La bataille de Trafalgar",
+      "La bataille de Waterloo",
+      "La bataille d’Iéna"
+    ],
+    "e": "Également appelée la « bataille des Trois Empereurs »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre monument parisien commande la construction dès 1806 pour célébrer les victoires militaires de Napoléon et de la Grande Armée ?",
+    "a": "L’Arc de triomphe de l’Étoile",
+    "o": [
+      "La colonne Vendôme",
+      "L’obélisque de la Concorde",
+      "La tour Eiffel"
+    ],
+    "e": "Inauguré en 1836 sous Louis-Philippe, il abrite aujourd’hui la tombe du Soldat inconnu."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle révolution de juillet 1830 en France a renversé le roi Charles X et porté Louis-Philippe Ier sur le trône ?",
+    "a": "Les Trois Glorieuses (révolution de Juillet 1830)",
+    "o": [
+      "La révolution de 1848",
+      "La Commune de Paris",
+      "La Fronde"
+    ],
+    "e": "Les 27, 28 et 29 juillet 1830 ont inspiré « La Liberté guidant le peuple » d’Eugène Delacroix."
+  },
+  {
+    "d": "facile",
+    "q": "Quel homme d’État français a fait adopter le décret d’abolition définitive de l’esclavage en France en avril 1848 ?",
+    "a": "Victor Schœlcher",
+    "o": [
+      "Jules Ferry",
+      "Léon Gambetta",
+      "Georges Clemenceau"
+    ],
+    "e": "Un premier décret d’abolition avait déjà été voté en 1794 sous la Convention avant d’être rétabli par Napoléon en 1802."
+  },
+  {
+    "d": "facile",
+    "q": "Quel neveu de Napoléon Ier est devenu président de la République en 1848 puis empereur sous le nom de Napoléon III en 1852 ?",
+    "a": "Louis-Napoléon Bonaparte",
+    "o": [
+      "Jérôme Bonaparte",
+      "Joseph Bonaparte",
+      "Lucien Bonaparte"
+    ],
+    "e": "Son règne (le Second Empire) a duré jusqu’en 1870 et la défaite de Sedan."
+  },
+  {
+    "d": "facile",
+    "q": "Quel ministre de l’Instruction publique a donné son nom aux lois des années 1881-1882 rendant l’école primaire gratuite, laïque et obligatoire en France ?",
+    "a": "Jules Ferry",
+    "o": [
+      "Victor Hugo",
+      "Jean Jaurès",
+      "Aristide Briand"
+    ],
+    "e": "Sous la Troisième République."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre paquebot britannique a coulé dans l’Atlantique Nord dans la nuit du 14 au 15 avril 1912 après avoir heurté un iceberg ?",
+    "a": "Le Titanic",
+    "o": [
+      "Le Lusitania",
+      "Le Britannic",
+      "L’Olympic"
+    ],
+    "e": "Lors de son voyage inaugural entre Southampton et New York."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement du 20 juin 1789 a vu les députés du Tiers État jurer de ne pas se séparer avant d’avoir donné une constitution à la France ?",
+    "a": "Le serment du Jeu de paume",
+    "o": [
+      "La prise de la Bastille",
+      "La fête de la Fédération",
+      "La fuite à Varennes"
+    ],
+    "e": "Un acte fondateur de l’Assemblée nationale constituante."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel leader révolutionnaire jacobin, surnommé « l’Incorruptible », a dominé le Comité de salut public pendant la Terreur en 1793-1794 ?",
+    "a": "Maximilien de Robespierre",
+    "o": [
+      "Georges Jacques Danton",
+      "Jean-Paul Marat",
+      "Camille Desmoulins"
+    ],
+    "e": "Il est renversé et guillotiné le 9 Thermidor an II (27 juillet 1794)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement de 1848 en France a renversé la monarchie de Juillet, instauré le suffrage universel masculin et proclamé la Deuxième République ?",
+    "a": "La révolution de février 1848",
+    "o": [
+      "La révolution de 1830",
+      "La Commune de Paris",
+      "Le coup d’État du 2 Décembre"
+    ],
+    "e": "Le suffrage universel masculin est alors adopté en France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel épisode révolutionnaire et insurrectionnel de mars à mai 1871 a vu Paris s’autogouverner après la défaite face à la Prusse ?",
+    "a": "La Commune de Paris",
+    "o": [
+      "Les Trois Glorieuses",
+      "La Fronde",
+      "La révolution de 1848"
+    ],
+    "e": "Elle s’achève tragiquement lors de la « Semaine sanglante » en mai 1871."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle affaire judiciaire et politique française de la fin du XIXe siècle a divisé le pays autour de la condamnation à tort d’un officier alsacien ?",
+    "a": "L’affaire Dreyfus",
+    "o": [
+      "L’affaire Stavisky",
+      "L’affaire Caillaux",
+      "L’affaire des fiches"
+    ],
+    "e": "Émile Zola a publié en 1898 le célèbre article « J’accuse… ! » dans L’Aurore."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chancelier prussien puis allemand a orchestré l’unification de l’Allemagne en 1871 autour de la Prusse ?",
+    "a": "Otto von Bismarck",
+    "o": [
+      "Guillaume II",
+      "Helmut von Moltke",
+      "Gustav Stresemann"
+    ],
+    "e": "Surnommé le « chancelier de fer », il a utilisé diplomatie et guerres (contre le Danemark, l’Autriche et la France)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel révolutionnaire et homme politique italien a joué un rôle décisif dans l’unification de l’Italie (Risorgimento) avec ses « Chemises rouges » ?",
+    "a": "Giuseppe Garibaldi",
+    "o": [
+      "Camillo Cavour",
+      "Victor-Emmanuel II",
+      "Giuseppe Mazzini"
+    ],
+    "e": "Le royaume d’Italie est proclamé en 1861."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle guerre civile américaine (1861-1865) a opposé les États du Nord (l’Union) aux États du Sud sécessionnistes (les Confédérés) ?",
+    "a": "La guerre de Sécession",
+    "o": [
+      "La guerre d’Indépendance",
+      "La guerre hispano-américaine",
+      "La guerre de 1812"
+    ],
+    "e": "Elle a abouti au maintien de l’Union et à l’abolition de l’esclavage sur tout le territoire américain."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand mouvement de réforme et d’industrialisation au Japon à partir de 1868 a mis fin au shogunat et modernisé rapidement le pays ?",
+    "a": "La restauration de Meiji",
+    "o": [
+      "L’ère Edo",
+      "L’ère Taishō",
+      "Le shogunat Tokugawa"
+    ],
+    "e": "L’empereur Mutsuhito a alors retrouvé un rôle politique central."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre architecte et ingénieur a conçu la tour Eiffel pour l’Exposition universelle de Paris de 1889 ?",
+    "a": "Gustave Eiffel",
+    "o": [
+      "Eugène Viollet-le-Duc",
+      "Charles Garnier",
+      "Hector Guimard"
+    ],
+    "e": "Initialement prévue pour durer 20 ans, elle fut sauvée notamment grâce à son utilité pour la télégraphie sans fil."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement de 1803 a vu Napoléon Bonaparte vendre à la jeune République américaine un immense territoire allant de la Louisiane au nord-ouest ?",
+    "a": "La vente de la Louisiane",
+    "o": [
+      "Le traité de Gand",
+      "L’achat de l’Alaska",
+      "La cession de la Floride"
+    ],
+    "e": "Ce territoire doublait la superficie des États-Unis pour environ 15 millions de dollars."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel dirigeant de l’indépendance de l’Amérique latine au début du XIXe siècle est surnommé « el Libertador » ?",
+    "a": "Simón Bolívar",
+    "o": [
+      "José de San Martín",
+      "Miguel Hidalgo",
+      "Bernardo O’Higgins"
+    ],
+    "e": "Il a joué un rôle clé dans l’indépendance de plusieurs pays d’Amérique du Sud (Venezuela, Colombie, Équateur, Pérou, Bolivie)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle loi française du 9 décembre 1905 a établi la séparation des Églises et de l’État en France ?",
+    "a": "La loi de séparation des Églises et de l’État (loi de 1905)",
+    "o": [
+      "Le Concordat de 1801",
+      "La loi Debré",
+      "La loi Guizot"
+    ],
+    "e": "Un texte fondateur de la laïcité républicaine en France."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel congrès diplomatique de 1814-1815 a redessiné la carte de l’Europe après la chute de Napoléon Ier ?",
+    "a": "Le congrès de Vienne",
+    "o": [
+      "Le congrès de Berlin",
+      "La conférence de Yalta",
+      "La paix de Westphalie"
+    ],
+    "e": "Animé notamment par Metternich, Castlereagh, le tsar Alexandre Ier et Talleyrand."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle bataille navale d’octobre 1805 a vu l’amiral britannique Nelson vaincre la flotte franco-espagnole et assurer la maîtrise des mers au Royaume-Uni ?",
+    "a": "La bataille de Trafalgar",
+    "o": [
+      "La bataille d’Aboukir",
+      "La bataille du Nil",
+      "La bataille de Navarin"
+    ],
+    "e": "Nelson y est mortellement blessé mais remporte une victoire stratégique décisive."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel texte français de 1794 a proclamé pour la première fois l’abolition de l’esclavage dans les colonies françaises sous la Première République ?",
+    "a": "Le décret du 16 pluviôse an II (4 février 1794)",
+    "o": [
+      "Le Code noir de 1685",
+      "Le décret du 27 avril 1848",
+      "La loi Taubira"
+    ],
+    "e": "Il fut ensuite abrogé sous le Consulat en 1802 avant d’être définitivement rétabli en 1848."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel journaliste et révolutionnaire français, proche de Danton, a fondé le journal « Le Vieux Cordelier » pendant la Révolution ?",
+    "a": "Camille Desmoulins",
+    "o": [
+      "Jean-Paul Marat",
+      "Jacques-René Hébert",
+      "Antoine Barnave"
+    ],
+    "e": "Il a appelé à la clémence face aux excès de la Terreur avant d’être guillotiné en avril 1794."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel dirigeant d’Haïti, ancien esclave devenu général, a mené la révolte qui a conduit à la première abolition de l’esclavage et à l’indépendance d’Haïti en 1804 ?",
+    "a": "Toussaint Louverture (et Jean-Jacques Dessalines pour l’indépendance en 1804)",
+    "o": [
+      "Simón Bolívar",
+      "Agustín de Iturbide",
+      "Antonio López de Santa Anna"
+    ],
+    "e": "Haïti devient en 1804 la première république noire indépendante et le deuxième État indépendant des Amériques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle guerre du milieu du XIXe siècle (1853-1856) a opposé l’Empire russe à une coalition formée de la France, du Royaume-Uni, de l’Empire ottoman et de la Sardaigne ?",
+    "a": "La guerre de Crimée",
+    "o": [
+      "La guerre russo-japonaise",
+      "La guerre austro-prussienne",
+      "La guerre d’indépendance grecque"
+    ],
+    "e": "Elle a notamment vu le siège de Sébastopol et le travail pionnier de Florence Nightingale sur les soins infirmiers."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel conflit de 1904-1905 a vu pour la première fois une puissance asiatique (le Japon) battre militairement une grande puissance européenne (la Russie) ?",
+    "a": "La guerre russo-japonaise",
+    "o": [
+      "La première guerre sino-japonaise",
+      "La révolte des Boxers",
+      "La guerre d’indépendance des Philippines"
+    ],
+    "e": "Elle a marqué l’émergence du Japon comme puissance militaire majeure et affaibli le régime tsariste avant 1905."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel préfet de la Seine a transformé profondément Paris sous le Second Empire avec de larges boulevards, des parcs et des égouts ?",
+    "a": "Georges Eugène Haussmann",
+    "o": [
+      "Adolphe Alphand",
+      "Gabriel Davioud",
+      "Jean-Charles Alphand"
+    ],
+    "e": "Les « travaux haussmanniens » ont remodelé le visage de la capitale française."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel économiste et philosophe allemand du XIXe siècle a coécrit « Le Manifeste du parti communiste » en 1848 et « Le Capital » ?",
+    "a": "Karl Marx (avec Friedrich Engels)",
+    "o": [
+      "Max Weber",
+      "Émile Durkheim",
+      "Adam Smith"
+    ],
+    "e": "Sa pensée a profondément influencé les mouvements ouvriers et politiques des XIXe et XXe siècles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle révolution industrielle au Royaume-Uni puis en Europe et aux États-Unis a transformé l’économie à partir de la fin du XVIIIe siècle ?",
+    "a": "La révolution industrielle (machine à vapeur, charbon, textile, chemin de fer)",
+    "o": [
+      "La révolution néolithique",
+      "La révolution verte",
+      "La révolution numérique"
+    ],
+    "e": "L’essor de la machine à vapeur (notamment perfectionnée par James Watt) a accéléré la mécanisation."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel canal inauguré en 1869 a relié la mer Méditerranée à la mer Rouge, raccourcissant considérablement le trajet maritime vers l’Asie ?",
+    "a": "Le canal de Suez",
+    "o": [
+      "Le canal de Panama",
+      "Le canal du Midi",
+      "Le canal de Kiel"
+    ],
+    "e": "Conçu par l’ingénieur français Ferdinand de Lesseps."
+  },
+  {
+    "d": "facile",
+    "q": "Quel président des États-Unis a dirigé le pays pendant la guerre de Sécession et été assassiné en avril 1865 ?",
+    "a": "Abraham Lincoln",
+    "o": [
+      "George Washington",
+      "Thomas Jefferson",
+      "Theodore Roosevelt"
+    ],
+    "e": "Assassiné au théâtre Ford à Washington quelques jours après la fin des grands combats de la guerre civile."
+  },
+  {
+    "d": "facile",
+    "q": "Quel monument offert par la France aux États-Unis et inauguré en 1886 accueille les voyageurs dans le port de New York ?",
+    "a": "La statue de la Liberté (« La Liberté éclairant le monde »)",
+    "o": [
+      "Le Lincoln Memorial",
+      "Le Mount Rushmore",
+      "La Space Needle"
+    ],
+    "e": "Conçue par Auguste Bartholdi avec une structure métallique de Gustave Eiffel."
+  },
+  {
+    "d": "moyen",
+    "q": "En quelle année a eu lieu la bataille de Marignan remportée par François Ier ?",
+    "a": "1515",
+    "o": [
+      "1492",
+      "1539",
+      "1598"
+    ],
+    "e": "Victoire en Italie au début du règne de François Ier."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre écrivain français du XIXe siècle, auteur des « Misérables » et de « Notre-Dame de Paris », s’est exilé à Guernesey sous le Second Empire ?",
+    "a": "Victor Hugo",
+    "o": [
+      "Émile Zola",
+      "Alexandre Dumas",
+      "Gustave Flaubert"
+    ],
+    "e": "Il prononça en 1849 un célèbre discours à l’Assemblée pour la fraternité des peuples et contre la misère."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel conflit européen de 1870-1871 a opposé la France impériale à la Prusse et à ses alliés allemands, menant à la chute du Second Empire ?",
+    "a": "La guerre franco-allemande de 1870",
+    "o": [
+      "La guerre de Crimée",
+      "La guerre austro-prussienne",
+      "La Première Guerre mondiale"
+    ],
+    "e": "Marquée par la défaite de Sedan et l’annexion de l’Alsace-Moselle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel dirigeant socialiste français, fondateur de « L’Humanité », a été assassiné le 31 juillet 1914 à la veille de la Première Guerre mondiale ?",
+    "a": "Jean Jaurès",
+    "o": [
+      "Léon Blum",
+      "Jules Guesde",
+      "Aristide Briand"
+    ],
+    "e": "Fervent défenseur de la paix et de la justice sociale, il est aujourd’hui inhumé au Panthéon."
+  },
+  {
+    "d": "facile",
+    "q": "Quel événement de juin 1914 à Sarajevo a servi d’élément déclencheur à la Première Guerre mondiale ?",
+    "a": "L’assassinat de l’archiduc François-Ferdinand d’Autriche",
+    "o": [
+      "Le naufrage du Lusitania",
+      "La révolution russe",
+      "Le traité de Versailles"
+    ],
+    "e": "L’attentat commis par Gavrilo Princip a déclenché le jeu des alliances européennes."
+  },
+  {
+    "d": "facile",
+    "q": "Comment surnommait-on les soldats français de la Première Guerre mondiale qui combattaient dans les tranchées ?",
+    "a": "Les Poilus",
+    "o": [
+      "Les Grognards",
+      "Les Sans-culottes",
+      "Les Bleus d’horizon"
+    ],
+    "e": "Le conflit s’est déroulé de 1914 à 1918."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle bataille de 1916 en France, d’une violence extrême et d’une durée de plusieurs mois, est devenue un symbole de la Première Guerre mondiale ?",
+    "a": "La bataille de Verdun",
+    "o": [
+      "La bataille d’Austerlitz",
+      "La bataille de Stalingrad",
+      "La bataille de Normandie"
+    ],
+    "e": "Avec la bataille de la Somme la même année, elle a causé des centaines de milliers de pertes."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle date marque l’armistice de la Première Guerre mondiale en France et reste un jour férié ?",
+    "a": "Le 11 novembre 1918",
+    "o": [
+      "Le 8 mai 1945",
+      "Le 14 juillet 1919",
+      "Le 18 juin 1918"
+    ],
+    "e": "Signé à Rethondes."
+  },
+  {
+    "d": "facile",
+    "q": "En quelle année a débuté la Seconde Guerre mondiale en Europe avec l’invasion de la Pologne ?",
+    "a": "1939",
+    "o": [
+      "1936",
+      "1940",
+      "1941"
+    ],
+    "e": "Le 1er septembre 1939, suivie des déclarations de guerre du Royaume-Uni et de la France le 3 septembre."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle date marque la capitulation de l’Allemagne nazie en Europe et la fin de la Seconde Guerre mondiale sur le continent européen ?",
+    "a": "Le 8 mai 1945",
+    "o": [
+      "Le 6 juin 1944",
+      "Le 11 novembre 1944",
+      "Le 2 septembre 1945"
+    ],
+    "e": "Les combats dans le Pacifique se sont achevés en août-septembre 1945 après les bombardements d’Hiroshima et Nagasaki."
+  },
+  {
+    "d": "facile",
+    "q": "Quel nom de code portait le débarquement allié sur les plages de Normandie le 6 juin 1944 ?",
+    "a": "L’opération Overlord (Jour J / D-Day)",
+    "o": [
+      "L’opération Barbarossa",
+      "L’opération Torch",
+      "L’opération Market Garden"
+    ],
+    "e": "Il a ouvert un second front décisif en Europe occidentale."
+  },
+  {
+    "d": "facile",
+    "q": "Quel leader politique et militaire a incarné la France libre dès l’appel du 18 juin 1940 puis est devenu le premier président de la Ve République en 1959 ?",
+    "a": "Charles de Gaulle",
+    "o": [
+      "Georges Clemenceau",
+      "François Mitterrand",
+      "Léon Blum"
+    ],
+    "e": "Il a fondé la Ve République en 1958."
+  },
+  {
+    "d": "facile",
+    "q": "En quelle année les femmes ont-elles obtenu le droit de vote et d’éligibilité en France ?",
+    "a": "1944",
+    "o": [
+      "1919",
+      "1936",
+      "1958"
+    ],
+    "e": "Par ordonnance du Comité français de la Libération nationale en avril 1944 (premier vote en 1945)."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle organisation internationale a été créée en 1945 au lendemain de la Seconde Guerre mondiale pour maintenir la paix et la coopération entre les nations ?",
+    "a": "L’Organisation des Nations unies (ONU)",
+    "o": [
+      "La Société des Nations (SDN)",
+      "L’OTAN",
+      "L’OCDE"
+    ],
+    "e": "Son siège se trouve à New York."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle période de tensions géopolitiques, idéologiques et militaires entre les États-Unis et l’URSS s’est étendue de la fin des années 1940 jusqu’en 1991 ?",
+    "a": "La guerre froide",
+    "o": [
+      "La drôle de guerre",
+      "La guerre de Sept Ans",
+      "La guerre de Corée"
+    ],
+    "e": "Elle s’est manifestée par la course aux armements, la course à l’espace et des conflits périphériques."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle figure emblématique de la lutte pacifique contre la ségrégation raciale aux États-Unis a prononcé le discours « I Have a Dream » en 1963 ?",
+    "a": "Martin Luther King Jr.",
+    "o": [
+      "Malcolm X",
+      "Nelson Mandela",
+      "Rosa Parks"
+    ],
+    "e": "Il a reçu le prix Nobel de la paix en 1964."
+  },
+  {
+    "d": "facile",
+    "q": "Quel militant et homme d’État sud-africain est devenu le premier président noir d’Afrique du Sud en 1994 après 27 ans de prison contre l’apartheid ?",
+    "a": "Nelson Mandela",
+    "o": [
+      "Desmond Tutu",
+      "Kofi Annan",
+      "Thabo Mbeki"
+    ],
+    "e": "Il a partagé le prix Nobel de la paix de 1993 avec Frederik de Klerk."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle date historique symbolise la chute du mur de Berlin et le début de la fin de la division de l’Europe ?",
+    "a": "Le 9 novembre 1989",
+    "o": [
+      "Le 13 août 1961",
+      "Le 3 octobre 1990",
+      "Le 25 décembre 1991"
+    ],
+    "e": "Érigé en 1961, le mur séparait Berlin-Est et Berlin-Ouest."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel président du Conseil français a dirigé le Front populaire en 1936, marqué notamment par les congés payés et la semaine de 40 heures ?",
+    "a": "Léon Blum",
+    "o": [
+      "Édouard Daladier",
+      "Pierre Mendès France",
+      "Raymond Poincaré"
+    ],
+    "e": "Les accords de Matignon de juin 1936 ont accompagné ces réformes sociales."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel grand résistant français, unificateur des mouvements de résistance intérieure, a été arrêté à Caluire en juin 1943 et est entré au Panthéon en 1964 ?",
+    "a": "Jean Moulin",
+    "o": [
+      "Pierre Brossolette",
+      "Henri Frenay",
+      "Philippe Leclerc"
+    ],
+    "e": "Nommé par Charles de Gaulle pour présider le Conseil national de la Résistance (CNR)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle bataille de l’hiver 1942-1943 sur le front de l’Est a constitué un tournant majeur de la Seconde Guerre mondiale face à l’armée allemande ?",
+    "a": "La bataille de Stalingrad",
+    "o": [
+      "La bataille de Koursk",
+      "La bataille d’El-Alamein",
+      "La bataille de Midway"
+    ],
+    "e": "Une bataille d’une ampleur et d’une brutalité exceptionnelles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle bataille navale du Pacifique en juin 1942 a marqué un tournant décisif en faveur des États-Unis face à la marine impériale japonaise ?",
+    "a": "La bataille de Midway",
+    "o": [
+      "L’attaque de Pearl Harbor",
+      "La bataille de Guadalcanal",
+      "La bataille d’Okinawa"
+    ],
+    "e": "Quatre porte-avions japonais y ont été coulés."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel plan américain d’aide économique lancé à partir de 1947-1948 a contribué à la reconstruction de l’Europe occidentale après la Seconde Guerre mondiale ?",
+    "a": "Le plan Marshall",
+    "o": [
+      "La doctrine Truman",
+      "Le plan Schuman",
+      "Le plan Beveridge"
+    ],
+    "e": "Officiellement nommé European Recovery Program."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle déclaration du 9 mai 1950 proposée par Robert Schuman est considérée comme l’acte fondateur de la construction européenne moderne ?",
+    "a": "La déclaration Schuman (menant à la CECA)",
+    "o": [
+      "Le traité de Maastricht",
+      "Les accords de Schengen",
+      "La charte de l’Atlantique"
+    ],
+    "e": "La Communauté européenne du charbon et de l’acier (CECA) a réuni six pays fondateurs (France, RFA, Italie, Belgique, Pays-Bas, Luxembourg)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel traité signé le 25 mars 1957 à Rome a institué la Communauté économique européenne (CEE) ?",
+    "a": "Le traité de Rome",
+    "o": [
+      "Le traité de Paris",
+      "Le traité de Maastricht",
+      "Le traité d’Amsterdam"
+    ],
+    "e": "Il a jeté les bases du marché commun européen."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement de mai 1968 en France a débuté par une contestation étudiante à Paris avant de s’étendre à une grève générale ouvrière ?",
+    "a": "Mai 68",
+    "o": [
+      "La crise de Suez",
+      "Les événements d’Algérie",
+      "La révolution des Œillets"
+    ],
+    "e": "Il a profondément marqué la société française et les mœurs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel leader indien a mené la lutte pour l’indépendance de l’Inde vis-à-vis de l’Empire britannique par la désobéissance civile et la non-violence (satyagraha) ?",
+    "a": "Mahatma Gandhi",
+    "o": [
+      "Jawaharlal Nehru",
+      "Subhas Chandra Bose",
+      "Bhagat Singh"
+    ],
+    "e": "L’indépendance de l’Inde et la partition ont eu lieu en août 1947."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chef révolutionnaire communiste a proclamé la république populaire de Chine le 1er octobre 1949 ?",
+    "a": "Mao Zedong",
+    "o": [
+      "Tchang Kaï-chek",
+      "Deng Xiaoping",
+      "Zhou Enlai"
+    ],
+    "e": "À l’issue de la guerre civile chinoise, le gouvernement nationaliste s’est replié à Taïwan."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle crise d’octobre 1962 entre les États-Unis et l’URSS a porté le monde au bord d’une confrontation nucléaire à propos de missiles soviétiques ?",
+    "a": "La crise des missiles de Cuba",
+    "o": [
+      "Le blocus de Berlin",
+      "La crise du canal de Suez",
+      "La guerre du Viêt Nam"
+    ],
+    "e": "Elle a opposé John F. Kennedy et Nikita Khrouchtchev pendant treize jours tendus."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement de 1974 au Portugal a renversé la dictature de l’Estado Novo de manière largement pacifique ?",
+    "a": "La révolution des Œillets",
+    "o": [
+      "La révolte de Kronstadt",
+      "Le printemps de Prague",
+      "La guerre d’indépendance de l’Angola"
+    ],
+    "e": "Des œillets rouges avaient été glissés dans les canons des fusils des soldats."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel président français a fait adopter en 1975 la loi légalisant l’interruption volontaire de grossesse (IVG), portée par Simone Veil ?",
+    "a": "Valéry Giscard d’Estaing",
+    "o": [
+      "Georges Pompidou",
+      "François Mitterrand",
+      "Charles de Gaulle"
+    ],
+    "e": "Simone Veil est aujourd’hui inhumée au Panthéon."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel président français élu en 1981 a mené l’abolition de la peine de mort (avec Robert Badinter) et de grandes réformes sociales ?",
+    "a": "François Mitterrand",
+    "o": [
+      "Valéry Giscard d’Estaing",
+      "Jacques Chirac",
+      "Nicolas Sarkozy"
+    ],
+    "e": "Il a été le seul président de la Ve République à effectuer deux mandats complets de sept ans (1981-1995)."
+  },
+  {
+    "d": "moyen",
+    "q": "En quelle année l’URSS s’est-elle officiellement dissoute, mettant fin à l’existence de l’Union soviétique ?",
+    "a": "1991",
+    "o": [
+      "1989",
+      "1990",
+      "1993"
+    ],
+    "e": "En décembre 1991, sous la présidence de Mikhaïl Gorbatchev."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle catastrophe nucléaire d’avril 1986 en Ukraine soviétique a eu un retentissement mondial ?",
+    "a": "La catastrophe de Tchernobyl",
+    "o": [
+      "La catastrophe de Fukushima",
+      "L’accident de Three Mile Island",
+      "L’explosion d’AZF"
+    ],
+    "e": "Survenue sur le réacteur n° 4 de la centrale nucléaire de Tchernobyl."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel traité de paix signé le 28 juin 1919 dans la galerie des Glaces à Versailles a fixé les conditions de paix avec l’Allemagne après la Première Guerre mondiale ?",
+    "a": "Le traité de Versailles",
+    "o": [
+      "Le traité de Brest-Litovsk",
+      "Le traité de Saint-Germain",
+      "Le traité de Locarno"
+    ],
+    "e": "Il imposait notamment des réparations financières et des pertes territoriales à l’Allemagne."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel dirigeant révolutionnaire russe a pris le pouvoir lors de la révolution d’Octobre 1917 et fondé l’État soviétique ?",
+    "a": "Lénine (Vladimir Ilitch Oulianov)",
+    "o": [
+      "Joseph Staline",
+      "Léon Trotski",
+      "Nicolas II"
+    ],
+    "e": "Il a mené les bolcheviks et signé la sortie de la Russie de la Première Guerre mondiale (traité de Brest-Litovsk)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel krach boursier d’octobre 1929 à New York a déclenché la Grande Dépression économique des années 1930 ?",
+    "a": "Le krach de Wall Street (« Jeudi noir » / « Mardi noir »)",
+    "o": [
+      "Le lundi noir de 1987",
+      "La crise des subprimes",
+      "La bulle internet"
+    ],
+    "e": "Il a provoqué une crise financière, industrielle et sociale mondiale."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel ensemble de programmes économiques et sociaux lancé à partir de 1933 par le président américain Franklin D. Roosevelt visait à combattre la Grande Dépression ?",
+    "a": "Le New Deal",
+    "o": [
+      "La Grande Société",
+      "Le plan Dawes",
+      "La diplomatie du dollar"
+    ],
+    "e": "Il combinait grands travaux publics, régulation bancaire et soutien social."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel accord de septembre 1938 entre l’Allemagne, le Royaume-Uni, la France et l’Italie a cédé une partie du territoire tchécoslovaque à Hitler au nom de l’apaisement ?",
+    "a": "Les accords de Munich",
+    "o": [
+      "Le pacte germano-soviétique",
+      "Les accords de Locarno",
+      "La conférence de Téhéran"
+    ],
+    "e": "Il est souvent cité comme l’exemple type d’une politique de concession face à un régime expansionniste."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel traité de non-agression signé en août 1939 entre l’Allemagne nazie et l’URSS contenait un protocole secret de partage de l’Europe orientale ?",
+    "a": "Le pacte germano-soviétique (pacte Molotov-Ribbentrop)",
+    "o": [
+      "Le pacte anti-Komintern",
+      "Le pacte d’Acier",
+      "Le traité de Rapallo"
+    ],
+    "e": "Il a permis l’invasion conjointe de la Pologne en septembre 1939."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle conférence de février 1945 réunissant Churchill, Roosevelt et Staline a esquissé l’organisation de l’Europe d’après-guerre ?",
+    "a": "La conférence de Yalta",
+    "o": [
+      "La conférence de Potsdam",
+      "La conférence de Genève",
+      "La conférence de Bandung"
+    ],
+    "e": "Suivie en juillet-août 1945 par la conférence de Potsdam."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mouvement de protestation et d’émancipation de 1968 en Tchécoslovaquie dirigé par Alexander Dubček a été écrasé par l’intervention des troupes du pacte de Varsovie ?",
+    "a": "Le Printemps de Prague",
+    "o": [
+      "La révolution hongroise de 1956",
+      "Solidarność en Pologne",
+      "La révolution de Velours"
+    ],
+    "e": "Il cherchait à promouvoir un « socialisme à visage humain »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel syndicat polonais indépendant animé par Lech Wałęsa dans les années 1980 a joué un rôle majeur dans la chute du régime communiste en Pologne ?",
+    "a": "Solidarność (Solidarité)",
+    "o": [
+      "La CGT",
+      "Le Kominform",
+      "La Volkspolizei"
+    ],
+    "e": "Né sur les chantiers navals de Gdańsk en 1980."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel événement de 1979 en Iran a renversé le chah Mohammad Reza Pahlavi et instauré la République islamique ?",
+    "a": "La révolution iranienne",
+    "o": [
+      "La crise d’Abadan",
+      "La guerre Iran-Irak",
+      "La révolution blanche"
+    ],
+    "e": "Menée notamment sous l’impulsion de l’ayatollah Khomeini."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle série d’accords signés entre 1960 et 1962 a mis fin à la guerre d’Algérie et préparé l’indépendance de l’Algérie ?",
+    "a": "Les accords d’Évian",
+    "o": [
+      "Les accords de Matignon",
+      "Les accords de Genève",
+      "Les accords d’Oslo"
+    ],
+    "e": "Signés le 18 mars 1962, suivis des référendums de 1962 et de la proclamation de l’indépendance en juillet 1962."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement du 6 décembre 1999 a vu le passage à l’euro scriptural (comptable) avant l’arrivée des pièces et billets en janvier 2002 ?",
+    "a": "Le lancement de l’euro comptable (1er janvier 1999)",
+    "o": [
+      "La signature du traité de Rome",
+      "La création de l’Écu en 1970",
+      "L’entrée de la Grèce en 2005"
+    ],
+    "e": "Les pièces et billets en euro sont entrés en circulation le 1er janvier 2002."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel attentat terroriste du 11 septembre 2001 aux États-Unis a profondément modifié la géopolitique mondiale et la sécurité aérienne ?",
+    "a": "Les attentats du 11 septembre 2001 (World Trade Center et Pentagone)",
+    "o": [
+      "L’attentat d’Oklahoma City",
+      "L’attentat de Madrid en 2004",
+      "L’attentat de Lockerbie"
+    ],
+    "e": "Il a entraîné le lancement de la guerre en Afghanistan à l’automne 2001."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel traité européen signé en 1992 a transformé la CEE en Union européenne et établi les critères de convergence vers la monnaie unique ?",
+    "a": "Le traité de Maastricht",
+    "o": [
+      "Le traité de Lisbonne",
+      "L’Acte unique européen",
+      "Le traité de Nice"
+    ],
+    "e": "Entré en vigueur le 1er novembre 1993."
+  },
+  {
+    "d": "facile",
+    "q": "Quel dirigeant d’État a prononcé en 1940 le célèbre discours « Du sang, de la sueur et des larmes » (« Blood, toil, tears and sweat ») ?",
+    "a": "Winston Churchill",
+    "o": [
+      "Neville Chamberlain",
+      "Franklin D. Roosevelt",
+      "Harry S. Truman"
+    ],
+    "e": "Devenu Premier ministre britannique en mai 1940, il a incarné la résistance du Royaume-Uni."
+  },
+  {
+    "d": "facile",
+    "q": "Quel président des États-Unis a dirigé le pays durant la majeure partie de la Seconde Guerre mondiale (1933-1945) ?",
+    "a": "Franklin D. Roosevelt",
+    "o": [
+      "Harry S. Truman",
+      "Dwight D. Eisenhower",
+      "John F. Kennedy"
+    ],
+    "e": "Il est décédé en avril 1945, et Harry S. Truman lui a succédé."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle alliance militaire défensive a été créée en 1949 par les États-Unis, le Canada et plusieurs pays d’Europe occidentale face à l’URSS ?",
+    "a": "L’OTAN (Organisation du traité de l’Atlantique Nord)",
+    "o": [
+      "Le pacte de Varsovie",
+      "L’UEO",
+      "La SEATO"
+    ],
+    "e": "L’URSS et ses alliés d’Europe de l’Est ont répondu en 1955 par le pacte de Varsovie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel événement de 1955 a réuni à Bandung (Indonésie) des pays d’Asie et d’Afrique cherchant une troisième voie hors des deux blocs de la guerre froide ?",
+    "a": "La conférence de Bandung",
+    "o": [
+      "La conférence de Bretton Woods",
+      "La conférence de Messine",
+      "Le sommet de Helsinki"
+    ],
+    "e": "Une étape importante dans l’émergence du mouvement des pays non alignés."
+  },
+  {
+    "d": "moyen",
+    "q": "En quelle année le président français François Mitterrand et le chancelier allemand Helmut Kohl se sont-ils main dans la main à l’ossuaire de Douaumont ?",
+    "a": "1984",
+    "o": [
+      "1974",
+      "1989",
+      "1994"
+    ],
+    "e": "Un geste fort de réconciliation franco-allemande sur un lieu symbole de la Première Guerre mondiale."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle grande crise économique mondiale déclenchée en 2008 a débuté sur le marché immobilier américain des prêts hypothécaires à risque ?",
+    "a": "La crise financière de 2008 (crise des subprimes)",
+    "o": [
+      "La crise pétrolière de 1973",
+      "La crise du franc CFA",
+      "La crise de la dette grecque de 2020"
+    ],
+    "e": "Elle a provoqué la faillite de la banque Lehman Brothers en septembre 2008."
+  },
+  {
+    "d": "facile",
+    "q": "Quel roi des Francs a choisi Paris comme capitale de son royaume au VIe siècle ?",
+    "a": "Clovis",
+    "o": [
+      "Charlemagne",
+      "Dagobert",
+      "Pépin le Bref"
+    ],
+    "e": "Chef des Francs saliens, il s’est converti au christianisme à Reims."
+  },
+  {
+    "d": "facile",
+    "q": "Quel roi de France du XVIIe siècle (1643-1715) est célèbre pour avoir déclaré « L’État, c’est moi » (selon la tradition) ?",
+    "a": "Louis XIV",
+    "o": [
+      "Louis XIII",
+      "Louis XV",
+      "Louis XVI"
+    ],
+    "e": "Il a régné 72 ans, le plus long règne de l’histoire de France."
+  },
+  {
+    "d": "facile",
+    "q": "Quel roi de France a régné de 1774 jusqu’à la Révolution française de 1789 et sa destitution ?",
+    "a": "Louis XVI",
+    "o": [
+      "Louis XV",
+      "Louis XVIII",
+      "Charles X"
+    ],
+    "e": "Son règne a été marqué par de graves crises financières, des disettes et les prémices de la Révolution."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle date est célébrée chaque année comme fête nationale en France ?",
+    "a": "Le 14 juillet",
+    "o": [
+      "Le 8 mai",
+      "Le 11 novembre",
+      "Le 1er mai"
+    ],
+    "e": "Elle commémore la prise de la Bastille en 1789 et la fête de la Fédération de 1790."
+  },
+  {
+    "d": "facile",
+    "q": "Sous quelle République française actuelle (adoptée par référendum en 1958) la France vit-elle aujourd’hui ?",
+    "a": "La Ve République",
+    "o": [
+      "La IIIe République",
+      "La IVe République",
+      "La IIe République"
+    ],
+    "e": "Rédigée notamment sous l’impulsion de Charles de Gaulle et Michel Debré."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la devise officielle de la République française ?",
+    "a": "Liberté, Égalité, Fraternité",
+    "o": [
+      "Honneur et Patrie",
+      "Travail, Famille, Patrie",
+      "Ordre et Progrès"
+    ],
+    "e": "Issue des idéaux de la Révolution française, elle figure dans la Constitution de la Ve République."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le chant national de la France, composé en 1792 par Claude Joseph Rouget de Lisle ?",
+    "a": "La Marseillaise",
+    "o": [
+      "Le Chant du départ",
+      "La Carmagnole",
+      "Ça ira"
+    ],
+    "e": "Initialement intitulé « Chant de guerre pour l’Armée du Rhin »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel palais parisien est la résidence officielle du président de la République française ?",
+    "a": "Le palais de l’Élysée",
+    "o": [
+      "L’hôtel Matignon",
+      "Le palais Bourbon",
+      "Le palais du Luxembourg"
+    ],
+    "e": "Matignon est la résidence du Premier ministre, le palais Bourbon siège de l’Assemblée nationale et le palais du Luxembourg siège du Sénat."
+  },
+  {
+    "d": "facile",
+    "q": "Quel monument parisien honore les grands personnages de la nation française (comme Voltaire, Rousseau, Victor Hugo, Marie Curie, Simone Veil...) ?",
+    "a": "Le Panthéon",
+    "o": [
+      "Les Invalides",
+      "La Sainte-Chapelle",
+      "Le Louvre"
+    ],
+    "e": "Conçu à l’origine par Jacques-Germain Soufflot comme une église dédiée à sainte Geneviève."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel roi de France (987-996) a donné son nom à la dynastie des Capétiens ?",
+    "a": "Hugues Capet",
+    "o": [
+      "Philippe Auguste",
+      "Louis VI",
+      "Robert le Pieux"
+    ],
+    "e": "Élu roi des Francs en 987, il inaugure une lignée qui régnera sous diverses branches pendant huit siècles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel roi capétien (1180-1223) a considérablement agrandi le domaine royal et remporté la bataille de Bouvines en 1214 ?",
+    "a": "Philippe II Auguste",
+    "o": [
+      "Louis IX",
+      "Philippe IV le Bel",
+      "Louis VII"
+    ],
+    "e": "Il a également fait édifier une grande partie de la cathédrale Notre-Dame de Paris et des remparts."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel roi de France (1285-1314) a affronté la papauté, expulsé les Juifs puis fait arrêter et condamner les Templiers à partir de 1307 ?",
+    "a": "Philippe IV le Bel",
+    "o": [
+      "Philippe VI",
+      "Louis X",
+      "Charles IV"
+    ],
+    "e": "Jacques de Molay, dernier grand maître de l’ordre du Temple, fut brûlé vif en 1314."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel roi de France (1589-1610) a promulgué l’édit de Nantes en 1598 et souhaitait « la poule au pot » chaque dimanche pour ses sujets ?",
+    "a": "Henri IV",
+    "o": [
+      "Louis XIII",
+      "François Ier",
+      "Henri III"
+    ],
+    "e": "Il a été assassiné en 1610 à Paris par Ravaillac."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel homme d’État français a présidé le Conseil pendant la Première Guerre mondiale et reçu le surnom de « Père la Victoire » ?",
+    "a": "Georges Clemenceau",
+    "o": [
+      "Aristide Briand",
+      "Raymond Poincaré",
+      "Édouard Herriot"
+    ],
+    "e": "Il a incarné la fermeté face à l’invasion jusqu’à la victoire de 1918."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel homme politique français est considéré comme l’un des principaux artisans de la réconciliation franco-allemande et de la construction européenne dans l’entre-deux-guerres ?",
+    "a": "Aristide Briand",
+    "o": [
+      "Paul Doumer",
+      "Gaston Doumergue",
+      "Pierre Laval"
+    ],
+    "e": "Il a reçu le prix Nobel de la paix en 1926 avec Gustav Stresemann."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel président de la République française a inauguré le centre Georges-Pompidou à Paris et soutenu l’industrialisation de la France ?",
+    "a": "Georges Pompidou",
+    "o": [
+      "Valéry Giscard d’Estaing",
+      "François Mitterrand",
+      "Vincent Auriol"
+    ],
+    "e": "Il a été Premier ministre de Charles de Gaulle (1962-1968) avant d’être élu président en 1969."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel président de la République française a lancé de grands chantiers architecturaux à Paris (pyramide du Louvre, Opéra Bastille, BnF) ?",
+    "a": "François Mitterrand",
+    "o": [
+      "Jacques Chirac",
+      "Georges Pompidou",
+      "Valéry Giscard d’Estaing"
+    ],
+    "e": "Durant ses deux septennats (1981-1995)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel président de la République française (1995-2007) a prononcé en 1995 le discours reconnaissant la responsabilité de l’État français dans la déportation des Juifs sous l’Occupation ?",
+    "a": "Jacques Chirac",
+    "o": [
+      "Nicolas Sarkozy",
+      "François Hollande",
+      "Valéry Giscard d’Estaing"
+    ],
+    "e": "Au Vel’ d’Hiv’, le 16 juillet 1995."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle loi française de 1901 protège la liberté d’association et encadre les associations à but non lucratif ?",
+    "a": "La loi du 1er juillet 1901",
+    "o": [
+      "La loi d’orientation de 1968",
+      "La loi Veil de 1975",
+      "La loi de décentralisation de 1982"
+    ],
+    "e": "Elle constitue l’un des piliers de la vie associative et citoyenne en France."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle loi de décembre 1905 a mis fin au régime concordataire en France en affirmant que la République ne reconnaît, ne salarie ni ne subventionne aucun culte ?",
+    "a": "La loi de séparation des Églises et de l’État",
+    "o": [
+      "La loi Ferry",
+      "La loi Debré",
+      "La loi Alliot-Marie"
+    ],
+    "e": "Tout en garantissant le libre exercice des cultes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel traité de 843 a partagé l’Empire carolingien entre les trois petits-fils de Charlemagne, esquissant la future France et la future Germanie ?",
+    "a": "Le traité de Verdun",
+    "o": [
+      "Le traité de Meerssen",
+      "Le traité de Troyes",
+      "Le traité de Brétigny"
+    ],
+    "e": "Charles le Chauve a reçu la Francie occidentale, Louis le Germanique la Francie orientale et Lothaire la Lotharingie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel roi de France de la fin du XVe siècle (1461-1483), surnommé « l’Universelle Aragne », a renforcé le pouvoir royal face aux grands féodaux ?",
+    "a": "Louis XI",
+    "o": [
+      "Charles VII",
+      "Charles VIII",
+      "Louis XII"
+    ],
+    "e": "Il a notamment rattaché la Bourgogne et l’Anjou au domaine royal."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel ministre d’Henri IV (1560-1641) a réorganisé les finances et l’agriculture françaises avec la célèbre formule « Labourage et pâturage sont les deux mamelles de la France » ?",
+    "a": "Maximilien de Béthune, duc de Sully",
+    "o": [
+      "Colbert",
+      "Richelieu",
+      "Louvois"
+    ],
+    "e": "Il a également contribué à la prospérité économique du début du XVIIe siècle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel événement de juillet 1790 a rassemblé des délégués de toute la France sur le Champ-de-Mars à Paris pour célébrer l’unité nationale ?",
+    "a": "La fête de la Fédération",
+    "o": [
+      "La prise des Tuileries",
+      "La bataille de Valmy",
+      "Le sacre de Napoléon"
+    ],
+    "e": "Un an jour pour jour après la prise de la Bastille."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle bataille de septembre 1792 a vu l’armée révolutionnaire française repousser l’armée prussienne et a été suivie de la proclamation de la Première République ?",
+    "a": "La bataille de Valmy",
+    "o": [
+      "La bataille de Jemappes",
+      "La bataille de Fleurus",
+      "La bataille de Wattignies"
+    ],
+    "e": "Goethe, présent sur place, aurait noté l’importance historique de ce jour pour une ère nouvelle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel régime politique français a gouverné la France de 1795 à 1799 entre la Convention et le Consulat ?",
+    "a": "Le Directoire",
+    "o": [
+      "La Terreur",
+      "L’Empire",
+      "La Restauration"
+    ],
+    "e": "Il a pris fin avec le coup d’État du 18 Brumaire an VIII (9 novembre 1799)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel régime politique de Vichy (1940-1944) dirigé par Philippe Pétain a collaboré avec l’Allemagne nazie pendant l’Occupation ?",
+    "a": "L’État français (régime de Vichy)",
+    "o": [
+      "La France libre",
+      "Le Gouvernement provisoire",
+      "Le Conseil national de la Résistance"
+    ],
+    "e": "Il a mis fin à la IIIe République et adopté des lois antisémites."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel président de la Ve République française a fait adopter la révision constitutionnelle réduisant le mandat présidentiel à 5 ans (quinquennat) en 2000 ?",
+    "a": "Jacques Chirac (après référendum en septembre 2000)",
+    "o": [
+      "François Mitterrand",
+      "Nicolas Sarkozy",
+      "Valéry Giscard d’Estaing"
+    ],
+    "e": "Appliqué à partir de l’élection présidentielle de 2002."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle assemblée parlementaire française est élue au suffrage universel direct pour cinq ans et vote notamment la loi de finances ?",
+    "a": "L’Assemblée nationale",
+    "o": [
+      "Le Sénat",
+      "Le Conseil économique, social et environnemental",
+      "Le Conseil d’État"
+    ],
+    "e": "Les députés siègent au palais Bourbon à Paris."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle haute juridiction administrative française conseille le gouvernement et juge les litiges entre les citoyens et l’administration ?",
+    "a": "Le Conseil d’État",
+    "o": [
+      "La Cour de cassation",
+      "Le Conseil constitutionnel",
+      "La Cour des comptes"
+    ],
+    "e": "La Cour de cassation est quant à elle la plus haute juridiction de l’ordre judiciaire."
+  },
+  {
+    "d": "facile",
+    "q": "De quelles trois couleurs est composé le drapeau national français ?",
+    "a": "Bleu, blanc et rouge",
+    "o": [
+      "Bleu, blanc et jaune",
+      "Vert, blanc et rouge",
+      "Noir, jaune et rouge"
+    ],
+    "e": "Le bleu et le rouge sont les couleurs traditionnelles de Paris, encadrant le blanc royal devenu national."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre écrivain et homme politique français a prononcé un discours mémorable à l’Assemblée en 1849 contre la misère et pour la paix ?",
+    "a": "Victor Hugo",
+    "o": [
+      "Alphonse de Lamartine",
+      "Jules Michelet",
+      "Alexis de Tocqueville"
+    ],
+    "e": "Victor Hugo a également combattu la peine de mort et milité pour les États-Unis d’Europe."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement de 1815, après le retour de Napoléon de l’île d’Elbe jusqu’à Waterloo, est appelé les « Cent-Jours » ?",
+    "a": "Les Cent-Jours",
+    "o": [
+      "La campagne de Russie",
+      "Les Trois Glorieuses",
+      "La Semaine sanglante"
+    ],
+    "e": "Une période intense entre le 20 mars 1815 et la seconde abdication de Napoléon."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle loi de 1982 portée par Gaston Defferre a lancé un vaste mouvement de décentralisation en France au profit des régions, départements et communes ?",
+    "a": "La loi relative aux droits et libertés des communes, des départements et des régions (loi Defferre)",
+    "o": [
+      "La loi d’orientation agricole",
+      "La loi Sapin",
+      "La loi SRU"
+    ],
+    "e": "Elle a transféré de nouvelles compétences aux collectivités territoriales."
+  },
+  {
+    "d": "facile",
+    "q": "Quel édifice gothique emblématique de Paris, situé sur l’île de la Cité, a connu un grave incendie en avril 2019 avant sa reconstruction ?",
+    "a": "La cathédrale Notre-Dame de Paris",
+    "o": [
+      "La basilique du Sacré-Cœur",
+      "L’église de la Madeleine",
+      "La cathédrale de Chartres"
+    ],
+    "e": "Sa construction a débuté au XIIe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel navigateur génois a débarqué aux Bahamas en octobre 1492, ouvrant des contacts durables entre l’Europe et les Amériques ?",
+    "a": "Christophe Colomb",
+    "o": [
+      "Fernand de Magellan",
+      "Vasco de Gama",
+      "Amerigo Vespucci"
+    ],
+    "e": "Il a effectué quatre voyages transatlantiques pour la couronne de Castille."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre savant italien du XVIIe siècle a perfectionné la lunette astronomique et observé les lunes de Jupiter ?",
+    "a": "Galilée (Galileo Galilei)",
+    "o": [
+      "Johannes Kepler",
+      "Nicolas Copernic",
+      "Tycho Brahe"
+    ],
+    "e": "Il a soutenu l’héliocentrisme, selon lequel la Terre tourne autour du Soleil."
+  },
+  {
+    "d": "facile",
+    "q": "Quel physicien et mathématicien anglais du XVIIe siècle a formulé la loi de la gravitation universelle ?",
+    "a": "Isaac Newton",
+    "o": [
+      "Albert Einstein",
+      "Michael Faraday",
+      "James Clerk Maxwell"
+    ],
+    "e": "Publiée notamment dans les « Principia Mathematica » en 1687."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre médecin et chimiste français du XIXe siècle a mis au point le vaccin contre la rage et développé la pasteurisation ?",
+    "a": "Louis Pasteur",
+    "o": [
+      "Alexander Fleming",
+      "Edward Jenner",
+      "Robert Koch"
+    ],
+    "e": "Il a joué un rôle fondamental dans la microbiologie et la prévention des maladies infectieuses."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle physicienne et chimiste d’origine polonaise, naturalisée française, a reçu deux prix Nobel (physique et chimie) pour ses travaux sur la radioactivité ?",
+    "a": "Marie Curie",
+    "o": [
+      "Rosalind Franklin",
+      "Lise Meitner",
+      "Irène Joliot-Curie"
+    ],
+    "e": "Elle fut la première femme professeure à l’université de Paris et la première personne à recevoir deux prix Nobel."
+  },
+  {
+    "d": "facile",
+    "q": "Quel inventeur américain est célèbre pour avoir contribué au développement de l’ampoule électrique à incandescence et du phonographe ?",
+    "a": "Thomas Edison",
+    "o": [
+      "Nikola Tesla",
+      "Guglielmo Marconi",
+      "Alexander Graham Bell"
+    ],
+    "e": "Il a déposé plus d’un millier de brevets aux États-Unis."
+  },
+  {
+    "d": "facile",
+    "q": "Quel inventeur est traditionnellement associé au brevet du téléphone en 1876 ?",
+    "a": "Alexander Graham Bell",
+    "o": [
+      "Samuel Morse",
+      "Guglielmo Marconi",
+      "Thomas Edison"
+    ],
+    "e": "Il a fondé la Bell Telephone Company."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre code de signaux courts et longs (points et traits) porte le nom de son inventeur ?",
+    "a": "Le code Morse",
+    "o": [
+      "Le braille",
+      "L’alphabet phonétique",
+      "Le système binaire"
+    ],
+    "e": "Conçu au XIXe siècle pour la télégraphie électrique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel système d’écriture tactile à points en relief permet aux personnes aveugles ou malvoyantes de lire et d’écrire ?",
+    "a": "Le braille",
+    "o": [
+      "Le morse",
+      "La sténographie",
+      "L’espéranto"
+    ],
+    "e": "Inventé au XIXe siècle par le Français Louis Braille."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre naturaliste britannique a proposé la théorie de l’évolution par sélection naturelle après un voyage autour du monde à bord du HMS Beagle ?",
+    "a": "Charles Darwin",
+    "o": [
+      "Gregor Mendel",
+      "Jean-Baptiste de Lamarck",
+      "Georges Cuvier"
+    ],
+    "e": "Il a publié « De l’origine des espèces » en 1859."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel astronome de la Renaissance a placé le Soleil au centre du système solaire dans son modèle héliocentrique publié en 1543 ?",
+    "a": "Nicolas Copernic",
+    "o": [
+      "Ptolémée",
+      "Giordano Bruno",
+      "Johannes Kepler"
+    ],
+    "e": "Son ouvrage « De revolutionibus orbium coelestium » a marqué un tournant majeur en astronomie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre réseau commercial transcontinental reliant l’Asie et la Méditerranée a favorisé les échanges de soie, d’épices, de papier et d’idées pendant des siècles ?",
+    "a": "La Route de la soie",
+    "o": [
+      "La Route de l’ambre",
+      "Le commerce triangulaire",
+      "La route des épices du Cap"
+    ],
+    "e": "Elle reliait la Chine à l’Asie centrale, au Moyen-Orient et à l’Europe."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel empire américain précolombien s’étendait sur de vastes régions des Andes (Pérou, Bolivie, Équateur, nord du Chili) au XVe et au début du XVIe siècle ?",
+    "a": "L’Empire inca",
+    "o": [
+      "L’Empire aztèque",
+      "L’Empire maya",
+      "L’Empire zapotèque"
+    ],
+    "e": "Les Incas avaient développé un réseau routier remarquable (le Qhapaq Ñan) et utilisaient les quipus."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre conquistador espagnol a mené la chute de l’Empire aztèque entre 1519 et 1521 ?",
+    "a": "Hernán Cortés",
+    "o": [
+      "Francisco Pizarro",
+      "Diego de Almagro",
+      "Vasco Núñez de Balboa"
+    ],
+    "e": "Francisco Pizarro a quant à lui mené la conquête de l’Empire inca dans les années 1530."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel explorateur polaire norvégien a atteint le pôle Sud en décembre 1911, devançant l’expédition britannique de Robert Falcon Scott ?",
+    "a": "Roald Amundsen",
+    "o": [
+      "Ernest Shackleton",
+      "Fridtjof Nansen",
+      "Robert Peary"
+    ],
+    "e": "Amundsen avait également franchi le passage du Nord-Ouest en bateau."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel explorateur britannique du XVIIIe siècle a cartographié de vastes zones du Pacifique, abordé la côte est de l’Australie et exploré Hawaï ?",
+    "a": "James Cook",
+    "o": [
+      "Francis Drake",
+      "Louis Antoine de Bougainville",
+      "Abel Tasman"
+    ],
+    "e": "Il a mené trois grandes expéditions maritimes entre 1768 et 1779."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre navigateur français du XVIIIe siècle a effectué le premier tour du monde officiel français (1766-1769) et donné son nom à un détroit et à une fleur ?",
+    "a": "Louis Antoine de Bougainville",
+    "o": [
+      "Jean-François de La Pérouse",
+      "Jacques Cartier",
+      "Marc-Joseph Marion du Fresne"
+    ],
+    "e": "La bougainvillée et l’île Bougainville portent son nom."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel médecin britannique a découvert la pénicilline en 1928, ouvrant l’ère des antibiotiques modernes ?",
+    "a": "Alexander Fleming",
+    "o": [
+      "Louis Pasteur",
+      "Edward Jenner",
+      "Paul Ehrlich"
+    ],
+    "e": "Il a partagé le prix Nobel de physiologie ou médecine en 1945 avec Howard Florey et Ernst Chain."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel médecin anglais de la fin du XVIIIe siècle a mis au point la vaccination contre la variole en utilisant la vaccine ?",
+    "a": "Edward Jenner",
+    "o": [
+      "Louis Pasteur",
+      "Ignaz Semmelweis",
+      "Joseph Lister"
+    ],
+    "e": "Une avancée majeure dans la lutte contre l’une des maladies les plus meurtrières de l’Histoire."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel physicien et inventeur d’origine serbe a joué un rôle majeur dans le développement du courant alternatif et des machines électriques ?",
+    "a": "Nikola Tesla",
+    "o": [
+      "Thomas Edison",
+      "Heinrich Hertz",
+      "Michael Faraday"
+    ],
+    "e": "L’unité de densité de flux magnétique dans le Système international (le tesla) porte son nom."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre physicien d’origine allemande a bouleversé la physique au XXe siècle avec la relativité restreinte puis générale ?",
+    "a": "Albert Einstein",
+    "o": [
+      "Max Planck",
+      "Niels Bohr",
+      "Werner Heisenberg"
+    ],
+    "e": "Il a reçu le prix Nobel de physique en 1921."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement du 20 juillet 1969 a vu les premiers humains se poser sur la Lune lors de la mission Apollo 11 ?",
+    "a": "Le premier alunissage habité (Apollo 11)",
+    "o": [
+      "Le lancement de Spoutnik 1",
+      "Le premier vol de Youri Gagarine",
+      "Le lancement de Voyager 1"
+    ],
+    "e": "Neil Armstrong et Buzz Aldrin ont marché sur la Lune tandis que Michael Collins restait en orbite."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre centre de traduction et de savoir à Bagdad sous les Abbassides (IXe siècle) a joué un rôle majeur dans la préservation et l’enrichissement des sciences et de la philosophie ?",
+    "a": "La Maison de la Sagesse (Bayt al-Hikma)",
+    "o": [
+      "L’université d’Al-Azhar",
+      "La bibliothèque de Pergame",
+      "L’académie de Gondishapur"
+    ],
+    "e": "Des savants comme Al-Khwarizmi y ont travaillé sur l’algèbre et l’astronomie."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel mathématicien et astronome perse du IXe siècle a donné son nom à l’algèbre (« al-jabr ») et à la notion d’algorithme ?",
+    "a": "Al-Khwarizmi",
+    "o": [
+      "Avicenne",
+      "Averroès",
+      "Alhazen"
+    ],
+    "e": "Le mot « algorithme » dérive de la latinisation de son nom."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel médecin et philosophe perse du XIe siècle, auteur du « Canon de la médecine », est connu en Occident sous le nom d’Avicenne ?",
+    "a": "Ibn Sina (Avicenne)",
+    "o": [
+      "Al-Razi",
+      "Maïmonide",
+      "Al-Biruni"
+    ],
+    "e": "Son « Canon » a servi d’ouvrage de référence médical pendant des siècles en Europe et au Moyen-Orient."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel empire africain médiéval centré sur l’actuel Zimbabwe a laissé d’impressionnantes ruines en pierre sèche sans mortier ?",
+    "a": "Le royaume / Empire du Grand Zimbabwe",
+    "o": [
+      "L’Empire du Ghana",
+      "L’Empire songhaï",
+      "Le royaume du Kongo"
+    ],
+    "e": "Il a prospéré entre le XIe et le XVe siècle grâce notamment au commerce de l’or."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel navigateur portugais a franchi le cap des Tempêtes (rebaptisé cap de Bonne-Espérance) en 1488, ouvrant la voie vers l’océan Indien ?",
+    "a": "Bartolomeu Dias",
+    "o": [
+      "Vasco de Gama",
+      "Henri le Navigateur",
+      "Diogo Cão"
+    ],
+    "e": "Une étape clé de l’exploration maritime européenne de l’Afrique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle ligne imaginaire fixée par le traité de Tordesillas en 1494 partageait les nouvelles terres à découvrir entre l’Espagne et le Portugal ?",
+    "a": "Le méridien de Tordesillas",
+    "o": [
+      "Le méridien de Greenwich",
+      "L’équateur",
+      "Le tropique du Cancer"
+    ],
+    "e": "Elle a notamment permis au Portugal de revendiquer la côte orientale du futur Brésil."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel physicien britannique a unifié l’électricité, le magnétisme et l’optique à travers les célèbres équations de l’électromagnétisme au XIXe siècle ?",
+    "a": "James Clerk Maxwell",
+    "o": [
+      "Michael Faraday",
+      "André-Marie Ampère",
+      "Georg Simon Ohm"
+    ],
+    "e": "Ses travaux ont ouvert la voie aux ondes radio et aux télécommunications modernes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel physicien et chimiste britannique du XIXe siècle a découvert l’induction électromagnétique et posé les bases des moteurs et générateurs électriques ?",
+    "a": "Michael Faraday",
+    "o": [
+      "Alessandro Volta",
+      "Heinrich Hertz",
+      "Gustav Kirchhoff"
+    ],
+    "e": "La farad (unité de capacité électrique) porte son nom."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel savant italien a inventé la pile électrique (pile voltaïque) en 1800, première source continue de courant électrique ?",
+    "a": "Alessandro Volta",
+    "o": [
+      "Luigi Galvani",
+      "André-Marie Ampère",
+      "Georg Simon Ohm"
+    ],
+    "e": "Le volt, unité de tension électrique, est nommé en son honneur."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel événement de 1957 a vu l’URSS placer en orbite le tout premier satellite artificiel de l’Histoire ?",
+    "a": "Le lancement de Spoutnik 1",
+    "o": [
+      "Le vol d’Apollo 8",
+      "Le lancement d’Explorer 1",
+      "La mise en service d’ISS"
+    ],
+    "e": "Lancé le 4 octobre 1957, il a marqué le début de l’ère spatiale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel cosmonaute soviétique est devenu le premier être humain à effectuer un vol spatial en orbite autour de la Terre en avril 1961 ?",
+    "a": "Youri Gagarine",
+    "o": [
+      "Guerman Titov",
+      "Alexeï Leonov",
+      "Valentina Terechkova"
+    ],
+    "e": "À bord du vaisseau Vostok 1."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre écrivain et philosophe des Lumières français a écrit « Candide » et « Traité sur la tolérance » ?",
+    "a": "Voltaire (François-Marie Arouet)",
+    "o": [
+      "Jean-Jacques Rousseau",
+      "Denis Diderot",
+      "Montesquieu"
+    ],
+    "e": "Figure majeure de la philosophie des Lumières au XVIIIe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel événement de 1776 a vu treize colonies britanniques d’Amérique proclamer leur indépendance pour former les États-Unis ?",
+    "a": "La Déclaration d’indépendance des États-Unis",
+    "o": [
+      "La guerre de Sécession",
+      "La ruée vers l’or",
+      "L’achat de l’Alaska"
+    ],
+    "e": "Rédigée principalement par Thomas Jefferson et adoptée le 4 juillet 1776."
+  },
+  {
+    "d": "facile",
+    "q": "Quel général et homme d’État romain a conquis la Gaule au Ier siècle av. J.-C. et franchi le Rubicon en 49 av. J.-C. ?",
+    "a": "Jules César",
+    "o": [
+      "Pompée",
+      "Marc Antoine",
+      "Crassus"
+    ],
+    "e": "Son passage du Rubicon avec son armée a déclenché la guerre civile romaine."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle cité grecque antique était célèbre pour son oracle d’Apollon et sa Pythie ?",
+    "a": "Delphes",
+    "o": [
+      "Olympie",
+      "Sparte",
+      "Mycènes"
+    ],
+    "e": "Les cités grecques et les dirigeants venaient consulter l’oracle de Delphes avant de grandes décisions."
+  },
+  {
+    "d": "facile",
+    "q": "Quel roi de France du XVIIe siècle (1610-1643) avait pour principal ministre le cardinal de Richelieu ?",
+    "a": "Louis XIII",
+    "o": [
+      "Henri IV",
+      "Louis XIV",
+      "Louis XV"
+    ],
+    "e": "Anne d’Autriche était son épouse et mère du futur Louis XIV."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre château de la Loire a été construit à l’origine comme forteresse médiévale puis embelli comme résidence royale à Amboise ou Blois ?",
+    "a": "Le château de Blois",
+    "o": [
+      "Le château de Sully-sur-Loire",
+      "Le château de Meung-sur-Loire",
+      "Le château de Chaumont"
+    ],
+    "e": "Le château royal de Blois rassemble quatre ailes de styles architecturaux différents, du Moyen Âge au XVIIe siècle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel explorateur et navigateur italien a donné son prénom au continent américain après avoir compris que ces terres formaient un « Nouveau Monde » ?",
+    "a": "Amerigo Vespucci",
+    "o": [
+      "Christophe Colomb",
+      "Jean Cabot",
+      "Giovanni da Verrazzano"
+    ],
+    "e": "Le cartographe Martin Waldseemüller a baptisé le continent « America » en 1507."
+  },
+  {
+    "d": "facile",
+    "q": "Quel événement du 14 juillet 1789 à Paris est considéré comme le symbole de la chute de l’absolutisme royal ?",
+    "a": "La prise de la Bastille",
+    "o": [
+      "La nuit du 4 août",
+      "La fuite à Varennes",
+      "Le sacre de Napoléon"
+    ],
+    "e": "Une forteresse royale perçue comme un symbole de l’arbitraire royal."
+  },
+  {
+    "d": "facile",
+    "q": "En quelle année a eu lieu le débarquement allié en Normandie (Jour J) pendant la Seconde Guerre mondiale ?",
+    "a": "1944",
+    "o": [
+      "1940",
+      "1942",
+      "1945"
+    ],
+    "e": "Le 6 juin 1944, sur les plages normandes (Utah, Omaha, Gold, Juno et Sword)."
+  },
+  {
+    "d": "facile",
+    "q": "Dans quelle ville américaine les premiers avions détournés ont-ils percuté les tours jumelles du World Trade Center le 11 septembre 2001 ?",
+    "a": "New York",
+    "o": [
+      "Washington",
+      "Boston",
+      "Chicago"
+    ],
+    "e": "Un autre avion a frappé le Pentagone près de Washington et un quatrième s’est écrasé en Pennsylvanie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel souverain de Macédoine (IVe siècle av. J.-C.), père d’Alexandre le Grand, a unifié la majeure partie de la Grèce sous son hégémonie ?",
+    "a": "Philippe II de Macédoine",
+    "o": [
+      "Léonidas",
+      "Périclès",
+      "Antigone"
+    ],
+    "e": "Il a réformé l’armée macédonienne, notamment avec la phalange et la sarisse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel homme d’État athénien du Ve siècle av. J.-C. a donné son nom à l’âge d’or d’Athènes et favorisé l’essor de la démocratie athénienne et du Parthénon ?",
+    "a": "Périclès",
+    "o": [
+      "Solon",
+      "Clisthène",
+      "Thémistocle"
+    ],
+    "e": "Il a dirigé les affaires d’Athènes pendant de nombreuses années jusqu’à la guerre du Péloponnèse."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel empereur romain du IIe siècle apr. J.-C. a porté l’Empire romain à sa plus grande extension territoriale, notamment en Dacie et en Mésopotamie ?",
+    "a": "Trajan",
+    "o": [
+      "Hadrien",
+      "Antonin le Pieux",
+      "Commode"
+    ],
+    "e": "La colonne Trajane à Rome commémore ses campagnes en Dacie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel roi franc de la dynastie mérovingienne (481-511) a unifié la majeure partie de la Gaule et s’est fait baptiser à Reims ?",
+    "a": "Clovis Ier",
+    "o": [
+      "Pépin le Bref",
+      "Charles Martel",
+      "Dagobert Ier"
+    ],
+    "e": "Son alliance avec l’Église catholique a joué un rôle majeur dans l’histoire du royaume franc."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel souverain de France (1137-1180) a épousé Aliénor d’Aquitaine avant l’annulation de leur mariage, qui épousa ensuite Henri II Plantagenêt ?",
+    "a": "Louis VII",
+    "o": [
+      "Philippe Auguste",
+      "Louis VI",
+      "Philippe Ier"
+    ],
+    "e": "Ce remariage d’Aliénor a fait passer de vastes territoires de l’ouest de la France sous l’influence des Plantagenêts."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre concile ou assemblée de mai 1789 a réuni à Versailles les trois ordres du royaume (clergé, noblesse, Tiers État) pour la première fois depuis 1614 ?",
+    "a": "Les États généraux de 1789",
+    "o": [
+      "L’Assemblée des notables",
+      "Le parlement de Paris",
+      "La Convention nationale"
+    ],
+    "e": "Les blocages sur le vote ont conduit à la proclamation de l’Assemblée nationale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel chef militaire et homme politique français a mené la campagne d’Égypte (1798-1799) avant de revenir en France prendre le pouvoir par le coup d’État du 18 Brumaire ?",
+    "a": "Napoléon Bonaparte",
+    "o": [
+      "Lazare Hoche",
+      "André Masséna",
+      "Jean Victor Moreau"
+    ],
+    "e": "La campagne d’Égypte s’est accompagnée d’importants travaux scientifiques sur l’Égypte ancienne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel homme d’État britannique a été Premier ministre pendant la majeure partie de la guerre franco-allemande ou de la Seconde Guerre mondiale ? Non : quel Premier ministre britannique a dirigé le Royaume-Uni de 1940 à 1945 puis de 1951 à 1955 ?",
+    "a": "Winston Churchill",
+    "o": [
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "Anthony Eden"
+    ],
+    "e": "Il a reçu le prix Nobel de littérature en 1953 pour ses écrits historiques et ses discours."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle conférence internationale de 1944 dans le New Hampshire a jeté les bases du système monétaire international d’après-guerre et créé le FMI et la Banque mondiale ?",
+    "a": "Les accords de Bretton Woods",
+    "o": [
+      "La conférence de Yalta",
+      "La conférence de Potsdam",
+      "La charte de La Havane"
+    ],
+    "e": "Ils ont organisé la stabilité des changes autour du dollar convertible en or."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel mur érigé en août 1961 séparait Berlin-Est de Berlin-Ouest pendant près de 28 ans ?",
+    "a": "Le mur de Berlin",
+    "o": [
+      "Le rideau de fer",
+      "La ligne Siegfried",
+      "Le mur de l’Atlantique"
+    ],
+    "e": "Il est devenu le symbole matériel de la division de l’Europe durant la guerre froide."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel président des États-Unis a été assassiné à Dallas le 22 novembre 1963 ?",
+    "a": "John F. Kennedy",
+    "o": [
+      "Dwight D. Eisenhower",
+      "Lyndon B. Johnson",
+      "Richard Nixon"
+    ],
+    "e": "Son vice-président Lyndon B. Johnson lui a succédé à la présidence."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel événement de juillet 1989 a célébré en France le bicentenaire de la Révolution française avec un grand défilé à Paris ?",
+    "a": "Le bicentenaire de la Révolution française (1789-1989)",
+    "o": [
+      "Le centenaire de la tour Eiffel",
+      "Le cinquantenaire de la Libération",
+      "L’entrée de l’euro"
+    ],
+    "e": "Marqué notamment à Paris par le défilé conçu par Jean-Paul Goude."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre traité de paix de 1648 a mis fin à la guerre de Trente Ans et posé les bases du système moderne des États souverains en Europe ?",
+    "a": "Les traités de Westphalie (Münster et Osnabrück)",
+    "o": [
+      "Le traité d’Utrecht",
+      "Le traité des Pyrénées",
+      "Le traité de Nimègue"
+    ],
+    "e": "Ils ont redéfini l’équilibre politique et religieux dans le Saint-Empire et en Europe."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel événement de 1688 en Angleterre a vu le renversement de Jacques II et l’avènement de Guillaume d’Orange et Marie II ?",
+    "a": "La Glorieuse Révolution",
+    "o": [
+      "La Première Révolution anglaise",
+      "La révolte des Jacobites",
+      "La guerre des Deux-Roses"
+    ],
+    "e": "Elle s’est accompagnée du Bill of Rights de 1689 renforçant les prérogatives du Parlement."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel roi de Prusse du XVIIIe siècle (1740-1786), surnommé « Frédéric le Grand », a incarné le despotisme éclairé et échangé des lettres avec Voltaire ?",
+    "a": "Frédéric II de Prusse",
+    "o": [
+      "Frédéric-Guillaume Ier",
+      "Guillaume Ier",
+      "Frédéric III"
+    ],
+    "e": "Il a fait de Berlin et de Potsdam des foyers intellectuels et militaires importants."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel événement du 10 août 1792 à Paris a vu la prise du palais des Tuileries et la suspension de la monarchie de Louis XVI ?",
+    "a": "La journée du 10 août 1792",
+    "o": [
+      "La prise de la Bastille",
+      "La fuite à Varennes",
+      "Le 9 Thermidor"
+    ],
+    "e": "Elle a précipité la fin de la monarchie constitutionnelle en France."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle bataille d’octobre 1813 en Saxe a opposé Napoléon Ier à une vaste coalition européenne et marqué un tournant décisif vers la chute du Premier Empire ?",
+    "a": "La bataille de Leipzig (« bataille des Nations »)",
+    "o": [
+      "La bataille de Wagram",
+      "La bataille de Friedland",
+      "La bataille de Lützen"
+    ],
+    "e": "Elle a contraint l’armée française à battre en retraite vers le Rhin."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel traité de 1871 signé à Francfort a mis fin à la guerre franco-allemande et entériné l’annexion de l’Alsace et d’une partie de la Lorraine par l’Empire allemand ?",
+    "a": "Le traité de Francfort",
+    "o": [
+      "Le traité de Versailles",
+      "Le traité de Prague",
+      "Le traité de Zurich"
+    ],
+    "e": "Il a alimenté durablement l’esprit de revanche en France jusqu’en 1918."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel événement de 1905 dans l’Empire russe, marqué par le « Dimanche rouge » à Saint-Pétersbourg, a annoncé les crises révolutionnaires russes du XXe siècle ?",
+    "a": "La révolution russe de 1905",
+    "o": [
+      "La révolution d’Octobre 1917",
+      "La paix de Brest-Litovsk",
+      "La grande famine de 1932"
+    ],
+    "e": "Elle a conduit à la création d’une première Douma (assemblée représentative) aux pouvoirs limités."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel conflit armé de 1950 à 1953 a opposé la Corée du Nord (soutenue par la Chine et l’URSS) à la Corée du Sud (soutenue par une force sous mandat de l’ONU menée par les États-Unis) ?",
+    "a": "La guerre de Corée",
+    "o": [
+      "La guerre du Viêt Nam",
+      "La première guerre d’Indochine",
+      "La crise de Taïwan"
+    ],
+    "e": "Elle s’est achevée par l’armistice de Panmunjeom en juillet 1953, maintenant la division de la péninsule."
+  }
+]
