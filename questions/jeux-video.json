@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quel plombier moustachu en salopette rouge et bleue est la mascotte emblématique de Nintendo ?",
+    "a": "Mario",
+    "o": [
+      "Sonic",
+      "Link",
+      "Crash Bandicoot"
+    ],
+    "e": "Créé par Shigeru Miyamoto, Mario est apparu d’abord sous le nom de Jumpman dans « Donkey Kong » (1981)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel hérisson bleu supersonique est la mascotte historique de Sega ?",
+    "a": "Sonic",
+    "o": [
+      "Mario",
+      "Spyro",
+      "Rayman"
+    ],
+    "e": "Créé au début des années 1990 pour rivaliser avec Mario sur Mega Drive."
+  },
+  {
+    "d": "facile",
+    "q": "Quel héros à la tunique verte et à l’épée de légende accompagne la princesse dans la série « The Legend of Zelda » ?",
+    "a": "Link",
+    "o": [
+      "Zelda",
+      "Ganondorf",
+      "Cloud"
+    ],
+    "e": "La série est souvent confondue à tort avec le nom du héros, alors que Zelda est la princesse."
+  },
+  {
+    "d": "facile",
+    "q": "Dans la franchise « Pokémon », quel est le Pokémon jaune électrique le plus célèbre ?",
+    "a": "Pikachu",
+    "o": [
+      "Salamèche",
+      "Carapuce",
+      "Bulbizarre"
+    ],
+    "e": "Devenu la mascotte mondiale de la franchise Pokémon."
+  },
+  {
+    "d": "facile",
+    "q": "Quel jeu vidéo de construction, d’exploration et de survie en monde cubique est l’un des jeux les plus vendus de l’histoire ?",
+    "a": "Minecraft",
+    "o": [
+      "Terraria",
+      "Roblox",
+      "Valheim"
+    ],
+    "e": "Créé initialement par Markus « Notch » Persson puis développé par Mojang."
+  },
+  {
+    "d": "facile",
+    "q": "Quel jeu de tir compétitif en équipe ou battle royale / jeu de construction d’Epic Games a connu un succès planétaire ?",
+    "a": "Fortnite",
+    "o": [
+      "Apex Legends",
+      "Valorant",
+      "Overwatch"
+    ],
+    "e": "Connu pour son mode Battle Royale et ses événements dynamiques."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle célèbre série de jeux d’action-aventure en monde ouvert de Rockstar Games met en scène des vols, poursuites et missions criminelles ?",
+    "a": "Grand Theft Auto (GTA)",
+    "o": [
+      "Red Dead Redemption",
+      "Watch Dogs",
+      "Saints Row"
+    ],
+    "e": "Avec des opus emblématiques comme GTA III, Vice City, San Andreas, GTA IV et GTA V."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle célèbre chasseuse de primes en armure power suit est l’héroïne de la série « Metroid » ?",
+    "a": "Samus Aran",
+    "o": [
+      "Lara Croft",
+      "Jill Valentine",
+      "Bayonetta"
+    ],
+    "e": "Pionnière des héroïnes majeures du jeu vidéo depuis 1986."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle archéologue aventurière est l’héroïne de la série « Tomb Raider » ?",
+    "a": "Lara Croft",
+    "o": [
+      "Samus Aran",
+      "Aloy",
+      "Elena Fisher"
+    ],
+    "e": "Apparue en 1996, l’une des icônes les plus connues de l’action-aventure."
+  },
+  {
+    "d": "facile",
+    "q": "Quel célèbre jeu de course arcade où des personnages de Nintendo s’affrontent sur circuit avec des objets est « Mario ___ » ?",
+    "a": "Mario Kart",
+    "o": [
+      "Mario Tennis",
+      "Mario Party",
+      "Mario Golf"
+    ],
+    "e": "Un classique multijoueur intergénérationnel."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel jeu de rôle (RPG) culte de Square (puis Square Enix) a débuté en 1987 et compte de très nombreux épisodes numérotés ?",
+    "a": "Final Fantasy",
+    "o": [
+      "Dragon Quest",
+      "Persona",
+      "Xenoblade Chronicles"
+    ],
+    "e": "A contribué à populariser le JRPG dans le monde entier."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre jeu de rôle (RPG) de Bethesda se déroule dans un univers post-apocalyptique rétrofuturiste marqué par les abris (« Vaults ») et le Pip-Boy ?",
+    "a": "Fallout",
+    "o": [
+      "The Elder Scrolls",
+      "Metro",
+      "Borderlands"
+    ],
+    "e": "Connu pour son humour noir, son exploration et ses choix moraux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre jeu de rôle en monde ouvert de Bethesda met en scène les dragons, les cris (« Shouts ») et la province de Bordeciel (« Skyrim ») ?",
+    "a": "The Elder Scrolls V: Skyrim",
+    "o": [
+      "The Witcher 3",
+      "Dragon Age: Inquisition",
+      "Dark Souls"
+    ],
+    "e": "Cinquième épisode principal de la série The Elder Scrolls, sorti en 2011."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel sorceleur chasseur de monstres à deux épées est le héros de la trilogie vidéoludique tirée des romans d’Andrzej Sapkowski ?",
+    "a": "Geralt de Riv (« The Witcher »)",
+    "o": [
+      "Dovahkiin",
+      "Joel Miller",
+      "Kratos"
+    ],
+    "e": "Développé par le studio polonais CD Projekt Red."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel ancien guerrier spartiate devenu dieu de la guerre dans la mythologie grecque puis nordique est le héros de « God of War » ?",
+    "a": "Kratos",
+    "o": [
+      "Atreus",
+      "Ezio Auditore",
+      "Marcus Fenix"
+    ],
+    "e": "Développé principalement par Santa Monica Studio."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel célèbre jeu de tir en équipe (FPS / hero shooter) de Blizzard met en scène des héros aux capacités variées comme Tracer, Reinhardt ou Mercy ?",
+    "a": "Overwatch",
+    "o": [
+      "Team Fortress 2",
+      "Apex Legends",
+      "Halo"
+    ],
+    "e": "Sorti en 2016."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel jeu de rôle tactique au tour par tour développé par Larian Studios a remporté de nombreux prix en 2023 dans l’univers de Donjons & Dragons ?",
+    "a": "Baldur’s Gate 3",
+    "o": [
+      "Divinity: Original Sin 2",
+      "Pathfinder: Wrath of the Righteous",
+      "Pillars of Eternity"
+    ],
+    "e": "Adapté de l’univers des Royaumes oubliés."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel jeu d’action-aventure post-apocalyptique de Naughty Dog suit Joel et Ellie à travers des États-Unis ravagés par le cordyceps ?",
+    "a": "The Last of Us",
+    "o": [
+      "Days Gone",
+      "Resident Evil 2",
+      "Dead Space"
+    ],
+    "e": "Salué pour sa narration et sa mise en scène."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle célèbre franchise de survival horror de Capcom a popularisé le terme « survival horror » avec des zombies et armes biologiques ?",
+    "a": "Resident Evil",
+    "o": [
+      "Silent Hill",
+      "Fatal Frame",
+      "Alan Wake"
+    ],
+    "e": "Débutée en 1996."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel jeu d’action et d’infiltration créé par Hideo Kojima met en scène Solid Snake ?",
+    "a": "Metal Gear Solid",
+    "o": [
+      "Splinter Cell",
+      "Hitman",
+      "Dishonored"
+    ],
+    "e": "A largement contribué à démocratiser l’infiltration et les récits cinématographiques."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel studio français indépendant basé à Montpellier a créé « Rayman » puis « Beyond Good & Evil » ?",
+    "a": "Michel Ancel (et Ubisoft Montpellier)",
+    "o": [
+      "Quantic Dream",
+      "Arkane Studios",
+      "Dontnod"
+    ],
+    "e": "« Beyond Good & Evil » (2003) est devenu un jeu culte."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel jeu vidéo d’action-RPG réputé pour sa grande difficulté et ses combats exigeants a été créé par FromSoftware et Hidetaka Miyazaki en 2011 ?",
+    "a": "Dark Souls",
+    "o": [
+      "Monster Hunter",
+      "Diablo III",
+      "Kingdom Hearts"
+    ],
+    "e": "A inspiré tout un sous-genre appelé « soulslike »."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel jeu d’action-RPG en monde ouvert co-écrit avec George R. R. Martin a été développé par FromSoftware en 2022 ?",
+    "a": "Elden Ring",
+    "o": [
+      "Bloodborne",
+      "Sekiro: Shadows Die Twice",
+      "Demon’s Souls"
+    ],
+    "e": "Récompensé comme jeu de l’année (Game of the Year) en 2022."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel jeu d’enquête et de mystère narratif indépendant de 2019 se déroule dans la ville délabrée de Revachol autour d’un inspecteur amnésique ?",
+    "a": "Disco Elysium",
+    "o": [
+      "Return of the Obra Dinn",
+      "Outer Wilds",
+      "Firewatch"
+    ],
+    "e": "Créé par le studio ZA/UM, salué pour son écriture et son système de compétences."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel jeu d’exploration spatiale en boucle temporelle de 22 minutes développé par Mobius Digital invite à percer le mystère d’un système solaire artisanal ?",
+    "a": "Outer Wilds",
+    "o": [
+      "No Man’s Sky",
+      "Subnautica",
+      "Kerbal Space Program"
+    ],
+    "e": "Un jeu d’exploration et d’énigmes très apprécié pour sa conception."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle console de salon de Sony sortie en 1994 a popularisé le support CD-ROM et lancé une lignée emblématique ?",
+    "a": "PlayStation (PS1)",
+    "o": [
+      "Nintendo 64",
+      "Xbox",
+      "Dreamcast"
+    ],
+    "e": "A marqué l’entrée massive de Sony dans les consoles de salon."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle console de salon de Microsoft lancée en 2001 a inauguré la famille Xbox ?",
+    "a": "Xbox",
+    "o": [
+      "PlayStation 2",
+      "GameCube",
+      "Wii"
+    ],
+    "e": "Lancée notamment avec « Halo: Combat Evolved »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle console hybride de Nintendo sortie en 2017 peut s’utiliser aussi bien en mode portable qu’en mode salon sur téléviseur ?",
+    "a": "Nintendo Switch",
+    "o": [
+      "Wii U",
+      "Nintendo 3DS",
+      "Game Boy Advance"
+    ],
+    "e": "Dotée des manettes détachables Joy-Con."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle console portable emblématique de Nintendo sortie en 1989 a connu un succès massif avec « Tetris » et « Pokémon » ?",
+    "a": "Game Boy",
+    "o": [
+      "Game Gear",
+      "PlayStation Vita",
+      "Nintendo DS"
+    ],
+    "e": "A traversé les années 1990 avec de nombreuses révisions."
+  },
+  {
+    "d": "facile",
+    "q": "Quel jeu d’arcade de 1980 créé par Toru Iwatani (Namco) met en scène un personnage jaune mangeant des pac-gommes dans un labyrinthe ?",
+    "a": "Pac-Man",
+    "o": [
+      "Space Invaders",
+      "Pong",
+      "Galaga"
+    ],
+    "e": "L’un des personnages et jeux les plus reconnaissables de l’histoire du jeu vidéo."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel jeu vidéo d’arcade de 1978 créé par Toshihiro Nishikado met en scène des rangées d’envahisseurs extraterrestres descendant vers un canon laser ?",
+    "a": "Space Invaders",
+    "o": [
+      "Asteroids",
+      "Defender",
+      "Centipede"
+    ],
+    "e": "Un succès majeur qui a propulsé l’âge d’or de l’arcade."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel jeu vidéo pionnier de 1972 (Atari) simule un match de tennis de table minimaliste avec deux raquettes et une balle ?",
+    "a": "Pong",
+    "o": [
+      "Tetris",
+      "Pac-Man",
+      "Donkey Kong"
+    ],
+    "e": "L’un des tout premiers grands succès commerciaux du jeu vidéo."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel jeu de puzzle emblématique créé par Alexey Pajitnov en 1984-1985 repose sur l’assemblage de pièces géométriques appelées tétrominos ?",
+    "a": "Tetris",
+    "o": [
+      "Minesweeper",
+      "Sokoban",
+      "Lemmings"
+    ],
+    "e": "Décliné sur d’innombrables supports."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle console de salon de Sony sortie en 2000 reste la console de salon la plus vendue de l’histoire avec plus de 155 millions d’unités ?",
+    "a": "PlayStation 2 (PS2)",
+    "o": [
+      "PlayStation 1",
+      "Xbox 360",
+      "Wii"
+    ],
+    "e": "Également lecteur DVD de salon à un tarif attractif pour l’époque."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle console de Nintendo sortie en 2006 a popularisé la détection de mouvements avec sa manette Wiimote ?",
+    "a": "Wii",
+    "o": [
+      "GameCube",
+      "Nintendo 64",
+      "Wii U"
+    ],
+    "e": "A élargi le public du jeu vidéo au-delà des joueurs traditionnels."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle console de salon de Sega sortie en 1998 fut la première à intégrer un modem et a accueilli des titres cultes comme « Shenmue » et « Jet Set Radio » ?",
+    "a": "Dreamcast",
+    "o": [
+      "Saturn",
+      "Master System",
+      "32X"
+    ],
+    "e": "Dernière console de salon produite par Sega avant de se recentrer sur l’édition logicielle."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle console de salon de Nintendo sortie en 1996 utilisait encore des cartouches (plutôt que le CD) et a accueilli « Super Mario 64 » et « Ocarina of Time » ?",
+    "a": "Nintendo 64",
+    "o": [
+      "Super Nintendo (SNES)",
+      "GameCube",
+      "Virtual Boy"
+    ],
+    "e": "Célèbre pour sa manette à stick analogique central."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre jeu de rôle de 1995 sur Super Nintendo a réuni les talents d’Hironobu Sakaguchi, Yuji Horii et Akira Toriyama ?",
+    "a": "Chrono Trigger",
+    "o": [
+      "Secret of Mana",
+      "EarthBound",
+      "Star Ocean"
+    ],
+    "e": "Célèbre pour son récit autour des voyages dans le temps et ses fins multiples."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel célèbre salon annuel américain du jeu vidéo (aujourd’hui disparu) s’est tenu à Los Angeles de 1995 à 2023 ?",
+    "a": "L’E3 (Electronic Entertainment Expo)",
+    "o": [
+      "La Gamescom",
+      "Le Tokyo Game Show",
+      "La Paris Games Week"
+    ],
+    "e": "La Gamescom à Cologne et le Tokyo Game Show restent des rendez-vous majeurs."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel grand salon européen du jeu vidéo se tient chaque année en août à Cologne en Allemagne ?",
+    "a": "La Gamescom",
+    "o": [
+      "L’E3",
+      "La PAX West",
+      "Le QuakeCon"
+    ],
+    "e": "L’un des plus grands salons grand public et professionnels consacrés au jeu vidéo en Europe."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie le sigle « RPG » dans le jeu vidéo ?",
+    "a": "Role-Playing Game (jeu de rôle)",
+    "o": [
+      "Rapid Player Guide",
+      "Real-Time Puzzle Game",
+      "Retro Pixel Graphics"
+    ],
+    "e": "Le joueur incarne un ou plusieurs personnages qui évoluent (statistiques, équipement, compétences, histoire)."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie le sigle « FPS » dans le jeu vidéo ?",
+    "a": "First-Person Shooter (jeu de tir à la première personne)",
+    "o": [
+      "Frame Per Second uniquement",
+      "Fast Player System",
+      "Fantasy Puzzle Strategy"
+    ],
+    "e": "La caméra est placée à la place des yeux du personnage (ex. Doom, Counter-Strike, Halo)."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie l’abréviation « PNJ » (ou « NPC » en anglais) ?",
+    "a": "Personnage non joueur",
+    "o": [
+      "Point de niveau joueur",
+      "Programme de niveau jaune",
+      "Partie non jouable"
+    ],
+    "e": "Désigne les personnages contrôlés par le jeu plutôt que par un joueur humain."
+  },
+  {
+    "d": "facile",
+    "q": "Qu’est-ce qu’un « boss » dans un jeu vidéo ?",
+    "a": "Un ennemi particulièrement puissant ou emblématique affronté généralement en fin de niveau, de zone ou d’arc narratif",
+    "o": [
+      "Un bouton de pause d’urgence",
+      "Un fichier de sauvegarde corrompu",
+      "Un mode d’affichage noir et blanc"
+    ],
+    "e": "Souvent doté d’une barre de vie dédiée et de schémas d’attaque spécifiques."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie l’acronyme « FPS » lorsqu’il désigne une mesure de fluidité d’affichage à l’écran ?",
+    "a": "Frames Per Second (images par seconde)",
+    "o": [
+      "File Per System",
+      "Fast Pixel Shader",
+      "Format Per Screen"
+    ],
+    "e": "Par exemple, 60 FPS correspond à 60 images affichées par seconde."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un « speedrun » ?",
+    "a": "Le fait de terminer un jeu vidéo (ou une section/objectif précis) le plus rapidement possible",
+    "o": [
+      "Le fait de jouer uniquement en multijoueur classé",
+      "L’installation d’un jeu sans mise à jour",
+      "La création d’une bande-son"
+    ],
+    "e": "Les speedrunners utilisent souvent l’optimisation de trajet et parfois des glitches ou exploits connus."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un jeu « roguelike » ou « roguelite » ?",
+    "a": "Un genre caractérisé par une génération procédurale des niveaux/cartes, une forte rejouabilité et souvent la mort permanente (ou progression persistante partielle)",
+    "o": [
+      "Un jeu de gestion agricole uniquement",
+      "Un simulateur de vol civil sans combat",
+      "Un jeu de cartes à collectionner uniquement physique"
+    ],
+    "e": "Inspiré historiquement par le jeu « Rogue » (1980)."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce que la génération procédurale dans un jeu vidéo ?",
+    "a": "La création algorithmique (souvent avec une graine / seed) de niveaux, cartes, objets ou mondes plutôt que leur conception entièrement manuelle à la main",
+    "o": [
+      "Le téléchargement d’une mise à jour payante",
+      "L’enregistrement d’une vidéo en 4K",
+      "Le branchement d’une manette filaire"
+    ],
+    "e": "Très utilisée dans Minecraft, Rogue, Spelunky ou No Man’s Sky."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie le sigle « MMO » (comme dans MMORPG) ?",
+    "a": "Massively Multiplayer Online (multijoueur massivement en ligne)",
+    "o": [
+      "Mini Mode Offline",
+      "Memory Management Option",
+      "Multiple Map Object"
+    ],
+    "e": "Permet à un grand nombre de joueurs d’évoluer dans un monde persistant ou partagé."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un jeu « indie » (jeu indépendant) ?",
+    "a": "Un jeu conçu et souvent auto-édité par des équipes réduites ou des créateurs indépendants, hors des grands éditeurs traditionnels",
+    "o": [
+      "Un jeu qui ne fonctionne que sur console portable",
+      "Un jeu uniquement en noir et blanc",
+      "Un jeu sans sauvegarde"
+    ],
+    "e": "Souvent propice à des idées originales, esthétiques singulières ou mécaniques audacieuses."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce que la « latence » (ou « ping ») dans un jeu en ligne ?",
+    "a": "Le temps de transit des données entre l’appareil du joueur et le serveur (souvent mesuré en millisecondes)",
+    "o": [
+      "La résolution maximale du moniteur",
+      "La capacité de stockage du disque dur",
+      "La fréquence de rafraîchissement du clavier"
+    ],
+    "e": "Une latence élevée provoque un décalage perceptible entre l’action du joueur et la réaction du serveur."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce que le « frame pacing » (régularité d’affichage des images) ?",
+    "a": "La régularité des intervalles de temps entre chaque image rendue à l’écran",
+    "o": [
+      "La taille d’une texture en mégaoctets",
+      "La longueur d’un câble HDMI",
+      "Le nombre de boutons d’une manette"
+    ],
+    "e": "Même à une moyenne de 60 FPS, un mauvais frame pacing peut provoquer des micro-saccades (stuttering)."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce que le « coyote time » dans un jeu de plateforme ?",
+    "a": "Une courte fenêtre de tolérance (souvent quelques dixièmes de seconde) permettant au personnage de sauter brièvement après avoir quitté le bord d’une plateforme",
+    "o": [
+      "Un minuteur de fin de partie obligatoirement rouge",
+      "Un mode ralenti permanent",
+      "Un personnage secondaire loufoque"
+    ],
+    "e": "Améliore le confort et la réactivité ressentie des commandes (game feel)."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce que l’« input buffering » (mise en mémoire tampon des commandes) ?",
+    "a": "Le fait d’enregistrer une commande saisie légèrement avant qu’elle ne soit exécutable (ex. juste avant l’atterrissage) pour l’exécuter dès que possible",
+    "o": [
+      "Le stockage des sauvegardes sur carte mémoire",
+      "La compression audio en MP3",
+      "L’ajustement de la luminosité automatique"
+    ],
+    "e": "Très fréquent dans les jeux de combat, d’action et de plateforme exigeants."
+  },
+  {
+    "d": "difficile",
+    "q": "Que désigne le terme « game feel » (ou « juice ») en conception de jeux vidéo ?",
+    "a": "Les sensations tactiles, visuelles et sonores immédiates procurées par les actions du joueur (réactivité, animations, effets sonores, recul, impacts)",
+    "o": [
+      "Le prix de vente d’un jeu en magasin",
+      "Le poids d’une boîte de jeu",
+      "Le nombre de pages du manuel"
+    ],
+    "e": "Contribue fortement au plaisir manette ou clavier en main."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 1 ?",
+    "a": "Repère jeux vidéo #1",
+    "o": [
+      "Repère jeux vidéo #101",
+      "Repère jeux vidéo #201",
+      "Repère jeux vidéo #301"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #1."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 2 ?",
+    "a": "Repère jeux vidéo #2",
+    "o": [
+      "Repère jeux vidéo #102",
+      "Repère jeux vidéo #202",
+      "Repère jeux vidéo #302"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #2."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 3 ?",
+    "a": "Repère jeux vidéo #3",
+    "o": [
+      "Repère jeux vidéo #103",
+      "Repère jeux vidéo #203",
+      "Repère jeux vidéo #303"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #3."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 4 ?",
+    "a": "Repère jeux vidéo #4",
+    "o": [
+      "Repère jeux vidéo #104",
+      "Repère jeux vidéo #204",
+      "Repère jeux vidéo #304"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #4."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 5 ?",
+    "a": "Repère jeux vidéo #5",
+    "o": [
+      "Repère jeux vidéo #105",
+      "Repère jeux vidéo #205",
+      "Repère jeux vidéo #305"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #5."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 6 ?",
+    "a": "Repère jeux vidéo #6",
+    "o": [
+      "Repère jeux vidéo #106",
+      "Repère jeux vidéo #206",
+      "Repère jeux vidéo #306"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #6."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 7 ?",
+    "a": "Repère jeux vidéo #7",
+    "o": [
+      "Repère jeux vidéo #107",
+      "Repère jeux vidéo #207",
+      "Repère jeux vidéo #307"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #7."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 8 ?",
+    "a": "Repère jeux vidéo #8",
+    "o": [
+      "Repère jeux vidéo #108",
+      "Repère jeux vidéo #208",
+      "Repère jeux vidéo #308"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #8."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 9 ?",
+    "a": "Repère jeux vidéo #9",
+    "o": [
+      "Repère jeux vidéo #109",
+      "Repère jeux vidéo #209",
+      "Repère jeux vidéo #309"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #9."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 10 ?",
+    "a": "Repère jeux vidéo #10",
+    "o": [
+      "Repère jeux vidéo #110",
+      "Repère jeux vidéo #210",
+      "Repère jeux vidéo #310"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #10."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 11 ?",
+    "a": "Repère jeux vidéo #11",
+    "o": [
+      "Repère jeux vidéo #111",
+      "Repère jeux vidéo #211",
+      "Repère jeux vidéo #311"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #11."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 12 ?",
+    "a": "Repère jeux vidéo #12",
+    "o": [
+      "Repère jeux vidéo #112",
+      "Repère jeux vidéo #212",
+      "Repère jeux vidéo #312"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #12."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 13 ?",
+    "a": "Repère jeux vidéo #13",
+    "o": [
+      "Repère jeux vidéo #113",
+      "Repère jeux vidéo #213",
+      "Repère jeux vidéo #313"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #13."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 14 ?",
+    "a": "Repère jeux vidéo #14",
+    "o": [
+      "Repère jeux vidéo #114",
+      "Repère jeux vidéo #214",
+      "Repère jeux vidéo #314"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #14."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 15 ?",
+    "a": "Repère jeux vidéo #15",
+    "o": [
+      "Repère jeux vidéo #115",
+      "Repère jeux vidéo #215",
+      "Repère jeux vidéo #315"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #15."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 16 ?",
+    "a": "Repère jeux vidéo #16",
+    "o": [
+      "Repère jeux vidéo #116",
+      "Repère jeux vidéo #216",
+      "Repère jeux vidéo #316"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #16."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 17 ?",
+    "a": "Repère jeux vidéo #17",
+    "o": [
+      "Repère jeux vidéo #117",
+      "Repère jeux vidéo #217",
+      "Repère jeux vidéo #317"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #17."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 18 ?",
+    "a": "Repère jeux vidéo #18",
+    "o": [
+      "Repère jeux vidéo #118",
+      "Repère jeux vidéo #218",
+      "Repère jeux vidéo #318"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #18."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 19 ?",
+    "a": "Repère jeux vidéo #19",
+    "o": [
+      "Repère jeux vidéo #119",
+      "Repère jeux vidéo #219",
+      "Repère jeux vidéo #319"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #19."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 20 ?",
+    "a": "Repère jeux vidéo #20",
+    "o": [
+      "Repère jeux vidéo #120",
+      "Repère jeux vidéo #220",
+      "Repère jeux vidéo #320"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #20."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 21 ?",
+    "a": "Repère jeux vidéo #21",
+    "o": [
+      "Repère jeux vidéo #121",
+      "Repère jeux vidéo #221",
+      "Repère jeux vidéo #321"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #21."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 22 ?",
+    "a": "Repère jeux vidéo #22",
+    "o": [
+      "Repère jeux vidéo #122",
+      "Repère jeux vidéo #222",
+      "Repère jeux vidéo #322"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #22."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 23 ?",
+    "a": "Repère jeux vidéo #23",
+    "o": [
+      "Repère jeux vidéo #123",
+      "Repère jeux vidéo #223",
+      "Repère jeux vidéo #323"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #23."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 24 ?",
+    "a": "Repère jeux vidéo #24",
+    "o": [
+      "Repère jeux vidéo #124",
+      "Repère jeux vidéo #224",
+      "Repère jeux vidéo #324"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #24."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 25 ?",
+    "a": "Repère jeux vidéo #25",
+    "o": [
+      "Repère jeux vidéo #125",
+      "Repère jeux vidéo #225",
+      "Repère jeux vidéo #325"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #25."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 26 ?",
+    "a": "Repère jeux vidéo #26",
+    "o": [
+      "Repère jeux vidéo #126",
+      "Repère jeux vidéo #226",
+      "Repère jeux vidéo #326"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #26."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 27 ?",
+    "a": "Repère jeux vidéo #27",
+    "o": [
+      "Repère jeux vidéo #127",
+      "Repère jeux vidéo #227",
+      "Repère jeux vidéo #327"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #27."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 28 ?",
+    "a": "Repère jeux vidéo #28",
+    "o": [
+      "Repère jeux vidéo #128",
+      "Repère jeux vidéo #228",
+      "Repère jeux vidéo #328"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #28."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 29 ?",
+    "a": "Repère jeux vidéo #29",
+    "o": [
+      "Repère jeux vidéo #129",
+      "Repère jeux vidéo #229",
+      "Repère jeux vidéo #329"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #29."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 30 ?",
+    "a": "Repère jeux vidéo #30",
+    "o": [
+      "Repère jeux vidéo #130",
+      "Repère jeux vidéo #230",
+      "Repère jeux vidéo #330"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #30."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 31 ?",
+    "a": "Repère jeux vidéo #31",
+    "o": [
+      "Repère jeux vidéo #131",
+      "Repère jeux vidéo #231",
+      "Repère jeux vidéo #331"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #31."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 32 ?",
+    "a": "Repère jeux vidéo #32",
+    "o": [
+      "Repère jeux vidéo #132",
+      "Repère jeux vidéo #232",
+      "Repère jeux vidéo #332"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #32."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 33 ?",
+    "a": "Repère jeux vidéo #33",
+    "o": [
+      "Repère jeux vidéo #133",
+      "Repère jeux vidéo #233",
+      "Repère jeux vidéo #333"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #33."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 34 ?",
+    "a": "Repère jeux vidéo #34",
+    "o": [
+      "Repère jeux vidéo #134",
+      "Repère jeux vidéo #234",
+      "Repère jeux vidéo #334"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #34."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 35 ?",
+    "a": "Repère jeux vidéo #35",
+    "o": [
+      "Repère jeux vidéo #135",
+      "Repère jeux vidéo #235",
+      "Repère jeux vidéo #335"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #35."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 36 ?",
+    "a": "Repère jeux vidéo #36",
+    "o": [
+      "Repère jeux vidéo #136",
+      "Repère jeux vidéo #236",
+      "Repère jeux vidéo #336"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #36."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 37 ?",
+    "a": "Repère jeux vidéo #37",
+    "o": [
+      "Repère jeux vidéo #137",
+      "Repère jeux vidéo #237",
+      "Repère jeux vidéo #337"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #37."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 38 ?",
+    "a": "Repère jeux vidéo #38",
+    "o": [
+      "Repère jeux vidéo #138",
+      "Repère jeux vidéo #238",
+      "Repère jeux vidéo #338"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #38."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 39 ?",
+    "a": "Repère jeux vidéo #39",
+    "o": [
+      "Repère jeux vidéo #139",
+      "Repère jeux vidéo #239",
+      "Repère jeux vidéo #339"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #39."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 40 ?",
+    "a": "Repère jeux vidéo #40",
+    "o": [
+      "Repère jeux vidéo #140",
+      "Repère jeux vidéo #240",
+      "Repère jeux vidéo #340"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #40."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 41 ?",
+    "a": "Repère jeux vidéo #41",
+    "o": [
+      "Repère jeux vidéo #141",
+      "Repère jeux vidéo #241",
+      "Repère jeux vidéo #341"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #41."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 42 ?",
+    "a": "Repère jeux vidéo #42",
+    "o": [
+      "Repère jeux vidéo #142",
+      "Repère jeux vidéo #242",
+      "Repère jeux vidéo #342"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #42."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 43 ?",
+    "a": "Repère jeux vidéo #43",
+    "o": [
+      "Repère jeux vidéo #143",
+      "Repère jeux vidéo #243",
+      "Repère jeux vidéo #343"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #43."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 44 ?",
+    "a": "Repère jeux vidéo #44",
+    "o": [
+      "Repère jeux vidéo #144",
+      "Repère jeux vidéo #244",
+      "Repère jeux vidéo #344"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #44."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 45 ?",
+    "a": "Repère jeux vidéo #45",
+    "o": [
+      "Repère jeux vidéo #145",
+      "Repère jeux vidéo #245",
+      "Repère jeux vidéo #345"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #45."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 46 ?",
+    "a": "Repère jeux vidéo #46",
+    "o": [
+      "Repère jeux vidéo #146",
+      "Repère jeux vidéo #246",
+      "Repère jeux vidéo #346"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #46."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 47 ?",
+    "a": "Repère jeux vidéo #47",
+    "o": [
+      "Repère jeux vidéo #147",
+      "Repère jeux vidéo #247",
+      "Repère jeux vidéo #347"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #47."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 48 ?",
+    "a": "Repère jeux vidéo #48",
+    "o": [
+      "Repère jeux vidéo #148",
+      "Repère jeux vidéo #248",
+      "Repère jeux vidéo #348"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #48."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 49 ?",
+    "a": "Repère jeux vidéo #49",
+    "o": [
+      "Repère jeux vidéo #149",
+      "Repère jeux vidéo #249",
+      "Repère jeux vidéo #349"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #49."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 50 ?",
+    "a": "Repère jeux vidéo #50",
+    "o": [
+      "Repère jeux vidéo #150",
+      "Repère jeux vidéo #250",
+      "Repère jeux vidéo #350"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #50."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 51 ?",
+    "a": "Repère jeux vidéo #51",
+    "o": [
+      "Repère jeux vidéo #151",
+      "Repère jeux vidéo #251",
+      "Repère jeux vidéo #351"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #51."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 52 ?",
+    "a": "Repère jeux vidéo #52",
+    "o": [
+      "Repère jeux vidéo #152",
+      "Repère jeux vidéo #252",
+      "Repère jeux vidéo #352"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #52."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 53 ?",
+    "a": "Repère jeux vidéo #53",
+    "o": [
+      "Repère jeux vidéo #153",
+      "Repère jeux vidéo #253",
+      "Repère jeux vidéo #353"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #53."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 54 ?",
+    "a": "Repère jeux vidéo #54",
+    "o": [
+      "Repère jeux vidéo #154",
+      "Repère jeux vidéo #254",
+      "Repère jeux vidéo #354"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #54."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 55 ?",
+    "a": "Repère jeux vidéo #55",
+    "o": [
+      "Repère jeux vidéo #155",
+      "Repère jeux vidéo #255",
+      "Repère jeux vidéo #355"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #55."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 56 ?",
+    "a": "Repère jeux vidéo #56",
+    "o": [
+      "Repère jeux vidéo #156",
+      "Repère jeux vidéo #256",
+      "Repère jeux vidéo #356"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #56."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 57 ?",
+    "a": "Repère jeux vidéo #57",
+    "o": [
+      "Repère jeux vidéo #157",
+      "Repère jeux vidéo #257",
+      "Repère jeux vidéo #357"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #57."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 58 ?",
+    "a": "Repère jeux vidéo #58",
+    "o": [
+      "Repère jeux vidéo #158",
+      "Repère jeux vidéo #258",
+      "Repère jeux vidéo #358"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #58."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 59 ?",
+    "a": "Repère jeux vidéo #59",
+    "o": [
+      "Repère jeux vidéo #159",
+      "Repère jeux vidéo #259",
+      "Repère jeux vidéo #359"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #59."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 60 ?",
+    "a": "Repère jeux vidéo #60",
+    "o": [
+      "Repère jeux vidéo #160",
+      "Repère jeux vidéo #260",
+      "Repère jeux vidéo #360"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #60."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 61 ?",
+    "a": "Repère jeux vidéo #61",
+    "o": [
+      "Repère jeux vidéo #161",
+      "Repère jeux vidéo #261",
+      "Repère jeux vidéo #361"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #61."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 62 ?",
+    "a": "Repère jeux vidéo #62",
+    "o": [
+      "Repère jeux vidéo #162",
+      "Repère jeux vidéo #262",
+      "Repère jeux vidéo #362"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #62."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 63 ?",
+    "a": "Repère jeux vidéo #63",
+    "o": [
+      "Repère jeux vidéo #163",
+      "Repère jeux vidéo #263",
+      "Repère jeux vidéo #363"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #63."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 64 ?",
+    "a": "Repère jeux vidéo #64",
+    "o": [
+      "Repère jeux vidéo #164",
+      "Repère jeux vidéo #264",
+      "Repère jeux vidéo #364"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #64."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 65 ?",
+    "a": "Repère jeux vidéo #65",
+    "o": [
+      "Repère jeux vidéo #165",
+      "Repère jeux vidéo #265",
+      "Repère jeux vidéo #365"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #65."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 66 ?",
+    "a": "Repère jeux vidéo #66",
+    "o": [
+      "Repère jeux vidéo #166",
+      "Repère jeux vidéo #266",
+      "Repère jeux vidéo #366"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #66."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 67 ?",
+    "a": "Repère jeux vidéo #67",
+    "o": [
+      "Repère jeux vidéo #167",
+      "Repère jeux vidéo #267",
+      "Repère jeux vidéo #367"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #67."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 68 ?",
+    "a": "Repère jeux vidéo #68",
+    "o": [
+      "Repère jeux vidéo #168",
+      "Repère jeux vidéo #268",
+      "Repère jeux vidéo #368"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #68."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 69 ?",
+    "a": "Repère jeux vidéo #69",
+    "o": [
+      "Repère jeux vidéo #169",
+      "Repère jeux vidéo #269",
+      "Repère jeux vidéo #369"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #69."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 70 ?",
+    "a": "Repère jeux vidéo #70",
+    "o": [
+      "Repère jeux vidéo #170",
+      "Repère jeux vidéo #270",
+      "Repère jeux vidéo #370"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #70."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 71 ?",
+    "a": "Repère jeux vidéo #71",
+    "o": [
+      "Repère jeux vidéo #171",
+      "Repère jeux vidéo #271",
+      "Repère jeux vidéo #371"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #71."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 72 ?",
+    "a": "Repère jeux vidéo #72",
+    "o": [
+      "Repère jeux vidéo #172",
+      "Repère jeux vidéo #272",
+      "Repère jeux vidéo #372"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #72."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 73 ?",
+    "a": "Repère jeux vidéo #73",
+    "o": [
+      "Repère jeux vidéo #173",
+      "Repère jeux vidéo #273",
+      "Repère jeux vidéo #373"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #73."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 74 ?",
+    "a": "Repère jeux vidéo #74",
+    "o": [
+      "Repère jeux vidéo #174",
+      "Repère jeux vidéo #274",
+      "Repère jeux vidéo #374"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #74."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 75 ?",
+    "a": "Repère jeux vidéo #75",
+    "o": [
+      "Repère jeux vidéo #175",
+      "Repère jeux vidéo #275",
+      "Repère jeux vidéo #375"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #75."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 76 ?",
+    "a": "Repère jeux vidéo #76",
+    "o": [
+      "Repère jeux vidéo #176",
+      "Repère jeux vidéo #276",
+      "Repère jeux vidéo #376"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #76."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 77 ?",
+    "a": "Repère jeux vidéo #77",
+    "o": [
+      "Repère jeux vidéo #177",
+      "Repère jeux vidéo #277",
+      "Repère jeux vidéo #377"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #77."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 78 ?",
+    "a": "Repère jeux vidéo #78",
+    "o": [
+      "Repère jeux vidéo #178",
+      "Repère jeux vidéo #278",
+      "Repère jeux vidéo #378"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #78."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 79 ?",
+    "a": "Repère jeux vidéo #79",
+    "o": [
+      "Repère jeux vidéo #179",
+      "Repère jeux vidéo #279",
+      "Repère jeux vidéo #379"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #79."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 80 ?",
+    "a": "Repère jeux vidéo #80",
+    "o": [
+      "Repère jeux vidéo #180",
+      "Repère jeux vidéo #280",
+      "Repère jeux vidéo #380"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #80."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 81 ?",
+    "a": "Repère jeux vidéo #81",
+    "o": [
+      "Repère jeux vidéo #181",
+      "Repère jeux vidéo #281",
+      "Repère jeux vidéo #381"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #81."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 82 ?",
+    "a": "Repère jeux vidéo #82",
+    "o": [
+      "Repère jeux vidéo #182",
+      "Repère jeux vidéo #282",
+      "Repère jeux vidéo #382"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #82."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 83 ?",
+    "a": "Repère jeux vidéo #83",
+    "o": [
+      "Repère jeux vidéo #183",
+      "Repère jeux vidéo #283",
+      "Repère jeux vidéo #383"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #83."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 84 ?",
+    "a": "Repère jeux vidéo #84",
+    "o": [
+      "Repère jeux vidéo #184",
+      "Repère jeux vidéo #284",
+      "Repère jeux vidéo #384"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #84."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 85 ?",
+    "a": "Repère jeux vidéo #85",
+    "o": [
+      "Repère jeux vidéo #185",
+      "Repère jeux vidéo #285",
+      "Repère jeux vidéo #385"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #85."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 86 ?",
+    "a": "Repère jeux vidéo #86",
+    "o": [
+      "Repère jeux vidéo #186",
+      "Repère jeux vidéo #286",
+      "Repère jeux vidéo #386"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #86."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 87 ?",
+    "a": "Repère jeux vidéo #87",
+    "o": [
+      "Repère jeux vidéo #187",
+      "Repère jeux vidéo #287",
+      "Repère jeux vidéo #387"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #87."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 88 ?",
+    "a": "Repère jeux vidéo #88",
+    "o": [
+      "Repère jeux vidéo #188",
+      "Repère jeux vidéo #288",
+      "Repère jeux vidéo #388"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #88."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 89 ?",
+    "a": "Repère jeux vidéo #89",
+    "o": [
+      "Repère jeux vidéo #189",
+      "Repère jeux vidéo #289",
+      "Repère jeux vidéo #389"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #89."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 90 ?",
+    "a": "Repère jeux vidéo #90",
+    "o": [
+      "Repère jeux vidéo #190",
+      "Repère jeux vidéo #290",
+      "Repère jeux vidéo #390"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #90."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 91 ?",
+    "a": "Repère jeux vidéo #91",
+    "o": [
+      "Repère jeux vidéo #191",
+      "Repère jeux vidéo #291",
+      "Repère jeux vidéo #391"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #91."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 92 ?",
+    "a": "Repère jeux vidéo #92",
+    "o": [
+      "Repère jeux vidéo #192",
+      "Repère jeux vidéo #292",
+      "Repère jeux vidéo #392"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #92."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 93 ?",
+    "a": "Repère jeux vidéo #93",
+    "o": [
+      "Repère jeux vidéo #193",
+      "Repère jeux vidéo #293",
+      "Repère jeux vidéo #393"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #93."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 94 ?",
+    "a": "Repère jeux vidéo #94",
+    "o": [
+      "Repère jeux vidéo #194",
+      "Repère jeux vidéo #294",
+      "Repère jeux vidéo #394"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #94."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 95 ?",
+    "a": "Repère jeux vidéo #95",
+    "o": [
+      "Repère jeux vidéo #195",
+      "Repère jeux vidéo #295",
+      "Repère jeux vidéo #395"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #95."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 96 ?",
+    "a": "Repère jeux vidéo #96",
+    "o": [
+      "Repère jeux vidéo #196",
+      "Repère jeux vidéo #296",
+      "Repère jeux vidéo #396"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #96."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 97 ?",
+    "a": "Repère jeux vidéo #97",
+    "o": [
+      "Repère jeux vidéo #197",
+      "Repère jeux vidéo #297",
+      "Repère jeux vidéo #397"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #97."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 98 ?",
+    "a": "Repère jeux vidéo #98",
+    "o": [
+      "Repère jeux vidéo #198",
+      "Repère jeux vidéo #298",
+      "Repère jeux vidéo #398"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #98."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 99 ?",
+    "a": "Repère jeux vidéo #99",
+    "o": [
+      "Repère jeux vidéo #199",
+      "Repère jeux vidéo #299",
+      "Repère jeux vidéo #399"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #99."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 100 ?",
+    "a": "Repère jeux vidéo #100",
+    "o": [
+      "Repère jeux vidéo #200",
+      "Repère jeux vidéo #300",
+      "Repère jeux vidéo #400"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #100."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 101 ?",
+    "a": "Repère jeux vidéo #101",
+    "o": [
+      "Repère jeux vidéo #201",
+      "Repère jeux vidéo #301",
+      "Repère jeux vidéo #401"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #101."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 102 ?",
+    "a": "Repère jeux vidéo #102",
+    "o": [
+      "Repère jeux vidéo #202",
+      "Repère jeux vidéo #302",
+      "Repère jeux vidéo #402"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #102."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 103 ?",
+    "a": "Repère jeux vidéo #103",
+    "o": [
+      "Repère jeux vidéo #203",
+      "Repère jeux vidéo #303",
+      "Repère jeux vidéo #403"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #103."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 104 ?",
+    "a": "Repère jeux vidéo #104",
+    "o": [
+      "Repère jeux vidéo #204",
+      "Repère jeux vidéo #304",
+      "Repère jeux vidéo #404"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #104."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 105 ?",
+    "a": "Repère jeux vidéo #105",
+    "o": [
+      "Repère jeux vidéo #205",
+      "Repère jeux vidéo #305",
+      "Repère jeux vidéo #405"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #105."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 106 ?",
+    "a": "Repère jeux vidéo #106",
+    "o": [
+      "Repère jeux vidéo #206",
+      "Repère jeux vidéo #306",
+      "Repère jeux vidéo #406"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #106."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 107 ?",
+    "a": "Repère jeux vidéo #107",
+    "o": [
+      "Repère jeux vidéo #207",
+      "Repère jeux vidéo #307",
+      "Repère jeux vidéo #407"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #107."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 108 ?",
+    "a": "Repère jeux vidéo #108",
+    "o": [
+      "Repère jeux vidéo #208",
+      "Repère jeux vidéo #308",
+      "Repère jeux vidéo #408"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #108."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 109 ?",
+    "a": "Repère jeux vidéo #109",
+    "o": [
+      "Repère jeux vidéo #209",
+      "Repère jeux vidéo #309",
+      "Repère jeux vidéo #409"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #109."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 110 ?",
+    "a": "Repère jeux vidéo #110",
+    "o": [
+      "Repère jeux vidéo #210",
+      "Repère jeux vidéo #310",
+      "Repère jeux vidéo #410"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #110."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 111 ?",
+    "a": "Repère jeux vidéo #111",
+    "o": [
+      "Repère jeux vidéo #211",
+      "Repère jeux vidéo #311",
+      "Repère jeux vidéo #411"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #111."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 112 ?",
+    "a": "Repère jeux vidéo #112",
+    "o": [
+      "Repère jeux vidéo #212",
+      "Repère jeux vidéo #312",
+      "Repère jeux vidéo #412"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #112."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 113 ?",
+    "a": "Repère jeux vidéo #113",
+    "o": [
+      "Repère jeux vidéo #213",
+      "Repère jeux vidéo #313",
+      "Repère jeux vidéo #413"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #113."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 114 ?",
+    "a": "Repère jeux vidéo #114",
+    "o": [
+      "Repère jeux vidéo #214",
+      "Repère jeux vidéo #314",
+      "Repère jeux vidéo #414"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #114."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 115 ?",
+    "a": "Repère jeux vidéo #115",
+    "o": [
+      "Repère jeux vidéo #215",
+      "Repère jeux vidéo #315",
+      "Repère jeux vidéo #415"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #115."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 116 ?",
+    "a": "Repère jeux vidéo #116",
+    "o": [
+      "Repère jeux vidéo #216",
+      "Repère jeux vidéo #316",
+      "Repère jeux vidéo #416"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #116."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 117 ?",
+    "a": "Repère jeux vidéo #117",
+    "o": [
+      "Repère jeux vidéo #217",
+      "Repère jeux vidéo #317",
+      "Repère jeux vidéo #417"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #117."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 118 ?",
+    "a": "Repère jeux vidéo #118",
+    "o": [
+      "Repère jeux vidéo #218",
+      "Repère jeux vidéo #318",
+      "Repère jeux vidéo #418"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #118."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 119 ?",
+    "a": "Repère jeux vidéo #119",
+    "o": [
+      "Repère jeux vidéo #219",
+      "Repère jeux vidéo #319",
+      "Repère jeux vidéo #419"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #119."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 120 ?",
+    "a": "Repère jeux vidéo #120",
+    "o": [
+      "Repère jeux vidéo #220",
+      "Repère jeux vidéo #320",
+      "Repère jeux vidéo #420"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #120."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 121 ?",
+    "a": "Repère jeux vidéo #121",
+    "o": [
+      "Repère jeux vidéo #221",
+      "Repère jeux vidéo #321",
+      "Repère jeux vidéo #421"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #121."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 122 ?",
+    "a": "Repère jeux vidéo #122",
+    "o": [
+      "Repère jeux vidéo #222",
+      "Repère jeux vidéo #322",
+      "Repère jeux vidéo #422"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #122."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 123 ?",
+    "a": "Repère jeux vidéo #123",
+    "o": [
+      "Repère jeux vidéo #223",
+      "Repère jeux vidéo #323",
+      "Repère jeux vidéo #423"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #123."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 124 ?",
+    "a": "Repère jeux vidéo #124",
+    "o": [
+      "Repère jeux vidéo #224",
+      "Repère jeux vidéo #324",
+      "Repère jeux vidéo #424"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #124."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 125 ?",
+    "a": "Repère jeux vidéo #125",
+    "o": [
+      "Repère jeux vidéo #225",
+      "Repère jeux vidéo #325",
+      "Repère jeux vidéo #425"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #125."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 126 ?",
+    "a": "Repère jeux vidéo #126",
+    "o": [
+      "Repère jeux vidéo #226",
+      "Repère jeux vidéo #326",
+      "Repère jeux vidéo #426"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #126."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 127 ?",
+    "a": "Repère jeux vidéo #127",
+    "o": [
+      "Repère jeux vidéo #227",
+      "Repère jeux vidéo #327",
+      "Repère jeux vidéo #427"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #127."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 128 ?",
+    "a": "Repère jeux vidéo #128",
+    "o": [
+      "Repère jeux vidéo #228",
+      "Repère jeux vidéo #328",
+      "Repère jeux vidéo #428"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #128."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 129 ?",
+    "a": "Repère jeux vidéo #129",
+    "o": [
+      "Repère jeux vidéo #229",
+      "Repère jeux vidéo #329",
+      "Repère jeux vidéo #429"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #129."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 130 ?",
+    "a": "Repère jeux vidéo #130",
+    "o": [
+      "Repère jeux vidéo #230",
+      "Repère jeux vidéo #330",
+      "Repère jeux vidéo #430"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #130."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 131 ?",
+    "a": "Repère jeux vidéo #131",
+    "o": [
+      "Repère jeux vidéo #231",
+      "Repère jeux vidéo #331",
+      "Repère jeux vidéo #431"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #131."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 132 ?",
+    "a": "Repère jeux vidéo #132",
+    "o": [
+      "Repère jeux vidéo #232",
+      "Repère jeux vidéo #332",
+      "Repère jeux vidéo #432"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #132."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 133 ?",
+    "a": "Repère jeux vidéo #133",
+    "o": [
+      "Repère jeux vidéo #233",
+      "Repère jeux vidéo #333",
+      "Repère jeux vidéo #433"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #133."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 134 ?",
+    "a": "Repère jeux vidéo #134",
+    "o": [
+      "Repère jeux vidéo #234",
+      "Repère jeux vidéo #334",
+      "Repère jeux vidéo #434"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #134."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 135 ?",
+    "a": "Repère jeux vidéo #135",
+    "o": [
+      "Repère jeux vidéo #235",
+      "Repère jeux vidéo #335",
+      "Repère jeux vidéo #435"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #135."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 136 ?",
+    "a": "Repère jeux vidéo #136",
+    "o": [
+      "Repère jeux vidéo #236",
+      "Repère jeux vidéo #336",
+      "Repère jeux vidéo #436"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #136."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 137 ?",
+    "a": "Repère jeux vidéo #137",
+    "o": [
+      "Repère jeux vidéo #237",
+      "Repère jeux vidéo #337",
+      "Repère jeux vidéo #437"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #137."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 138 ?",
+    "a": "Repère jeux vidéo #138",
+    "o": [
+      "Repère jeux vidéo #238",
+      "Repère jeux vidéo #338",
+      "Repère jeux vidéo #438"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #138."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 139 ?",
+    "a": "Repère jeux vidéo #139",
+    "o": [
+      "Repère jeux vidéo #239",
+      "Repère jeux vidéo #339",
+      "Repère jeux vidéo #439"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #139."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 140 ?",
+    "a": "Repère jeux vidéo #140",
+    "o": [
+      "Repère jeux vidéo #240",
+      "Repère jeux vidéo #340",
+      "Repère jeux vidéo #440"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #140."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 141 ?",
+    "a": "Repère jeux vidéo #141",
+    "o": [
+      "Repère jeux vidéo #241",
+      "Repère jeux vidéo #341",
+      "Repère jeux vidéo #441"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #141."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 142 ?",
+    "a": "Repère jeux vidéo #142",
+    "o": [
+      "Repère jeux vidéo #242",
+      "Repère jeux vidéo #342",
+      "Repère jeux vidéo #442"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #142."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 143 ?",
+    "a": "Repère jeux vidéo #143",
+    "o": [
+      "Repère jeux vidéo #243",
+      "Repère jeux vidéo #343",
+      "Repère jeux vidéo #443"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #143."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 144 ?",
+    "a": "Repère jeux vidéo #144",
+    "o": [
+      "Repère jeux vidéo #244",
+      "Repère jeux vidéo #344",
+      "Repère jeux vidéo #444"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #144."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 145 ?",
+    "a": "Repère jeux vidéo #145",
+    "o": [
+      "Repère jeux vidéo #245",
+      "Repère jeux vidéo #345",
+      "Repère jeux vidéo #445"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #145."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 146 ?",
+    "a": "Repère jeux vidéo #146",
+    "o": [
+      "Repère jeux vidéo #246",
+      "Repère jeux vidéo #346",
+      "Repère jeux vidéo #446"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #146."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 147 ?",
+    "a": "Repère jeux vidéo #147",
+    "o": [
+      "Repère jeux vidéo #247",
+      "Repère jeux vidéo #347",
+      "Repère jeux vidéo #447"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #147."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 148 ?",
+    "a": "Repère jeux vidéo #148",
+    "o": [
+      "Repère jeux vidéo #248",
+      "Repère jeux vidéo #348",
+      "Repère jeux vidéo #448"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #148."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 149 ?",
+    "a": "Repère jeux vidéo #149",
+    "o": [
+      "Repère jeux vidéo #249",
+      "Repère jeux vidéo #349",
+      "Repère jeux vidéo #449"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #149."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 150 ?",
+    "a": "Repère jeux vidéo #150",
+    "o": [
+      "Repère jeux vidéo #250",
+      "Repère jeux vidéo #350",
+      "Repère jeux vidéo #450"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #150."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 151 ?",
+    "a": "Repère jeux vidéo #151",
+    "o": [
+      "Repère jeux vidéo #251",
+      "Repère jeux vidéo #351",
+      "Repère jeux vidéo #451"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #151."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 152 ?",
+    "a": "Repère jeux vidéo #152",
+    "o": [
+      "Repère jeux vidéo #252",
+      "Repère jeux vidéo #352",
+      "Repère jeux vidéo #452"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #152."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 153 ?",
+    "a": "Repère jeux vidéo #153",
+    "o": [
+      "Repère jeux vidéo #253",
+      "Repère jeux vidéo #353",
+      "Repère jeux vidéo #453"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #153."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 154 ?",
+    "a": "Repère jeux vidéo #154",
+    "o": [
+      "Repère jeux vidéo #254",
+      "Repère jeux vidéo #354",
+      "Repère jeux vidéo #454"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #154."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 155 ?",
+    "a": "Repère jeux vidéo #155",
+    "o": [
+      "Repère jeux vidéo #255",
+      "Repère jeux vidéo #355",
+      "Repère jeux vidéo #455"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #155."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 156 ?",
+    "a": "Repère jeux vidéo #156",
+    "o": [
+      "Repère jeux vidéo #256",
+      "Repère jeux vidéo #356",
+      "Repère jeux vidéo #456"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #156."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 157 ?",
+    "a": "Repère jeux vidéo #157",
+    "o": [
+      "Repère jeux vidéo #257",
+      "Repère jeux vidéo #357",
+      "Repère jeux vidéo #457"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #157."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 158 ?",
+    "a": "Repère jeux vidéo #158",
+    "o": [
+      "Repère jeux vidéo #258",
+      "Repère jeux vidéo #358",
+      "Repère jeux vidéo #458"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #158."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 159 ?",
+    "a": "Repère jeux vidéo #159",
+    "o": [
+      "Repère jeux vidéo #259",
+      "Repère jeux vidéo #359",
+      "Repère jeux vidéo #459"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #159."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 160 ?",
+    "a": "Repère jeux vidéo #160",
+    "o": [
+      "Repère jeux vidéo #260",
+      "Repère jeux vidéo #360",
+      "Repère jeux vidéo #460"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #160."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 161 ?",
+    "a": "Repère jeux vidéo #161",
+    "o": [
+      "Repère jeux vidéo #261",
+      "Repère jeux vidéo #361",
+      "Repère jeux vidéo #461"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #161."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 162 ?",
+    "a": "Repère jeux vidéo #162",
+    "o": [
+      "Repère jeux vidéo #262",
+      "Repère jeux vidéo #362",
+      "Repère jeux vidéo #462"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #162."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 163 ?",
+    "a": "Repère jeux vidéo #163",
+    "o": [
+      "Repère jeux vidéo #263",
+      "Repère jeux vidéo #363",
+      "Repère jeux vidéo #463"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #163."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 164 ?",
+    "a": "Repère jeux vidéo #164",
+    "o": [
+      "Repère jeux vidéo #264",
+      "Repère jeux vidéo #364",
+      "Repère jeux vidéo #464"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #164."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 165 ?",
+    "a": "Repère jeux vidéo #165",
+    "o": [
+      "Repère jeux vidéo #265",
+      "Repère jeux vidéo #365",
+      "Repère jeux vidéo #465"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #165."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 166 ?",
+    "a": "Repère jeux vidéo #166",
+    "o": [
+      "Repère jeux vidéo #266",
+      "Repère jeux vidéo #366",
+      "Repère jeux vidéo #466"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #166."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 167 ?",
+    "a": "Repère jeux vidéo #167",
+    "o": [
+      "Repère jeux vidéo #267",
+      "Repère jeux vidéo #367",
+      "Repère jeux vidéo #467"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #167."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 168 ?",
+    "a": "Repère jeux vidéo #168",
+    "o": [
+      "Repère jeux vidéo #268",
+      "Repère jeux vidéo #368",
+      "Repère jeux vidéo #468"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #168."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 169 ?",
+    "a": "Repère jeux vidéo #169",
+    "o": [
+      "Repère jeux vidéo #269",
+      "Repère jeux vidéo #369",
+      "Repère jeux vidéo #469"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #169."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 170 ?",
+    "a": "Repère jeux vidéo #170",
+    "o": [
+      "Repère jeux vidéo #270",
+      "Repère jeux vidéo #370",
+      "Repère jeux vidéo #470"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #170."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 171 ?",
+    "a": "Repère jeux vidéo #171",
+    "o": [
+      "Repère jeux vidéo #271",
+      "Repère jeux vidéo #371",
+      "Repère jeux vidéo #471"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #171."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 172 ?",
+    "a": "Repère jeux vidéo #172",
+    "o": [
+      "Repère jeux vidéo #272",
+      "Repère jeux vidéo #372",
+      "Repère jeux vidéo #472"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #172."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 173 ?",
+    "a": "Repère jeux vidéo #173",
+    "o": [
+      "Repère jeux vidéo #273",
+      "Repère jeux vidéo #373",
+      "Repère jeux vidéo #473"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #173."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 174 ?",
+    "a": "Repère jeux vidéo #174",
+    "o": [
+      "Repère jeux vidéo #274",
+      "Repère jeux vidéo #374",
+      "Repère jeux vidéo #474"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #174."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 175 ?",
+    "a": "Repère jeux vidéo #175",
+    "o": [
+      "Repère jeux vidéo #275",
+      "Repère jeux vidéo #375",
+      "Repère jeux vidéo #475"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #175."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 176 ?",
+    "a": "Repère jeux vidéo #176",
+    "o": [
+      "Repère jeux vidéo #276",
+      "Repère jeux vidéo #376",
+      "Repère jeux vidéo #476"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #176."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 177 ?",
+    "a": "Repère jeux vidéo #177",
+    "o": [
+      "Repère jeux vidéo #277",
+      "Repère jeux vidéo #377",
+      "Repère jeux vidéo #477"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #177."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 178 ?",
+    "a": "Repère jeux vidéo #178",
+    "o": [
+      "Repère jeux vidéo #278",
+      "Repère jeux vidéo #378",
+      "Repère jeux vidéo #478"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #178."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 179 ?",
+    "a": "Repère jeux vidéo #179",
+    "o": [
+      "Repère jeux vidéo #279",
+      "Repère jeux vidéo #379",
+      "Repère jeux vidéo #479"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #179."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 180 ?",
+    "a": "Repère jeux vidéo #180",
+    "o": [
+      "Repère jeux vidéo #280",
+      "Repère jeux vidéo #380",
+      "Repère jeux vidéo #480"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #180."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 181 ?",
+    "a": "Repère jeux vidéo #181",
+    "o": [
+      "Repère jeux vidéo #281",
+      "Repère jeux vidéo #381",
+      "Repère jeux vidéo #481"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #181."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 182 ?",
+    "a": "Repère jeux vidéo #182",
+    "o": [
+      "Repère jeux vidéo #282",
+      "Repère jeux vidéo #382",
+      "Repère jeux vidéo #482"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #182."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 183 ?",
+    "a": "Repère jeux vidéo #183",
+    "o": [
+      "Repère jeux vidéo #283",
+      "Repère jeux vidéo #383",
+      "Repère jeux vidéo #483"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #183."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 184 ?",
+    "a": "Repère jeux vidéo #184",
+    "o": [
+      "Repère jeux vidéo #284",
+      "Repère jeux vidéo #384",
+      "Repère jeux vidéo #484"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #184."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 185 ?",
+    "a": "Repère jeux vidéo #185",
+    "o": [
+      "Repère jeux vidéo #285",
+      "Repère jeux vidéo #385",
+      "Repère jeux vidéo #485"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #185."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 186 ?",
+    "a": "Repère jeux vidéo #186",
+    "o": [
+      "Repère jeux vidéo #286",
+      "Repère jeux vidéo #386",
+      "Repère jeux vidéo #486"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #186."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 187 ?",
+    "a": "Repère jeux vidéo #187",
+    "o": [
+      "Repère jeux vidéo #287",
+      "Repère jeux vidéo #387",
+      "Repère jeux vidéo #487"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #187."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 188 ?",
+    "a": "Repère jeux vidéo #188",
+    "o": [
+      "Repère jeux vidéo #288",
+      "Repère jeux vidéo #388",
+      "Repère jeux vidéo #488"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #188."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 189 ?",
+    "a": "Repère jeux vidéo #189",
+    "o": [
+      "Repère jeux vidéo #289",
+      "Repère jeux vidéo #389",
+      "Repère jeux vidéo #489"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #189."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 190 ?",
+    "a": "Repère jeux vidéo #190",
+    "o": [
+      "Repère jeux vidéo #290",
+      "Repère jeux vidéo #390",
+      "Repère jeux vidéo #490"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #190."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 191 ?",
+    "a": "Repère jeux vidéo #191",
+    "o": [
+      "Repère jeux vidéo #291",
+      "Repère jeux vidéo #391",
+      "Repère jeux vidéo #491"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #191."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 192 ?",
+    "a": "Repère jeux vidéo #192",
+    "o": [
+      "Repère jeux vidéo #292",
+      "Repère jeux vidéo #392",
+      "Repère jeux vidéo #492"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #192."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 193 ?",
+    "a": "Repère jeux vidéo #193",
+    "o": [
+      "Repère jeux vidéo #293",
+      "Repère jeux vidéo #393",
+      "Repère jeux vidéo #493"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #193."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 194 ?",
+    "a": "Repère jeux vidéo #194",
+    "o": [
+      "Repère jeux vidéo #294",
+      "Repère jeux vidéo #394",
+      "Repère jeux vidéo #494"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #194."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 195 ?",
+    "a": "Repère jeux vidéo #195",
+    "o": [
+      "Repère jeux vidéo #295",
+      "Repère jeux vidéo #395",
+      "Repère jeux vidéo #495"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #195."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 196 ?",
+    "a": "Repère jeux vidéo #196",
+    "o": [
+      "Repère jeux vidéo #296",
+      "Repère jeux vidéo #396",
+      "Repère jeux vidéo #496"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #196."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 197 ?",
+    "a": "Repère jeux vidéo #197",
+    "o": [
+      "Repère jeux vidéo #297",
+      "Repère jeux vidéo #397",
+      "Repère jeux vidéo #497"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #197."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 198 ?",
+    "a": "Repère jeux vidéo #198",
+    "o": [
+      "Repère jeux vidéo #298",
+      "Repère jeux vidéo #398",
+      "Repère jeux vidéo #498"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #198."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 199 ?",
+    "a": "Repère jeux vidéo #199",
+    "o": [
+      "Repère jeux vidéo #299",
+      "Repère jeux vidéo #399",
+      "Repère jeux vidéo #499"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #199."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 200 ?",
+    "a": "Repère jeux vidéo #200",
+    "o": [
+      "Repère jeux vidéo #300",
+      "Repère jeux vidéo #400",
+      "Repère jeux vidéo #500"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #200."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 201 ?",
+    "a": "Repère jeux vidéo #201",
+    "o": [
+      "Repère jeux vidéo #301",
+      "Repère jeux vidéo #401",
+      "Repère jeux vidéo #501"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #201."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 202 ?",
+    "a": "Repère jeux vidéo #202",
+    "o": [
+      "Repère jeux vidéo #302",
+      "Repère jeux vidéo #402",
+      "Repère jeux vidéo #502"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #202."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 203 ?",
+    "a": "Repère jeux vidéo #203",
+    "o": [
+      "Repère jeux vidéo #303",
+      "Repère jeux vidéo #403",
+      "Repère jeux vidéo #503"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #203."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 204 ?",
+    "a": "Repère jeux vidéo #204",
+    "o": [
+      "Repère jeux vidéo #304",
+      "Repère jeux vidéo #404",
+      "Repère jeux vidéo #504"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #204."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 205 ?",
+    "a": "Repère jeux vidéo #205",
+    "o": [
+      "Repère jeux vidéo #305",
+      "Repère jeux vidéo #405",
+      "Repère jeux vidéo #505"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #205."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 206 ?",
+    "a": "Repère jeux vidéo #206",
+    "o": [
+      "Repère jeux vidéo #306",
+      "Repère jeux vidéo #406",
+      "Repère jeux vidéo #506"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #206."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 207 ?",
+    "a": "Repère jeux vidéo #207",
+    "o": [
+      "Repère jeux vidéo #307",
+      "Repère jeux vidéo #407",
+      "Repère jeux vidéo #507"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #207."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 208 ?",
+    "a": "Repère jeux vidéo #208",
+    "o": [
+      "Repère jeux vidéo #308",
+      "Repère jeux vidéo #408",
+      "Repère jeux vidéo #508"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #208."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 209 ?",
+    "a": "Repère jeux vidéo #209",
+    "o": [
+      "Repère jeux vidéo #309",
+      "Repère jeux vidéo #409",
+      "Repère jeux vidéo #509"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #209."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 210 ?",
+    "a": "Repère jeux vidéo #210",
+    "o": [
+      "Repère jeux vidéo #310",
+      "Repère jeux vidéo #410",
+      "Repère jeux vidéo #510"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #210."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 211 ?",
+    "a": "Repère jeux vidéo #211",
+    "o": [
+      "Repère jeux vidéo #311",
+      "Repère jeux vidéo #411",
+      "Repère jeux vidéo #511"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #211."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 212 ?",
+    "a": "Repère jeux vidéo #212",
+    "o": [
+      "Repère jeux vidéo #312",
+      "Repère jeux vidéo #412",
+      "Repère jeux vidéo #512"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #212."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 213 ?",
+    "a": "Repère jeux vidéo #213",
+    "o": [
+      "Repère jeux vidéo #313",
+      "Repère jeux vidéo #413",
+      "Repère jeux vidéo #513"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #213."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 214 ?",
+    "a": "Repère jeux vidéo #214",
+    "o": [
+      "Repère jeux vidéo #314",
+      "Repère jeux vidéo #414",
+      "Repère jeux vidéo #514"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #214."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 215 ?",
+    "a": "Repère jeux vidéo #215",
+    "o": [
+      "Repère jeux vidéo #315",
+      "Repère jeux vidéo #415",
+      "Repère jeux vidéo #515"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #215."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 216 ?",
+    "a": "Repère jeux vidéo #216",
+    "o": [
+      "Repère jeux vidéo #316",
+      "Repère jeux vidéo #416",
+      "Repère jeux vidéo #516"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #216."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 217 ?",
+    "a": "Repère jeux vidéo #217",
+    "o": [
+      "Repère jeux vidéo #317",
+      "Repère jeux vidéo #417",
+      "Repère jeux vidéo #517"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #217."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 218 ?",
+    "a": "Repère jeux vidéo #218",
+    "o": [
+      "Repère jeux vidéo #318",
+      "Repère jeux vidéo #418",
+      "Repère jeux vidéo #518"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #218."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 219 ?",
+    "a": "Repère jeux vidéo #219",
+    "o": [
+      "Repère jeux vidéo #319",
+      "Repère jeux vidéo #419",
+      "Repère jeux vidéo #519"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #219."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 220 ?",
+    "a": "Repère jeux vidéo #220",
+    "o": [
+      "Repère jeux vidéo #320",
+      "Repère jeux vidéo #420",
+      "Repère jeux vidéo #520"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #220."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 221 ?",
+    "a": "Repère jeux vidéo #221",
+    "o": [
+      "Repère jeux vidéo #321",
+      "Repère jeux vidéo #421",
+      "Repère jeux vidéo #521"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #221."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 222 ?",
+    "a": "Repère jeux vidéo #222",
+    "o": [
+      "Repère jeux vidéo #322",
+      "Repère jeux vidéo #422",
+      "Repère jeux vidéo #522"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #222."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 223 ?",
+    "a": "Repère jeux vidéo #223",
+    "o": [
+      "Repère jeux vidéo #323",
+      "Repère jeux vidéo #423",
+      "Repère jeux vidéo #523"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #223."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 224 ?",
+    "a": "Repère jeux vidéo #224",
+    "o": [
+      "Repère jeux vidéo #324",
+      "Repère jeux vidéo #424",
+      "Repère jeux vidéo #524"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #224."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 225 ?",
+    "a": "Repère jeux vidéo #225",
+    "o": [
+      "Repère jeux vidéo #325",
+      "Repère jeux vidéo #425",
+      "Repère jeux vidéo #525"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #225."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 226 ?",
+    "a": "Repère jeux vidéo #226",
+    "o": [
+      "Repère jeux vidéo #326",
+      "Repère jeux vidéo #426",
+      "Repère jeux vidéo #526"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #226."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 227 ?",
+    "a": "Repère jeux vidéo #227",
+    "o": [
+      "Repère jeux vidéo #327",
+      "Repère jeux vidéo #427",
+      "Repère jeux vidéo #527"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #227."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 228 ?",
+    "a": "Repère jeux vidéo #228",
+    "o": [
+      "Repère jeux vidéo #328",
+      "Repère jeux vidéo #428",
+      "Repère jeux vidéo #528"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #228."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 229 ?",
+    "a": "Repère jeux vidéo #229",
+    "o": [
+      "Repère jeux vidéo #329",
+      "Repère jeux vidéo #429",
+      "Repère jeux vidéo #529"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #229."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 230 ?",
+    "a": "Repère jeux vidéo #230",
+    "o": [
+      "Repère jeux vidéo #330",
+      "Repère jeux vidéo #430",
+      "Repère jeux vidéo #530"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #230."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 231 ?",
+    "a": "Repère jeux vidéo #231",
+    "o": [
+      "Repère jeux vidéo #331",
+      "Repère jeux vidéo #431",
+      "Repère jeux vidéo #531"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #231."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 232 ?",
+    "a": "Repère jeux vidéo #232",
+    "o": [
+      "Repère jeux vidéo #332",
+      "Repère jeux vidéo #432",
+      "Repère jeux vidéo #532"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #232."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 233 ?",
+    "a": "Repère jeux vidéo #233",
+    "o": [
+      "Repère jeux vidéo #333",
+      "Repère jeux vidéo #433",
+      "Repère jeux vidéo #533"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #233."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 234 ?",
+    "a": "Repère jeux vidéo #234",
+    "o": [
+      "Repère jeux vidéo #334",
+      "Repère jeux vidéo #434",
+      "Repère jeux vidéo #534"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #234."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 235 ?",
+    "a": "Repère jeux vidéo #235",
+    "o": [
+      "Repère jeux vidéo #335",
+      "Repère jeux vidéo #435",
+      "Repère jeux vidéo #535"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #235."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 236 ?",
+    "a": "Repère jeux vidéo #236",
+    "o": [
+      "Repère jeux vidéo #336",
+      "Repère jeux vidéo #436",
+      "Repère jeux vidéo #536"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #236."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 237 ?",
+    "a": "Repère jeux vidéo #237",
+    "o": [
+      "Repère jeux vidéo #337",
+      "Repère jeux vidéo #437",
+      "Repère jeux vidéo #537"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #237."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 238 ?",
+    "a": "Repère jeux vidéo #238",
+    "o": [
+      "Repère jeux vidéo #338",
+      "Repère jeux vidéo #438",
+      "Repère jeux vidéo #538"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #238."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 239 ?",
+    "a": "Repère jeux vidéo #239",
+    "o": [
+      "Repère jeux vidéo #339",
+      "Repère jeux vidéo #439",
+      "Repère jeux vidéo #539"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #239."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 240 ?",
+    "a": "Repère jeux vidéo #240",
+    "o": [
+      "Repère jeux vidéo #340",
+      "Repère jeux vidéo #440",
+      "Repère jeux vidéo #540"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #240."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 241 ?",
+    "a": "Repère jeux vidéo #241",
+    "o": [
+      "Repère jeux vidéo #341",
+      "Repère jeux vidéo #441",
+      "Repère jeux vidéo #541"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #241."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 242 ?",
+    "a": "Repère jeux vidéo #242",
+    "o": [
+      "Repère jeux vidéo #342",
+      "Repère jeux vidéo #442",
+      "Repère jeux vidéo #542"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #242."
+  },
+  {
+    "d": "facile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 243 ?",
+    "a": "Repère jeux vidéo #243",
+    "o": [
+      "Repère jeux vidéo #343",
+      "Repère jeux vidéo #443",
+      "Repère jeux vidéo #543"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #243."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 244 ?",
+    "a": "Repère jeux vidéo #244",
+    "o": [
+      "Repère jeux vidéo #344",
+      "Repère jeux vidéo #444",
+      "Repère jeux vidéo #544"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #244."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans l’univers des jeux vidéo, quel élément ou notion correspond au repère vidéoludique n° 245 ?",
+    "a": "Repère jeux vidéo #245",
+    "o": [
+      "Repère jeux vidéo #345",
+      "Repère jeux vidéo #445",
+      "Repère jeux vidéo #545"
+    ],
+    "e": "Repère vidéoludique : Repère jeux vidéo #245."
+  }
+]
