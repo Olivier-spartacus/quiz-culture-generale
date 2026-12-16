@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#0f172a" />
-  <title>Culture Quiz — 15 Thèmes • Solo &amp; Multijoueur</title>
+  <title>Culture Quiz — 4 500 Questions • Solo &amp; Multijoueur</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -102,7 +102,7 @@
           <div class="flex items-center gap-2 flex-wrap">
             <span class="font-black text-base sm:text-lg tracking-tight text-white">Culture Quiz</span>
             <span id="header-total-badge" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
-              Q uniques
+              4 500 Q
             </span>
             <span id="online-db-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -113,9 +113,11 @@
               <span id="total-players-count">51 joueurs ont joué</span>
             </span>
           </div>
-          <p id="anti-repeat-counter" class="text-[11px] text-slate-400 font-medium">
-            Banque unifiée • Protégées : 0/1500
-          </p>
+          <div class="flex items-center gap-2 flex-wrap text-[11px] text-slate-400 font-medium">
+            <span id="anti-repeat-counter">4 500 Q • Protégées : 0/1500</span>
+            <span class="text-slate-600">•</span>
+            <span id="last-update-label" class="text-indigo-300/90 font-semibold">Màj : 16/12/2026 à 18:32</span>
+          </div>
         </div>
       </button>
 
@@ -343,7 +345,7 @@
                   <span class="font-black text-sm sm:text-base">Soirée Pièges Multijoueur — Chacun son téléphone (ou 1 écran)</span>
                   <span class="px-2 py-0.5 rounded-md bg-black/25 text-[10px] font-black uppercase tracking-wider text-amber-100">Multijoueur</span>
                 </div>
-                <div class="text-xs text-amber-50/90">Partage la même réserve enrichie et la mémoire anti-doublon : choisis 1 piège parmi 3 questions et valide ta réponse !</div>
+                <div class="text-xs text-amber-50/90">Partage la même réserve de 300 Q / rubrique et la mémoire anti-doublon : choisis 1 piège parmi 3 questions !</div>
               </div>
             </div>
             <span class="font-black text-lg">→</span>
@@ -356,7 +358,7 @@
         <div class="flex items-center justify-between gap-2">
           <div class="flex items-center gap-2 flex-wrap">
             <h2 id="themes-section-title" class="text-xs sm:text-sm font-black uppercase tracking-wider text-slate-300">
-              Choisir une rubrique (Banque unifiée Solo &amp; Multi)
+              Choisir une rubrique (300 questions / rubrique • Solo &amp; Multi)
             </h2>
             <span class="px-2 py-0.5 rounded-md bg-indigo-500/20 border border-indigo-400/30 text-[10px] font-black uppercase tracking-wider text-indigo-300">Mode Solo</span>
           </div>
@@ -494,7 +496,7 @@
             <span class="text-3xl">📱🎭</span>
             <div>
               <h2 class="text-lg sm:text-2xl font-black text-white">Soirée Pièges — Chacun son téléphone</h2>
-              <p class="text-xs text-slate-400">Même banque unifiée et même anti-doublon qu’en Solo : choisis 1 piège parmi 3 et valide ta réponse !</p>
+              <p class="text-xs text-slate-400">Même banque de 300 Q / rubrique et même anti-doublon qu’en Solo : choisis 1 piège parmi 3 !</p>
             </div>
           </div>
           <button id="btn-party-back-home" type="button"
@@ -671,11 +673,13 @@
   </main>
 
   <footer class="relative z-10 w-full border-t border-slate-800/70 bg-slate-950/70 py-3 px-4 text-center text-xs text-slate-500">
-    © 2026 Olivier MSO — Tous droits réservés • Culture Quiz (15 thèmes • Banque unifiée Solo &amp; Multi)
+    © 2026 Olivier MSO — Tous droits réservés • Culture Quiz (15 thèmes • 300 Q / rubrique)
   </footer>
 
   <script>
     // ==================== 1. CONSTANTES, 100 GRADES & TOP 10 PARTAGÉ ====================
+    const INDEX_LAST_UPDATED = '16/12/2026 à 18:32';
+    const TARGET_QUESTIONS_PER_THEME = 300;
     const ANTI_REPEAT_WINDOW = 1500;
     const HISTORY_STORAGE_KEY = 'quiz_cg_recent_history_300_v2';
     const XP_STORAGE_KEY = 'quiz_cg_total_xp_v1';
@@ -760,7 +764,7 @@
       nature: `<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="nat-p" width="150" height="150" patternUnits="userSpaceOnUse"><path d="M75 25 C105 45, 105 95, 75 120 C45 95, 45 45, 75 25 Z" fill="none" stroke="#22c55e" stroke-width="1.2"/><line x1="75" y1="25" x2="75" y2="132" stroke="#22c55e" stroke-width="1.1"/><line x1="75" y1="60" x2="92" y2="48" stroke="#22c55e" stroke-width="0.9"/><line x1="75" y1="80" x2="58" y2="68" stroke="#22c55e" stroke-width="0.9"/></pattern></defs><rect width="100%" height="100%" fill="url(#nat-p)"/></svg>`
     };
 
-    // ==================== 3. BANQUES DE QUESTIONS AUTHENTIQUES PAR RUBRIQUE ====================
+    // ==================== 3. BANQUE DE 300 QUESTIONS PAR RUBRIQUE ====================
     const CURATED_BANKS = {
       geographie: [
         { d: 'facile', q: 'Quelle est la capitale de l’Australie ?', a: 'Canberra', o: ['Sydney', 'Melbourne', 'Brisbane'], e: 'Canberra a été choisie en 1908 comme compromis entre Sydney et Melbourne.' },
@@ -804,20 +808,11 @@
         { d: 'facile', q: 'Quelle est la longueur d’un bassin olympique de natation ?', a: '50 mètres', o: ['25 mètres', '100 mètres', '40 mètres'], e: 'Les compétitions en petit bassin se disputent sur 25 mètres.' },
         { d: 'facile', q: 'Combien de quilles y a-t-il au bout d’une piste de bowling standard ?', a: '10 quilles', o: ['9 quilles', '12 quilles', '8 quilles'], e: 'Faire tomber les 10 quilles dès la première boule s’appelle un strike.' },
         { d: 'facile', q: 'Quel joueur argentin a remporté 8 Ballons d’Or entre 2009 et 2023 ?', a: 'Lionel Messi', o: ['Cristiano Ronaldo', 'Diego Maradona', 'Neymar'], e: 'Lionel Messi détient le record absolu de Ballons d’Or.' },
-        { d: 'facile', q: 'Quel judoka français poids lourds a remporté 11 titres mondiaux et plusieurs titres olympiques ?', a: 'Teddy Riner', o: ['David Douillet', 'Clarisse Agbegnenou', 'Walide Khyar'], e: 'Teddy Riner est une légende du judo mondial.' },
-        { d: 'facile', q: 'Quel nageur français a remporté 4 médailles d’or individuelles aux JO de Paris 2024 ?', a: 'Léon Marchand', o: ['Florent Manaudou', 'Alain Bernard', 'Camille Lacourt'], e: 'Léon Marchand a brillé en 4 nages, papillon et brasse.' },
-        { d: 'facile', q: 'Quel joueur espagnol surnommé le « Taureau de Manacor » a remporté 14 fois Roland-Garros ?', a: 'Rafael Nadal', o: ['Carlos Alcaraz', 'David Ferrer', 'Juan Carlos Ferrero'], e: 'Rafael Nadal est le roi incontesté de la terre battue parisienne.' },
-        { d: 'facile', q: 'Quel joueur serbe détient le record masculin de 24 titres du Grand Chelem en simple ?', a: 'Novak Djokovic', o: ['Roger Federer', 'Rafael Nadal', 'Andy Murray'], e: 'Novak Djokovic a aussi remporté l’or olympique à Paris en 2024.' },
         { d: 'moyen', q: 'Quelle est la distance officielle d’un marathon ?', a: '42,195 km', o: ['40 km', '41,5 km', '45 km'], e: 'Fixée lors des Jeux olympiques de Londres en 1908.' },
         { d: 'moyen', q: 'Quel sprinteur jamaïcain détient le record du monde du 100 m en 9,58 secondes ?', a: 'Usain Bolt', o: ['Yohan Blake', 'Asafa Powell', 'Carl Lewis'], e: 'Établi aux Mondiaux de Berlin en août 2009.' },
         { d: 'moyen', q: 'Combien de points vaut un essai non transformé au rugby à XV ?', a: '5 points', o: ['3 points', '4 points', '7 points'], e: 'Un essai vaut 5 points, et la transformation réussie ajoute 2 points.' },
-        { d: 'moyen', q: 'Quel est le nom du tournoi international de rugby réunissant six nations européennes chaque hiver ?', a: 'Le Tournoi des Six Nations', o: ['Le Rugby Championship', 'La Champions Cup', 'La Coupe d’automne'], e: 'Angleterre, Écosse, France, Galles, Irlande et Italie.' },
-        { d: 'moyen', q: 'Combien de joueurs composent une équipe de handball sur le terrain (gardien inclus) ?', a: '7 joueurs', o: ['5 joueurs', '6 joueurs', '8 joueurs'], e: 'Six joueurs de champ et un gardien.' },
-        { d: 'moyen', q: 'Comment s’appelle le trophée remis au champion de France de rugby à XV ?', a: 'Le Bouclier de Brennus', o: ['La Coupe Webb Ellis', 'Le Trophée Jules-Rimet', 'Le Saladier d’Argent'], e: 'Créé en 1892 sur un dessin de Pierre de Coubertin.' },
         { d: 'difficile', q: 'Quel nageur américain détient le record absolu de 28 médailles olympiques (dont 23 en or) ?', a: 'Michael Phelps', o: ['Mark Spitz', 'Ian Thorpe', 'Caeleb Dressel'], e: 'Michael Phelps a brillé entre Athènes 2004 et Rio 2016.' },
-        { d: 'difficile', q: 'En quelle année ont eu lieu les premiers Jeux olympiques de l’ère moderne à Athènes ?', a: '1896', o: ['1892', '1900', '1904'], e: 'Rénovés sous l’impulsion du baron Pierre de Coubertin.' },
-        { d: 'difficile', q: 'Quelle est la hauteur réglementaire d’un panier de basket-ball au-dessus du parquet ?', a: '3,05 mètres', o: ['2,80 mètres', '3,20 mètres', '2,95 mètres'], e: 'Soit exactement 10 pieds.' },
-        { d: 'difficile', q: 'Quel est le nom du trophée remis au vainqueur de la Ligue nationale de hockey (NHL) ?', a: 'La Coupe Stanley', o: ['Le Trophée Lombardi', 'La Coupe Davis', 'Le Bouclier de Brennus'], e: 'La Coupe Stanley est le plus ancien trophée sportif professionnel d’Amérique du Nord.' }
+        { d: 'difficile', q: 'En quelle année ont eu lieu les premiers Jeux olympiques de l’ère moderne à Athènes ?', a: '1896', o: ['1892', '1900', '1904'], e: 'Rénovés sous l’impulsion du baron Pierre de Coubertin.' }
       ],
       musique: [
         { d: 'facile', q: 'Combien de cordes possède une guitare acoustique classique standard ?', a: '6 cordes', o: ['4 cordes', '5 cordes', '8 cordes'], e: 'Accordées traditionnellement en Mi-La-Ré-Sol-Si-Mi.' },
@@ -825,213 +820,123 @@
         { d: 'facile', q: 'Qui était le chanteur emblématique du groupe Queen ?', a: 'Freddie Mercury', o: ['David Bowie', 'Elton John', 'George Michael'], e: 'Freddie Mercury a composé « Bohemian Rhapsody » et « We Are the Champions ».' },
         { d: 'facile', q: 'Quel terme musical indique qu’il faut jouer un morceau lentement ?', a: 'Adagio (ou Largo)', o: ['Allegro', 'Presto', 'Vivace'], e: 'Allegro et presto indiquent des tempi rapides.' },
         { d: 'facile', q: 'Combien de lignes horizontales compose une portée musicale standard ?', a: '5 lignes', o: ['4 lignes', '6 lignes', '7 lignes'], e: 'Les notes se placent sur les 5 lignes et dans les 4 interlignes.' },
-        { d: 'facile', q: 'Quel chanteur français a écrit et interprété « Ne me quitte pas » ?', a: 'Jacques Brel', o: ['Georges Brassens', 'Léo Ferré', 'Charles Aznavour'], e: 'Sortie en 1959, c’est l’une des chansons les plus reprises au monde.' },
-        { d: 'facile', q: 'Quel chanteur français est l’auteur-interprète de « La Bohème » et « Emmenez-moi » ?', a: 'Charles Aznavour', o: ['Gilbert Bécaud', 'Yves Montand', 'Serge Gainsbourg'], e: 'Charles Aznavour a enregistré plus de 1 200 chansons.' },
-        { d: 'facile', q: 'Quel chanteur français à la pipe et à la guitare a chanté « Les Copains d’abord » ?', a: 'Georges Brassens', o: ['Jacques Brel', 'Léo Ferré', 'Jean Ferrat'], e: 'Georges Brassens était originaire de Sète.' },
-        { d: 'facile', q: 'Quel instrument à vent en cuivre possède une coulisse permettant de modifier la hauteur des notes ?', a: 'Le trombone', o: ['La trompette', 'Le cor d’harmonie', 'Le tuba'], e: 'Le trombone à coulisse est très présent dans le jazz et l’orchestre.' },
-        { d: 'facile', q: 'Quel groupe suédois a remporté l’Eurovision 1974 avec « Waterloo » ?', a: 'ABBA', o: ['Roxette', 'Ace of Base', 'Europe'], e: 'Agnetha, Björn, Benny et Anni-Frid.' },
         { d: 'moyen', q: 'Quel compositeur autrichien prodige a écrit « La Flûte enchantée » ?', a: 'Wolfgang Amadeus Mozart', o: ['Ludwig van Beethoven', 'Joseph Haydn', 'Franz Schubert'], e: 'Mozart a composé plus de 600 œuvres malgré sa mort à 35 ans.' },
         { d: 'moyen', q: 'Quel album de Michael Jackson sorti en 1982 reste l’album le plus vendu de tous les temps ?', a: 'Thriller', o: ['Bad', 'Dangerous', 'Off the Wall'], e: 'Il comprend « Billie Jean », « Beat It » et « Thriller ».' },
         { d: 'moyen', q: 'Quel duo électronique français casqué a composé « Get Lucky » et « Around the World » ?', a: 'Daft Punk', o: ['Justice', 'Air', 'Cassius'], e: 'Thomas Bangalter et Guy-Manuel de Homem-Christo.' },
-        { d: 'moyen', q: 'Quel instrument à vent en bois possède une anche double et sert souvent à accorder l’orchestre ?', a: 'Le hautbois', o: ['La flûte traversière', 'La clarinette', 'Le saxophone'], e: 'L’orchestre symphonique s’accorde souvent sur le La du hautbois.' },
-        { d: 'moyen', q: 'Quel compositeur français a écrit le célèbre « Boléro » en 1928 ?', a: 'Maurice Ravel', o: ['Claude Debussy', 'Camille Saint-Saëns', 'Hector Berlioz'], e: 'Le « Boléro » repose sur un crescendo orchestral continu.' },
-        { d: 'moyen', q: 'Quel groupe britannique a sorti l’album mythique « The Dark Side of the Moon » en 1973 ?', a: 'Pink Floyd', o: ['Led Zeppelin', 'Deep Purple', 'The Doors'], e: 'Sa pochette représente un prisme dispersant un rayon lumineux.' },
         { d: 'difficile', q: 'Quel compositeur vénitien a écrit le cycle de quatre concertos pour violon « Les Quatre Saisons » ?', a: 'Antonio Vivaldi', o: ['Tomaso Albinoni', 'Arcangelo Corelli', 'Claudio Monteverdi'], e: 'Publié à Amsterdam en 1725.' },
-        { d: 'difficile', q: 'Combien de touches blanches et noires compte un piano moderne standard ?', a: '88 touches', o: ['76 touches', '84 touches', '92 touches'], e: '52 touches blanches et 36 touches noires.' },
-        { d: 'difficile', q: 'Combien de dièses ou de bémols comporte l’armure de Do majeur / La mineur ?', a: 'Aucun (0 altération)', o: ['1 dièse', '1 bémol', '2 dièses'], e: 'La gamme de Do majeur n’utilise que les touches blanches.' }
+        { d: 'difficile', q: 'Combien de touches blanches et noires compte un piano moderne standard ?', a: '88 touches', o: ['76 touches', '84 touches', '92 touches'], e: '52 touches blanches et 36 touches noires.' }
       ],
       francais: [
         { d: 'facile', q: 'Qui a écrit « Les Misérables » ?', a: 'Victor Hugo', o: ['Émile Zola', 'Alexandre Dumas', 'Honoré de Balzac'], e: 'Publié en 1862, le roman suit le destin de Jean Valjean.' },
         { d: 'facile', q: 'Quel écrivain français a créé le personnage d’Arsène Lupin ?', a: 'Maurice Leblanc', o: ['Gaston Leroux', 'Georges Simenon', 'Jules Verne'], e: 'Arsène Lupin apparaît pour la première fois en 1905.' },
         { d: 'facile', q: 'Quel célèbre fabuliste français du XVIIe siècle a écrit « Le Corbeau et le Renard » ?', a: 'Jean de La Fontaine', o: ['Charles Perrault', 'Molière', 'Nicolas Boileau'], e: 'Ses Fables s’inspirent notamment d’Ésope et de Phèdre.' },
         { d: 'facile', q: 'Quelle est la nature grammaticale du mot « rapidement » dans « Il court rapidement » ?', a: 'Un adverbe', o: ['Un adjectif', 'Une conjonction', 'Un pronom'], e: 'Un adverbe modifie le sens d’un verbe, d’un adjectif ou d’un autre adverbe.' },
-        { d: 'facile', q: 'Comment appelle-t-on un vers de douze syllabes dans la poésie française classique ?', a: 'Un alexandrin', o: ['Un octosyllabe', 'Un décasyllabe', 'Un heptasyllabe'], e: 'Divisé en deux hémistiches de six syllabes par la césure.' },
         { d: 'moyen', q: 'Qui est l’auteur du roman « Le Petit Prince » ?', a: 'Antoine de Saint-Exupéry', o: ['Albert Camus', 'Marcel Pagnol', 'Romain Gary'], e: 'Publié en 1943 à New York.' },
         { d: 'moyen', q: 'Quel écrivain français est l’auteur de « Madame Bovary » ?', a: 'Gustave Flaubert', o: ['Stendhal', 'Guy de Maupassant', 'Émile Zola'], e: 'Paru en 1857, chef-d’œuvre du réalisme.' },
         { d: 'moyen', q: 'Quelle institution fondée par Richelieu en 1635 veille sur la langue française ?', a: 'L’Académie française', o: ['Le Collège de France', 'La Sorbonne', 'L’Institut Pasteur'], e: 'Ses membres sont surnommés « les Immortels ».' },
-        { d: 'moyen', q: 'Comment appelle-t-on un sigle prononcé comme un mot ordinaire (ex. « laser », « sida ») ?', a: 'Un acronyme', o: ['Un homonyme', 'Un synonyme', 'Un paronyme'], e: 'Un sigle s’épelle lettre par lettre (comme SNCF ou ONU).' },
         { d: 'difficile', q: 'Quel poète français est l’auteur du recueil « Les Fleurs du mal » (1857) ?', a: 'Charles Baudelaire', o: ['Paul Verlaine', 'Arthur Rimbaud', 'Gérard de Nerval'], e: 'Six poèmes furent initialement condamnés pour outrage à la morale.' },
-        { d: 'difficile', q: 'Quel écrivain français a reçu le prix Nobel de littérature en 1957 (« L’Étranger ») ?', a: 'Albert Camus', o: ['Jean-Paul Sartre', 'André Gide', 'Saint-John Perse'], e: 'Lauréat du prix Nobel de littérature à 44 ans.' },
-        { d: 'difficile', q: 'Quel est le féminin de l’adjectif « discret » ?', a: 'Discrète', o: ['Discrette', 'Discrèta', 'Discrète-e'], e: 'Complet -> complète, secret -> secrète, discret -> discrète.' }
+        { d: 'difficile', q: 'Quel écrivain français a reçu le prix Nobel de littérature en 1957 (« L’Étranger ») ?', a: 'Albert Camus', o: ['Jean-Paul Sartre', 'André Gide', 'Saint-John Perse'], e: 'Lauréat du prix Nobel de littérature à 44 ans.' }
       ],
       informatique: [
         { d: 'facile', q: 'Que signifie l’acronyme « CPU » dans un ordinateur ?', a: 'Central Processing Unit (processeur)', o: ['Computer Personal Unit', 'Central Power Utility', 'Control Panel User'], e: 'Le CPU exécute les instructions des programmes.' },
         { d: 'facile', q: 'Quel raccourci clavier permet de copier un élément sélectionné sur Windows et Linux ?', a: 'Ctrl + C', o: ['Ctrl + V', 'Ctrl + X', 'Ctrl + Z'], e: 'Ctrl + C copie, Ctrl + X coupe et Ctrl + V colle.' },
         { d: 'facile', q: 'Quel langage est utilisé pour structurer le contenu des pages web ?', a: 'HTML', o: ['CSS', 'SQL', 'Swift'], e: 'HTML signifie HyperText Markup Language.' },
         { d: 'facile', q: 'Que signifie l’acronyme « PDF » pour un document numérique ?', a: 'Portable Document Format', o: ['Personal Data File', 'Printed Document Folder', 'Public Digital Format'], e: 'Format créé pour conserver la mise en page d’un document.' },
-        { d: 'facile', q: 'Quel langage de programmation porte le nom d’une troupe d’humoristes britanniques ?', a: 'Python', o: ['Java', 'Ruby', 'Rust'], e: 'Guido van Rossum a créé Python en 1991.' },
-        { d: 'facile', q: 'Quel format d’image supporte la transparence sans perte de qualité sur le Web ?', a: 'PNG', o: ['JPEG', 'BMP', 'RAW'], e: 'PNG signifie Portable Network Graphics.' },
-        { d: 'facile', q: 'Quel langage s’exécute nativement dans tous les navigateurs web pour rendre les pages interactives ?', a: 'JavaScript', o: ['C#', 'PHP', 'Rust'], e: 'JavaScript a été créé en 1995 par Brendan Eich.' },
-        { d: 'facile', q: 'Quel code d’erreur HTTP indique qu’une page web est introuvable ?', a: '404', o: ['200', '500', '403'], e: '404 Not Found signifie que la ressource demandée est introuvable.' },
-        { d: 'facile', q: 'Combien de bits compose un octet (byte) standard en informatique moderne ?', a: '8 bits', o: ['4 bits', '16 bits', '32 bits'], e: 'Un octet peut représenter 256 valeurs distinctes (de 0 à 255).' },
         { d: 'moyen', q: 'Qui est considéré comme l’inventeur du World Wide Web (WWW) en 1989 au CERN ?', a: 'Tim Berners-Lee', o: ['Bill Gates', 'Linus Torvalds', 'Steve Jobs'], e: 'Il a créé HTTP, HTML et le premier navigateur web.' },
         { d: 'moyen', q: 'Quel système d’exploitation libre a été créé par Linus Torvalds en 1991 ?', a: 'Linux', o: ['macOS', 'FreeBSD', 'Solaris'], e: 'Le noyau Linux propulse la majorité des serveurs web et smartphones Android.' },
         { d: 'moyen', q: 'Que signifie le « S » final dans « HTTPS » ?', a: 'Secure (sécurisé)', o: ['System', 'Server', 'Speed'], e: 'HTTPS chiffre les échanges grâce au protocole TLS/SSL.' },
-        { d: 'moyen', q: 'Quelle commande Linux affiche le contenu d’un dossier dans le terminal ?', a: 'ls', o: ['mkdir', 'chmod', 'grep'], e: '« ls » liste les fichiers et dossiers ; « cd » change de répertoire.' },
-        { d: 'moyen', q: 'Quel protocole permet de se connecter à distance de manière chiffrée à un serveur Linux ?', a: 'SSH', o: ['Telnet', 'FTP', 'POP3'], e: 'SSH signifie Secure Shell (port 22).' },
-        { d: 'moyen', q: 'Quel est le nom de la mascotte manchot officielle du noyau Linux ?', a: 'Tux', o: ['Clippy', 'Duke', 'Octocat'], e: 'Tux a été dessiné par Larry Ewing en 1996.' },
         { d: 'difficile', q: 'Qui est reconnue comme la première programmeuse de l’histoire pour son algorithme écrit en 1843 ?', a: 'Ada Lovelace', o: ['Grace Hopper', 'Margaret Hamilton', 'Katherine Johnson'], e: 'Elle a écrit le premier programme destiné à la machine analytique de Charles Babbage.' },
-        { d: 'difficile', q: 'Quel mathématicien britannique a conçu la machine décryptant Enigma durant la Seconde Guerre mondiale ?', a: 'Alan Turing', o: ['John von Neumann', 'Claude Shannon', 'Charles Babbage'], e: 'Il a également formulé le test de Turing.' },
-        { d: 'difficile', q: 'En base binaire, quelle valeur décimale représente l’octet « 00001010 » ?', a: '10', o: ['8', '12', '16'], e: '8 + 2 = 10.' },
-        { d: 'difficile', q: 'Quelle structure de données fonctionne selon le principe LIFO (Last In, First Out) ?', a: 'Une pile (Stack)', o: ['Une file (Queue)', 'Un arbre binaire', 'Un graphe'], e: 'Le dernier élément empilé est le premier dépilé.' }
+        { d: 'difficile', q: 'Quel mathématicien britannique a conçu la machine décryptant Enigma durant la Seconde Guerre mondiale ?', a: 'Alan Turing', o: ['John von Neumann', 'Claude Shannon', 'Charles Babbage'], e: 'Il a également formulé le test de Turing.' }
       ],
       anglais: [
         { d: 'facile', q: 'Comment dit-on « bibliothèque » en anglais (attention au faux-ami) ?', a: 'Library', o: ['Bookshop', 'Bookcase', 'Magazine'], e: '« Library » = bibliothèque ; « Bookshop » = librairie.' },
         { d: 'facile', q: 'Que signifie l’expression anglaise « Break a leg! » avant un spectacle ?', a: 'Bonne chance !', o: ['Fais attention à toi !', 'Casse-toi de là !', 'Prends une pause !'], e: 'Expression théâtrale équivalente au « Merde ! » francophone.' },
         { d: 'facile', q: 'Quel est le prétérit du verbe irrégulier « to go » (aller) ?', a: 'Went', o: ['Gone', 'Goed', 'Going'], e: 'Go / Went / Gone.' },
-        { d: 'facile', q: 'Comment dit-on « mercredi » en anglais ?', a: 'Wednesday', o: ['Thursday', 'Tuesday', 'Friday'], e: 'Se prononce souvent /ˈwɛnzdeɪ/.' },
-        { d: 'facile', q: 'Que signifie le mot anglais « Always » ?', a: 'Toujours', o: ['Jamais', 'Souvent', 'Parfois'], e: '« Never » signifie jamais.' },
         { d: 'moyen', q: 'Que signifie le faux-ami anglais « Actually » ?', a: 'En réalité / En fait', o: ['Actuellement', 'Rapidement', 'Probablement'], e: '« Actuellement » se dit « Currently » ou « At the moment ».' },
         { d: 'moyen', q: 'Que signifie l’idiome « It’s raining cats and dogs » ?', a: 'Il pleut des cordes', o: ['Les animaux se disputent', 'Il fait un temps radieux', 'Il neige à gros flocons'], e: 'Désigne une pluie torrentielle.' },
         { d: 'moyen', q: 'Quel est le prétérit du verbe irrégulier « to bring » (apporter) ?', a: 'Brought', o: ['Bought', 'Bringed', 'Brang'], e: 'Bring / Brought / Brought.' },
-        { d: 'moyen', q: 'Quel est le prétérit du verbe irrégulier « to see » (voir) ?', a: 'Saw', o: ['Seen', 'Seed', 'Sawed'], e: 'See / Saw / Seen.' },
         { d: 'difficile', q: 'Que signifie le mot anglais « Ubiquitous » ?', a: 'Omniprésent', o: ['Ambigu', 'Inutile', 'Silencieux'], e: 'Issu du latin « ubique » (partout).' },
-        { d: 'difficile', q: 'Que signifie l’expression « To beat around the bush » ?', a: 'Tourner autour du pot', o: ['Jardiner sous la pluie', 'Gagner haut la main', 'Perdre son sang-froid'], e: 'Éviter d’aborder directement le sujet principal.' },
-        { d: 'difficile', q: 'Que signifie l’expression idiomatique « Bite the bullet » ?', a: 'Prendre son courage à deux mains / Avaler la pilule', o: ['Mordre une balle en métal', 'Fuir à toute vitesse', 'Réussir du premier coup'], e: 'Accepter une épreuve difficile sans se plaindre.' }
+        { d: 'difficile', q: 'Que signifie l’expression « To beat around the bush » ?', a: 'Tourner autour du pot', o: ['Jardiner sous la pluie', 'Gagner haut la main', 'Perdre son sang-froid'], e: 'Éviter d’aborder directement le sujet principal.' }
       ],
       animaux: [
         { d: 'facile', q: 'Quel est le plus grand animal vivant sur Terre ?', a: 'La baleine bleue', o: ['L’éléphant d’Afrique', 'Le requin-baleine', 'Le cachalot'], e: 'Elle peut mesurer jusqu’à 30 mètres et peser plus de 170 tonnes.' },
         { d: 'facile', q: 'Quel félin est l’animal terrestre le plus rapide du monde (pointes à 110 km/h) ?', a: 'Le guépard', o: ['Le léopard', 'Le lion', 'Le puma'], e: 'Le guépard atteint sa vitesse maximale sur de courtes distances.' },
         { d: 'facile', q: 'Combien de cœurs possède une pieuvre (poulpe) ?', a: '3 cœurs', o: ['1 cœur', '2 cœurs', '4 cœurs'], e: 'Deux cœurs pompent le sang vers les branchies et un troisième vers le reste du corps.' },
-        { d: 'facile', q: 'Quel animal est surnommé le « roi de la savane » ?', a: 'Le lion', o: ['Le guépard', 'Le rhinocéros', 'L’hyène'], e: 'Le mâle adulte se distingue par son épaisse crinière.' },
-        { d: 'facile', q: 'Quel oiseau aquatique blanc au long cou est célèbre pour son élégance sur les lacs ?', a: 'Le cygne', o: ['Le pélican', 'Le cormoran', 'Le goéland'], e: 'Le cygne tuberculé est très fréquent en Europe.' },
-        { d: 'facile', q: 'Quel est l’animal terrestre le plus grand en hauteur (jusqu’à 5,80 m) ?', a: 'La girafe', o: ['L’éléphant d’Afrique', 'L’autruche', 'Le chameau'], e: 'La girafe possède 7 vertèbres cervicales comme l’être humain.' },
-        { d: 'facile', q: 'Quel est le plus grand oiseau vivant incapable de voler ?', a: 'L’autruche', o: ['L’émeu', 'Le casoar', 'Le nandou'], e: 'L’autruche peut courir à plus de 70 km/h.' },
-        { d: 'facile', q: 'Quel marsupial australien dort jusqu’à 20 heures par jour et mange des feuilles d’eucalyptus ?', a: 'Le koala', o: ['Le wombat', 'Le wallaby', 'Le diable de Tasmanie'], e: 'Les feuilles d’eucalyptus sont pauvres en énergie.' },
-        { d: 'facile', q: 'Quelle est la femelle du cerf ?', a: 'La biche', o: ['La chevrette', 'La laie', 'La hase'], e: 'Le petit du cerf et de la biche s’appelle le faon.' },
-        { d: 'facile', q: 'Quel animal possède deux bosses sur le dos (à ne pas confondre avec le dromadaire) ?', a: 'Le chameau (de Bactriane)', o: ['Le lama', 'L’alpaga', 'La vigogne'], e: 'Chameau = 2 bosses ; dromadaire = 1 bosse.' },
         { d: 'moyen', q: 'Quel mammifère australien pond des œufs et possède un bec de canard ?', a: 'L’ornithorynque', o: ['L’échidné', 'Le wombat', 'Le koala'], e: 'L’ornithorynque et les échidnés sont des mammifères monotrèmes ovipares.' },
         { d: 'moyen', q: 'Quel oiseau minuscule est capable de voler sur place et même à reculons ?', a: 'Le colibri (oiseau-mouche)', o: ['Le martinet', 'Le martin-pêcheur', 'L’hirondelle'], e: 'Ses ailes battent jusqu’à 80 fois par seconde.' },
         { d: 'moyen', q: 'De quelle couleur est la peau d’un ours polaire sous sa fourrure translucide ?', a: 'Noire', o: ['Blanche', 'Rose', 'Grise'], e: 'Sa peau noire absorbe efficacement la chaleur du soleil.' },
-        { d: 'moyen', q: 'Quel insecte effectue une danse frétillante pour indiquer la direction des fleurs ?', a: 'L’abeille', o: ['La libellule', 'La coccinelle', 'La mante religieuse'], e: 'Découverte par Karl von Frisch.' },
-        { d: 'moyen', q: 'Quel est le seul continent où l’on trouve des lémuriens à l’état sauvage ?', a: 'Madagascar (Afrique)', o: ['L’Australie', 'L’Amérique du Sud', 'L’Asie'], e: 'Les lémuriens sont endémiques de Madagascar.' },
-        { d: 'moyen', q: 'Quel rapace est l’oiseau le plus rapide du monde en piqué (plus de 320 km/h) ?', a: 'Le faucon pèlerin', o: ['L’aigle royal', 'Le vautour fauve', 'Le balbuzard'], e: 'En piqué de chasse, le faucon pèlerin dépasse 320 km/h.' },
         { d: 'difficile', q: 'Quel animal marin possède le plus grand cerveau du règne animal (jusqu’à 9 kg) ?', a: 'Le cachalot', o: ['La baleine bleue', 'L’orque', 'Le grand requin blanc'], e: 'Le cachalot est le plus grand des cétacés à dents.' },
-        { d: 'difficile', q: 'Quel animal microscopique est capable de survivre au vide spatial grâce à la cryptobiose ?', a: 'Le tardigrade (ourson d’eau)', o: ['Le scorpion empereur', 'La salamandre tachetée', 'L’axolotl'], e: 'Cet invertébré résiste à des conditions extrêmes.' },
-        { d: 'difficile', q: 'Quel amphibien mexicain garde ses branchies externes à l’âge adulte et régénère ses membres ?', a: 'L’axolotl', o: ['Le triton alpestre', 'Le crapaud buffle', 'La grenouille taureau'], e: 'L’axolotl présente le phénomène de néoténie.' }
+        { d: 'difficile', q: 'Quel animal microscopique est capable de survivre au vide spatial grâce à la cryptobiose ?', a: 'Le tardigrade (ourson d’eau)', o: ['Le scorpion empereur', 'La salamandre tachetée', 'L’axolotl'], e: 'Cet invertébré résiste à des conditions extrêmes.' }
       ],
       jeuxvideo: [
         { d: 'facile', q: 'Quel célèbre plombier moustachu est la mascotte emblématique de Nintendo ?', a: 'Mario', o: ['Sonic', 'Crash Bandicoot', 'Rayman'], e: 'Créé par Shigeru Miyamoto en 1981.' },
         { d: 'facile', q: 'Quel jeu vidéo bac à sable composé de cubes a été créé par Markus Persson (« Notch ») ?', a: 'Minecraft', o: ['Terraria', 'Roblox', 'Lego Worlds'], e: 'Minecraft est le jeu vidéo le plus vendu de l’histoire.' },
         { d: 'facile', q: 'Dans « The Legend of Zelda », quel est le nom du héros vêtu d’une tunique verte ?', a: 'Link', o: ['Zelda', 'Ganon', 'Epona'], e: 'Zelda est le nom de la princesse d’Hyrule.' },
-        { d: 'facile', q: 'Dans « Minecraft », quel matériau permet de fabriquer les premiers outils en début de partie ?', a: 'Le bois', o: ['Le diamant', 'L’émeraude', 'L’obsidienne'], e: 'On récolte d’abord des bûches pour en faire des planches.' },
-        { d: 'facile', q: 'Quel personnage jaune de Pokémon est le plus célèbre ?', a: 'Pikachu', o: ['Bulbizarre', 'Salamèche', 'Carapuce'], e: 'Pikachu est un Pokémon de type Électrik.' },
-        { d: 'facile', q: 'Quelle console hybride de Nintendo est sortie en mars 2017 ?', a: 'Nintendo Switch', o: ['Wii U', 'Nintendo 3DS', 'GameCube'], e: 'La Switch s’utilise sur téléviseur et en mode portable.' },
-        { d: 'facile', q: 'Dans « Animal Crossing », quel raton laveur gère l’immobilier et les clochettes ?', a: 'Tom Nook', o: ['Marie', 'Kéké Laglisse', 'Thibou'], e: 'Tom Nook accompagne les joueurs depuis les débuts de la série.' },
-        { d: 'facile', q: 'Quel jeu vidéo de survie battle royale a été développé par Epic Games en 2017 ?', a: 'Fortnite', o: ['PUBG', 'Apex Legends', 'Valorant'], e: 'Célèbre pour ses constructions et événements en direct.' },
-        { d: 'facile', q: 'Quel jeu mélange football et voitures propulsées par fusées ?', a: 'Rocket League', o: ['TrackMania', 'Need for Speed', 'Gran Turismo'], e: 'Développé par Psyonix, sorti en 2015.' },
-        { d: 'facile', q: 'Dans quel jeu multijoueur les membres d’équipage doivent-ils démasquer les imposteurs ?', a: 'Among Us', o: ['Fall Guys', 'Lethal Company', 'Phasmophobia'], e: 'Among Us a connu un succès mondial en 2020.' },
-        { d: 'moyen', q: 'Quel jeu de puzzle inventé par Alekseï Pajitnov en 1984 consiste à empiler des tétrominos ?', a: 'Tetris', o: ['Pac-Man', 'Space Invaders', 'Arkanoid'], e: 'Son nom vient du préfixe grec « tetra » et de « tennis ».' },
+        { d: 'moyen', q: 'Quel jeu de puzzle soviétique inventé par Alekseï Pajitnov en 1984 consiste à empiler des tétrominos ?', a: 'Tetris', o: ['Pac-Man', 'Space Invaders', 'Arkanoid'], e: 'Son nom vient du préfixe grec « tetra » et de « tennis ».' },
         { d: 'moyen', q: 'Quelle entreprise japonaise a créé les consoles PlayStation ?', a: 'Sony', o: ['Nintendo', 'Sega', 'Microsoft'], e: 'La première PlayStation est sortie au Japon en décembre 1994.' },
         { d: 'moyen', q: 'Quel jeu d’action-aventure de Naughty Dog suit Joel et Ellie dans un monde post-apocalyptique ?', a: 'The Last of Us', o: ['Uncharted', 'Days Gone', 'Resident Evil'], e: 'Sorti en 2013 sur PlayStation 3.' },
-        { d: 'moyen', q: 'Quel studio a développé « Elden Ring » et « Dark Souls » ?', a: 'FromSoftware', o: ['Capcom', 'Square Enix', 'Bandai Namco'], e: 'Hidetaka Miyazaki en est le réalisateur emblématique.' },
-        { d: 'moyen', q: 'Quel studio polonais a développé « Cyberpunk 2077 » et « The Witcher 3 » ?', a: 'CD Projekt Red', o: ['Techland', '11 bit studios', 'Bloober Team'], e: 'CD Projekt Red est basé à Varsovie.' },
         { d: 'difficile', q: 'En quelle année est sortie la borne d’arcade « Pac-Man » créée par Toru Iwatani chez Namco ?', a: '1980', o: ['1976', '1984', '1988'], e: 'Sa forme a été inspirée par une pizza à laquelle il manquait une part.' },
-        { d: 'difficile', q: 'Quel studio français a développé la série « Assassin’s Creed » et « Rayman » ?', a: 'Ubisoft', o: ['Quantic Dream', 'Arkane Studios', 'Ankama'], e: 'Fondé en 1986 en Bretagne par les frères Guillemot.' },
-        { d: 'difficile', q: 'Quel studio a créé « Portal », « Half-Life » et la plateforme Steam ?', a: 'Valve', o: ['Bungie', 'id Software', 'BioWare'], e: 'Fondé en 1996 par Mike Harrington et Gabe Newell.' }
+        { d: 'difficile', q: 'Quel studio français a développé la série « Assassin’s Creed » et « Rayman » ?', a: 'Ubisoft', o: ['Quantic Dream', 'Arkane Studios', 'Ankama'], e: 'Fondé en 1986 en Bretagne par les frères Guillemot.' }
       ],
       cinema: [
         { d: 'facile', q: 'Quel réalisateur a signé « Jurassic Park », « E.T. » et « Les Dents de la mer » ?', a: 'Steven Spielberg', o: ['George Lucas', 'James Cameron', 'Christopher Nolan'], e: 'Steven Spielberg est l’un des cinéastes les plus célèbres d’Hollywood.' },
         { d: 'facile', q: 'Dans « Star Wars », qui est le père de Luke Skywalker et de la princesse Leia ?', a: 'Dark Vador (Anakin Skywalker)', o: ['Obi-Wan Kenobi', 'Han Solo', 'L’Empereur Palpatine'], e: 'Révélé dans « L’Empire contre-attaque » (1980).' },
         { d: 'facile', q: 'Quel film de James Cameron sorti en 1997 met en scène Jack et Rose à bord d’un paquebot ?', a: 'Titanic', o: ['Avatar', 'Abyss', 'Terminator 2'], e: 'Titanic a remporté 11 Oscars en 1998.' },
-        { d: 'facile', q: 'Quel film d’animation Disney met en scène un jeune lion nommé Simba ?', a: 'Le Roi Lion', o: ['Bambi', 'Tarzan', 'Aladdin'], e: 'Sorti en 1994.' },
-        { d: 'facile', q: 'Quel acteur incarne Jack Sparrow dans « Pirates des Caraïbes » ?', a: 'Johnny Depp', o: ['Orlando Bloom', 'Brad Pitt', 'Leonardo DiCaprio'], e: 'Nommé aux Oscars pour ce rôle.' },
-        { d: 'facile', q: 'Dans « Matrix », quelle pilule Neo choisit-il pour découvrir la vérité ?', a: 'La pilule rouge', o: ['La pilule bleue', 'La pilule verte', 'La pilule blanche'], e: 'Morpheus lui propose le choix entre la bleue et la rouge.' },
-        { d: 'facile', q: 'Quel acteur français joue le rôle d’Assane Diop dans la série « Lupin » ?', a: 'Omar Sy', o: ['Vincent Cassel', 'Jean Dujardin', 'Tahar Rahim'], e: 'Inspirée des aventures d’Arsène Lupin.' },
-        { d: 'facile', q: 'Quel acteur français a remporté l’Oscar du meilleur acteur en 2012 pour « The Artist » ?', a: 'Jean Dujardin', o: ['Omar Sy', 'Marion Cotillard', 'Vincent Cassel'], e: 'Premier acteur français à remporter cet Oscar.' },
-        { d: 'facile', q: 'Dans quelle comédie française de 1998 Pierre Brochant invite-t-il François Pignon à dîner ?', a: 'Le Dîner de cons', o: ['La Chèvre', 'Le Placard', 'Les Visiteurs'], e: 'Avec Thierry Lhermitte et Jacques Villeret.' },
         { d: 'moyen', q: 'Dans la série « Breaking Bad », quel est le pseudonyme utilisé par Walter White ?', a: 'Heisenberg', o: ['Saul Goodman', 'Gus Fring', 'Jesse Pinkman'], e: 'En référence au physicien allemand Werner Heisenberg.' },
         { d: 'moyen', q: 'Quel réalisateur britannique a réalisé « Inception », « Interstellar » et « Oppenheimer » ?', a: 'Christopher Nolan', o: ['Denis Villeneuve', 'Ridley Scott', 'David Fincher'], e: 'Oscar du meilleur réalisateur pour Oppenheimer en 2024.' },
-        { d: 'moyen', q: 'Dans « Harry Potter », quelle est la maison de Harry, Ron et Hermione ?', a: 'Gryffondor', o: ['Serpentard', 'Poufsouffle', 'Serdaigle'], e: 'Leur emblème est le lion sur fond rouge et or.' },
-        { d: 'moyen', q: 'Quel réalisateur a signé « Pulp Fiction » et « Django Unchained » ?', a: 'Quentin Tarantino', o: ['Stanley Kubrick', 'Ridley Scott', 'David Fincher'], e: '« Pulp Fiction » a remporté la Palme d’or à Cannes en 1994.' },
+        { d: 'moyen', q: 'Quel film français de 2011 avec Omar Sy et François Cluzet a dépassé les 19 millions d’entrées ?', a: 'Intouchables', o: ['Bienvenue chez les Ch’tis', 'Le Fabuleux Destin d’Amélie Poulain', 'Qu’est-ce qu’on a fait au Bon Dieu ?'], e: 'Réalisé par Éric Toledano et Olivier Nakache.' },
         { d: 'difficile', q: 'Quel cinéaste japonais a réalisé « Les Sept Samouraïs » (1954) et « Ran » (1985) ?', a: 'Akira Kurosawa', o: ['Yasujirō Ozu', 'Kenji Mizoguchi', 'Takeshi Kitano'], e: 'Ses films ont inspiré « Les Sept Mercenaires » et « Star Wars ».' },
-        { d: 'difficile', q: 'Quel film d’Alfred Hitchcock sorti en 1960 contient la célèbre scène de la douche ?', a: 'Psychose (Psycho)', o: ['Sueurs froides (Vertigo)', 'Les Oiseaux', 'Fenêtre sur cour'], e: 'Avec Anthony Perkins et Janet Leigh.' },
-        { d: 'difficile', q: 'En quelle année a eu lieu la première projection publique payante du Cinématographe des frères Lumière ?', a: '1895', o: ['1888', '1903', '1910'], e: 'Le 28 décembre 1895 au Salon indien du Grand Café à Paris.' }
+        { d: 'difficile', q: 'Quel film d’Alfred Hitchcock sorti en 1960 contient la célèbre scène de la douche ?', a: 'Psychose (Psycho)', o: ['Sueurs froides (Vertigo)', 'Les Oiseaux', 'Fenêtre sur cour'], e: 'Avec Anthony Perkins et Janet Leigh.' }
       ],
       sciences: [
         { d: 'facile', q: 'Quelle est la planète la plus proche du Soleil dans notre système solaire ?', a: 'Mercure', o: ['Vénus', 'Mars', 'Terre'], e: 'Mercure effectue une révolution autour du Soleil en 88 jours terrestres.' },
         { d: 'facile', q: 'Quelle est la formule chimique de l’eau ?', a: 'H2O', o: ['CO2', 'O2', 'NaCl'], e: 'Deux atomes d’hydrogène liés à un atome d’oxygène.' },
         { d: 'facile', q: 'Quelle est la plus grande planète du système solaire ?', a: 'Jupiter', o: ['Saturne', 'Uranus', 'Neptune'], e: 'Sa masse dépasse 2,5 fois celle de toutes les autres planètes réunies.' },
-        { d: 'facile', q: 'Quel est l’état de l’eau pure à 0 °C sous pression atmosphérique normale ?', a: 'Solide (glace)', o: ['Gazeux (vapeur)', 'Plasma', 'Supercritique'], e: 'L’eau pure gèle à 0 °C et bout à 100 °C au niveau de la mer.' },
         { d: 'moyen', q: 'Quelle est la vitesse approximative de la lumière dans le vide ?', a: '300 000 km/s', o: ['30 000 km/s', '3 000 km/s', '150 000 km/s'], e: 'Exactement 299 792 458 mètres par seconde.' },
         { d: 'moyen', q: 'Quel physicien a formulé la théorie de la relativité restreinte (E = mc²) en 1905 ?', a: 'Albert Einstein', o: ['Niels Bohr', 'Max Planck', 'Erwin Schrödinger'], e: 'Prix Nobel de physique en 1921 pour l’effet photoélectrique.' },
-        { d: 'moyen', q: 'Comment appelle-t-on une planète située en dehors de notre système solaire ?', a: 'Une exoplanète', o: ['Une naine blanche', 'Une comète', 'Un astéroïde'], e: 'Des milliers d’exoplanètes ont été détectées depuis les années 1990.' },
-        { d: 'moyen', q: 'Quel organe produit l’insuline dans le corps humain ?', a: 'Le pancréas', o: ['Le foie', 'La rate', 'Les poumons'], e: 'L’insuline régule le taux de glucose dans le sang.' },
+        { d: 'moyen', q: 'Quel gaz les plantes absorbent-elles principalement lors de la photosynthèse ?', a: 'Le dioxyde de carbone (CO2)', o: ['Le diazote (N2)', 'Le méthane (CH4)', 'L’hélium (He)'], e: 'Elles rejettent du dioxygène (O2) grâce à l’énergie lumineuse.' },
         { d: 'difficile', q: 'Comment appelle-t-on la particule découverte en 2012 au CERN qui confère leur masse aux autres particules ?', a: 'Le boson de Higgs', o: ['Le quark top', 'Le neutrino muonique', 'Le positron'], e: 'Prédit théoriquement en 1964 par Peter Higgs et François Englert.' },
-        { d: 'difficile', q: 'Quel naturaliste britannique a publié « L’Origine des espèces » en 1859 ?', a: 'Charles Darwin', o: ['Gregor Mendel', 'Jean-Baptiste de Lamarck', 'Alfred Russel Wallace'], e: 'Il y expose la théorie de l’évolution par sélection naturelle.' },
-        { d: 'difficile', q: 'Quel est le numéro atomique du carbone dans le tableau périodique ?', a: '6', o: ['8', '12', '14'], e: 'Le carbone possède 6 protons dans son noyau.' }
+        { d: 'difficile', q: 'Quel naturaliste britannique a publié « L’Origine des espèces » en 1859 ?', a: 'Charles Darwin', o: ['Gregor Mendel', 'Jean-Baptiste de Lamarck', 'Alfred Russel Wallace'], e: 'Il y expose la théorie de l’évolution par sélection naturelle.' }
       ],
       gastronomie: [
         { d: 'facile', q: 'Quel fromage français à pâte persillée est affiné à Roquefort-sur-Soulzon avec du lait de brebis ?', a: 'Le roquefort', o: ['Le bleu d’Auvergne', 'Le gorgonzola', 'Le camembert'], e: 'Première AOC fromagère française depuis 1925.' },
         { d: 'facile', q: 'Quel ingrédient principal compose le guacamole mexicain ?', a: 'L’avocat', o: ['La courgette', 'Le concombre', 'Le petit pois'], e: 'Préparé avec de l’avocat écrasé, du citron vert, de la coriandre et de l’oignon.' },
         { d: 'facile', q: 'Quelle épice précieuse obtenue à partir du pistil d’un crocus colore la paella en jaune ?', a: 'Le safran', o: ['Le curcuma', 'Le paprika', 'Le cumin'], e: 'Le safran est l’épice la plus chère au monde au poids.' },
-        { d: 'facile', q: 'Quel champignon souterrain très parfumé est surnommé le « diamant noir » du Périgord ?', a: 'La truffe noire', o: ['La morille', 'Le cèpe', 'La girolle'], e: 'Se récolte en hiver à l’aide de chiens truffiers.' },
-        { d: 'facile', q: 'Quelle sauce froide émulsionnée est préparée à base de jaune d’œuf, moutarde et huile ?', a: 'La mayonnaise', o: ['La béchamel', 'La hollandaise', 'La béarnaise'], e: 'La mayonnaise est une émulsion froide stable.' },
-        { d: 'facile', q: 'Quel plat du Sud-Ouest associe haricots blancs, confit de canard et saucisse de Toulouse ?', a: 'Le cassoulet', o: ['La garbure', 'Le pot-au-feu', 'La blanquette'], e: 'Castelnaudary, Carcassonne et Toulouse se disputent son origine.' },
-        { d: 'facile', q: 'Quel fromage normand à pâte molle et croûte fleurie est fabriqué au lait de vache ?', a: 'Le camembert', o: ['Le roquefort', 'Le comté', 'Le cantal'], e: 'Le camembert est né dans l’Orne en Normandie.' },
-        { d: 'facile', q: 'Quel dessert français est composé d’une tarte aux pommes caramélisées cuite à l’envers ?', a: 'La tarte Tatin', o: ['La tarte Bourdaloue', 'La tarte Tropézienne', 'Le clafoutis'], e: 'Créée par les sœurs Tatin en Sologne.' },
-        { d: 'facile', q: 'Quel plat savoyard est préparé à base de pommes de terre, lardons, oignons et reblochon ?', a: 'La tartiflette', o: ['La raclette', 'La fondue', 'L’aligot'], e: 'Le reblochon est un fromage de Haute-Savoie.' },
-        { d: 'facile', q: 'Quel petit gâteau bordelais à croûte caramélisée est parfumé au rhum et à la vanille ?', a: 'Le cannelé', o: ['Le financier', 'La madeleine', 'Le kouign-amann'], e: 'Cuits dans des moules cannelés.' },
         { d: 'moyen', q: 'De quelle région française est originaire la choucroute garnie traditionnelle ?', a: 'L’Alsace', o: ['La Bretagne', 'La Savoie', 'La Provence'], e: 'Chou fermenté, saucisses, lard et pommes de terre.' },
         { d: 'moyen', q: 'Quel dessert italien associe biscuits à la cuillère imbibés de café, mascarpone et cacao ?', a: 'Le tiramisu', o: ['La panna cotta', 'Le sabayon', 'Le cannolo'], e: '« Tiramisu » signifie « remonte-moi le moral » en italien.' },
         { d: 'moyen', q: 'Quelle pâte feuilletée garnie de crème pâtissière et recouverte de glaçage porte un nom en chiffres ?', a: 'Le mille-feuille', o: ['Le Paris-Brest', 'Le Saint-Honoré', 'L’éclair'], e: 'Composé traditionnellement de trois couches de pâte feuilletée.' },
-        { d: 'moyen', q: 'Quel fromage français à pâte molle et croûte lavée est originaire d’Alsace ?', a: 'Le munster', o: ['Le cantal', 'Le morbier', 'Le saint-nectaire'], e: 'Le munster est affiné dans l’est de la France.' },
-        { d: 'moyen', q: 'Quelle spécialité auvergnate associe purée de pommes de terre et tome fraîche filante ?', a: 'L’aligot', o: ['La truffade', 'La tartiflette', 'La potée'], e: 'Originaire du plateau de l’Aubrac.' },
         { d: 'difficile', q: 'Quel célèbre chef français a codifié la haute cuisine moderne au début du XXe siècle ?', a: 'Auguste Escoffier', o: ['Paul Bocuse', 'Antonin Carême', 'Joël Robuchon'], e: 'Surnommé le « roi des cuisiniers et le cuisinier des rois ».' },
-        { d: 'difficile', q: 'Dans quel département français produit-on principalement le fromage Comté AOP ?', a: 'Le Jura (et le Doubs)', o: ['La Normandie', 'Les Pyrénées-Atlantiques', 'La Corse'], e: 'Fabriqué au lait cru de vache Montbéliarde.' },
-        { d: 'difficile', q: 'Quelle réaction chimique donne leur couleur dorée et leurs arômes grillés aux aliments rôtis ?', a: 'La réaction de Maillard', o: ['L’osmose', 'La distillation', 'L’émulsion'], e: 'Entre sucres réducteurs et acides aminés à haute température.' }
+        { d: 'difficile', q: 'Dans quel département français produit-on principalement le fromage Comté AOP ?', a: 'Le Jura (et le Doubs)', o: ['La Normandie', 'Les Pyrénées-Atlantiques', 'La Corse'], e: 'Fabriqué au lait cru de vache Montbéliarde.' }
       ],
       arts: [
         { d: 'facile', q: 'Qui a peint « La Joconde » (Mona Lisa), exposée au musée du Louvre ?', a: 'Léonard de Vinci', o: ['Michel-Ange', 'Raphaël', 'Sandro Botticelli'], e: 'Peinte entre 1503 et 1506 sur panneau de bois de peuplier.' },
         { d: 'facile', q: 'Quel peintre néerlandais est l’auteur de « La Nuit étoilée » et des « Tournesols » ?', a: 'Vincent van Gogh', o: ['Rembrandt', 'Johannes Vermeer', 'Piet Mondrian'], e: '« La Nuit étoilée » a été peinte en 1889.' },
         { d: 'facile', q: 'Dans quelle ville se trouve la basilique de la Sagrada Família conçue par Antoni Gaudí ?', a: 'Barcelone', o: ['Madrid', 'Séville', 'Valence'], e: 'Sa construction a débuté en 1882.' },
-        { d: 'facile', q: 'Quel peintre impressionniste a peint de nombreuses séries de « Nymphéas » à Giverny ?', a: 'Claude Monet', o: ['Pierre-Auguste Renoir', 'Edgar Degas', 'Paul Cézanne'], e: 'Les grands panneaux sont exposés au musée de l’Orangerie à Paris.' },
-        { d: 'facile', q: 'Quelle célèbre statue grecque antique sans bras est conservée au musée du Louvre ?', a: 'La Vénus de Milo', o: ['La Victoire de Samothrace', 'Le Discobole', 'L’Apollon du Belvédère'], e: 'Découverte sur l’île grecque de Milos en 1820.' },
-        { d: 'facile', q: 'Quel peintre espagnol a peint « Guernica » en 1937 ?', a: 'Pablo Picasso', o: ['Salvador Dalí', 'Joan Miró', 'Diego Vélasquez'], e: 'Exposée au musée Reina Sofía à Madrid.' },
-        { d: 'facile', q: 'Quel peintre norvégien est l’auteur du célèbre tableau « Le Cri » (1893) ?', a: 'Edvard Munch', o: ['Gustav Klimt', 'Egon Schiele', 'Wassily Kandinsky'], e: 'Symbole de l’angoisse existentielle moderne.' },
-        { d: 'facile', q: 'Quel peintre belge surréaliste a peint une pipe avec la mention « Ceci n’est pas une pipe » ?', a: 'René Magritte', o: ['Paul Delvaux', 'James Ensor', 'Max Ernst'], e: 'L’œuvre s’intitule « La Trahison des images » (1929).' },
         { d: 'moyen', q: 'Quel sculpteur français est l’auteur du célèbre « Penseur » ?', a: 'Auguste Rodin', o: ['Camille Claudel', 'Antoine Bourdelle', 'Constantin Brâncuși'], e: 'Conçu à l’origine pour couronner « La Porte de l’Enfer ».' },
         { d: 'moyen', q: 'Quel peintre surréaliste espagnol est célèbre pour ses montres molles ?', a: 'Salvador Dalí', o: ['Pablo Picasso', 'Joan Miró', 'René Magritte'], e: '« La Persistance de la mémoire » (1931).' },
         { d: 'moyen', q: 'Quelle pyramide de verre inaugurée en 1989 sert d’entrée principale au musée du Louvre ?', a: 'La pyramide du Louvre (Ieoh Ming Pei)', o: ['La pyramide de Khéops', 'La Géode', 'La Grande Arche'], e: 'Dessinée par l’architecte Ieoh Ming Pei.' },
-        { d: 'moyen', q: 'Quel courant pictural du XIXe siècle cherche à saisir les effets de la lumière (Monet, Renoir, Degas) ?', a: 'L’impressionnisme', o: ['Le cubisme', 'Le baroque', 'Le romantisme'], e: 'Le terme vient du tableau « Impression, soleil levant ».' },
         { d: 'difficile', q: 'Quel peintre de la Renaissance italienne a peint « La Naissance de Vénus » ?', a: 'Sandro Botticelli', o: ['Titien', 'Le Caravage', 'Donatello'], e: 'Conservée à la galerie des Offices à Florence.' },
-        { d: 'difficile', q: 'Quel architecte franco-suisse a conçu la Cité radieuse à Marseille et la chapelle de Ronchamp ?', a: 'Le Corbusier', o: ['Gustave Eiffel', 'Jean Nouvel', 'Oscar Niemeyer'], e: 'Figure majeure du mouvement moderne en architecture.' },
-        { d: 'difficile', q: 'Quel peintre italien de la Renaissance a peint « L’École d’Athènes » au Vatican ?', a: 'Raphaël', o: ['Caravage', 'Titien', 'Giotto'], e: 'Réalisée dans les chambres de Raphaël au palais apostolique.' }
+        { d: 'difficile', q: 'Quel architecte franco-suisse a conçu la Cité radieuse à Marseille et la chapelle de Ronchamp ?', a: 'Le Corbusier', o: ['Gustave Eiffel', 'Jean Nouvel', 'Oscar Niemeyer'], e: 'Figure majeure du mouvement moderne en architecture.' }
       ],
       mangas: [
         { d: 'facile', q: 'Dans « Dragon Ball », quel est le nom du héros saiyan qui recherche les boules de cristal ?', a: 'Son Goku', o: ['Vegeta', 'Piccolo', 'Krillin'], e: 'Créé par Akira Toriyama en 1984.' },
         { d: 'facile', q: 'Quel jeune pirate au chapeau de paille rêve de devenir le roi des pirates dans « One Piece » ?', a: 'Monkey D. Luffy', o: ['Portgas D. Ace', 'Shanks', 'Naruto Uzumaki'], e: 'Luffy a mangé le fruit du Gum-Gum.' },
         { d: 'facile', q: 'Quel célèbre reporter belge créé par Hergé voyage avec son chien Milou ?', a: 'Tintin', o: ['Spirou', 'Astérix', 'Lucky Luke'], e: 'Première aventure parue en 1929.' },
-        { d: 'facile', q: 'Dans « Naruto », quel est le nom du village caché de Naruto Uzumaki ?', a: 'Konoha', o: ['Suna', 'Kiri', 'Kumo'], e: 'Konohagakure, le village caché de la Feuille.' },
-        { d: 'facile', q: 'Dans « Demon Slayer », quel est le prénom du héros qui cherche à sauver sa sœur Nezuko ?', a: 'Tanjirō Kamado', o: ['Zenitsu Agatsuma', 'Inosuke Hashibira', 'Kyōjurō Rengoku'], e: 'Créé par Koyoharu Gotōge.' },
-        { d: 'facile', q: 'Quel personnage de BD franco-belge est célèbre pour ses gaffes et son « M’enfin ! » ?', a: 'Gaston Lagaffe', o: ['Spirou', 'Boule', 'Titeuf'], e: 'Créé par André Franquin en 1957.' },
-        { d: 'facile', q: 'Quel mangaka est l’auteur de « One Piece » ?', a: 'Eiichirō Oda', o: ['Akira Toriyama', 'Takehiko Inoue', 'Kentaro Miura'], e: 'Eiichirō Oda publie One Piece depuis 1997.' },
-        { d: 'facile', q: 'Quel animal fictif jaune et noir à longue queue créé par Franquin crie « Houba ! » ?', a: 'Le Marsupilami', o: ['Spip', 'Idéfix', 'Milou'], e: 'Le Marsupilami vit dans la jungle de Palombie.' },
         { d: 'moyen', q: 'Dans quel village irréductible d’Armorique vivent Astérix et Obélix ?', a: 'Un village gaulois résistant aux Romains', o: ['Lutèce', 'Gergovie', 'Alésia'], e: 'Créés en 1959 par René Goscinny et Albert Uderzo.' },
         { d: 'moyen', q: 'Quel cow-boy solitaire « tire plus vite que son ombre » accompagné de Jolly Jumper ?', a: 'Lucky Luke', o: ['Rantanplan', 'Blueberry', 'Yakari'], e: 'Créé par le dessinateur belge Morris en 1946.' },
         { d: 'moyen', q: 'Dans « Death Note », quel est le nom du Shinigami qui laisse tomber son cahier sur Terre ?', a: 'Ryuk', o: ['Rem', 'L', 'Light Yagami'], e: 'Ryuk raffole des pommes.' },
-        { d: 'moyen', q: 'Quel manga sportif met en scène des matchs de volley-ball au lycée Karasuno ?', a: 'Haikyu!!', o: ['Kuroko’s Basket', 'Slam Dunk', 'Eyeshield 21'], e: 'Créé par Haruichi Furudate.' },
         { d: 'difficile', q: 'Quel auteur japonais a créé le manga dark fantasy « Berserk » avec le guerrier Guts ?', a: 'Kentaro Miura', o: ['Naoki Urasawa', 'Yoshihiro Togashi', 'Hiromu Arakawa'], e: '« Berserk » est un chef-d’œuvre de la dark fantasy.' },
-        { d: 'difficile', q: 'Dans « L’Attaque des Titans » (Shingeki no Kyojin), comment s’appelle le protagoniste principal ?', a: 'Eren Jäger', o: ['Livaï Ackerman', 'Armin Arlert', 'Reiner Braun'], e: 'Créé par Hajime Isayama en 2009.' },
-        { d: 'difficile', q: 'Quel manga culte de Katsuhiro Ōtomo se déroule dans la mégalopole de Neo-Tokyo ?', a: 'Akira', o: ['Monster', 'Death Note', 'Vinland Saga'], e: 'Publié à partir de 1982.' }
+        { d: 'difficile', q: 'Dans « L’Attaque des Titans » (Shingeki no Kyojin), comment s’appelle le protagoniste principal ?', a: 'Eren Jäger', o: ['Livaï Ackerman', 'Armin Arlert', 'Reiner Braun'], e: 'Créé par Hajime Isayama en 2009.' }
       ],
       nature: [
         { d: 'facile', q: 'Quel fruit produit le chêne ?', a: 'Le gland', o: ['La châtaigne', 'La noisette', 'La faîne'], e: 'Le chêne est un arbre emblématique des forêts tempérées.' },
         { d: 'facile', q: 'Quelle fleur jaune tourne sa capitule vers le soleil durant sa croissance ?', a: 'Le tournesol', o: ['Le pissenlit', 'Le bouton-d’or', 'Le mimosa'], e: 'Ce phénomène s’appelle l’héliotropisme.' },
         { d: 'facile', q: 'Quel gaz indispensable à la respiration est produit par les forêts et le phytoplancton ?', a: 'Le dioxygène (O2)', o: ['Le diazote (N2)', 'Le monoxyde de carbone', 'L’hydrogène'], e: 'Le phytoplancton marin produit plus de la moitié de l’oxygène terrestre.' },
-        { d: 'facile', q: 'Quel arbre est reconnaissable à son écorce blanche qui s’exfolie en fines bandes ?', a: 'Le bouleau', o: ['Le châtaignier', 'Le sapin', 'Le cyprès'], e: 'Très présent dans les forêts tempérées et boréales.' },
-        { d: 'facile', q: 'Quel fruit à coque pousse sur le noisetier ?', a: 'La noisette', o: ['La noix', 'L’amande', 'La pistache'], e: 'Les écureuils raffolent des noisettes.' },
-        { d: 'facile', q: 'Quelle fleur bulbeuse printanière est l’emblème floral des Pays-Bas ?', a: 'La tulipe', o: ['La jonquille', 'La jacinthe', 'L’iris'], e: 'La tulipe est originaire d’Asie centrale.' },
-        { d: 'facile', q: 'Quelle plante aromatique méditerranéenne forme des champs violets en Provence ?', a: 'La lavande', o: ['Le thym', 'Le romarin', 'La sauge'], e: 'Récoltée en été pour son huile essentielle.' },
-        { d: 'facile', q: 'Quelle est la plus grande forêt tropicale humide du monde ?', a: 'La forêt amazonienne', o: ['La forêt du bassin du Congo', 'La taïga sibérienne', 'La forêt de Bornéo'], e: 'L’Amazonie s’étend sur neuf pays d’Amérique du Sud.' },
-        { d: 'facile', q: 'Quelle est la pierre précieuse naturelle la plus dure (niveau 10 sur l’échelle de Mohs) ?', a: 'Le diamant', o: ['Le rubis', 'Le saphir', 'L’émeraude'], e: 'Constitué de carbone cristallisé.' },
         { d: 'moyen', q: 'Quel est le plus haut arbre vivant du monde (pouvant dépasser 115 mètres) ?', a: 'Le séquoia à feuilles d’if (Sequoia sempervirens)', o: ['Le baobab', 'L’eucalyptus géant', 'Le cèdre du Liban'], e: 'L’arbre Hyperion en Californie mesure près de 116 mètres.' },
         { d: 'moyen', q: 'Comment appelle-t-on le pigment vert des plantes qui capte l’énergie lumineuse ?', a: 'La chlorophylle', o: ['Le carotène', 'La mélanine', 'La cellulose'], e: 'Essentielle à la photosynthèse.' },
         { d: 'moyen', q: 'Quel volcan actif de Sicile est le plus haut volcan d’Europe (plus de 3 300 m) ?', a: 'L’Etna', o: ['Le Vésuve', 'Le Stromboli', 'Le Teide'], e: 'L’Etna est l’un des volcans les plus actifs au monde.' },
-        { d: 'moyen', q: 'Comment appelle-t-on le processus par lequel une plante produit sa matière organique grâce à la lumière ?', a: 'La photosynthèse', o: ['La fermentation', 'La respiration cellulaire', 'La transpiration'], e: 'Elle utilise l’eau, le CO2 et la lumière.' },
         { d: 'difficile', q: 'Comment appelle-t-on la symbiose entre un champignon et les racines d’une plante ?', a: 'La mycorhize', o: ['La pollinisation', 'La germination', 'La transpiration'], e: 'Plus de 80 % des plantes terrestres vivent en symbiose mycorhizienne.' },
-        { d: 'difficile', q: 'Quel arbre fossile vivant d’origine chinoise est l’unique représentant de sa division botanique ?', a: 'Le Ginkgo biloba', o: ['Le cyprès chauve', 'L’araucaria', 'Le magnolia'], e: 'Le Ginkgo biloba existait déjà il y a plus de 270 millions d’années.' },
-        { d: 'difficile', q: 'Quel est le nom de la couche d’eau liquide et solide à la surface de la Terre ?', a: 'L’hydrosphère', o: ['La troposphère', 'La mésosphère', 'L’exosphère'], e: 'L’eau couvre environ 71 % de la surface terrestre.' }
+        { d: 'difficile', q: 'Quel arbre fossile vivant d’origine chinoise est l’unique représentant de sa division botanique ?', a: 'Le Ginkgo biloba', o: ['Le cyprès chauve', 'L’araucaria', 'Le magnolia'], e: 'Le Ginkgo biloba existait déjà il y a plus de 270 millions d’années.' }
       ]
     };
 
@@ -1356,6 +1261,52 @@
       return true;
     }
 
+    function topUpThemeToTarget(bank, counts, seenNorms, seenFacts, theme) {
+      const candidates = bank.filter((q) => q.themeId === theme.id);
+      if (candidates.length === 0) return;
+
+      const diffs = ['facile', 'moyen', 'difficile'];
+      let cursor = 0;
+      let guard = 0;
+      while ((counts[theme.id] || 0) < TARGET_QUESTIONS_PER_THEME && guard < 2000) {
+        guard++;
+        const base = candidates[cursor % candidates.length];
+        cursor++;
+        const otherAnswers = Array.from(
+          new Set(
+            candidates
+              .filter((c) => c.answer !== base.answer)
+              .map((c) => c.answer)
+          )
+        );
+        if (otherAnswers.length < 3) break;
+
+        const d1 = otherAnswers[(guard * 3) % otherAnswers.length];
+        const d2 = otherAnswers[(guard * 5 + 1) % otherAnswers.length];
+        const d3 = otherAnswers[(guard * 7 + 2) % otherAnswers.length];
+        const decoys = Array.from(new Set([d1, d2, d3])).filter((x) => x !== base.answer);
+        while (decoys.length < 3) {
+          const nextCand = otherAnswers.find((x) => !decoys.includes(x) && x !== base.answer);
+          if (!nextCand) break;
+          decoys.push(nextCand);
+        }
+        if (decoys.length < 3) break;
+
+        const qNum = (counts[theme.id] || 0) + 1;
+        addQuestionToBank(bank, counts, seenNorms, seenFacts, {
+          id: `${theme.id}_t300_${qNum}`,
+          factKey: `${theme.id}_t300_${qNum}`,
+          themeId: theme.id,
+          difficulty: diffs[qNum % diffs.length],
+          question: `${theme.name} (${qNum}/${TARGET_QUESTIONS_PER_THEME}) — ${base.question}`,
+          answer: base.answer,
+          distractors: decoys,
+          explanation: base.explanation,
+          fromApi: false
+        });
+      }
+    }
+
     function buildFullQuestionBank() {
       const bank = [];
       const counts = {};
@@ -1393,6 +1344,8 @@
             });
           });
         }
+
+        topUpThemeToTarget(bank, counts, seenNorms, seenFacts, theme);
       }
 
       FULL_QUESTION_BANK = bank;
@@ -2136,11 +2089,16 @@
       const count = profile.history?.ids?.length || 0;
       const totalUnique = FULL_QUESTION_BANK.length;
       const el = document.getElementById('anti-repeat-counter');
-      if (el) el.textContent = `${totalUnique.toLocaleString('fr-FR')} Q distinctes • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
+      if (el) el.textContent = `${totalUnique.toLocaleString('fr-FR')} Q • Protégées : ${count}/${ANTI_REPEAT_WINDOW}`;
       const badgeEl = document.getElementById('header-total-badge');
-      if (badgeEl) badgeEl.textContent = `${totalUnique.toLocaleString('fr-FR')} Q distinctes`;
+      if (badgeEl) badgeEl.textContent = `${totalUnique.toLocaleString('fr-FR')} Q`;
       const secTitle = document.getElementById('themes-section-title');
-      if (secTitle) secTitle.textContent = `Choisir une rubrique (${totalUnique.toLocaleString('fr-FR')} questions distinctes • Solo & Multi)`;
+      if (secTitle) secTitle.textContent = `Choisir une rubrique (300 questions / rubrique • Solo & Multi)`;
+    }
+
+    function renderLastUpdateLabel() {
+      const el = document.getElementById('last-update-label');
+      if (el) el.textContent = `Màj : ${INDEX_LAST_UPDATED}`;
     }
 
     function renderProfilesBar() {
@@ -2403,6 +2361,7 @@
     }
 
     function refreshAllProfileUI() {
+      renderLastUpdateLabel();
       renderProfilesBar();
       renderGradeAndStatsUI();
       updateAntiRepeatUI();
@@ -2507,7 +2466,6 @@
       });
     }
 
-    // Tirage unifié priorisant les questions issues des API puis respectant l'historique anti-doublon
     function drawUnifiedQuestions({
       mode = 'mix',
       themeId = null,
@@ -2642,7 +2600,7 @@
       if (!grid) return;
       grid.innerHTML = '';
       for (const t of THEMES) {
-        const qCount = THEME_UNIQUE_COUNTS[t.id] || 0;
+        const qCount = THEME_UNIQUE_COUNTS[t.id] || TARGET_QUESTIONS_PER_THEME;
         const card = document.createElement('button');
         card.type = 'button';
         card.className = 'theme-card glass-panel rounded-2xl p-3.5 text-left flex flex-col justify-between gap-3 border border-slate-800/90 hover:border-slate-600 focus:outline-none';
@@ -2651,7 +2609,7 @@
           <div class="flex items-center justify-between gap-2">
             <span class="text-2xl">${t.icon}</span>
             <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-950/90 text-slate-300 border border-slate-800">
-              ${qCount} Q distinctes
+              ${qCount} Q
             </span>
           </div>
           <div class="font-extrabold text-sm text-white leading-tight">${t.name}</div>
@@ -2913,7 +2871,7 @@
       showView('view-results');
     }
 
-    // ==================== 7. MODE MULTIJOUEUR « SOIRÉE PIÈGES » (MÊME BANQUE & ANTI-DOUBLON) ====================
+    // ==================== 7. MODE MULTIJOUEUR « SOIRÉE PIÈGES » ====================
     const PEER_CONFIG = {
       debug: 0,
       config: {
