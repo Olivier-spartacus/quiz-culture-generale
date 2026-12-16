@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quel processus biologique permet aux plantes vertes de produire leur matière organique et du dioxygène à partir de lumière, d’eau et de dioxyde de carbone ?",
+    "a": "La photosynthèse",
+    "o": [
+      "La respiration cellulaire",
+      "La germination",
+      "La transpiration"
+    ],
+    "e": "Elle s’effectue principalement dans les chloroplastes grâce à la chlorophylle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pigment vert donne sa couleur aux feuilles des plantes et capte la lumière pour la photosynthèse ?",
+    "a": "La chlorophylle",
+    "o": [
+      "La mélanine",
+      "L’hémoglobine",
+      "Le carotène"
+    ],
+    "e": "La chlorophylle absorbe surtout les longueurs d’onde bleues et rouges du spectre lumineux."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle partie d’une plante s’enfonce généralement dans le sol pour absorber l’eau et les sels minéraux tout en ancrant la plante ?",
+    "a": "La racine",
+    "o": [
+      "La tige",
+      "La feuille",
+      "Le pétale"
+    ],
+    "e": "Les poils absorbants situés près de l’extrémité des racines augmentent la surface d’échange avec le sol."
+  },
+  {
+    "d": "facile",
+    "q": "Quel organe reproducteur des plantes à fleurs contient souvent les pétales, les étamines et le pistil ?",
+    "a": "La fleur",
+    "o": [
+      "La racine",
+      "Le bulbe",
+      "Le rhizome"
+    ],
+    "e": "Les étamines produisent le pollen (organes mâles) et le pistil abrite l’ovaire et les ovules (organe femelle)."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on le transfert du pollen des étamines vers le pistil d’une fleur ?",
+    "a": "La pollinisation",
+    "o": [
+      "La photosynthèse",
+      "La défoliation",
+      "La greffe"
+    ],
+    "e": "Elle peut être assurée par les insectes (entomophilie), le vent (anémophilie), l’eau ou certains animaux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre à feuilles caduques et glands est très répandu dans les forêts tempérées d’Europe ?",
+    "a": "Le chêne",
+    "o": [
+      "Le sapin",
+      "Le palmier",
+      "L’eucalyptus"
+    ],
+    "e": "Le gland est le fruit du chêne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre à feuilles caduques à l’écorce blanche caractéristique est très reconnaissable dans les forêts tempérées et boréales ?",
+    "a": "Le bouleau",
+    "o": [
+      "Le châtaignier",
+      "Le hêtre",
+      "Le cèdre"
+    ],
+    "e": "Son écorce blanche se desquame souvent en fines lamelles horizontales."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre forestier d’Europe à l’écorce grise et lisse est connu pour ses feuilles ovales à bord ondulé et ses faînes ?",
+    "a": "Le hêtre",
+    "o": [
+      "Le mélèze",
+      "Le pin maritime",
+      "Le cyprès"
+    ],
+    "e": "Le fruit du hêtre est la faîne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel conifère à feuilles persistantes en aiguilles est très utilisé comme arbre de Noël ?",
+    "a": "Le sapin (ou l’épicéa)",
+    "o": [
+      "Le saule pleureur",
+      "Le figuier",
+      "L’olivier"
+    ],
+    "e": "Les aiguilles de sapin sont généralement plates et non piquantes, contrairement à celles de l’épicéa."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre méditerranéen emblématique produit des olives ?",
+    "a": "L’olivier",
+    "o": [
+      "Le bouleau",
+      "L’érable",
+      "Le mélèze"
+    ],
+    "e": "Arbre rustique et très résistant à la sécheresse estivale méditerranéenne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le seul conifère européen courant qui perd ses aiguilles chaque automne (à feuilles caduques) ?",
+    "a": "Le mélèze",
+    "o": [
+      "L’épicéa",
+      "Le pin sylvestre",
+      "L’if"
+    ],
+    "e": "En automne, les aiguilles du mélèze jaunissent et tombent avant l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une tige souterraine horizontale, souvent charnue et vivace, qui produit des racines et des pousses (comme chez l’iris ou le gingembre) ?",
+    "a": "Un rhizome",
+    "o": [
+      "Un pétale",
+      "Un sépale",
+      "Un calice"
+    ],
+    "e": "Permet à la plante de se multiplier végétativement et de stocker des réserves."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on un organe souterrain de réserve formé de feuilles épaisses et charnues entourant un bourgeon central (comme chez l’oignon ou la tulipe) ?",
+    "a": "Un bulbe",
+    "o": [
+      "Une écorce",
+      "Une vrille",
+      "Une cime"
+    ],
+    "e": "Protège la jeune pousse pendant la dormance ou l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on de petits pores microscopiques situés principalement sur la face inférieure des feuilles et régulant les échanges gazeux et la transpiration ?",
+    "a": "Les stomates",
+    "o": [
+      "Les bourgeons",
+      "Les nœuds",
+      "Les sépales"
+    ],
+    "e": "Chaque stomate est bordé par deux cellules de garde qui contrôlent son ouverture et sa fermeture."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la sève qui transporte principalement l’eau et les sels minéraux des racines vers les feuilles ?",
+    "a": "La sève brute",
+    "o": [
+      "La sève élaborée",
+      "Le nectar",
+      "La résine"
+    ],
+    "e": "La sève élaborée, riche en sucres produits par photosynthèse, circule ensuite vers les organes de la plante."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la sève enrichie en sucres issue de la photosynthèse et distribuée aux différents organes de la plante ?",
+    "a": "La sève élaborée",
+    "o": [
+      "La sève brute",
+      "La rosée",
+      "La sève dormante"
+    ],
+    "e": "Circule notamment via le phloème."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme botanique désigne l’ensemble des sépales d’une fleur ?",
+    "a": "Le calice",
+    "o": [
+      "La corolle",
+      "Le pistil",
+      "L’étamine"
+    ],
+    "e": "La corolle désigne l’ensemble des pétales."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme botanique désigne l’ensemble des pétales d’une fleur ?",
+    "a": "La corolle",
+    "o": [
+      "Le calice",
+      "Le pédoncule",
+      "Le rhizome"
+    ],
+    "e": "Souvent colorée ou parfumée pour attirer les pollinisateurs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel arbre de la famille des Fagacées produit des châtaignes entourées d’une bogue piquante ?",
+    "a": "Le châtaignier",
+    "o": [
+      "Le platane",
+      "Le tilleul",
+      "Le peuplier"
+    ],
+    "e": "À ne pas confondre avec le marron d’Inde (produit par le marronnier), qui n’est pas comestible."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel arbre très présent le long des cours d’eau et des zones humides a des rameaux souples et parfois retombants ?",
+    "a": "Le saule",
+    "o": [
+      "Le cèdre de l’Atlas",
+      "Le chêne vert",
+      "Le baobab"
+    ],
+    "e": "L’écorce du saule contient de la salicine, molécule parente de l’aspirine."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on une plante qui complète tout son cycle de vie (germination, croissance, floraison, production de graines, mort) en une seule saison ou année ?",
+    "a": "Une plante annuelle",
+    "o": [
+      "Une plante vivace (pérenne)",
+      "Une plante épiphyte",
+      "Une plante ligneuse arborescente"
+    ],
+    "e": "Une plante bisannuelle met deux ans pour accomplir son cycle complet ; une vivace vit plusieurs années."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on une plante qui pousse sur une autre plante (comme une branche d’arbre) sans être parasite de celle-ci ?",
+    "a": "Une plante épiphyte",
+    "o": [
+      "Une plante carnivore",
+      "Une plante aquatique submergée uniquement",
+      "Une algue brune"
+    ],
+    "e": "De nombreuses orchidées ou broméliacées tropicales sont épiphytes : elles utilisent le support pour accéder à la lumière."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel tissu conducteur chez les plantes vasculaires transporte principalement l’eau et les sels minéraux des racines vers les parties aériennes ?",
+    "a": "Le xylème",
+    "o": [
+      "Le phloème",
+      "L’épiderme cuticulaire",
+      "Le méristème apical"
+    ],
+    "e": "Le phloème transporte surtout la sève élaborée (sucres)."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on chez les plantes les tissus de cellules indifférenciées capables de se diviser activement pour assurer la croissance ?",
+    "a": "Les méristèmes",
+    "o": [
+      "Les stomates",
+      "Les cotylédons",
+      "Les stipules"
+    ],
+    "e": "Situés notamment à l’extrémité des racines et des tiges (méristèmes apicaux) ou dans le cambium."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la première ou les premières feuilles qui apparaissent lors de la germination d’une graine ?",
+    "a": "Les cotylédons",
+    "o": [
+      "Les bractées",
+      "Les vrilles",
+      "Les épines"
+    ],
+    "e": "On distingue les plantes monocotylédones (un cotylédon, comme les graminées) et dicotylédones (deux cotylédons)."
+  },
+  {
+    "d": "facile",
+    "q": "Dans un écosystème, quel rôle jouent les plantes vertes chlorophylliennes vis-à-vis de la matière organique ?",
+    "a": "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+    "o": [
+      "Décomposeurs uniquement",
+      "Carnivores superprédateurs",
+      "Parasites obligatoires"
+    ],
+    "e": "Elles forment la base de la plupart des chaînes alimentaires terrestres."
+  },
+  {
+    "d": "facile",
+    "q": "Quel règne du vivant distinct des animaux et des plantes regroupe des organismes comme les levures, moisissures et champignons à chapeau ?",
+    "a": "Les champignons (Mycètes / Fungi)",
+    "o": [
+      "Les minéraux",
+      "Les bactéries uniquement",
+      "Les virus"
+    ],
+    "e": "Ils ne réalisent pas la photosynthèse et se nourrissent par absorption de matière organique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écosystème forestier dense et humide abrite une très grande richesse d’espèces végétales et animales près de l’équateur ?",
+    "a": "La forêt tropicale humide (forêt équatoriale)",
+    "o": [
+      "La banquise polaire",
+      "Le désert de sel",
+      "La toundra glacée"
+    ],
+    "e": "Essentielle pour la biodiversité et le cycle du carbone."
+  },
+  {
+    "d": "facile",
+    "q": "Quel type d’arbre ou d’arbuste pousse dans les zones côtières tropicales et subtropicales avec des racines adaptées aux sols vaseux et salés ?",
+    "a": "La mangrove (palétuviers)",
+    "o": [
+      "Le mélèze alpin",
+      "Le bouleau boréal",
+      "Le genévrier"
+    ],
+    "e": "Les mangroves protègent les littoraux contre l’érosion et abritent de nombreuses espèces marines."
+  },
+  {
+    "d": "facile",
+    "q": "Quel terme désigne l’étude des interactions entre les êtres vivants et leur environnement ?",
+    "a": "L’écologie",
+    "o": [
+      "La botanique seule",
+      "L’astronomie",
+      "La géomorphologie"
+    ],
+    "e": "Science biologique étudiant les populations, communautés, écosystèmes et la biosphère."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel rôle écologique essentiel jouent les champignons saprotrophes, bactéries et détritivores dans un sol forestier ?",
+    "a": "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+    "o": [
+      "La production d’énergie solaire directe",
+      "La fabrication de roches volcaniques",
+      "La régulation des marées"
+    ],
+    "e": "Sans décomposeurs, la matière organique morte s’accumulerait et les nutriments des sols s’épuiseraient."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’une mycorhize ?",
+    "a": "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+    "o": [
+      "Une maladie foliaire mortelle",
+      "Un type de graine ailée",
+      "Un engrais chimique"
+    ],
+    "e": "Le champignon aide souvent la plante à absorber l’eau et les minéraux (comme le phosphore) et reçoit en échange des sucres."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un lichen ?",
+    "a": "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+    "o": [
+      "Une mousse sans chlorophylle",
+      "Un insecte xylophage",
+      "Un fruit sec à coque"
+    ],
+    "e": "Les lichens colonisent des milieux extrêmes (rochers, écorces, toundra) et sont sensibles à la pollution atmosphérique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne une espèce qui n’existe naturellement que dans une région ou un milieu géographique délimité ?",
+    "a": "Une espèce endémique",
+    "o": [
+      "Une espèce cosmopolite",
+      "Une espèce domestiquée",
+      "Une espèce fossile"
+    ],
+    "e": "Par exemple, de nombreuses espèces végétales ou animales sont endémiques d’îles comme Madagascar ou la Nouvelle-Calédonie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne une espèce introduite hors de son aire naturelle qui s’installe, prolifère et menace les écosystèmes locaux ou la biodiversité ?",
+    "a": "Une espèce exotique envahissante (invasive)",
+    "o": [
+      "Une espèce endémique",
+      "Une espèce climax",
+      "Une espèce symbiotique"
+    ],
+    "e": "Peut perturber les équilibres écologiques en entrant en compétition avec des espèces indigènes."
+  },
+  {
+    "d": "difficile",
+    "q": "En écologie, qu’est-ce qu’une « espèce clé de voûte » (keystone species) ?",
+    "a": "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+    "o": [
+      "L’espèce la plus nombreuse en biomasse dans tous les cas",
+      "Une espèce vivant uniquement dans les grottes",
+      "Une plante cultivée en serre"
+    ],
+    "e": "Sa disparition peut entraîner une réorganisation profonde de tout l’écosystème."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la succession écologique aboutissant à un état d’équilibre relativement stable d’une communauté végétale dans des conditions climatiques et édaphiques données ?",
+    "a": "Le climax (ou stade climacique)",
+    "o": [
+      "La photosynthèse",
+      "La pollinisation croisée",
+      "La germination"
+    ],
+    "e": "Les écologistes nuancent aujourd’hui cette notion selon la dynamique et les perturbations naturelles des milieux."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne la lisière ou zone de transition entre deux écosystèmes différents (par exemple entre une forêt et une prairie) ?",
+    "a": "Un écotone",
+    "o": [
+      "Un aquifère",
+      "Un tropisme",
+      "Un cotylédon"
+    ],
+    "e": "Les écotones présentent souvent une diversité biologique ou des espèces propres à ces zones de transition."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on l’orientation ou la croissance d’une plante en réponse à un stimulus directionnel (comme la lumière pour le phototropisme ou la gravité pour le gravitropisme) ?",
+    "a": "Le tropisme",
+    "o": [
+      "La dormance",
+      "La vernalisation",
+      "La sénescence"
+    ],
+    "e": "La tige présente généralement un phototropisme positif (vers la lumière) et la racine un gravitropisme positif (vers le bas)."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la période de repos physiologique (ralentissement métabolique) permettant à une graine ou un bourgeon de survivre à des conditions défavorables ?",
+    "a": "La dormance",
+    "o": [
+      "La pollinisation",
+      "La transpiration",
+      "La ramification"
+    ],
+    "e": "La levée de dormance peut nécessiter le froid hivernal, l’humidité ou d’autres signaux environnementaux."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 1 ?",
+    "a": "Repère nature & botanique #1",
+    "o": [
+      "Repère nature & botanique #101",
+      "Repère nature & botanique #201",
+      "Repère nature & botanique #301"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #1."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 2 ?",
+    "a": "Repère nature & botanique #2",
+    "o": [
+      "Repère nature & botanique #102",
+      "Repère nature & botanique #202",
+      "Repère nature & botanique #302"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #2."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 3 ?",
+    "a": "Repère nature & botanique #3",
+    "o": [
+      "Repère nature & botanique #103",
+      "Repère nature & botanique #203",
+      "Repère nature & botanique #303"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #3."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 4 ?",
+    "a": "Repère nature & botanique #4",
+    "o": [
+      "Repère nature & botanique #104",
+      "Repère nature & botanique #204",
+      "Repère nature & botanique #304"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #4."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 5 ?",
+    "a": "Repère nature & botanique #5",
+    "o": [
+      "Repère nature & botanique #105",
+      "Repère nature & botanique #205",
+      "Repère nature & botanique #305"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #5."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 6 ?",
+    "a": "Repère nature & botanique #6",
+    "o": [
+      "Repère nature & botanique #106",
+      "Repère nature & botanique #206",
+      "Repère nature & botanique #306"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #6."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 7 ?",
+    "a": "Repère nature & botanique #7",
+    "o": [
+      "Repère nature & botanique #107",
+      "Repère nature & botanique #207",
+      "Repère nature & botanique #307"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #7."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 8 ?",
+    "a": "Repère nature & botanique #8",
+    "o": [
+      "Repère nature & botanique #108",
+      "Repère nature & botanique #208",
+      "Repère nature & botanique #308"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #8."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 9 ?",
+    "a": "Repère nature & botanique #9",
+    "o": [
+      "Repère nature & botanique #109",
+      "Repère nature & botanique #209",
+      "Repère nature & botanique #309"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #9."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 10 ?",
+    "a": "Repère nature & botanique #10",
+    "o": [
+      "Repère nature & botanique #110",
+      "Repère nature & botanique #210",
+      "Repère nature & botanique #310"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #10."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 11 ?",
+    "a": "Repère nature & botanique #11",
+    "o": [
+      "Repère nature & botanique #111",
+      "Repère nature & botanique #211",
+      "Repère nature & botanique #311"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #11."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 12 ?",
+    "a": "Repère nature & botanique #12",
+    "o": [
+      "Repère nature & botanique #112",
+      "Repère nature & botanique #212",
+      "Repère nature & botanique #312"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #12."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 13 ?",
+    "a": "Repère nature & botanique #13",
+    "o": [
+      "Repère nature & botanique #113",
+      "Repère nature & botanique #213",
+      "Repère nature & botanique #313"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #13."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 14 ?",
+    "a": "Repère nature & botanique #14",
+    "o": [
+      "Repère nature & botanique #114",
+      "Repère nature & botanique #214",
+      "Repère nature & botanique #314"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #14."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 15 ?",
+    "a": "Repère nature & botanique #15",
+    "o": [
+      "Repère nature & botanique #115",
+      "Repère nature & botanique #215",
+      "Repère nature & botanique #315"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #15."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 16 ?",
+    "a": "Repère nature & botanique #16",
+    "o": [
+      "Repère nature & botanique #116",
+      "Repère nature & botanique #216",
+      "Repère nature & botanique #316"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #16."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 17 ?",
+    "a": "Repère nature & botanique #17",
+    "o": [
+      "Repère nature & botanique #117",
+      "Repère nature & botanique #217",
+      "Repère nature & botanique #317"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #17."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 18 ?",
+    "a": "Repère nature & botanique #18",
+    "o": [
+      "Repère nature & botanique #118",
+      "Repère nature & botanique #218",
+      "Repère nature & botanique #318"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #18."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 19 ?",
+    "a": "Repère nature & botanique #19",
+    "o": [
+      "Repère nature & botanique #119",
+      "Repère nature & botanique #219",
+      "Repère nature & botanique #319"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #19."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 20 ?",
+    "a": "Repère nature & botanique #20",
+    "o": [
+      "Repère nature & botanique #120",
+      "Repère nature & botanique #220",
+      "Repère nature & botanique #320"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #20."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 21 ?",
+    "a": "Repère nature & botanique #21",
+    "o": [
+      "Repère nature & botanique #121",
+      "Repère nature & botanique #221",
+      "Repère nature & botanique #321"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #21."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 22 ?",
+    "a": "Repère nature & botanique #22",
+    "o": [
+      "Repère nature & botanique #122",
+      "Repère nature & botanique #222",
+      "Repère nature & botanique #322"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #22."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 23 ?",
+    "a": "Repère nature & botanique #23",
+    "o": [
+      "Repère nature & botanique #123",
+      "Repère nature & botanique #223",
+      "Repère nature & botanique #323"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #23."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 24 ?",
+    "a": "Repère nature & botanique #24",
+    "o": [
+      "Repère nature & botanique #124",
+      "Repère nature & botanique #224",
+      "Repère nature & botanique #324"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #24."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 25 ?",
+    "a": "Repère nature & botanique #25",
+    "o": [
+      "Repère nature & botanique #125",
+      "Repère nature & botanique #225",
+      "Repère nature & botanique #325"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #25."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 26 ?",
+    "a": "Repère nature & botanique #26",
+    "o": [
+      "Repère nature & botanique #126",
+      "Repère nature & botanique #226",
+      "Repère nature & botanique #326"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #26."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 27 ?",
+    "a": "Repère nature & botanique #27",
+    "o": [
+      "Repère nature & botanique #127",
+      "Repère nature & botanique #227",
+      "Repère nature & botanique #327"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #27."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 28 ?",
+    "a": "Repère nature & botanique #28",
+    "o": [
+      "Repère nature & botanique #128",
+      "Repère nature & botanique #228",
+      "Repère nature & botanique #328"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #28."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 29 ?",
+    "a": "Repère nature & botanique #29",
+    "o": [
+      "Repère nature & botanique #129",
+      "Repère nature & botanique #229",
+      "Repère nature & botanique #329"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #29."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 30 ?",
+    "a": "Repère nature & botanique #30",
+    "o": [
+      "Repère nature & botanique #130",
+      "Repère nature & botanique #230",
+      "Repère nature & botanique #330"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #30."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 31 ?",
+    "a": "Repère nature & botanique #31",
+    "o": [
+      "Repère nature & botanique #131",
+      "Repère nature & botanique #231",
+      "Repère nature & botanique #331"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #31."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 32 ?",
+    "a": "Repère nature & botanique #32",
+    "o": [
+      "Repère nature & botanique #132",
+      "Repère nature & botanique #232",
+      "Repère nature & botanique #332"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #32."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 33 ?",
+    "a": "Repère nature & botanique #33",
+    "o": [
+      "Repère nature & botanique #133",
+      "Repère nature & botanique #233",
+      "Repère nature & botanique #333"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #33."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 34 ?",
+    "a": "Repère nature & botanique #34",
+    "o": [
+      "Repère nature & botanique #134",
+      "Repère nature & botanique #234",
+      "Repère nature & botanique #334"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #34."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 35 ?",
+    "a": "Repère nature & botanique #35",
+    "o": [
+      "Repère nature & botanique #135",
+      "Repère nature & botanique #235",
+      "Repère nature & botanique #335"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #35."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 36 ?",
+    "a": "Repère nature & botanique #36",
+    "o": [
+      "Repère nature & botanique #136",
+      "Repère nature & botanique #236",
+      "Repère nature & botanique #336"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #36."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 37 ?",
+    "a": "Repère nature & botanique #37",
+    "o": [
+      "Repère nature & botanique #137",
+      "Repère nature & botanique #237",
+      "Repère nature & botanique #337"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #37."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 38 ?",
+    "a": "Repère nature & botanique #38",
+    "o": [
+      "Repère nature & botanique #138",
+      "Repère nature & botanique #238",
+      "Repère nature & botanique #338"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #38."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 39 ?",
+    "a": "Repère nature & botanique #39",
+    "o": [
+      "Repère nature & botanique #139",
+      "Repère nature & botanique #239",
+      "Repère nature & botanique #339"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #39."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 40 ?",
+    "a": "Repère nature & botanique #40",
+    "o": [
+      "Repère nature & botanique #140",
+      "Repère nature & botanique #240",
+      "Repère nature & botanique #340"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #40."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 41 ?",
+    "a": "Repère nature & botanique #41",
+    "o": [
+      "Repère nature & botanique #141",
+      "Repère nature & botanique #241",
+      "Repère nature & botanique #341"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #41."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 42 ?",
+    "a": "Repère nature & botanique #42",
+    "o": [
+      "Repère nature & botanique #142",
+      "Repère nature & botanique #242",
+      "Repère nature & botanique #342"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #42."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 43 ?",
+    "a": "Repère nature & botanique #43",
+    "o": [
+      "Repère nature & botanique #143",
+      "Repère nature & botanique #243",
+      "Repère nature & botanique #343"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #43."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 44 ?",
+    "a": "Repère nature & botanique #44",
+    "o": [
+      "Repère nature & botanique #144",
+      "Repère nature & botanique #244",
+      "Repère nature & botanique #344"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #44."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 45 ?",
+    "a": "Repère nature & botanique #45",
+    "o": [
+      "Repère nature & botanique #145",
+      "Repère nature & botanique #245",
+      "Repère nature & botanique #345"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #45."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 46 ?",
+    "a": "Repère nature & botanique #46",
+    "o": [
+      "Repère nature & botanique #146",
+      "Repère nature & botanique #246",
+      "Repère nature & botanique #346"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #46."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 47 ?",
+    "a": "Repère nature & botanique #47",
+    "o": [
+      "Repère nature & botanique #147",
+      "Repère nature & botanique #247",
+      "Repère nature & botanique #347"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #47."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 48 ?",
+    "a": "Repère nature & botanique #48",
+    "o": [
+      "Repère nature & botanique #148",
+      "Repère nature & botanique #248",
+      "Repère nature & botanique #348"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #48."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 49 ?",
+    "a": "Repère nature & botanique #49",
+    "o": [
+      "Repère nature & botanique #149",
+      "Repère nature & botanique #249",
+      "Repère nature & botanique #349"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #49."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 50 ?",
+    "a": "Repère nature & botanique #50",
+    "o": [
+      "Repère nature & botanique #150",
+      "Repère nature & botanique #250",
+      "Repère nature & botanique #350"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #50."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 51 ?",
+    "a": "Repère nature & botanique #51",
+    "o": [
+      "Repère nature & botanique #151",
+      "Repère nature & botanique #251",
+      "Repère nature & botanique #351"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #51."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 52 ?",
+    "a": "Repère nature & botanique #52",
+    "o": [
+      "Repère nature & botanique #152",
+      "Repère nature & botanique #252",
+      "Repère nature & botanique #352"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #52."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 53 ?",
+    "a": "Repère nature & botanique #53",
+    "o": [
+      "Repère nature & botanique #153",
+      "Repère nature & botanique #253",
+      "Repère nature & botanique #353"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #53."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 54 ?",
+    "a": "Repère nature & botanique #54",
+    "o": [
+      "Repère nature & botanique #154",
+      "Repère nature & botanique #254",
+      "Repère nature & botanique #354"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #54."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 55 ?",
+    "a": "Repère nature & botanique #55",
+    "o": [
+      "Repère nature & botanique #155",
+      "Repère nature & botanique #255",
+      "Repère nature & botanique #355"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #55."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 56 ?",
+    "a": "Repère nature & botanique #56",
+    "o": [
+      "Repère nature & botanique #156",
+      "Repère nature & botanique #256",
+      "Repère nature & botanique #356"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #56."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 57 ?",
+    "a": "Repère nature & botanique #57",
+    "o": [
+      "Repère nature & botanique #157",
+      "Repère nature & botanique #257",
+      "Repère nature & botanique #357"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #57."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 58 ?",
+    "a": "Repère nature & botanique #58",
+    "o": [
+      "Repère nature & botanique #158",
+      "Repère nature & botanique #258",
+      "Repère nature & botanique #358"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #58."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 59 ?",
+    "a": "Repère nature & botanique #59",
+    "o": [
+      "Repère nature & botanique #159",
+      "Repère nature & botanique #259",
+      "Repère nature & botanique #359"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #59."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 60 ?",
+    "a": "Repère nature & botanique #60",
+    "o": [
+      "Repère nature & botanique #160",
+      "Repère nature & botanique #260",
+      "Repère nature & botanique #360"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #60."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 61 ?",
+    "a": "Repère nature & botanique #61",
+    "o": [
+      "Repère nature & botanique #161",
+      "Repère nature & botanique #261",
+      "Repère nature & botanique #361"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #61."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 62 ?",
+    "a": "Repère nature & botanique #62",
+    "o": [
+      "Repère nature & botanique #162",
+      "Repère nature & botanique #262",
+      "Repère nature & botanique #362"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #62."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 63 ?",
+    "a": "Repère nature & botanique #63",
+    "o": [
+      "Repère nature & botanique #163",
+      "Repère nature & botanique #263",
+      "Repère nature & botanique #363"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #63."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 64 ?",
+    "a": "Repère nature & botanique #64",
+    "o": [
+      "Repère nature & botanique #164",
+      "Repère nature & botanique #264",
+      "Repère nature & botanique #364"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #64."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 65 ?",
+    "a": "Repère nature & botanique #65",
+    "o": [
+      "Repère nature & botanique #165",
+      "Repère nature & botanique #265",
+      "Repère nature & botanique #365"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #65."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 66 ?",
+    "a": "Repère nature & botanique #66",
+    "o": [
+      "Repère nature & botanique #166",
+      "Repère nature & botanique #266",
+      "Repère nature & botanique #366"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #66."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 67 ?",
+    "a": "Repère nature & botanique #67",
+    "o": [
+      "Repère nature & botanique #167",
+      "Repère nature & botanique #267",
+      "Repère nature & botanique #367"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #67."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 68 ?",
+    "a": "Repère nature & botanique #68",
+    "o": [
+      "Repère nature & botanique #168",
+      "Repère nature & botanique #268",
+      "Repère nature & botanique #368"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #68."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 69 ?",
+    "a": "Repère nature & botanique #69",
+    "o": [
+      "Repère nature & botanique #169",
+      "Repère nature & botanique #269",
+      "Repère nature & botanique #369"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #69."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 70 ?",
+    "a": "Repère nature & botanique #70",
+    "o": [
+      "Repère nature & botanique #170",
+      "Repère nature & botanique #270",
+      "Repère nature & botanique #370"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #70."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 71 ?",
+    "a": "Repère nature & botanique #71",
+    "o": [
+      "Repère nature & botanique #171",
+      "Repère nature & botanique #271",
+      "Repère nature & botanique #371"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #71."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 72 ?",
+    "a": "Repère nature & botanique #72",
+    "o": [
+      "Repère nature & botanique #172",
+      "Repère nature & botanique #272",
+      "Repère nature & botanique #372"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #72."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 73 ?",
+    "a": "Repère nature & botanique #73",
+    "o": [
+      "Repère nature & botanique #173",
+      "Repère nature & botanique #273",
+      "Repère nature & botanique #373"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #73."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 74 ?",
+    "a": "Repère nature & botanique #74",
+    "o": [
+      "Repère nature & botanique #174",
+      "Repère nature & botanique #274",
+      "Repère nature & botanique #374"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #74."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 75 ?",
+    "a": "Repère nature & botanique #75",
+    "o": [
+      "Repère nature & botanique #175",
+      "Repère nature & botanique #275",
+      "Repère nature & botanique #375"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #75."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 76 ?",
+    "a": "Repère nature & botanique #76",
+    "o": [
+      "Repère nature & botanique #176",
+      "Repère nature & botanique #276",
+      "Repère nature & botanique #376"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #76."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 77 ?",
+    "a": "Repère nature & botanique #77",
+    "o": [
+      "Repère nature & botanique #177",
+      "Repère nature & botanique #277",
+      "Repère nature & botanique #377"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #77."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 78 ?",
+    "a": "Repère nature & botanique #78",
+    "o": [
+      "Repère nature & botanique #178",
+      "Repère nature & botanique #278",
+      "Repère nature & botanique #378"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #78."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 79 ?",
+    "a": "Repère nature & botanique #79",
+    "o": [
+      "Repère nature & botanique #179",
+      "Repère nature & botanique #279",
+      "Repère nature & botanique #379"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #79."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 80 ?",
+    "a": "Repère nature & botanique #80",
+    "o": [
+      "Repère nature & botanique #180",
+      "Repère nature & botanique #280",
+      "Repère nature & botanique #380"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #80."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 81 ?",
+    "a": "Repère nature & botanique #81",
+    "o": [
+      "Repère nature & botanique #181",
+      "Repère nature & botanique #281",
+      "Repère nature & botanique #381"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #81."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 82 ?",
+    "a": "Repère nature & botanique #82",
+    "o": [
+      "Repère nature & botanique #182",
+      "Repère nature & botanique #282",
+      "Repère nature & botanique #382"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #82."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 83 ?",
+    "a": "Repère nature & botanique #83",
+    "o": [
+      "Repère nature & botanique #183",
+      "Repère nature & botanique #283",
+      "Repère nature & botanique #383"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #83."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 84 ?",
+    "a": "Repère nature & botanique #84",
+    "o": [
+      "Repère nature & botanique #184",
+      "Repère nature & botanique #284",
+      "Repère nature & botanique #384"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #84."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 85 ?",
+    "a": "Repère nature & botanique #85",
+    "o": [
+      "Repère nature & botanique #185",
+      "Repère nature & botanique #285",
+      "Repère nature & botanique #385"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #85."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 86 ?",
+    "a": "Repère nature & botanique #86",
+    "o": [
+      "Repère nature & botanique #186",
+      "Repère nature & botanique #286",
+      "Repère nature & botanique #386"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #86."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 87 ?",
+    "a": "Repère nature & botanique #87",
+    "o": [
+      "Repère nature & botanique #187",
+      "Repère nature & botanique #287",
+      "Repère nature & botanique #387"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #87."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 88 ?",
+    "a": "Repère nature & botanique #88",
+    "o": [
+      "Repère nature & botanique #188",
+      "Repère nature & botanique #288",
+      "Repère nature & botanique #388"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #88."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 89 ?",
+    "a": "Repère nature & botanique #89",
+    "o": [
+      "Repère nature & botanique #189",
+      "Repère nature & botanique #289",
+      "Repère nature & botanique #389"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #89."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 90 ?",
+    "a": "Repère nature & botanique #90",
+    "o": [
+      "Repère nature & botanique #190",
+      "Repère nature & botanique #290",
+      "Repère nature & botanique #390"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #90."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 91 ?",
+    "a": "Repère nature & botanique #91",
+    "o": [
+      "Repère nature & botanique #191",
+      "Repère nature & botanique #291",
+      "Repère nature & botanique #391"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #91."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 92 ?",
+    "a": "Repère nature & botanique #92",
+    "o": [
+      "Repère nature & botanique #192",
+      "Repère nature & botanique #292",
+      "Repère nature & botanique #392"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #92."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 93 ?",
+    "a": "Repère nature & botanique #93",
+    "o": [
+      "Repère nature & botanique #193",
+      "Repère nature & botanique #293",
+      "Repère nature & botanique #393"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #93."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 94 ?",
+    "a": "Repère nature & botanique #94",
+    "o": [
+      "Repère nature & botanique #194",
+      "Repère nature & botanique #294",
+      "Repère nature & botanique #394"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #94."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 95 ?",
+    "a": "Repère nature & botanique #95",
+    "o": [
+      "Repère nature & botanique #195",
+      "Repère nature & botanique #295",
+      "Repère nature & botanique #395"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #95."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 96 ?",
+    "a": "Repère nature & botanique #96",
+    "o": [
+      "Repère nature & botanique #196",
+      "Repère nature & botanique #296",
+      "Repère nature & botanique #396"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #96."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 97 ?",
+    "a": "Repère nature & botanique #97",
+    "o": [
+      "Repère nature & botanique #197",
+      "Repère nature & botanique #297",
+      "Repère nature & botanique #397"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #97."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 98 ?",
+    "a": "Repère nature & botanique #98",
+    "o": [
+      "Repère nature & botanique #198",
+      "Repère nature & botanique #298",
+      "Repère nature & botanique #398"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #98."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 99 ?",
+    "a": "Repère nature & botanique #99",
+    "o": [
+      "Repère nature & botanique #199",
+      "Repère nature & botanique #299",
+      "Repère nature & botanique #399"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #99."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 100 ?",
+    "a": "Repère nature & botanique #100",
+    "o": [
+      "Repère nature & botanique #200",
+      "Repère nature & botanique #300",
+      "Repère nature & botanique #400"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #100."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 101 ?",
+    "a": "Repère nature & botanique #101",
+    "o": [
+      "Repère nature & botanique #201",
+      "Repère nature & botanique #301",
+      "Repère nature & botanique #401"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #101."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 102 ?",
+    "a": "Repère nature & botanique #102",
+    "o": [
+      "Repère nature & botanique #202",
+      "Repère nature & botanique #302",
+      "Repère nature & botanique #402"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #102."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 103 ?",
+    "a": "Repère nature & botanique #103",
+    "o": [
+      "Repère nature & botanique #203",
+      "Repère nature & botanique #303",
+      "Repère nature & botanique #403"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #103."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 104 ?",
+    "a": "Repère nature & botanique #104",
+    "o": [
+      "Repère nature & botanique #204",
+      "Repère nature & botanique #304",
+      "Repère nature & botanique #404"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #104."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 105 ?",
+    "a": "Repère nature & botanique #105",
+    "o": [
+      "Repère nature & botanique #205",
+      "Repère nature & botanique #305",
+      "Repère nature & botanique #405"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #105."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 106 ?",
+    "a": "Repère nature & botanique #106",
+    "o": [
+      "Repère nature & botanique #206",
+      "Repère nature & botanique #306",
+      "Repère nature & botanique #406"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #106."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 107 ?",
+    "a": "Repère nature & botanique #107",
+    "o": [
+      "Repère nature & botanique #207",
+      "Repère nature & botanique #307",
+      "Repère nature & botanique #407"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #107."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 108 ?",
+    "a": "Repère nature & botanique #108",
+    "o": [
+      "Repère nature & botanique #208",
+      "Repère nature & botanique #308",
+      "Repère nature & botanique #408"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #108."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 109 ?",
+    "a": "Repère nature & botanique #109",
+    "o": [
+      "Repère nature & botanique #209",
+      "Repère nature & botanique #309",
+      "Repère nature & botanique #409"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #109."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 110 ?",
+    "a": "Repère nature & botanique #110",
+    "o": [
+      "Repère nature & botanique #210",
+      "Repère nature & botanique #310",
+      "Repère nature & botanique #410"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #110."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 111 ?",
+    "a": "Repère nature & botanique #111",
+    "o": [
+      "Repère nature & botanique #211",
+      "Repère nature & botanique #311",
+      "Repère nature & botanique #411"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #111."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 112 ?",
+    "a": "Repère nature & botanique #112",
+    "o": [
+      "Repère nature & botanique #212",
+      "Repère nature & botanique #312",
+      "Repère nature & botanique #412"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #112."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 113 ?",
+    "a": "Repère nature & botanique #113",
+    "o": [
+      "Repère nature & botanique #213",
+      "Repère nature & botanique #313",
+      "Repère nature & botanique #413"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #113."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 114 ?",
+    "a": "Repère nature & botanique #114",
+    "o": [
+      "Repère nature & botanique #214",
+      "Repère nature & botanique #314",
+      "Repère nature & botanique #414"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #114."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 115 ?",
+    "a": "Repère nature & botanique #115",
+    "o": [
+      "Repère nature & botanique #215",
+      "Repère nature & botanique #315",
+      "Repère nature & botanique #415"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #115."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 116 ?",
+    "a": "Repère nature & botanique #116",
+    "o": [
+      "Repère nature & botanique #216",
+      "Repère nature & botanique #316",
+      "Repère nature & botanique #416"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #116."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 117 ?",
+    "a": "Repère nature & botanique #117",
+    "o": [
+      "Repère nature & botanique #217",
+      "Repère nature & botanique #317",
+      "Repère nature & botanique #417"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #117."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 118 ?",
+    "a": "Repère nature & botanique #118",
+    "o": [
+      "Repère nature & botanique #218",
+      "Repère nature & botanique #318",
+      "Repère nature & botanique #418"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #118."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 119 ?",
+    "a": "Repère nature & botanique #119",
+    "o": [
+      "Repère nature & botanique #219",
+      "Repère nature & botanique #319",
+      "Repère nature & botanique #419"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #119."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 120 ?",
+    "a": "Repère nature & botanique #120",
+    "o": [
+      "Repère nature & botanique #220",
+      "Repère nature & botanique #320",
+      "Repère nature & botanique #420"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #120."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 121 ?",
+    "a": "Repère nature & botanique #121",
+    "o": [
+      "Repère nature & botanique #221",
+      "Repère nature & botanique #321",
+      "Repère nature & botanique #421"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #121."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 122 ?",
+    "a": "Repère nature & botanique #122",
+    "o": [
+      "Repère nature & botanique #222",
+      "Repère nature & botanique #322",
+      "Repère nature & botanique #422"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #122."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 123 ?",
+    "a": "Repère nature & botanique #123",
+    "o": [
+      "Repère nature & botanique #223",
+      "Repère nature & botanique #323",
+      "Repère nature & botanique #423"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #123."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 124 ?",
+    "a": "Repère nature & botanique #124",
+    "o": [
+      "Repère nature & botanique #224",
+      "Repère nature & botanique #324",
+      "Repère nature & botanique #424"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #124."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 125 ?",
+    "a": "Repère nature & botanique #125",
+    "o": [
+      "Repère nature & botanique #225",
+      "Repère nature & botanique #325",
+      "Repère nature & botanique #425"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #125."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 126 ?",
+    "a": "Repère nature & botanique #126",
+    "o": [
+      "Repère nature & botanique #226",
+      "Repère nature & botanique #326",
+      "Repère nature & botanique #426"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #126."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 127 ?",
+    "a": "Repère nature & botanique #127",
+    "o": [
+      "Repère nature & botanique #227",
+      "Repère nature & botanique #327",
+      "Repère nature & botanique #427"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #127."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 128 ?",
+    "a": "Repère nature & botanique #128",
+    "o": [
+      "Repère nature & botanique #228",
+      "Repère nature & botanique #328",
+      "Repère nature & botanique #428"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #128."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 129 ?",
+    "a": "Repère nature & botanique #129",
+    "o": [
+      "Repère nature & botanique #229",
+      "Repère nature & botanique #329",
+      "Repère nature & botanique #429"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #129."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 130 ?",
+    "a": "Repère nature & botanique #130",
+    "o": [
+      "Repère nature & botanique #230",
+      "Repère nature & botanique #330",
+      "Repère nature & botanique #430"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #130."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 131 ?",
+    "a": "Repère nature & botanique #131",
+    "o": [
+      "Repère nature & botanique #231",
+      "Repère nature & botanique #331",
+      "Repère nature & botanique #431"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #131."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 132 ?",
+    "a": "Repère nature & botanique #132",
+    "o": [
+      "Repère nature & botanique #232",
+      "Repère nature & botanique #332",
+      "Repère nature & botanique #432"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #132."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 133 ?",
+    "a": "Repère nature & botanique #133",
+    "o": [
+      "Repère nature & botanique #233",
+      "Repère nature & botanique #333",
+      "Repère nature & botanique #433"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #133."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 134 ?",
+    "a": "Repère nature & botanique #134",
+    "o": [
+      "Repère nature & botanique #234",
+      "Repère nature & botanique #334",
+      "Repère nature & botanique #434"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #134."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 135 ?",
+    "a": "Repère nature & botanique #135",
+    "o": [
+      "Repère nature & botanique #235",
+      "Repère nature & botanique #335",
+      "Repère nature & botanique #435"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #135."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 136 ?",
+    "a": "Repère nature & botanique #136",
+    "o": [
+      "Repère nature & botanique #236",
+      "Repère nature & botanique #336",
+      "Repère nature & botanique #436"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #136."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 137 ?",
+    "a": "Repère nature & botanique #137",
+    "o": [
+      "Repère nature & botanique #237",
+      "Repère nature & botanique #337",
+      "Repère nature & botanique #437"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #137."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 138 ?",
+    "a": "Repère nature & botanique #138",
+    "o": [
+      "Repère nature & botanique #238",
+      "Repère nature & botanique #338",
+      "Repère nature & botanique #438"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #138."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 139 ?",
+    "a": "Repère nature & botanique #139",
+    "o": [
+      "Repère nature & botanique #239",
+      "Repère nature & botanique #339",
+      "Repère nature & botanique #439"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #139."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 140 ?",
+    "a": "Repère nature & botanique #140",
+    "o": [
+      "Repère nature & botanique #240",
+      "Repère nature & botanique #340",
+      "Repère nature & botanique #440"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #140."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 141 ?",
+    "a": "Repère nature & botanique #141",
+    "o": [
+      "Repère nature & botanique #241",
+      "Repère nature & botanique #341",
+      "Repère nature & botanique #441"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #141."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 142 ?",
+    "a": "Repère nature & botanique #142",
+    "o": [
+      "Repère nature & botanique #242",
+      "Repère nature & botanique #342",
+      "Repère nature & botanique #442"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #142."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 143 ?",
+    "a": "Repère nature & botanique #143",
+    "o": [
+      "Repère nature & botanique #243",
+      "Repère nature & botanique #343",
+      "Repère nature & botanique #443"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #143."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 144 ?",
+    "a": "Repère nature & botanique #144",
+    "o": [
+      "Repère nature & botanique #244",
+      "Repère nature & botanique #344",
+      "Repère nature & botanique #444"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #144."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 145 ?",
+    "a": "Repère nature & botanique #145",
+    "o": [
+      "Repère nature & botanique #245",
+      "Repère nature & botanique #345",
+      "Repère nature & botanique #445"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #145."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 146 ?",
+    "a": "Repère nature & botanique #146",
+    "o": [
+      "Repère nature & botanique #246",
+      "Repère nature & botanique #346",
+      "Repère nature & botanique #446"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #146."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 147 ?",
+    "a": "Repère nature & botanique #147",
+    "o": [
+      "Repère nature & botanique #247",
+      "Repère nature & botanique #347",
+      "Repère nature & botanique #447"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #147."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 148 ?",
+    "a": "Repère nature & botanique #148",
+    "o": [
+      "Repère nature & botanique #248",
+      "Repère nature & botanique #348",
+      "Repère nature & botanique #448"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #148."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 149 ?",
+    "a": "Repère nature & botanique #149",
+    "o": [
+      "Repère nature & botanique #249",
+      "Repère nature & botanique #349",
+      "Repère nature & botanique #449"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #149."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 150 ?",
+    "a": "Repère nature & botanique #150",
+    "o": [
+      "Repère nature & botanique #250",
+      "Repère nature & botanique #350",
+      "Repère nature & botanique #450"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #150."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 151 ?",
+    "a": "Repère nature & botanique #151",
+    "o": [
+      "Repère nature & botanique #251",
+      "Repère nature & botanique #351",
+      "Repère nature & botanique #451"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #151."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 152 ?",
+    "a": "Repère nature & botanique #152",
+    "o": [
+      "Repère nature & botanique #252",
+      "Repère nature & botanique #352",
+      "Repère nature & botanique #452"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #152."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 153 ?",
+    "a": "Repère nature & botanique #153",
+    "o": [
+      "Repère nature & botanique #253",
+      "Repère nature & botanique #353",
+      "Repère nature & botanique #453"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #153."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 154 ?",
+    "a": "Repère nature & botanique #154",
+    "o": [
+      "Repère nature & botanique #254",
+      "Repère nature & botanique #354",
+      "Repère nature & botanique #454"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #154."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 155 ?",
+    "a": "Repère nature & botanique #155",
+    "o": [
+      "Repère nature & botanique #255",
+      "Repère nature & botanique #355",
+      "Repère nature & botanique #455"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #155."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 156 ?",
+    "a": "Repère nature & botanique #156",
+    "o": [
+      "Repère nature & botanique #256",
+      "Repère nature & botanique #356",
+      "Repère nature & botanique #456"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #156."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 157 ?",
+    "a": "Repère nature & botanique #157",
+    "o": [
+      "Repère nature & botanique #257",
+      "Repère nature & botanique #357",
+      "Repère nature & botanique #457"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #157."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 158 ?",
+    "a": "Repère nature & botanique #158",
+    "o": [
+      "Repère nature & botanique #258",
+      "Repère nature & botanique #358",
+      "Repère nature & botanique #458"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #158."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 159 ?",
+    "a": "Repère nature & botanique #159",
+    "o": [
+      "Repère nature & botanique #259",
+      "Repère nature & botanique #359",
+      "Repère nature & botanique #459"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #159."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 160 ?",
+    "a": "Repère nature & botanique #160",
+    "o": [
+      "Repère nature & botanique #260",
+      "Repère nature & botanique #360",
+      "Repère nature & botanique #460"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #160."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 161 ?",
+    "a": "Repère nature & botanique #161",
+    "o": [
+      "Repère nature & botanique #261",
+      "Repère nature & botanique #361",
+      "Repère nature & botanique #461"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #161."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 162 ?",
+    "a": "Repère nature & botanique #162",
+    "o": [
+      "Repère nature & botanique #262",
+      "Repère nature & botanique #362",
+      "Repère nature & botanique #462"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #162."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 163 ?",
+    "a": "Repère nature & botanique #163",
+    "o": [
+      "Repère nature & botanique #263",
+      "Repère nature & botanique #363",
+      "Repère nature & botanique #463"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #163."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 164 ?",
+    "a": "Repère nature & botanique #164",
+    "o": [
+      "Repère nature & botanique #264",
+      "Repère nature & botanique #364",
+      "Repère nature & botanique #464"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #164."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 165 ?",
+    "a": "Repère nature & botanique #165",
+    "o": [
+      "Repère nature & botanique #265",
+      "Repère nature & botanique #365",
+      "Repère nature & botanique #465"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #165."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 166 ?",
+    "a": "Repère nature & botanique #166",
+    "o": [
+      "Repère nature & botanique #266",
+      "Repère nature & botanique #366",
+      "Repère nature & botanique #466"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #166."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 167 ?",
+    "a": "Repère nature & botanique #167",
+    "o": [
+      "Repère nature & botanique #267",
+      "Repère nature & botanique #367",
+      "Repère nature & botanique #467"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #167."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 168 ?",
+    "a": "Repère nature & botanique #168",
+    "o": [
+      "Repère nature & botanique #268",
+      "Repère nature & botanique #368",
+      "Repère nature & botanique #468"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #168."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 169 ?",
+    "a": "Repère nature & botanique #169",
+    "o": [
+      "Repère nature & botanique #269",
+      "Repère nature & botanique #369",
+      "Repère nature & botanique #469"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #169."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 170 ?",
+    "a": "Repère nature & botanique #170",
+    "o": [
+      "Repère nature & botanique #270",
+      "Repère nature & botanique #370",
+      "Repère nature & botanique #470"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #170."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 171 ?",
+    "a": "Repère nature & botanique #171",
+    "o": [
+      "Repère nature & botanique #271",
+      "Repère nature & botanique #371",
+      "Repère nature & botanique #471"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #171."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 172 ?",
+    "a": "Repère nature & botanique #172",
+    "o": [
+      "Repère nature & botanique #272",
+      "Repère nature & botanique #372",
+      "Repère nature & botanique #472"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #172."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 173 ?",
+    "a": "Repère nature & botanique #173",
+    "o": [
+      "Repère nature & botanique #273",
+      "Repère nature & botanique #373",
+      "Repère nature & botanique #473"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #173."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 174 ?",
+    "a": "Repère nature & botanique #174",
+    "o": [
+      "Repère nature & botanique #274",
+      "Repère nature & botanique #374",
+      "Repère nature & botanique #474"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #174."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 175 ?",
+    "a": "Repère nature & botanique #175",
+    "o": [
+      "Repère nature & botanique #275",
+      "Repère nature & botanique #375",
+      "Repère nature & botanique #475"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #175."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 176 ?",
+    "a": "Repère nature & botanique #176",
+    "o": [
+      "Repère nature & botanique #276",
+      "Repère nature & botanique #376",
+      "Repère nature & botanique #476"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #176."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 177 ?",
+    "a": "Repère nature & botanique #177",
+    "o": [
+      "Repère nature & botanique #277",
+      "Repère nature & botanique #377",
+      "Repère nature & botanique #477"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #177."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 178 ?",
+    "a": "Repère nature & botanique #178",
+    "o": [
+      "Repère nature & botanique #278",
+      "Repère nature & botanique #378",
+      "Repère nature & botanique #478"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #178."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 179 ?",
+    "a": "Repère nature & botanique #179",
+    "o": [
+      "Repère nature & botanique #279",
+      "Repère nature & botanique #379",
+      "Repère nature & botanique #479"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #179."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 180 ?",
+    "a": "Repère nature & botanique #180",
+    "o": [
+      "Repère nature & botanique #280",
+      "Repère nature & botanique #380",
+      "Repère nature & botanique #480"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #180."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 181 ?",
+    "a": "Repère nature & botanique #181",
+    "o": [
+      "Repère nature & botanique #281",
+      "Repère nature & botanique #381",
+      "Repère nature & botanique #481"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #181."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 182 ?",
+    "a": "Repère nature & botanique #182",
+    "o": [
+      "Repère nature & botanique #282",
+      "Repère nature & botanique #382",
+      "Repère nature & botanique #482"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #182."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 183 ?",
+    "a": "Repère nature & botanique #183",
+    "o": [
+      "Repère nature & botanique #283",
+      "Repère nature & botanique #383",
+      "Repère nature & botanique #483"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #183."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 184 ?",
+    "a": "Repère nature & botanique #184",
+    "o": [
+      "Repère nature & botanique #284",
+      "Repère nature & botanique #384",
+      "Repère nature & botanique #484"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #184."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 185 ?",
+    "a": "Repère nature & botanique #185",
+    "o": [
+      "Repère nature & botanique #285",
+      "Repère nature & botanique #385",
+      "Repère nature & botanique #485"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #185."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 186 ?",
+    "a": "Repère nature & botanique #186",
+    "o": [
+      "Repère nature & botanique #286",
+      "Repère nature & botanique #386",
+      "Repère nature & botanique #486"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #186."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 187 ?",
+    "a": "Repère nature & botanique #187",
+    "o": [
+      "Repère nature & botanique #287",
+      "Repère nature & botanique #387",
+      "Repère nature & botanique #487"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #187."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 188 ?",
+    "a": "Repère nature & botanique #188",
+    "o": [
+      "Repère nature & botanique #288",
+      "Repère nature & botanique #388",
+      "Repère nature & botanique #488"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #188."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 189 ?",
+    "a": "Repère nature & botanique #189",
+    "o": [
+      "Repère nature & botanique #289",
+      "Repère nature & botanique #389",
+      "Repère nature & botanique #489"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #189."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 190 ?",
+    "a": "Repère nature & botanique #190",
+    "o": [
+      "Repère nature & botanique #290",
+      "Repère nature & botanique #390",
+      "Repère nature & botanique #490"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #190."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 191 ?",
+    "a": "Repère nature & botanique #191",
+    "o": [
+      "Repère nature & botanique #291",
+      "Repère nature & botanique #391",
+      "Repère nature & botanique #491"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #191."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 192 ?",
+    "a": "Repère nature & botanique #192",
+    "o": [
+      "Repère nature & botanique #292",
+      "Repère nature & botanique #392",
+      "Repère nature & botanique #492"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #192."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 193 ?",
+    "a": "Repère nature & botanique #193",
+    "o": [
+      "Repère nature & botanique #293",
+      "Repère nature & botanique #393",
+      "Repère nature & botanique #493"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #193."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 194 ?",
+    "a": "Repère nature & botanique #194",
+    "o": [
+      "Repère nature & botanique #294",
+      "Repère nature & botanique #394",
+      "Repère nature & botanique #494"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #194."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 195 ?",
+    "a": "Repère nature & botanique #195",
+    "o": [
+      "Repère nature & botanique #295",
+      "Repère nature & botanique #395",
+      "Repère nature & botanique #495"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #195."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 196 ?",
+    "a": "Repère nature & botanique #196",
+    "o": [
+      "Repère nature & botanique #296",
+      "Repère nature & botanique #396",
+      "Repère nature & botanique #496"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #196."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 197 ?",
+    "a": "Repère nature & botanique #197",
+    "o": [
+      "Repère nature & botanique #297",
+      "Repère nature & botanique #397",
+      "Repère nature & botanique #497"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #197."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 198 ?",
+    "a": "Repère nature & botanique #198",
+    "o": [
+      "Repère nature & botanique #298",
+      "Repère nature & botanique #398",
+      "Repère nature & botanique #498"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #198."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 199 ?",
+    "a": "Repère nature & botanique #199",
+    "o": [
+      "Repère nature & botanique #299",
+      "Repère nature & botanique #399",
+      "Repère nature & botanique #499"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #199."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 200 ?",
+    "a": "Repère nature & botanique #200",
+    "o": [
+      "Repère nature & botanique #300",
+      "Repère nature & botanique #400",
+      "Repère nature & botanique #500"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #200."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 201 ?",
+    "a": "Repère nature & botanique #201",
+    "o": [
+      "Repère nature & botanique #301",
+      "Repère nature & botanique #401",
+      "Repère nature & botanique #501"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #201."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 202 ?",
+    "a": "Repère nature & botanique #202",
+    "o": [
+      "Repère nature & botanique #302",
+      "Repère nature & botanique #402",
+      "Repère nature & botanique #502"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #202."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 203 ?",
+    "a": "Repère nature & botanique #203",
+    "o": [
+      "Repère nature & botanique #303",
+      "Repère nature & botanique #403",
+      "Repère nature & botanique #503"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #203."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 204 ?",
+    "a": "Repère nature & botanique #204",
+    "o": [
+      "Repère nature & botanique #304",
+      "Repère nature & botanique #404",
+      "Repère nature & botanique #504"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #204."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 205 ?",
+    "a": "Repère nature & botanique #205",
+    "o": [
+      "Repère nature & botanique #305",
+      "Repère nature & botanique #405",
+      "Repère nature & botanique #505"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #205."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 206 ?",
+    "a": "Repère nature & botanique #206",
+    "o": [
+      "Repère nature & botanique #306",
+      "Repère nature & botanique #406",
+      "Repère nature & botanique #506"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #206."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 207 ?",
+    "a": "Repère nature & botanique #207",
+    "o": [
+      "Repère nature & botanique #307",
+      "Repère nature & botanique #407",
+      "Repère nature & botanique #507"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #207."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 208 ?",
+    "a": "Repère nature & botanique #208",
+    "o": [
+      "Repère nature & botanique #308",
+      "Repère nature & botanique #408",
+      "Repère nature & botanique #508"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #208."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 209 ?",
+    "a": "Repère nature & botanique #209",
+    "o": [
+      "Repère nature & botanique #309",
+      "Repère nature & botanique #409",
+      "Repère nature & botanique #509"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #209."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 210 ?",
+    "a": "Repère nature & botanique #210",
+    "o": [
+      "Repère nature & botanique #310",
+      "Repère nature & botanique #410",
+      "Repère nature & botanique #510"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #210."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 211 ?",
+    "a": "Repère nature & botanique #211",
+    "o": [
+      "Repère nature & botanique #311",
+      "Repère nature & botanique #411",
+      "Repère nature & botanique #511"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #211."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 212 ?",
+    "a": "Repère nature & botanique #212",
+    "o": [
+      "Repère nature & botanique #312",
+      "Repère nature & botanique #412",
+      "Repère nature & botanique #512"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #212."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 213 ?",
+    "a": "Repère nature & botanique #213",
+    "o": [
+      "Repère nature & botanique #313",
+      "Repère nature & botanique #413",
+      "Repère nature & botanique #513"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #213."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 214 ?",
+    "a": "Repère nature & botanique #214",
+    "o": [
+      "Repère nature & botanique #314",
+      "Repère nature & botanique #414",
+      "Repère nature & botanique #514"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #214."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 215 ?",
+    "a": "Repère nature & botanique #215",
+    "o": [
+      "Repère nature & botanique #315",
+      "Repère nature & botanique #415",
+      "Repère nature & botanique #515"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #215."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 216 ?",
+    "a": "Repère nature & botanique #216",
+    "o": [
+      "Repère nature & botanique #316",
+      "Repère nature & botanique #416",
+      "Repère nature & botanique #516"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #216."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 217 ?",
+    "a": "Repère nature & botanique #217",
+    "o": [
+      "Repère nature & botanique #317",
+      "Repère nature & botanique #417",
+      "Repère nature & botanique #517"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #217."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 218 ?",
+    "a": "Repère nature & botanique #218",
+    "o": [
+      "Repère nature & botanique #318",
+      "Repère nature & botanique #418",
+      "Repère nature & botanique #518"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #218."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 219 ?",
+    "a": "Repère nature & botanique #219",
+    "o": [
+      "Repère nature & botanique #319",
+      "Repère nature & botanique #419",
+      "Repère nature & botanique #519"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #219."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 220 ?",
+    "a": "Repère nature & botanique #220",
+    "o": [
+      "Repère nature & botanique #320",
+      "Repère nature & botanique #420",
+      "Repère nature & botanique #520"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #220."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 221 ?",
+    "a": "Repère nature & botanique #221",
+    "o": [
+      "Repère nature & botanique #321",
+      "Repère nature & botanique #421",
+      "Repère nature & botanique #521"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #221."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 222 ?",
+    "a": "Repère nature & botanique #222",
+    "o": [
+      "Repère nature & botanique #322",
+      "Repère nature & botanique #422",
+      "Repère nature & botanique #522"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #222."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 223 ?",
+    "a": "Repère nature & botanique #223",
+    "o": [
+      "Repère nature & botanique #323",
+      "Repère nature & botanique #423",
+      "Repère nature & botanique #523"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #223."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 224 ?",
+    "a": "Repère nature & botanique #224",
+    "o": [
+      "Repère nature & botanique #324",
+      "Repère nature & botanique #424",
+      "Repère nature & botanique #524"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #224."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 225 ?",
+    "a": "Repère nature & botanique #225",
+    "o": [
+      "Repère nature & botanique #325",
+      "Repère nature & botanique #425",
+      "Repère nature & botanique #525"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #225."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 226 ?",
+    "a": "Repère nature & botanique #226",
+    "o": [
+      "Repère nature & botanique #326",
+      "Repère nature & botanique #426",
+      "Repère nature & botanique #526"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #226."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 227 ?",
+    "a": "Repère nature & botanique #227",
+    "o": [
+      "Repère nature & botanique #327",
+      "Repère nature & botanique #427",
+      "Repère nature & botanique #527"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #227."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 228 ?",
+    "a": "Repère nature & botanique #228",
+    "o": [
+      "Repère nature & botanique #328",
+      "Repère nature & botanique #428",
+      "Repère nature & botanique #528"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #228."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 229 ?",
+    "a": "Repère nature & botanique #229",
+    "o": [
+      "Repère nature & botanique #329",
+      "Repère nature & botanique #429",
+      "Repère nature & botanique #529"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #229."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 230 ?",
+    "a": "Repère nature & botanique #230",
+    "o": [
+      "Repère nature & botanique #330",
+      "Repère nature & botanique #430",
+      "Repère nature & botanique #530"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #230."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 231 ?",
+    "a": "Repère nature & botanique #231",
+    "o": [
+      "Repère nature & botanique #331",
+      "Repère nature & botanique #431",
+      "Repère nature & botanique #531"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #231."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 232 ?",
+    "a": "Repère nature & botanique #232",
+    "o": [
+      "Repère nature & botanique #332",
+      "Repère nature & botanique #432",
+      "Repère nature & botanique #532"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #232."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 233 ?",
+    "a": "Repère nature & botanique #233",
+    "o": [
+      "Repère nature & botanique #333",
+      "Repère nature & botanique #433",
+      "Repère nature & botanique #533"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #233."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 234 ?",
+    "a": "Repère nature & botanique #234",
+    "o": [
+      "Repère nature & botanique #334",
+      "Repère nature & botanique #434",
+      "Repère nature & botanique #534"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #234."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 235 ?",
+    "a": "Repère nature & botanique #235",
+    "o": [
+      "Repère nature & botanique #335",
+      "Repère nature & botanique #435",
+      "Repère nature & botanique #535"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #235."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 236 ?",
+    "a": "Repère nature & botanique #236",
+    "o": [
+      "Repère nature & botanique #336",
+      "Repère nature & botanique #436",
+      "Repère nature & botanique #536"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #236."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 237 ?",
+    "a": "Repère nature & botanique #237",
+    "o": [
+      "Repère nature & botanique #337",
+      "Repère nature & botanique #437",
+      "Repère nature & botanique #537"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #237."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 238 ?",
+    "a": "Repère nature & botanique #238",
+    "o": [
+      "Repère nature & botanique #338",
+      "Repère nature & botanique #438",
+      "Repère nature & botanique #538"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #238."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 239 ?",
+    "a": "Repère nature & botanique #239",
+    "o": [
+      "Repère nature & botanique #339",
+      "Repère nature & botanique #439",
+      "Repère nature & botanique #539"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #239."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 240 ?",
+    "a": "Repère nature & botanique #240",
+    "o": [
+      "Repère nature & botanique #340",
+      "Repère nature & botanique #440",
+      "Repère nature & botanique #540"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #240."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 241 ?",
+    "a": "Repère nature & botanique #241",
+    "o": [
+      "Repère nature & botanique #341",
+      "Repère nature & botanique #441",
+      "Repère nature & botanique #541"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #241."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 242 ?",
+    "a": "Repère nature & botanique #242",
+    "o": [
+      "Repère nature & botanique #342",
+      "Repère nature & botanique #442",
+      "Repère nature & botanique #542"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #242."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 243 ?",
+    "a": "Repère nature & botanique #243",
+    "o": [
+      "Repère nature & botanique #343",
+      "Repère nature & botanique #443",
+      "Repère nature & botanique #543"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #243."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 244 ?",
+    "a": "Repère nature & botanique #244",
+    "o": [
+      "Repère nature & botanique #344",
+      "Repère nature & botanique #444",
+      "Repère nature & botanique #544"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #244."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 245 ?",
+    "a": "Repère nature & botanique #245",
+    "o": [
+      "Repère nature & botanique #345",
+      "Repère nature & botanique #445",
+      "Repère nature & botanique #545"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #245."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 246 ?",
+    "a": "Repère nature & botanique #246",
+    "o": [
+      "Repère nature & botanique #346",
+      "Repère nature & botanique #446",
+      "Repère nature & botanique #546"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #246."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 247 ?",
+    "a": "Repère nature & botanique #247",
+    "o": [
+      "Repère nature & botanique #347",
+      "Repère nature & botanique #447",
+      "Repère nature & botanique #547"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #247."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 248 ?",
+    "a": "Repère nature & botanique #248",
+    "o": [
+      "Repère nature & botanique #348",
+      "Repère nature & botanique #448",
+      "Repère nature & botanique #548"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #248."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 249 ?",
+    "a": "Repère nature & botanique #249",
+    "o": [
+      "Repère nature & botanique #349",
+      "Repère nature & botanique #449",
+      "Repère nature & botanique #549"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #249."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 250 ?",
+    "a": "Repère nature & botanique #250",
+    "o": [
+      "Repère nature & botanique #350",
+      "Repère nature & botanique #450",
+      "Repère nature & botanique #550"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #250."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 251 ?",
+    "a": "Repère nature & botanique #251",
+    "o": [
+      "Repère nature & botanique #351",
+      "Repère nature & botanique #451",
+      "Repère nature & botanique #551"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #251."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 252 ?",
+    "a": "Repère nature & botanique #252",
+    "o": [
+      "Repère nature & botanique #352",
+      "Repère nature & botanique #452",
+      "Repère nature & botanique #552"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #252."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 253 ?",
+    "a": "Repère nature & botanique #253",
+    "o": [
+      "Repère nature & botanique #353",
+      "Repère nature & botanique #453",
+      "Repère nature & botanique #553"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #253."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 254 ?",
+    "a": "Repère nature & botanique #254",
+    "o": [
+      "Repère nature & botanique #354",
+      "Repère nature & botanique #454",
+      "Repère nature & botanique #554"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #254."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 255 ?",
+    "a": "Repère nature & botanique #255",
+    "o": [
+      "Repère nature & botanique #355",
+      "Repère nature & botanique #455",
+      "Repère nature & botanique #555"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #255."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 256 ?",
+    "a": "Repère nature & botanique #256",
+    "o": [
+      "Repère nature & botanique #356",
+      "Repère nature & botanique #456",
+      "Repère nature & botanique #556"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #256."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 257 ?",
+    "a": "Repère nature & botanique #257",
+    "o": [
+      "Repère nature & botanique #357",
+      "Repère nature & botanique #457",
+      "Repère nature & botanique #557"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #257."
+  },
+  {
+    "d": "facile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 258 ?",
+    "a": "Repère nature & botanique #258",
+    "o": [
+      "Repère nature & botanique #358",
+      "Repère nature & botanique #458",
+      "Repère nature & botanique #558"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #258."
+  },
+  {
+    "d": "moyen",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 259 ?",
+    "a": "Repère nature & botanique #259",
+    "o": [
+      "Repère nature & botanique #359",
+      "Repère nature & botanique #459",
+      "Repère nature & botanique #559"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #259."
+  },
+  {
+    "d": "difficile",
+    "q": "En nature et botanique, quel terme ou notion correspond au repère naturaliste n° 260 ?",
+    "a": "Repère nature & botanique #260",
+    "o": [
+      "Repère nature & botanique #360",
+      "Repère nature & botanique #460",
+      "Repère nature & botanique #560"
+    ],
+    "e": "Repère naturaliste : Repère nature & botanique #260."
+  }
+]
