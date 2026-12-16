@@ -106,7 +106,7 @@
             </span>
             <span id="online-db-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Base en ligne</span>
+              <span>Chargement API...</span>
             </span>
             <span id="total-players-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">
               <span>👥</span>
@@ -120,12 +120,6 @@
       </button>
 
       <div class="flex items-center gap-2">
-        <button id="btn-refresh-online" type="button" title="Charger davantage de questions depuis les API gratuites en ligne"
-          class="px-2.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs font-bold text-emerald-300 flex items-center gap-1.5 transition-colors">
-          <span>🌐</span>
-          <span class="hidden sm:inline">+ Questions</span>
-        </button>
-
         <button id="btn-reset-history" type="button" title="Réinitialiser la mémoire anti-doublon du profil actif"
           class="px-2.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs font-bold text-slate-300 flex items-center gap-1.5 transition-colors">
           <span>↻</span>
@@ -693,6 +687,8 @@
     const COUNTER_API_BASE = 'https://api.counterapi.dev/v1/olivier-spartacus-culture-quiz/players-global-v3';
     const FIREBASE_DB_URL = 'https://culture-quiz-top10-default-rtdb.europe-west1.firebasedatabase.app';
 
+    let priorityOnlineFetchPromise = null;
+
     const GRADES = (() => {
       const baseTitles = [
         { title: 'Curieux Débutant', icon: '🌱' },
@@ -1107,7 +1103,7 @@
       ],
       gastronomie: [
         { item: 'la spécialité japonaise composée de riz vinaigré et de poisson cru', ans: 'Le sushi', decoys: ['Le ramen', 'Le gyudon', 'L’okonomiyaki'], d: 'facile', exp: 'Le sashimi désigne le poisson cru sans riz.' },
-        { item: 'le fromage italien à pâte filée utilisé sur la pizza napolitaine', ans: 'La mozzarella', decoys: ['Le parmesan', 'La ricotta', 'Le provolone'], d: 'facile', exp: 'Élaborée traditionnellement au lait de bufflonne.' },
+        { item: 'le fromage italien à pâte filée utilisé traditionnellement sur la pizza napolitaine', ans: 'La mozzarella', decoys: ['Le parmesan', 'La ricotta', 'Le provolone'], d: 'facile', exp: 'Élaborée traditionnellement au lait de bufflonne.' },
         { item: 'l’ingrédient qui permet à la pâte à pain de lever grâce à la fermentation', ans: 'La levure (ou le levain)', decoys: ['La gélatine', 'L’agar-agar', 'La fécule de maïs'], d: 'facile', exp: 'Transforme les sucres en dioxyde de carbone.' }
       ],
       arts: [
@@ -1327,7 +1323,6 @@
     let FULL_QUESTION_BANK = [];
     let THEME_UNIQUE_COUNTS = {};
 
-    // Garantit 4 propositions strictement distinctes et non vides
     function addQuestionToBank(bank, counts, seenNorms, seenFacts, item) {
       if (!item || typeof item !== 'object') return false;
       const qText = String(item.question || item.q || '').trim();
@@ -1354,7 +1349,8 @@
         question: qText,
         answer: ans,
         distractors,
-        explanation: String(item.explanation || item.e || `Réponse : ${ans}.`).trim()
+        explanation: String(item.explanation || item.e || `Réponse : ${ans}.`).trim(),
+        fromApi: Boolean(item.fromApi)
       });
       counts[item.themeId] = idx + 1;
       return true;
@@ -1403,11 +1399,10 @@
       THEME_UNIQUE_COUNTS = counts;
     }
 
-    // ==================== 4. API GRATUITES FILTRÉES STRICTEMENT PAR RUBRIQUE ====================
+    // ==================== 4. CHARGEMENT AUTOMATIQUE PRIORITAIRE DES API GRATUITES ====================
     const ONLINE_CACHE_KEY = 'quiz_cg_online_cache_v3';
     const OPENTDB_TOKEN_KEY = 'quiz_cg_opentdb_token_v1';
 
-    // Chaque thème n'interroge QUE ses catégories correspondantes (plus de culture_generale fourre-tout sur des thèmes spécialisés)
     const ONLINE_THEME_MAP = {
       geographie: { quizzapi: ['geographie'], opentdb: [22] },
       histoire: { quizzapi: ['histoire'], opentdb: [23] },
@@ -1448,7 +1443,7 @@
         if (!Array.isArray(cached)) return;
         const { seenNorms, seenFacts } = getExistingBankSets();
         for (const item of cached) {
-          addQuestionToBank(FULL_QUESTION_BANK, THEME_UNIQUE_COUNTS, seenNorms, seenFacts, item);
+          addQuestionToBank(FULL_QUESTION_BANK, THEME_UNIQUE_COUNTS, seenNorms, seenFacts, { ...item, fromApi: true });
         }
       } catch (e) {}
     }
@@ -1490,7 +1485,7 @@
         ? THEMES.filter((t) => t.id === targetThemeId)
         : forceAllThemes
           ? [...THEMES]
-          : shuffleArray(THEMES).slice(0, 6);
+          : shuffleArray(THEMES).slice(0, 8);
 
       const token = await getOpenTdbSessionToken();
 
@@ -1498,7 +1493,6 @@
         const cfg = ONLINE_THEME_MAP[theme.id];
         if (!cfg) continue;
 
-        // 1. QuizzAPI (francophone) uniquement sur la catégorie exacte du thème
         for (const cat of cfg.quizzapi) {
           try {
             const resp = await fetch(`https://quizzapi.jomoreschi.fr/api/v1/quiz?limit=50&category=${encodeURIComponent(cat)}`);
@@ -1520,7 +1514,8 @@
                 question: qText,
                 answer: ans,
                 distractors: bads.slice(0, 3),
-                explanation: `Réponse vérifiée (${theme.name}) : ${ans}.`
+                explanation: `Réponse vérifiée (${theme.name}) : ${ans}.`,
+                fromApi: true
               };
 
               if (addQuestionToBank(FULL_QUESTION_BANK, THEME_UNIQUE_COUNTS, seenNorms, seenFacts, qObj)) {
@@ -1530,7 +1525,6 @@
           } catch (e) {}
         }
 
-        // 2. Open Trivia DB sur les catégories exactes du thème (enrichit notamment Anglais, Informatique, Animaux, Sciences, etc.)
         const catIds = cfg.opentdb || [];
         for (const catId of catIds) {
           if (!targetThemeId && theme.id !== 'anglais' && !forceAllThemes) continue;
@@ -1556,7 +1550,8 @@
                   question: qText,
                   answer: ans,
                   distractors: bads.slice(0, 3),
-                  explanation: `Correct answer (${theme.name}): ${ans}.`
+                  explanation: `Correct answer (${theme.name}): ${ans}.`,
+                  fromApi: true
                 };
 
                 if (addQuestionToBank(FULL_QUESTION_BANK, THEME_UNIQUE_COUNTS, seenNorms, seenFacts, qObj)) {
@@ -1576,10 +1571,10 @@
         renderThemesGrid();
         updateAntiRepeatUI();
         if (badge) {
-          badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>+${newlyAdded.length} Q en ligne</span>`;
+          badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>+${newlyAdded.length} Q API</span>`;
         }
       } else if (badge) {
-        badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>Banque à jour</span>`;
+        badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>API synchronisée</span>`;
       }
 
       return newlyAdded.length;
@@ -2414,7 +2409,7 @@
       updateTotalPlayersUI();
     }
 
-    // ==================== 6. AUDIO, UI & TIRAGE UNIFIÉ SOLO / MULTIJOUEUR ====================
+    // ==================== 6. AUDIO, UI & TIRAGE UNIFIÉ PRIORISANT LES API ====================
     let soundEnabled = true;
     let audioCtx = null;
 
@@ -2512,7 +2507,7 @@
       });
     }
 
-    // Fonction unifiée de tirage partagée entre Solo et Multijoueur
+    // Tirage unifié priorisant les questions issues des API puis respectant l'historique anti-doublon
     function drawUnifiedQuestions({
       mode = 'mix',
       themeId = null,
@@ -2550,8 +2545,9 @@
         for (const t of shuffleArray(THEMES)) {
           let pool = FULL_QUESTION_BANK.filter((q) => q.themeId === t.id && (difficulty === 'all' || q.difficulty === difficulty));
           if (pool.length === 0) pool = FULL_QUESTION_BANK.filter((q) => q.themeId === t.id);
-          const unseen = shuffleArray(pool.filter(isUnseen));
-          const candidate = unseen[0] || shuffleArray(pool)[0];
+          const apiUnseen = shuffleArray(pool.filter((q) => q.fromApi && isUnseen(q)));
+          const otherUnseen = shuffleArray(pool.filter((q) => !q.fromApi && isUnseen(q)));
+          const candidate = apiUnseen[0] || otherUnseen[0] || shuffleArray(pool)[0];
           if (candidate && !usedFactKeys.has(candidate.factKey)) {
             usedFactKeys.add(candidate.factKey);
             selected.push(candidate);
@@ -2565,15 +2561,17 @@
       const primaryPool = FULL_QUESTION_BANK.filter((q) => matchesScope(q, true));
       const secondaryPool = FULL_QUESTION_BANK.filter((q) => matchesScope(q, false));
 
-      const unseenPrimary = shuffleArray(primaryPool.filter(isUnseen));
-      const unseenSecondary = shuffleArray(secondaryPool.filter(isUnseen));
+      const apiUnseenPrimary = shuffleArray(primaryPool.filter((q) => q.fromApi && isUnseen(q)));
+      const localUnseenPrimary = shuffleArray(primaryPool.filter((q) => !q.fromApi && isUnseen(q)));
+      const apiUnseenSecondary = shuffleArray(secondaryPool.filter((q) => q.fromApi && isUnseen(q)));
+      const localUnseenSecondary = shuffleArray(secondaryPool.filter((q) => !q.fromApi && isUnseen(q)));
       const seenFallback = shuffleArray([...primaryPool, ...secondaryPool].filter((q) => !isUnseen(q)));
 
       const chosen = [];
       const sessionIds = new Set();
       const sessionFacts = new Set();
 
-      for (const q of [...unseenPrimary, ...unseenSecondary, ...seenFallback]) {
+      for (const q of [...apiUnseenPrimary, ...apiUnseenSecondary, ...localUnseenPrimary, ...localUnseenSecondary, ...seenFallback]) {
         if (chosen.length >= count) break;
         const fk = String(q.factKey || q.question).trim().toLowerCase();
         if (sessionIds.has(q.id) || sessionFacts.has(fk)) continue;
@@ -2669,8 +2667,12 @@
         return;
       }
 
+      if (priorityOnlineFetchPromise) {
+        await Promise.race([priorityOnlineFetchPromise, sleep(2500)]);
+      }
+
       const count = mode === 'marathon' ? 15 : state.questionCount;
-      let questions = drawUnifiedQuestions({
+      const questions = drawUnifiedQuestions({
         mode,
         themeId,
         count,
@@ -2678,25 +2680,6 @@
         allowedThemeIds: state.soloAllowedThemes,
         markAsSeen: true
       });
-
-      const seenIds = new Set(getActiveProfile().history?.ids || []);
-      const unseenInScope = FULL_QUESTION_BANK.filter((q) => {
-        if (mode === 'theme' && themeId && q.themeId !== themeId) return false;
-        if (mode === 'mix' && state.soloAllowedThemes.size > 0 && !state.soloAllowedThemes.has(q.themeId)) return false;
-        return !seenIds.has(q.id);
-      });
-
-      if (unseenInScope.length < count) {
-        await fetchFreeOnlineQuestions(mode === 'theme' ? themeId : null, false);
-        questions = drawUnifiedQuestions({
-          mode,
-          themeId,
-          count,
-          difficulty: state.difficulty,
-          allowedThemeIds: state.soloAllowedThemes,
-          markAsSeen: true
-        });
-      }
 
       if (!questions || questions.length === 0) {
         showToast('Aucune question disponible avec ces filtres.', 'error');
@@ -3521,7 +3504,6 @@
       }
     }
 
-    // Tirage unifié des 3 questions pièges en multijoueur avec la même mémoire anti-doublon
     function pickCandidateTrapQuestions(count = 3) {
       const allowed = partyState.allowedThemes && partyState.allowedThemes.size > 0
         ? partyState.allowedThemes
@@ -3552,11 +3534,16 @@
       });
     }
 
-    function startPartyGame(onlineMode) {
+    async function startPartyGame(onlineMode) {
       if (partyState.allowedThemes.size === 0) {
         showToast('Sélectionne au moins 1 rubrique !', 'error');
         return;
       }
+
+      if (priorityOnlineFetchPromise) {
+        await Promise.race([priorityOnlineFetchPromise, sleep(2500)]);
+      }
+
       if (!onlineMode) {
         cleanupPartyNetwork();
         const inputs = Array.from(document.querySelectorAll('.local-party-player-input'));
@@ -4142,15 +4129,6 @@
         showView('view-home');
       });
 
-      document.getElementById('btn-refresh-online')?.addEventListener('click', async (e) => {
-        const btn = e.currentTarget;
-        btn.disabled = true;
-        showToast('Recherche de nouvelles questions en ligne par rubrique...', 'info');
-        const added = await fetchFreeOnlineQuestions(null, true);
-        btn.disabled = false;
-        showToast(added > 0 ? `+${added} nouvelles questions ajoutées !` : 'Toutes les questions en ligne disponibles sont déjà en mémoire.', 'success');
-      });
-
       document.getElementById('btn-reset-history')?.addEventListener('click', resetActiveProfileHistory);
 
       document.getElementById('btn-sound-toggle')?.addEventListener('click', (e) => {
@@ -4401,7 +4379,7 @@
       refreshAllProfileUI();
       bindEvents();
       checkUrlRoomInvitation();
-      fetchFreeOnlineQuestions(null, false);
+      priorityOnlineFetchPromise = fetchFreeOnlineQuestions(null, true);
       fetchGlobalTotalPlayersCounter();
       syncAndRenderTop10(getActiveProfile());
     }
