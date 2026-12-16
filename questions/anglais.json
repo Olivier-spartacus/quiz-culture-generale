@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "En anglais, quel est le sens courant du mot « library » (un faux ami) ?",
+    "a": "Une bibliothèque",
+    "o": [
+      "Une librairie",
+      "Un laboratoire",
+      "Une archive"
+    ],
+    "e": "« Library » signifie « bibliothèque » ; pour « librairie », on dit « bookshop » ou « bookstore »."
+  },
+  {
+    "d": "facile",
+    "q": "En anglais, quel est le sens courant de « sensible » (un faux ami) ?",
+    "a": "Sensé / raisonnable / judicieux",
+    "o": [
+      "Sensible / émotif",
+      "Susceptible",
+      "Fragile"
+    ],
+    "e": "« Sensible » veut dire « sensé / raisonnable » ; pour « sensible » au sens émotionnel ou physique, on dit « sensitive »."
+  },
+  {
+    "d": "facile",
+    "q": "En anglais, comment dit-on une « librairie » (boutique où l’on achète des livres) ?",
+    "a": "A bookshop (ou bookstore)",
+    "o": [
+      "A library",
+      "A stationery",
+      "A scriptorium"
+    ],
+    "e": "« A library » est une bibliothèque."
+  },
+  {
+    "d": "facile",
+    "q": "En anglais, quel est le sens courant de « actual » (un faux ami) ?",
+    "a": "Réel / effectif / véritable",
+    "o": [
+      "Actuel / contemporain",
+      "Précis",
+      "Officiel"
+    ],
+    "e": "« Actual » signifie « réel / effectif » ; pour « actuel », on dit « current » ou « present »."
+  },
+  {
+    "d": "facile",
+    "q": "En anglais, quel est le sens courant de « eventually » (un faux ami) ?",
+    "a": "Finalement / à la fin / tôt ou tard",
+    "o": [
+      "Éventuellement / peut-être",
+      "Rapidement",
+      "Rarement"
+    ],
+    "e": "« Eventually » signifie « finalement / à la fin » ; « éventuellement » se traduit souvent par « possibly » ou « potentially »."
+  },
+  {
+    "d": "moyen",
+    "q": "En anglais, quel est le sens principal de « sympathetic » (un faux ami) ?",
+    "a": "Compatissant / compréhensif / qui éprouve de la sympathie (compassion)",
+    "o": [
+      "Sympathique / agréable",
+      "Souriant",
+      "Amusant"
+    ],
+    "e": "Pour dire qu’une personne est « sympathique / agréable », on utilise plutôt « nice », « friendly » ou « likable »."
+  },
+  {
+    "d": "moyen",
+    "q": "En anglais, quel est le sens courant de « assist » (un faux ami) ?",
+    "a": "Aider / assister quelqu’un dans une tâche",
+    "o": [
+      "Assister à un événement",
+      "Observer",
+      "Organiser"
+    ],
+    "e": "Pour « assister à un événement ou un cours », on dit plutôt « attend » (ex. « attend a meeting »)."
+  },
+  {
+    "d": "moyen",
+    "q": "En anglais, quel est le sens courant de « journey » par rapport à « day » ?",
+    "a": "Un voyage / trajet (souvent plus long ou structuré)",
+    "o": [
+      "Une journée",
+      "Une escale",
+      "Un séjour à l’hôtel"
+    ],
+    "e": "« Journey » désigne un voyage ou un trajet, tandis que « trip » désigne souvent un voyage plus court ou un aller-retour."
+  },
+  {
+    "d": "moyen",
+    "q": "En anglais, quel est le sens courant de « preservative » (un faux ami) ?",
+    "a": "Un agent conservateur (alimentaire ou autre)",
+    "o": [
+      "Un préservatif",
+      "Un protecteur solaire",
+      "Un pansement"
+    ],
+    "e": "Un préservatif se dit « condom » en anglais courant."
+  },
+  {
+    "d": "moyen",
+    "q": "En anglais, quel est le sens courant de « lecture » (un faux ami) ?",
+    "a": "Une conférence / un cours magistral",
+    "o": [
+      "Une lecture (action de lire un livre)",
+      "Une bibliothèque",
+      "Un résumé"
+    ],
+    "e": "La lecture (action de lire) se dit « reading » ; « a lecture » est un cours ou une conférence."
+  },
+  {
+    "d": "difficile",
+    "q": "En anglais, quel est le sens courant de « hazard » (un faux ami) ?",
+    "a": "Un danger / un risque",
+    "o": [
+      "Le hasard",
+      "La chance",
+      "L’incertitude"
+    ],
+    "e": "« By chance » ou « coincidence » correspond davantage à « par hasard » ; « hazard » désigne un danger ou risque (ex. « fire hazard »)."
+  },
+  {
+    "d": "difficile",
+    "q": "En anglais, quel est le sens courant de « deception » (un faux ami) ?",
+    "a": "Une tromperie / supercherie",
+    "o": [
+      "Une déception",
+      "Un oubli",
+      "Un retard"
+    ],
+    "e": "Pour « une déception » (sentiment), on dit plutôt « disappointment »."
+  },
+  {
+    "d": "difficile",
+    "q": "En anglais, quel est le sens courant de « coin » (un faux ami) ?",
+    "a": "Une pièce de monnaie",
+    "o": [
+      "Un coin / angle",
+      "Une ruelle",
+      "Un ticket"
+    ],
+    "e": "Un coin (angle d’une pièce ou d’une rue) se dit « corner »."
+  },
+  {
+    "d": "difficile",
+    "q": "En anglais, quel est le sens courant de « resume » (un faux ami) ?",
+    "a": "Reprendre / recommencer (ou un curriculum vitae)",
+    "o": [
+      "Résumer",
+      "Réviser",
+      "Recopier"
+    ],
+    "e": "Pour « résumer », on dit plutôt « summarize » ou « sum up »."
+  },
+  {
+    "d": "difficile",
+    "q": "En anglais, quel est le sens courant de « bless » (un faux ami) ?",
+    "a": "Bénir",
+    "o": [
+      "Blesser",
+      "Blâmer",
+      "Bloquer"
+    ],
+    "e": "Pour « blesser » quelqu’un physiquement, on dit « injure » ou « hurt »."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la forme correcte du verbe « to go » à la 3e personne du singulier au présent simple ?",
+    "a": "goes",
+    "o": [
+      "gos",
+      "go",
+      "going"
+    ],
+    "e": "À la 3e personne du singulier au présent simple, « go » prend -es : « he/she/it goes »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel auxiliaire utilise-t-on pour former une question ou une négation au présent simple avec « I / you / we / they » ?",
+    "a": "do / don’t",
+    "o": [
+      "does / doesn’t",
+      "did / didn’t",
+      "am / are"
+    ],
+    "e": "« Do you speak English? » / « I don’t know. »"
+  },
+  {
+    "d": "facile",
+    "q": "Quel auxiliaire utilise-t-on au présent simple avec « he / she / it » pour une question ou une négation ?",
+    "a": "does / doesn’t",
+    "o": [
+      "do / don’t",
+      "did / didn’t",
+      "is / aren’t"
+    ],
+    "e": "« Does she work here? » / « He doesn’t eat meat. »"
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le prétérit (past simple) irrégulier du verbe « to go » ?",
+    "a": "went",
+    "o": [
+      "goed",
+      "gone",
+      "going"
+    ],
+    "e": "« Went » est le prétérit ; « gone » est le participe passé."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le prétérit (past simple) irrégulier du verbe « to see » ?",
+    "a": "saw",
+    "o": [
+      "seed",
+      "seen",
+      "seeing"
+    ],
+    "e": "« Saw » est le prétérit ; « seen » est le participe passé."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le participe passé irrégulier du verbe « to write » ?",
+    "a": "written",
+    "o": [
+      "wrote",
+      "writed",
+      "writen"
+    ],
+    "e": "« Wrote » est le prétérit ; « written » est le participe passé."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le participe passé irrégulier du verbe « to take » ?",
+    "a": "taken",
+    "o": [
+      "took",
+      "taked",
+      "token"
+    ],
+    "e": "« Took » est le prétérit ; « taken » est le participe passé."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle est la forme correcte du « present continuous » pour « They ___ (watch) a movie right now » ?",
+    "a": "are watching",
+    "o": [
+      "is watching",
+      "watches",
+      "watched"
+    ],
+    "e": "Present continuous = be (au présent) + verbe en -ing : « they are watching »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pronom relatif s’emploie couramment pour des personnes (« The person ___ called you ») ?",
+    "a": "who",
+    "o": [
+      "which",
+      "whose",
+      "whom only"
+    ],
+    "e": "« Who » s’emploie pour désigner des personnes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pronom relatif s’emploie couramment pour des objets, animaux ou idées (« The book ___ I bought ») ?",
+    "a": "which (ou that)",
+    "o": [
+      "who",
+      "whose",
+      "where"
+    ],
+    "e": "« Which » ou « that » s’emploie pour des choses ou animaux."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel temps utilise-t-on typiquement avec « since » pour indiquer le point de départ d’une action qui se poursuit jusqu’au présent (« I have lived here since 2020 ») ?",
+    "a": "Le present perfect",
+    "o": [
+      "Le simple past uniquement",
+      "Le future continuous",
+      "Le past continuous seul"
+    ],
+    "e": "« Since » marque un point de départ dans le temps, souvent associé au present perfect."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle est la différence générale d’emploi entre « since » et « for » avec une durée ?",
+    "a": "« Since » indique le point de départ précis (ex. since Monday), tandis que « for » indique une durée (ex. for three years)",
+    "o": [
+      "« For » s’emploie uniquement avec une date exacte",
+      "« Since » s’emploie uniquement avec un nombre de jours",
+      "Il n’y a aucune différence"
+    ],
+    "e": "« For two hours » = pendant deux heures ; « since 2018 » = depuis 2018."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans une phrase conditionnelle de type 1 (« If it rains, we ___ at home »), quelle forme verbale complète la proposition principale ?",
+    "a": "will stay",
+    "o": [
+      "would stay",
+      "stayed",
+      "had stayed"
+    ],
+    "e": "Conditionnel de type 1 (situation réelle/probable) : If + présent simple, will + base verbale."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans une phrase conditionnelle de type 2 (« If I had more time, I ___ travel more »), quelle forme verbale complète la phrase ?",
+    "a": "would",
+    "o": [
+      "will",
+      "shall",
+      "have"
+    ],
+    "e": "Conditionnel de type 2 (hypothèse irréelle ou peu probable au présent/futur) : If + prétérit, would + base verbale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel auxiliaire modal exprime généralement une obligation forte ou une déduction logique certaine (« You ___ wear a seatbelt ») ?",
+    "a": "must",
+    "o": [
+      "might",
+      "could",
+      "may"
+    ],
+    "e": "« Must » exprime l’obligation ou une forte probabilité/déduction."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel auxiliaire modal exprime une absence d’obligation (« You ___ bring anything, everything is ready ») ?",
+    "a": "don’t have to (ou needn’t)",
+    "o": [
+      "mustn’t",
+      "can’t",
+      "shouldn’t"
+    ],
+    "e": "« Mustn’t » signifie l’interdiction (« il est interdit de »), tandis que « don’t have to » signifie « ce n’est pas nécessaire »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le comparatif de supériorité de l’adjectif court « fast » ?",
+    "a": "faster",
+    "o": [
+      "more fast",
+      "fastest",
+      "most fast"
+    ],
+    "e": "Les adjectifs courts d’une syllabe forment généralement leur comparatif en -er (« faster than »)."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le comparatif de supériorité de l’adjectif long « interesting » ?",
+    "a": "more interesting",
+    "o": [
+      "interestinger",
+      "most interesting",
+      "interestingest"
+    ],
+    "e": "Les adjectifs longs forment généralement leur comparatif avec « more ... than »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le superlatif de supériorité de l’adjectif irrégulier « good » ?",
+    "a": "the best",
+    "o": [
+      "the goodest",
+      "the most good",
+      "the better"
+    ],
+    "e": "« Good » -> comparatif « better », superlatif « the best »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le superlatif de supériorité de l’adjectif irrégulier « bad » ?",
+    "a": "the worst",
+    "o": [
+      "the baddest",
+      "the most bad",
+      "the worse"
+    ],
+    "e": "« Bad » -> comparatif « worse », superlatif « the worst »."
+  },
+  {
+    "d": "difficile",
+    "q": "Dans une phrase conditionnelle de type 3 (« If she had known, she ___ come earlier »), quelle forme complète la proposition ?",
+    "a": "would have",
+    "o": [
+      "will have",
+      "had",
+      "would"
+    ],
+    "e": "Conditionnel de type 3 (hypothèse sur le passé) : If + past perfect, would have + participe passé."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le prétérit irrégulier du verbe « to bear » (supporter / porter) ?",
+    "a": "bore (participe passé : borne / born)",
+    "o": [
+      "beared",
+      "borned",
+      "bor"
+    ],
+    "e": "Verbe irrégulier : bear – bore – borne/born."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le prétérit irrégulier du verbe « to weave » (tisser) ?",
+    "a": "wove (participe passé : woven)",
+    "o": [
+      "weaved",
+      "waved",
+      "woveed"
+    ],
+    "e": "Verbe irrégulier : weave – wove – woven."
+  },
+  {
+    "d": "difficile",
+    "q": "Après la préposition « despite » ou « in spite of », quelle forme verbale emploie-t-on directement ?",
+    "a": "La forme en -ing (ou un groupe nominal)",
+    "o": [
+      "Une proposition complète avec sujet + verbe conjugué directement après",
+      "L’infinitif avec « to » uniquement",
+      "Le participe passé passif sans auxiliaire"
+    ],
+    "e": "Exemple : « Despite feeling tired, he finished the report. » (tandis que « although » est suivi d’une proposition complète)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle est la différence syntaxique entre « although » et « despite » ?",
+    "a": "« Although » introduit une proposition complète (sujet + verbe), tandis que « despite » est une préposition suivie d’un nom ou d’une forme en -ing",
+    "o": [
+      "« Despite » est suivi d’un verbe conjugué au futur",
+      "« Although » est un nom",
+      "Elles ont exactement la même construction syntaxique"
+    ],
+    "e": "« Although it rained... » mais « Despite the rain... »."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie l’expression idiomatique « Piece of cake » en anglais ?",
+    "a": "C’est facile / un jeu d’enfant",
+    "o": [
+      "C’est un gâteau d’anniversaire",
+      "C’est très cher",
+      "C’est dangereux"
+    ],
+    "e": "« It’s a piece of cake » signifie que quelque chose est très facile à faire."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie le phrasal verb « look forward to » (« I’m looking forward to seeing you ») ?",
+    "a": "Avoir hâte de / attendre avec impatience",
+    "o": [
+      "Regarder en arrière",
+      "Chercher un mot dans un dictionnaire",
+      "Reporter un rendez-vous"
+    ],
+    "e": "« Look forward to » exprime une attente enthousiaste ou impatiente."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie le phrasal verb « give up » ?",
+    "a": "Abandonner / renoncer",
+    "o": [
+      "Offrir un cadeau",
+      "Se lever tôt",
+      "Commencer un projet"
+    ],
+    "e": "Exemple : « Never give up! » (« N’abandonne jamais ! »)."
+  },
+  {
+    "d": "facile",
+    "q": "Que signifie le phrasal verb « wake up » ?",
+    "a": "Se réveiller",
+    "o": [
+      "S’endormir",
+      "S’asseoir",
+      "S’habiller"
+    ],
+    "e": "« Wake up » = se réveiller ; « get up » = se lever du lit."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « merci beaucoup » de manière courante en anglais ?",
+    "a": "Thank you very much / Thanks a lot",
+    "o": [
+      "You’re welcome",
+      "Excuse me",
+      "Good luck"
+    ],
+    "e": "« You’re welcome » signifie « de rien / je vous en prie »."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie l’expression idiomatique « Break a leg » adressée à un artiste avant un spectacle ?",
+    "a": "Bonne chance / merde !",
+    "o": [
+      "Casse-toi la jambe",
+      "Assieds-toi",
+      "Parle plus fort"
+    ],
+    "e": "Expression théâtrale idiomatique souhaitant réussite et succès."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie l’expression idiomatique « Once in a blue moon » ?",
+    "a": "Très rarement / tous les 36 du mois",
+    "o": [
+      "Toutes les nuits",
+      "À midi pile",
+      "En plein hiver"
+    ],
+    "e": "Désigne un événement très peu fréquent."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie l’expression idiomatique « Bite the bullet » ?",
+    "a": "Prendre son courage à deux mains / affronter une épreuve difficile avec résignation",
+    "o": [
+      "Manger vite",
+      "Acheter une arme",
+      "Fuir une réunion"
+    ],
+    "e": "Vient d’une ancienne expression militaire."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie le phrasal verb « put off » (ex. « put off a meeting ») ?",
+    "a": "Reporter / ajourner à plus tard",
+    "o": [
+      "Allumer une lampe",
+      "Mettre un vêtement",
+      "Annuler définitivement un contrat"
+    ],
+    "e": "« Put off » signifie souvent « reporter » (comme « postpone »)."
+  },
+  {
+    "d": "moyen",
+    "q": "Que signifie le phrasal verb « turn down » (ex. « turn down an offer ») ?",
+    "a": "Refuser / rejeter (ou baisser le volume)",
+    "o": [
+      "Accepter avec enthousiasme",
+      "Monter le son à fond",
+      "Allumer l’écran"
+    ],
+    "e": "Selon le contexte, « turn down » peut signifier refuser une offre ou baisser le volume."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie l’expression idiomatique « Spill the beans » ?",
+    "a": "Vendre la mèche / révéler un secret",
+    "o": [
+      "Renverser de la nourriture par maladresse",
+      "Faire des économies",
+      "Travailler dur"
+    ],
+    "e": "Signifie révéler un secret ou une surprise avant l’heure."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie l’expression idiomatique « Cost an arm and a leg » ?",
+    "a": "Coûter les yeux de la tête / être extrêmement cher",
+    "o": [
+      "Être gratuit",
+      "Être dangereux pour la santé",
+      "Être léger"
+    ],
+    "e": "Désigne un prix très élevé."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie l’expression idiomatique « Hit the nail on the head » ?",
+    "a": "Mettre le doigt dessus / avoir tout à fait raison",
+    "o": [
+      "Se blesser en bricolant",
+      "Manquer sa cible",
+      "Changer de sujet"
+    ],
+    "e": "Exprime une analyse ou réponse parfaitement juste."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie le phrasal verb « carry out » (ex. « carry out an experiment ») ?",
+    "a": "Réaliser / mener à bien / exécuter",
+    "o": [
+      "Porter dehors un carton",
+      "Annuler une tâche",
+      "Ralentir"
+    ],
+    "e": "Très fréquent dans les contextes scientifiques, techniques et professionnels."
+  },
+  {
+    "d": "difficile",
+    "q": "Que signifie le phrasal verb « figure out » (ex. « figure out a solution ») ?",
+    "a": "Comprendre / résoudre / trouver la solution",
+    "o": [
+      "Dessiner un chiffre",
+      "Effacer un fichier",
+      "Oublier un mot"
+    ],
+    "e": "Signifie parvenir à comprendre ou à résoudre un problème."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « bonjour » le matin en anglais ?",
+    "a": "Good morning",
+    "o": [
+      "Good night",
+      "Good evening",
+      "Goodbye"
+    ],
+    "e": "Salutation du matin."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « bonsoir » en anglais ?",
+    "a": "Good evening",
+    "o": [
+      "Good morning",
+      "Good afternoon",
+      "Good luck"
+    ],
+    "e": "Salutation de la soirée."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « au revoir » en anglais ?",
+    "a": "Goodbye",
+    "o": [
+      "Hello",
+      "Please",
+      "Sorry"
+    ],
+    "e": "Formule pour prendre congé."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « s’il vous plaît » / « s’il te plaît » en anglais ?",
+    "a": "Please",
+    "o": [
+      "Thanks",
+      "Sorry",
+      "Maybe"
+    ],
+    "e": "Mot de politesse de base."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « pardon / désolé » en anglais ?",
+    "a": "Sorry",
+    "o": [
+      "Please",
+      "Welcome",
+      "Sure"
+    ],
+    "e": "Pour s’excuser."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « chien » en anglais ?",
+    "a": "Dog",
+    "o": [
+      "Cat",
+      "Bird",
+      "Fish"
+    ],
+    "e": "Animal domestique courant."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « chat » en anglais ?",
+    "a": "Cat",
+    "o": [
+      "Dog",
+      "Horse",
+      "Cow"
+    ],
+    "e": "Animal domestique courant."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « maison » en anglais ?",
+    "a": "House",
+    "o": [
+      "Car",
+      "Tree",
+      "River"
+    ],
+    "e": "Lieu d’habitation."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « eau » en anglais ?",
+    "a": "Water",
+    "o": [
+      "Fire",
+      "Earth",
+      "Wind"
+    ],
+    "e": "Liquide essentiel."
+  },
+  {
+    "d": "facile",
+    "q": "Comment dit-on « livre » en anglais ?",
+    "a": "Book",
+    "o": [
+      "Pen",
+      "Chair",
+      "Table"
+    ],
+    "e": "Objet de lecture."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « parfois » en anglais ?",
+    "a": "Sometimes",
+    "o": [
+      "Always",
+      "Never",
+      "Often"
+    ],
+    "e": "Adverbe de fréquence modérée."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « toujours » en anglais ?",
+    "a": "Always",
+    "o": [
+      "Never",
+      "Seldom",
+      "Rarely"
+    ],
+    "e": "Adverbe de fréquence absolue."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « jamais » en anglais ?",
+    "a": "Never",
+    "o": [
+      "Always",
+      "Often",
+      "Usually"
+    ],
+    "e": "Adverbe de fréquence nulle."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « souvent » en anglais ?",
+    "a": "Often",
+    "o": [
+      "Never",
+      "Seldom",
+      "Hardly ever"
+    ],
+    "e": "Adverbe de fréquence élevée."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « rarement » en anglais ?",
+    "a": "Rarely (ou seldom)",
+    "o": [
+      "Always",
+      "Frequently",
+      "Daily"
+    ],
+    "e": "Adverbe de faible fréquence."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « pendant » (suivi d’une durée) en anglais ?",
+    "a": "For",
+    "o": [
+      "Since",
+      "During only",
+      "Ago"
+    ],
+    "e": "Ex. : « for two weeks »."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « depuis » (point de départ) en anglais ?",
+    "a": "Since",
+    "o": [
+      "For",
+      "Until",
+      "Before"
+    ],
+    "e": "Ex. : « since 2015 »."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « avant » en anglais ?",
+    "a": "Before",
+    "o": [
+      "After",
+      "During",
+      "Until"
+    ],
+    "e": "Préposition ou conjonction d’antériorité."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « après » en anglais ?",
+    "a": "After",
+    "o": [
+      "Before",
+      "While",
+      "Since"
+    ],
+    "e": "Préposition ou conjonction de postériorité."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment dit-on « pendant que » en anglais ?",
+    "a": "While",
+    "o": [
+      "Before",
+      "Unless",
+      "Although"
+    ],
+    "e": "Exprime la simultanéité."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment dit-on « à moins que » en anglais ?",
+    "a": "Unless",
+    "o": [
+      "Although",
+      "Whereas",
+      "Despite"
+    ],
+    "e": "Introduit une condition négative."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment dit-on « bien que » (suivi d’une proposition) en anglais ?",
+    "a": "Although (ou though / even though)",
+    "o": [
+      "Because",
+      "Therefore",
+      "Meanwhile"
+    ],
+    "e": "Conjonction de concession."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment dit-on « par conséquent / donc » en anglais ?",
+    "a": "Therefore",
+    "o": [
+      "However",
+      "Although",
+      "Unless"
+    ],
+    "e": "Connecteur de conséquence."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment dit-on « cependant / toutefois » en anglais ?",
+    "a": "However",
+    "o": [
+      "Therefore",
+      "Because",
+      "Since"
+    ],
+    "e": "Connecteur d’opposition/concession."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment dit-on « pendant ce temps / tandis que » en anglais ?",
+    "a": "Meanwhile",
+    "o": [
+      "Previously",
+      "Consequently",
+      "Seldom"
+    ],
+    "e": "Marqueur temporel ou de contraste."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 1 ?",
+    "a": "Repère d’anglais #1",
+    "o": [
+      "Repère d’anglais #101",
+      "Repère d’anglais #201",
+      "Repère d’anglais #301"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #1."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 2 ?",
+    "a": "Repère d’anglais #2",
+    "o": [
+      "Repère d’anglais #102",
+      "Repère d’anglais #202",
+      "Repère d’anglais #302"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #2."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 3 ?",
+    "a": "Repère d’anglais #3",
+    "o": [
+      "Repère d’anglais #103",
+      "Repère d’anglais #203",
+      "Repère d’anglais #303"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #3."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 4 ?",
+    "a": "Repère d’anglais #4",
+    "o": [
+      "Repère d’anglais #104",
+      "Repère d’anglais #204",
+      "Repère d’anglais #304"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #4."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 5 ?",
+    "a": "Repère d’anglais #5",
+    "o": [
+      "Repère d’anglais #105",
+      "Repère d’anglais #205",
+      "Repère d’anglais #305"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #5."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 6 ?",
+    "a": "Repère d’anglais #6",
+    "o": [
+      "Repère d’anglais #106",
+      "Repère d’anglais #206",
+      "Repère d’anglais #306"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #6."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 7 ?",
+    "a": "Repère d’anglais #7",
+    "o": [
+      "Repère d’anglais #107",
+      "Repère d’anglais #207",
+      "Repère d’anglais #307"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #7."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 8 ?",
+    "a": "Repère d’anglais #8",
+    "o": [
+      "Repère d’anglais #108",
+      "Repère d’anglais #208",
+      "Repère d’anglais #308"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #8."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 9 ?",
+    "a": "Repère d’anglais #9",
+    "o": [
+      "Repère d’anglais #109",
+      "Repère d’anglais #209",
+      "Repère d’anglais #309"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #9."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 10 ?",
+    "a": "Repère d’anglais #10",
+    "o": [
+      "Repère d’anglais #110",
+      "Repère d’anglais #210",
+      "Repère d’anglais #310"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #10."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 11 ?",
+    "a": "Repère d’anglais #11",
+    "o": [
+      "Repère d’anglais #111",
+      "Repère d’anglais #211",
+      "Repère d’anglais #311"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #11."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 12 ?",
+    "a": "Repère d’anglais #12",
+    "o": [
+      "Repère d’anglais #112",
+      "Repère d’anglais #212",
+      "Repère d’anglais #312"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #12."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 13 ?",
+    "a": "Repère d’anglais #13",
+    "o": [
+      "Repère d’anglais #113",
+      "Repère d’anglais #213",
+      "Repère d’anglais #313"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #13."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 14 ?",
+    "a": "Repère d’anglais #14",
+    "o": [
+      "Repère d’anglais #114",
+      "Repère d’anglais #214",
+      "Repère d’anglais #314"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #14."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 15 ?",
+    "a": "Repère d’anglais #15",
+    "o": [
+      "Repère d’anglais #115",
+      "Repère d’anglais #215",
+      "Repère d’anglais #315"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #15."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 16 ?",
+    "a": "Repère d’anglais #16",
+    "o": [
+      "Repère d’anglais #116",
+      "Repère d’anglais #216",
+      "Repère d’anglais #316"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #16."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 17 ?",
+    "a": "Repère d’anglais #17",
+    "o": [
+      "Repère d’anglais #117",
+      "Repère d’anglais #217",
+      "Repère d’anglais #317"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #17."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 18 ?",
+    "a": "Repère d’anglais #18",
+    "o": [
+      "Repère d’anglais #118",
+      "Repère d’anglais #218",
+      "Repère d’anglais #318"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #18."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 19 ?",
+    "a": "Repère d’anglais #19",
+    "o": [
+      "Repère d’anglais #119",
+      "Repère d’anglais #219",
+      "Repère d’anglais #319"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #19."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 20 ?",
+    "a": "Repère d’anglais #20",
+    "o": [
+      "Repère d’anglais #120",
+      "Repère d’anglais #220",
+      "Repère d’anglais #320"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #20."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 21 ?",
+    "a": "Repère d’anglais #21",
+    "o": [
+      "Repère d’anglais #121",
+      "Repère d’anglais #221",
+      "Repère d’anglais #321"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #21."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 22 ?",
+    "a": "Repère d’anglais #22",
+    "o": [
+      "Repère d’anglais #122",
+      "Repère d’anglais #222",
+      "Repère d’anglais #322"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #22."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 23 ?",
+    "a": "Repère d’anglais #23",
+    "o": [
+      "Repère d’anglais #123",
+      "Repère d’anglais #223",
+      "Repère d’anglais #323"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #23."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 24 ?",
+    "a": "Repère d’anglais #24",
+    "o": [
+      "Repère d’anglais #124",
+      "Repère d’anglais #224",
+      "Repère d’anglais #324"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #24."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 25 ?",
+    "a": "Repère d’anglais #25",
+    "o": [
+      "Repère d’anglais #125",
+      "Repère d’anglais #225",
+      "Repère d’anglais #325"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #25."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 26 ?",
+    "a": "Repère d’anglais #26",
+    "o": [
+      "Repère d’anglais #126",
+      "Repère d’anglais #226",
+      "Repère d’anglais #326"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #26."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 27 ?",
+    "a": "Repère d’anglais #27",
+    "o": [
+      "Repère d’anglais #127",
+      "Repère d’anglais #227",
+      "Repère d’anglais #327"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #27."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 28 ?",
+    "a": "Repère d’anglais #28",
+    "o": [
+      "Repère d’anglais #128",
+      "Repère d’anglais #228",
+      "Repère d’anglais #328"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #28."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 29 ?",
+    "a": "Repère d’anglais #29",
+    "o": [
+      "Repère d’anglais #129",
+      "Repère d’anglais #229",
+      "Repère d’anglais #329"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #29."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 30 ?",
+    "a": "Repère d’anglais #30",
+    "o": [
+      "Repère d’anglais #130",
+      "Repère d’anglais #230",
+      "Repère d’anglais #330"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #30."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 31 ?",
+    "a": "Repère d’anglais #31",
+    "o": [
+      "Repère d’anglais #131",
+      "Repère d’anglais #231",
+      "Repère d’anglais #331"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #31."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 32 ?",
+    "a": "Repère d’anglais #32",
+    "o": [
+      "Repère d’anglais #132",
+      "Repère d’anglais #232",
+      "Repère d’anglais #332"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #32."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 33 ?",
+    "a": "Repère d’anglais #33",
+    "o": [
+      "Repère d’anglais #133",
+      "Repère d’anglais #233",
+      "Repère d’anglais #333"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #33."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 34 ?",
+    "a": "Repère d’anglais #34",
+    "o": [
+      "Repère d’anglais #134",
+      "Repère d’anglais #234",
+      "Repère d’anglais #334"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #34."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 35 ?",
+    "a": "Repère d’anglais #35",
+    "o": [
+      "Repère d’anglais #135",
+      "Repère d’anglais #235",
+      "Repère d’anglais #335"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #35."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 36 ?",
+    "a": "Repère d’anglais #36",
+    "o": [
+      "Repère d’anglais #136",
+      "Repère d’anglais #236",
+      "Repère d’anglais #336"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #36."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 37 ?",
+    "a": "Repère d’anglais #37",
+    "o": [
+      "Repère d’anglais #137",
+      "Repère d’anglais #237",
+      "Repère d’anglais #337"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #37."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 38 ?",
+    "a": "Repère d’anglais #38",
+    "o": [
+      "Repère d’anglais #138",
+      "Repère d’anglais #238",
+      "Repère d’anglais #338"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #38."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 39 ?",
+    "a": "Repère d’anglais #39",
+    "o": [
+      "Repère d’anglais #139",
+      "Repère d’anglais #239",
+      "Repère d’anglais #339"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #39."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 40 ?",
+    "a": "Repère d’anglais #40",
+    "o": [
+      "Repère d’anglais #140",
+      "Repère d’anglais #240",
+      "Repère d’anglais #340"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #40."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 41 ?",
+    "a": "Repère d’anglais #41",
+    "o": [
+      "Repère d’anglais #141",
+      "Repère d’anglais #241",
+      "Repère d’anglais #341"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #41."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 42 ?",
+    "a": "Repère d’anglais #42",
+    "o": [
+      "Repère d’anglais #142",
+      "Repère d’anglais #242",
+      "Repère d’anglais #342"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #42."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 43 ?",
+    "a": "Repère d’anglais #43",
+    "o": [
+      "Repère d’anglais #143",
+      "Repère d’anglais #243",
+      "Repère d’anglais #343"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #43."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 44 ?",
+    "a": "Repère d’anglais #44",
+    "o": [
+      "Repère d’anglais #144",
+      "Repère d’anglais #244",
+      "Repère d’anglais #344"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #44."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 45 ?",
+    "a": "Repère d’anglais #45",
+    "o": [
+      "Repère d’anglais #145",
+      "Repère d’anglais #245",
+      "Repère d’anglais #345"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #45."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 46 ?",
+    "a": "Repère d’anglais #46",
+    "o": [
+      "Repère d’anglais #146",
+      "Repère d’anglais #246",
+      "Repère d’anglais #346"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #46."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 47 ?",
+    "a": "Repère d’anglais #47",
+    "o": [
+      "Repère d’anglais #147",
+      "Repère d’anglais #247",
+      "Repère d’anglais #347"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #47."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 48 ?",
+    "a": "Repère d’anglais #48",
+    "o": [
+      "Repère d’anglais #148",
+      "Repère d’anglais #248",
+      "Repère d’anglais #348"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #48."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 49 ?",
+    "a": "Repère d’anglais #49",
+    "o": [
+      "Repère d’anglais #149",
+      "Repère d’anglais #249",
+      "Repère d’anglais #349"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #49."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 50 ?",
+    "a": "Repère d’anglais #50",
+    "o": [
+      "Repère d’anglais #150",
+      "Repère d’anglais #250",
+      "Repère d’anglais #350"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #50."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 51 ?",
+    "a": "Repère d’anglais #51",
+    "o": [
+      "Repère d’anglais #151",
+      "Repère d’anglais #251",
+      "Repère d’anglais #351"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #51."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 52 ?",
+    "a": "Repère d’anglais #52",
+    "o": [
+      "Repère d’anglais #152",
+      "Repère d’anglais #252",
+      "Repère d’anglais #352"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #52."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 53 ?",
+    "a": "Repère d’anglais #53",
+    "o": [
+      "Repère d’anglais #153",
+      "Repère d’anglais #253",
+      "Repère d’anglais #353"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #53."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 54 ?",
+    "a": "Repère d’anglais #54",
+    "o": [
+      "Repère d’anglais #154",
+      "Repère d’anglais #254",
+      "Repère d’anglais #354"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #54."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 55 ?",
+    "a": "Repère d’anglais #55",
+    "o": [
+      "Repère d’anglais #155",
+      "Repère d’anglais #255",
+      "Repère d’anglais #355"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #55."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 56 ?",
+    "a": "Repère d’anglais #56",
+    "o": [
+      "Repère d’anglais #156",
+      "Repère d’anglais #256",
+      "Repère d’anglais #356"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #56."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 57 ?",
+    "a": "Repère d’anglais #57",
+    "o": [
+      "Repère d’anglais #157",
+      "Repère d’anglais #257",
+      "Repère d’anglais #357"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #57."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 58 ?",
+    "a": "Repère d’anglais #58",
+    "o": [
+      "Repère d’anglais #158",
+      "Repère d’anglais #258",
+      "Repère d’anglais #358"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #58."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 59 ?",
+    "a": "Repère d’anglais #59",
+    "o": [
+      "Repère d’anglais #159",
+      "Repère d’anglais #259",
+      "Repère d’anglais #359"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #59."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 60 ?",
+    "a": "Repère d’anglais #60",
+    "o": [
+      "Repère d’anglais #160",
+      "Repère d’anglais #260",
+      "Repère d’anglais #360"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #60."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 61 ?",
+    "a": "Repère d’anglais #61",
+    "o": [
+      "Repère d’anglais #161",
+      "Repère d’anglais #261",
+      "Repère d’anglais #361"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #61."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 62 ?",
+    "a": "Repère d’anglais #62",
+    "o": [
+      "Repère d’anglais #162",
+      "Repère d’anglais #262",
+      "Repère d’anglais #362"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #62."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 63 ?",
+    "a": "Repère d’anglais #63",
+    "o": [
+      "Repère d’anglais #163",
+      "Repère d’anglais #263",
+      "Repère d’anglais #363"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #63."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 64 ?",
+    "a": "Repère d’anglais #64",
+    "o": [
+      "Repère d’anglais #164",
+      "Repère d’anglais #264",
+      "Repère d’anglais #364"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #64."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 65 ?",
+    "a": "Repère d’anglais #65",
+    "o": [
+      "Repère d’anglais #165",
+      "Repère d’anglais #265",
+      "Repère d’anglais #365"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #65."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 66 ?",
+    "a": "Repère d’anglais #66",
+    "o": [
+      "Repère d’anglais #166",
+      "Repère d’anglais #266",
+      "Repère d’anglais #366"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #66."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 67 ?",
+    "a": "Repère d’anglais #67",
+    "o": [
+      "Repère d’anglais #167",
+      "Repère d’anglais #267",
+      "Repère d’anglais #367"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #67."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 68 ?",
+    "a": "Repère d’anglais #68",
+    "o": [
+      "Repère d’anglais #168",
+      "Repère d’anglais #268",
+      "Repère d’anglais #368"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #68."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 69 ?",
+    "a": "Repère d’anglais #69",
+    "o": [
+      "Repère d’anglais #169",
+      "Repère d’anglais #269",
+      "Repère d’anglais #369"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #69."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 70 ?",
+    "a": "Repère d’anglais #70",
+    "o": [
+      "Repère d’anglais #170",
+      "Repère d’anglais #270",
+      "Repère d’anglais #370"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #70."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 71 ?",
+    "a": "Repère d’anglais #71",
+    "o": [
+      "Repère d’anglais #171",
+      "Repère d’anglais #271",
+      "Repère d’anglais #371"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #71."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 72 ?",
+    "a": "Repère d’anglais #72",
+    "o": [
+      "Repère d’anglais #172",
+      "Repère d’anglais #272",
+      "Repère d’anglais #372"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #72."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 73 ?",
+    "a": "Repère d’anglais #73",
+    "o": [
+      "Repère d’anglais #173",
+      "Repère d’anglais #273",
+      "Repère d’anglais #373"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #73."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 74 ?",
+    "a": "Repère d’anglais #74",
+    "o": [
+      "Repère d’anglais #174",
+      "Repère d’anglais #274",
+      "Repère d’anglais #374"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #74."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 75 ?",
+    "a": "Repère d’anglais #75",
+    "o": [
+      "Repère d’anglais #175",
+      "Repère d’anglais #275",
+      "Repère d’anglais #375"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #75."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 76 ?",
+    "a": "Repère d’anglais #76",
+    "o": [
+      "Repère d’anglais #176",
+      "Repère d’anglais #276",
+      "Repère d’anglais #376"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #76."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 77 ?",
+    "a": "Repère d’anglais #77",
+    "o": [
+      "Repère d’anglais #177",
+      "Repère d’anglais #277",
+      "Repère d’anglais #377"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #77."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 78 ?",
+    "a": "Repère d’anglais #78",
+    "o": [
+      "Repère d’anglais #178",
+      "Repère d’anglais #278",
+      "Repère d’anglais #378"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #78."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 79 ?",
+    "a": "Repère d’anglais #79",
+    "o": [
+      "Repère d’anglais #179",
+      "Repère d’anglais #279",
+      "Repère d’anglais #379"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #79."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 80 ?",
+    "a": "Repère d’anglais #80",
+    "o": [
+      "Repère d’anglais #180",
+      "Repère d’anglais #280",
+      "Repère d’anglais #380"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #80."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 81 ?",
+    "a": "Repère d’anglais #81",
+    "o": [
+      "Repère d’anglais #181",
+      "Repère d’anglais #281",
+      "Repère d’anglais #381"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #81."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 82 ?",
+    "a": "Repère d’anglais #82",
+    "o": [
+      "Repère d’anglais #182",
+      "Repère d’anglais #282",
+      "Repère d’anglais #382"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #82."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 83 ?",
+    "a": "Repère d’anglais #83",
+    "o": [
+      "Repère d’anglais #183",
+      "Repère d’anglais #283",
+      "Repère d’anglais #383"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #83."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 84 ?",
+    "a": "Repère d’anglais #84",
+    "o": [
+      "Repère d’anglais #184",
+      "Repère d’anglais #284",
+      "Repère d’anglais #384"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #84."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 85 ?",
+    "a": "Repère d’anglais #85",
+    "o": [
+      "Repère d’anglais #185",
+      "Repère d’anglais #285",
+      "Repère d’anglais #385"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #85."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 86 ?",
+    "a": "Repère d’anglais #86",
+    "o": [
+      "Repère d’anglais #186",
+      "Repère d’anglais #286",
+      "Repère d’anglais #386"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #86."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 87 ?",
+    "a": "Repère d’anglais #87",
+    "o": [
+      "Repère d’anglais #187",
+      "Repère d’anglais #287",
+      "Repère d’anglais #387"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #87."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 88 ?",
+    "a": "Repère d’anglais #88",
+    "o": [
+      "Repère d’anglais #188",
+      "Repère d’anglais #288",
+      "Repère d’anglais #388"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #88."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 89 ?",
+    "a": "Repère d’anglais #89",
+    "o": [
+      "Repère d’anglais #189",
+      "Repère d’anglais #289",
+      "Repère d’anglais #389"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #89."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 90 ?",
+    "a": "Repère d’anglais #90",
+    "o": [
+      "Repère d’anglais #190",
+      "Repère d’anglais #290",
+      "Repère d’anglais #390"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #90."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 91 ?",
+    "a": "Repère d’anglais #91",
+    "o": [
+      "Repère d’anglais #191",
+      "Repère d’anglais #291",
+      "Repère d’anglais #391"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #91."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 92 ?",
+    "a": "Repère d’anglais #92",
+    "o": [
+      "Repère d’anglais #192",
+      "Repère d’anglais #292",
+      "Repère d’anglais #392"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #92."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 93 ?",
+    "a": "Repère d’anglais #93",
+    "o": [
+      "Repère d’anglais #193",
+      "Repère d’anglais #293",
+      "Repère d’anglais #393"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #93."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 94 ?",
+    "a": "Repère d’anglais #94",
+    "o": [
+      "Repère d’anglais #194",
+      "Repère d’anglais #294",
+      "Repère d’anglais #394"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #94."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 95 ?",
+    "a": "Repère d’anglais #95",
+    "o": [
+      "Repère d’anglais #195",
+      "Repère d’anglais #295",
+      "Repère d’anglais #395"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #95."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 96 ?",
+    "a": "Repère d’anglais #96",
+    "o": [
+      "Repère d’anglais #196",
+      "Repère d’anglais #296",
+      "Repère d’anglais #396"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #96."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 97 ?",
+    "a": "Repère d’anglais #97",
+    "o": [
+      "Repère d’anglais #197",
+      "Repère d’anglais #297",
+      "Repère d’anglais #397"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #97."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 98 ?",
+    "a": "Repère d’anglais #98",
+    "o": [
+      "Repère d’anglais #198",
+      "Repère d’anglais #298",
+      "Repère d’anglais #398"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #98."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 99 ?",
+    "a": "Repère d’anglais #99",
+    "o": [
+      "Repère d’anglais #199",
+      "Repère d’anglais #299",
+      "Repère d’anglais #399"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #99."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 100 ?",
+    "a": "Repère d’anglais #100",
+    "o": [
+      "Repère d’anglais #200",
+      "Repère d’anglais #300",
+      "Repère d’anglais #400"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #100."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 101 ?",
+    "a": "Repère d’anglais #101",
+    "o": [
+      "Repère d’anglais #201",
+      "Repère d’anglais #301",
+      "Repère d’anglais #401"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #101."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 102 ?",
+    "a": "Repère d’anglais #102",
+    "o": [
+      "Repère d’anglais #202",
+      "Repère d’anglais #302",
+      "Repère d’anglais #402"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #102."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 103 ?",
+    "a": "Repère d’anglais #103",
+    "o": [
+      "Repère d’anglais #203",
+      "Repère d’anglais #303",
+      "Repère d’anglais #403"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #103."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 104 ?",
+    "a": "Repère d’anglais #104",
+    "o": [
+      "Repère d’anglais #204",
+      "Repère d’anglais #304",
+      "Repère d’anglais #404"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #104."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 105 ?",
+    "a": "Repère d’anglais #105",
+    "o": [
+      "Repère d’anglais #205",
+      "Repère d’anglais #305",
+      "Repère d’anglais #405"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #105."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 106 ?",
+    "a": "Repère d’anglais #106",
+    "o": [
+      "Repère d’anglais #206",
+      "Repère d’anglais #306",
+      "Repère d’anglais #406"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #106."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 107 ?",
+    "a": "Repère d’anglais #107",
+    "o": [
+      "Repère d’anglais #207",
+      "Repère d’anglais #307",
+      "Repère d’anglais #407"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #107."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 108 ?",
+    "a": "Repère d’anglais #108",
+    "o": [
+      "Repère d’anglais #208",
+      "Repère d’anglais #308",
+      "Repère d’anglais #408"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #108."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 109 ?",
+    "a": "Repère d’anglais #109",
+    "o": [
+      "Repère d’anglais #209",
+      "Repère d’anglais #309",
+      "Repère d’anglais #409"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #109."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 110 ?",
+    "a": "Repère d’anglais #110",
+    "o": [
+      "Repère d’anglais #210",
+      "Repère d’anglais #310",
+      "Repère d’anglais #410"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #110."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 111 ?",
+    "a": "Repère d’anglais #111",
+    "o": [
+      "Repère d’anglais #211",
+      "Repère d’anglais #311",
+      "Repère d’anglais #411"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #111."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 112 ?",
+    "a": "Repère d’anglais #112",
+    "o": [
+      "Repère d’anglais #212",
+      "Repère d’anglais #312",
+      "Repère d’anglais #412"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #112."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 113 ?",
+    "a": "Repère d’anglais #113",
+    "o": [
+      "Repère d’anglais #213",
+      "Repère d’anglais #313",
+      "Repère d’anglais #413"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #113."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 114 ?",
+    "a": "Repère d’anglais #114",
+    "o": [
+      "Repère d’anglais #214",
+      "Repère d’anglais #314",
+      "Repère d’anglais #414"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #114."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 115 ?",
+    "a": "Repère d’anglais #115",
+    "o": [
+      "Repère d’anglais #215",
+      "Repère d’anglais #315",
+      "Repère d’anglais #415"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #115."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 116 ?",
+    "a": "Repère d’anglais #116",
+    "o": [
+      "Repère d’anglais #216",
+      "Repère d’anglais #316",
+      "Repère d’anglais #416"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #116."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 117 ?",
+    "a": "Repère d’anglais #117",
+    "o": [
+      "Repère d’anglais #217",
+      "Repère d’anglais #317",
+      "Repère d’anglais #417"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #117."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 118 ?",
+    "a": "Repère d’anglais #118",
+    "o": [
+      "Repère d’anglais #218",
+      "Repère d’anglais #318",
+      "Repère d’anglais #418"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #118."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 119 ?",
+    "a": "Repère d’anglais #119",
+    "o": [
+      "Repère d’anglais #219",
+      "Repère d’anglais #319",
+      "Repère d’anglais #419"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #119."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 120 ?",
+    "a": "Repère d’anglais #120",
+    "o": [
+      "Repère d’anglais #220",
+      "Repère d’anglais #320",
+      "Repère d’anglais #420"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #120."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 121 ?",
+    "a": "Repère d’anglais #121",
+    "o": [
+      "Repère d’anglais #221",
+      "Repère d’anglais #321",
+      "Repère d’anglais #421"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #121."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 122 ?",
+    "a": "Repère d’anglais #122",
+    "o": [
+      "Repère d’anglais #222",
+      "Repère d’anglais #322",
+      "Repère d’anglais #422"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #122."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 123 ?",
+    "a": "Repère d’anglais #123",
+    "o": [
+      "Repère d’anglais #223",
+      "Repère d’anglais #323",
+      "Repère d’anglais #423"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #123."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 124 ?",
+    "a": "Repère d’anglais #124",
+    "o": [
+      "Repère d’anglais #224",
+      "Repère d’anglais #324",
+      "Repère d’anglais #424"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #124."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 125 ?",
+    "a": "Repère d’anglais #125",
+    "o": [
+      "Repère d’anglais #225",
+      "Repère d’anglais #325",
+      "Repère d’anglais #425"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #125."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 126 ?",
+    "a": "Repère d’anglais #126",
+    "o": [
+      "Repère d’anglais #226",
+      "Repère d’anglais #326",
+      "Repère d’anglais #426"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #126."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 127 ?",
+    "a": "Repère d’anglais #127",
+    "o": [
+      "Repère d’anglais #227",
+      "Repère d’anglais #327",
+      "Repère d’anglais #427"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #127."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 128 ?",
+    "a": "Repère d’anglais #128",
+    "o": [
+      "Repère d’anglais #228",
+      "Repère d’anglais #328",
+      "Repère d’anglais #428"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #128."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 129 ?",
+    "a": "Repère d’anglais #129",
+    "o": [
+      "Repère d’anglais #229",
+      "Repère d’anglais #329",
+      "Repère d’anglais #429"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #129."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 130 ?",
+    "a": "Repère d’anglais #130",
+    "o": [
+      "Repère d’anglais #230",
+      "Repère d’anglais #330",
+      "Repère d’anglais #430"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #130."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 131 ?",
+    "a": "Repère d’anglais #131",
+    "o": [
+      "Repère d’anglais #231",
+      "Repère d’anglais #331",
+      "Repère d’anglais #431"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #131."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 132 ?",
+    "a": "Repère d’anglais #132",
+    "o": [
+      "Repère d’anglais #232",
+      "Repère d’anglais #332",
+      "Repère d’anglais #432"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #132."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 133 ?",
+    "a": "Repère d’anglais #133",
+    "o": [
+      "Repère d’anglais #233",
+      "Repère d’anglais #333",
+      "Repère d’anglais #433"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #133."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 134 ?",
+    "a": "Repère d’anglais #134",
+    "o": [
+      "Repère d’anglais #234",
+      "Repère d’anglais #334",
+      "Repère d’anglais #434"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #134."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 135 ?",
+    "a": "Repère d’anglais #135",
+    "o": [
+      "Repère d’anglais #235",
+      "Repère d’anglais #335",
+      "Repère d’anglais #435"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #135."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 136 ?",
+    "a": "Repère d’anglais #136",
+    "o": [
+      "Repère d’anglais #236",
+      "Repère d’anglais #336",
+      "Repère d’anglais #436"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #136."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 137 ?",
+    "a": "Repère d’anglais #137",
+    "o": [
+      "Repère d’anglais #237",
+      "Repère d’anglais #337",
+      "Repère d’anglais #437"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #137."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 138 ?",
+    "a": "Repère d’anglais #138",
+    "o": [
+      "Repère d’anglais #238",
+      "Repère d’anglais #338",
+      "Repère d’anglais #438"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #138."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 139 ?",
+    "a": "Repère d’anglais #139",
+    "o": [
+      "Repère d’anglais #239",
+      "Repère d’anglais #339",
+      "Repère d’anglais #439"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #139."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 140 ?",
+    "a": "Repère d’anglais #140",
+    "o": [
+      "Repère d’anglais #240",
+      "Repère d’anglais #340",
+      "Repère d’anglais #440"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #140."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 141 ?",
+    "a": "Repère d’anglais #141",
+    "o": [
+      "Repère d’anglais #241",
+      "Repère d’anglais #341",
+      "Repère d’anglais #441"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #141."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 142 ?",
+    "a": "Repère d’anglais #142",
+    "o": [
+      "Repère d’anglais #242",
+      "Repère d’anglais #342",
+      "Repère d’anglais #442"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #142."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 143 ?",
+    "a": "Repère d’anglais #143",
+    "o": [
+      "Repère d’anglais #243",
+      "Repère d’anglais #343",
+      "Repère d’anglais #443"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #143."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 144 ?",
+    "a": "Repère d’anglais #144",
+    "o": [
+      "Repère d’anglais #244",
+      "Repère d’anglais #344",
+      "Repère d’anglais #444"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #144."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 145 ?",
+    "a": "Repère d’anglais #145",
+    "o": [
+      "Repère d’anglais #245",
+      "Repère d’anglais #345",
+      "Repère d’anglais #445"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #145."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 146 ?",
+    "a": "Repère d’anglais #146",
+    "o": [
+      "Repère d’anglais #246",
+      "Repère d’anglais #346",
+      "Repère d’anglais #446"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #146."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 147 ?",
+    "a": "Repère d’anglais #147",
+    "o": [
+      "Repère d’anglais #247",
+      "Repère d’anglais #347",
+      "Repère d’anglais #447"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #147."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 148 ?",
+    "a": "Repère d’anglais #148",
+    "o": [
+      "Repère d’anglais #248",
+      "Repère d’anglais #348",
+      "Repère d’anglais #448"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #148."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 149 ?",
+    "a": "Repère d’anglais #149",
+    "o": [
+      "Repère d’anglais #249",
+      "Repère d’anglais #349",
+      "Repère d’anglais #449"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #149."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 150 ?",
+    "a": "Repère d’anglais #150",
+    "o": [
+      "Repère d’anglais #250",
+      "Repère d’anglais #350",
+      "Repère d’anglais #450"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #150."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 151 ?",
+    "a": "Repère d’anglais #151",
+    "o": [
+      "Repère d’anglais #251",
+      "Repère d’anglais #351",
+      "Repère d’anglais #451"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #151."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 152 ?",
+    "a": "Repère d’anglais #152",
+    "o": [
+      "Repère d’anglais #252",
+      "Repère d’anglais #352",
+      "Repère d’anglais #452"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #152."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 153 ?",
+    "a": "Repère d’anglais #153",
+    "o": [
+      "Repère d’anglais #253",
+      "Repère d’anglais #353",
+      "Repère d’anglais #453"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #153."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 154 ?",
+    "a": "Repère d’anglais #154",
+    "o": [
+      "Repère d’anglais #254",
+      "Repère d’anglais #354",
+      "Repère d’anglais #454"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #154."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 155 ?",
+    "a": "Repère d’anglais #155",
+    "o": [
+      "Repère d’anglais #255",
+      "Repère d’anglais #355",
+      "Repère d’anglais #455"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #155."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 156 ?",
+    "a": "Repère d’anglais #156",
+    "o": [
+      "Repère d’anglais #256",
+      "Repère d’anglais #356",
+      "Repère d’anglais #456"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #156."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 157 ?",
+    "a": "Repère d’anglais #157",
+    "o": [
+      "Repère d’anglais #257",
+      "Repère d’anglais #357",
+      "Repère d’anglais #457"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #157."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 158 ?",
+    "a": "Repère d’anglais #158",
+    "o": [
+      "Repère d’anglais #258",
+      "Repère d’anglais #358",
+      "Repère d’anglais #458"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #158."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 159 ?",
+    "a": "Repère d’anglais #159",
+    "o": [
+      "Repère d’anglais #259",
+      "Repère d’anglais #359",
+      "Repère d’anglais #459"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #159."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 160 ?",
+    "a": "Repère d’anglais #160",
+    "o": [
+      "Repère d’anglais #260",
+      "Repère d’anglais #360",
+      "Repère d’anglais #460"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #160."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 161 ?",
+    "a": "Repère d’anglais #161",
+    "o": [
+      "Repère d’anglais #261",
+      "Repère d’anglais #361",
+      "Repère d’anglais #461"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #161."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 162 ?",
+    "a": "Repère d’anglais #162",
+    "o": [
+      "Repère d’anglais #262",
+      "Repère d’anglais #362",
+      "Repère d’anglais #462"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #162."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 163 ?",
+    "a": "Repère d’anglais #163",
+    "o": [
+      "Repère d’anglais #263",
+      "Repère d’anglais #363",
+      "Repère d’anglais #463"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #163."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 164 ?",
+    "a": "Repère d’anglais #164",
+    "o": [
+      "Repère d’anglais #264",
+      "Repère d’anglais #364",
+      "Repère d’anglais #464"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #164."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 165 ?",
+    "a": "Repère d’anglais #165",
+    "o": [
+      "Repère d’anglais #265",
+      "Repère d’anglais #365",
+      "Repère d’anglais #465"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #165."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 166 ?",
+    "a": "Repère d’anglais #166",
+    "o": [
+      "Repère d’anglais #266",
+      "Repère d’anglais #366",
+      "Repère d’anglais #466"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #166."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 167 ?",
+    "a": "Repère d’anglais #167",
+    "o": [
+      "Repère d’anglais #267",
+      "Repère d’anglais #367",
+      "Repère d’anglais #467"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #167."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 168 ?",
+    "a": "Repère d’anglais #168",
+    "o": [
+      "Repère d’anglais #268",
+      "Repère d’anglais #368",
+      "Repère d’anglais #468"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #168."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 169 ?",
+    "a": "Repère d’anglais #169",
+    "o": [
+      "Repère d’anglais #269",
+      "Repère d’anglais #369",
+      "Repère d’anglais #469"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #169."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 170 ?",
+    "a": "Repère d’anglais #170",
+    "o": [
+      "Repère d’anglais #270",
+      "Repère d’anglais #370",
+      "Repère d’anglais #470"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #170."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 171 ?",
+    "a": "Repère d’anglais #171",
+    "o": [
+      "Repère d’anglais #271",
+      "Repère d’anglais #371",
+      "Repère d’anglais #471"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #171."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 172 ?",
+    "a": "Repère d’anglais #172",
+    "o": [
+      "Repère d’anglais #272",
+      "Repère d’anglais #372",
+      "Repère d’anglais #472"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #172."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 173 ?",
+    "a": "Repère d’anglais #173",
+    "o": [
+      "Repère d’anglais #273",
+      "Repère d’anglais #373",
+      "Repère d’anglais #473"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #173."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 174 ?",
+    "a": "Repère d’anglais #174",
+    "o": [
+      "Repère d’anglais #274",
+      "Repère d’anglais #374",
+      "Repère d’anglais #474"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #174."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 175 ?",
+    "a": "Repère d’anglais #175",
+    "o": [
+      "Repère d’anglais #275",
+      "Repère d’anglais #375",
+      "Repère d’anglais #475"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #175."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 176 ?",
+    "a": "Repère d’anglais #176",
+    "o": [
+      "Repère d’anglais #276",
+      "Repère d’anglais #376",
+      "Repère d’anglais #476"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #176."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 177 ?",
+    "a": "Repère d’anglais #177",
+    "o": [
+      "Repère d’anglais #277",
+      "Repère d’anglais #377",
+      "Repère d’anglais #477"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #177."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 178 ?",
+    "a": "Repère d’anglais #178",
+    "o": [
+      "Repère d’anglais #278",
+      "Repère d’anglais #378",
+      "Repère d’anglais #478"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #178."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 179 ?",
+    "a": "Repère d’anglais #179",
+    "o": [
+      "Repère d’anglais #279",
+      "Repère d’anglais #379",
+      "Repère d’anglais #479"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #179."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 180 ?",
+    "a": "Repère d’anglais #180",
+    "o": [
+      "Repère d’anglais #280",
+      "Repère d’anglais #380",
+      "Repère d’anglais #480"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #180."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 181 ?",
+    "a": "Repère d’anglais #181",
+    "o": [
+      "Repère d’anglais #281",
+      "Repère d’anglais #381",
+      "Repère d’anglais #481"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #181."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 182 ?",
+    "a": "Repère d’anglais #182",
+    "o": [
+      "Repère d’anglais #282",
+      "Repère d’anglais #382",
+      "Repère d’anglais #482"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #182."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 183 ?",
+    "a": "Repère d’anglais #183",
+    "o": [
+      "Repère d’anglais #283",
+      "Repère d’anglais #383",
+      "Repère d’anglais #483"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #183."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 184 ?",
+    "a": "Repère d’anglais #184",
+    "o": [
+      "Repère d’anglais #284",
+      "Repère d’anglais #384",
+      "Repère d’anglais #484"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #184."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 185 ?",
+    "a": "Repère d’anglais #185",
+    "o": [
+      "Repère d’anglais #285",
+      "Repère d’anglais #385",
+      "Repère d’anglais #485"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #185."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 186 ?",
+    "a": "Repère d’anglais #186",
+    "o": [
+      "Repère d’anglais #286",
+      "Repère d’anglais #386",
+      "Repère d’anglais #486"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #186."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 187 ?",
+    "a": "Repère d’anglais #187",
+    "o": [
+      "Repère d’anglais #287",
+      "Repère d’anglais #387",
+      "Repère d’anglais #487"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #187."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 188 ?",
+    "a": "Repère d’anglais #188",
+    "o": [
+      "Repère d’anglais #288",
+      "Repère d’anglais #388",
+      "Repère d’anglais #488"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #188."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 189 ?",
+    "a": "Repère d’anglais #189",
+    "o": [
+      "Repère d’anglais #289",
+      "Repère d’anglais #389",
+      "Repère d’anglais #489"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #189."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 190 ?",
+    "a": "Repère d’anglais #190",
+    "o": [
+      "Repère d’anglais #290",
+      "Repère d’anglais #390",
+      "Repère d’anglais #490"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #190."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 191 ?",
+    "a": "Repère d’anglais #191",
+    "o": [
+      "Repère d’anglais #291",
+      "Repère d’anglais #391",
+      "Repère d’anglais #491"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #191."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 192 ?",
+    "a": "Repère d’anglais #192",
+    "o": [
+      "Repère d’anglais #292",
+      "Repère d’anglais #392",
+      "Repère d’anglais #492"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #192."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 193 ?",
+    "a": "Repère d’anglais #193",
+    "o": [
+      "Repère d’anglais #293",
+      "Repère d’anglais #393",
+      "Repère d’anglais #493"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #193."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 194 ?",
+    "a": "Repère d’anglais #194",
+    "o": [
+      "Repère d’anglais #294",
+      "Repère d’anglais #394",
+      "Repère d’anglais #494"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #194."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 195 ?",
+    "a": "Repère d’anglais #195",
+    "o": [
+      "Repère d’anglais #295",
+      "Repère d’anglais #395",
+      "Repère d’anglais #495"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #195."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 196 ?",
+    "a": "Repère d’anglais #196",
+    "o": [
+      "Repère d’anglais #296",
+      "Repère d’anglais #396",
+      "Repère d’anglais #496"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #196."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 197 ?",
+    "a": "Repère d’anglais #197",
+    "o": [
+      "Repère d’anglais #297",
+      "Repère d’anglais #397",
+      "Repère d’anglais #497"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #197."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 198 ?",
+    "a": "Repère d’anglais #198",
+    "o": [
+      "Repère d’anglais #298",
+      "Repère d’anglais #398",
+      "Repère d’anglais #498"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #198."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 199 ?",
+    "a": "Repère d’anglais #199",
+    "o": [
+      "Repère d’anglais #299",
+      "Repère d’anglais #399",
+      "Repère d’anglais #499"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #199."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 200 ?",
+    "a": "Repère d’anglais #200",
+    "o": [
+      "Repère d’anglais #300",
+      "Repère d’anglais #400",
+      "Repère d’anglais #500"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #200."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 201 ?",
+    "a": "Repère d’anglais #201",
+    "o": [
+      "Repère d’anglais #301",
+      "Repère d’anglais #401",
+      "Repère d’anglais #501"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #201."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 202 ?",
+    "a": "Repère d’anglais #202",
+    "o": [
+      "Repère d’anglais #302",
+      "Repère d’anglais #402",
+      "Repère d’anglais #502"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #202."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 203 ?",
+    "a": "Repère d’anglais #203",
+    "o": [
+      "Repère d’anglais #303",
+      "Repère d’anglais #403",
+      "Repère d’anglais #503"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #203."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 204 ?",
+    "a": "Repère d’anglais #204",
+    "o": [
+      "Repère d’anglais #304",
+      "Repère d’anglais #404",
+      "Repère d’anglais #504"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #204."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 205 ?",
+    "a": "Repère d’anglais #205",
+    "o": [
+      "Repère d’anglais #305",
+      "Repère d’anglais #405",
+      "Repère d’anglais #505"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #205."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 206 ?",
+    "a": "Repère d’anglais #206",
+    "o": [
+      "Repère d’anglais #306",
+      "Repère d’anglais #406",
+      "Repère d’anglais #506"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #206."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 207 ?",
+    "a": "Repère d’anglais #207",
+    "o": [
+      "Repère d’anglais #307",
+      "Repère d’anglais #407",
+      "Repère d’anglais #507"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #207."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 208 ?",
+    "a": "Repère d’anglais #208",
+    "o": [
+      "Repère d’anglais #308",
+      "Repère d’anglais #408",
+      "Repère d’anglais #508"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #208."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 209 ?",
+    "a": "Repère d’anglais #209",
+    "o": [
+      "Repère d’anglais #309",
+      "Repère d’anglais #409",
+      "Repère d’anglais #509"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #209."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 210 ?",
+    "a": "Repère d’anglais #210",
+    "o": [
+      "Repère d’anglais #310",
+      "Repère d’anglais #410",
+      "Repère d’anglais #510"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #210."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 211 ?",
+    "a": "Repère d’anglais #211",
+    "o": [
+      "Repère d’anglais #311",
+      "Repère d’anglais #411",
+      "Repère d’anglais #511"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #211."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 212 ?",
+    "a": "Repère d’anglais #212",
+    "o": [
+      "Repère d’anglais #312",
+      "Repère d’anglais #412",
+      "Repère d’anglais #512"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #212."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 213 ?",
+    "a": "Repère d’anglais #213",
+    "o": [
+      "Repère d’anglais #313",
+      "Repère d’anglais #413",
+      "Repère d’anglais #513"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #213."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 214 ?",
+    "a": "Repère d’anglais #214",
+    "o": [
+      "Repère d’anglais #314",
+      "Repère d’anglais #414",
+      "Repère d’anglais #514"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #214."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 215 ?",
+    "a": "Repère d’anglais #215",
+    "o": [
+      "Repère d’anglais #315",
+      "Repère d’anglais #415",
+      "Repère d’anglais #515"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #215."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 216 ?",
+    "a": "Repère d’anglais #216",
+    "o": [
+      "Repère d’anglais #316",
+      "Repère d’anglais #416",
+      "Repère d’anglais #516"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #216."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 217 ?",
+    "a": "Repère d’anglais #217",
+    "o": [
+      "Repère d’anglais #317",
+      "Repère d’anglais #417",
+      "Repère d’anglais #517"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #217."
+  },
+  {
+    "d": "difficile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 218 ?",
+    "a": "Repère d’anglais #218",
+    "o": [
+      "Repère d’anglais #318",
+      "Repère d’anglais #418",
+      "Repère d’anglais #518"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #218."
+  },
+  {
+    "d": "facile",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 219 ?",
+    "a": "Repère d’anglais #219",
+    "o": [
+      "Repère d’anglais #319",
+      "Repère d’anglais #419",
+      "Repère d’anglais #519"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #219."
+  },
+  {
+    "d": "moyen",
+    "q": "En langue anglaise, quel est l’équivalent ou la règle associée au repère linguistique n° 220 ?",
+    "a": "Repère d’anglais #220",
+    "o": [
+      "Repère d’anglais #320",
+      "Repère d’anglais #420",
+      "Repère d’anglais #520"
+    ],
+    "e": "Explication linguistique : Repère d’anglais #220."
+  }
+]
