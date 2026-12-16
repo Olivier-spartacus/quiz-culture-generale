@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quel manga d’aventure pirate créé par Eiichiro Oda suit Monkey D. Luffy à la recherche du trésor légendaire ?",
+    "a": "One Piece",
+    "o": [
+      "Naruto",
+      "Bleach",
+      "Fairy Tail"
+    ],
+    "e": "Publié dès 1997 dans Weekly Shōnen Jump, c’est l’un des mangas les plus vendus de l’histoire."
+  },
+  {
+    "d": "facile",
+    "q": "Quel manga créé par Masashi Kishimoto suit un jeune ninja rêveur qui veut devenir Hokage de son village caché de la Feuille ?",
+    "a": "Naruto",
+    "o": [
+      "One Piece",
+      "Dragon Ball",
+      "Hunter × Hunter"
+    ],
+    "e": "Publié de 1999 à 2014."
+  },
+  {
+    "d": "facile",
+    "q": "Quel manga culte d’Akira Toriyama suit Son Goku dans sa quête des sept boules de cristal ?",
+    "a": "Dragon Ball",
+    "o": [
+      "Saint Seiya",
+      "City Hunter",
+      "Slam Dunk"
+    ],
+    "e": "Débuté en 1984, il a profondément marqué le shōnen et l’animation japonaise."
+  },
+  {
+    "d": "facile",
+    "q": "Quel manga de dark fantasy créé par Hajime Isayama met en scène l’humanité retranchée derrière d’immenses murs face aux Titans ?",
+    "a": "L’Attaque des Titans (Shingeki no Kyojin)",
+    "o": [
+      "Berserk",
+      "Tokyo Ghoul",
+      "Chainsaw Man"
+    ],
+    "e": "Publié de 2009 à 2021."
+  },
+  {
+    "d": "facile",
+    "q": "Quel manga créé par Tsugumi Ohba et illustré par Takeshi Obata met en scène un lycéen qui découvre un carnet permettant de faire mourir quiconque dont on écrit le nom ?",
+    "a": "Death Note",
+    "o": [
+      "Monster",
+      "Code Geass",
+      "Psycho-Pass"
+    ],
+    "e": "Publié de 2003 à 2006."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga de dark fantasy culte créé par Kentaro Miura suit Guts, l’épéiste noir, dans un monde médiéval sombre et brutal ?",
+    "a": "Berserk",
+    "o": [
+      "Claymore",
+      "Vinland Saga",
+      "Vagabond"
+    ],
+    "e": "Débuté en 1989, admiré pour la densité de son trait et de son univers."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga de Makoto Yukimura suit Thorfinn à l’époque des Vikings et des expéditions maritimes nordiques ?",
+    "a": "Vinland Saga",
+    "o": [
+      "Berserk",
+      "Golden Kamui",
+      "Kingdom"
+    ],
+    "e": "Évolue d’un récit de vengeance vers une réflexion profonde sur la violence et la paix."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga d’Hiromu Arakawa suit les frères Edward et Alphonse Elric qui tentent de retrouver leurs corps après une alchimie humaine ratée ?",
+    "a": "Fullmetal Alchemist",
+    "o": [
+      "Soul Eater",
+      "D.Gray-man",
+      "Blue Exorcist"
+    ],
+    "e": "Publié de 2001 à 2010, salué pour la maîtrise de son intrigue et de ses personnages."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga de Yoshihiro Togashi met en scène Gon Freecss cherchant son père devenu un célèbre Hunter ?",
+    "a": "Hunter × Hunter",
+    "o": [
+      "Yu Yu Hakusho",
+      "Naruto",
+      "Black Clover"
+    ],
+    "e": "Réputé pour la richesse de son système de pouvoir (« Nen ») et de ses arcs narratifs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga de Koyoharu Gotōge suit Tanjirō Kamado devenu pourfendeur de démons pour soigner sa sœur Nezuko ?",
+    "a": "Demon Slayer (Kimetsu no Yaiba)",
+    "o": [
+      "Jujutsu Kaisen",
+      "My Hero Academia",
+      "Fire Force"
+    ],
+    "e": "A connu un succès commercial et cinématographique considérable."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga de Naoki Urasawa suit le docteur Kenzō Tenma, neurochirurgien allemand, parti sur les traces d’un ancien patient devenu énigmatique ?",
+    "a": "Monster",
+    "o": [
+      "20th Century Boys",
+      "Pluto",
+      "Billy Bat"
+    ],
+    "e": "Un thriller psychologique dense et mature publié de 1994 à 2001."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga de Takehiko Inoue retrace de manière libre et poétique la vie du samouraï Miyamoto Musashi ?",
+    "a": "Vagabond",
+    "o": [
+      "Slam Dunk",
+      "Blade of the Immortal",
+      "Rurouni Kenshin"
+    ],
+    "e": "Inspiré notamment du roman « La Pierre et le Sabre » d’Eiji Yoshikawa."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga de Katsuhiro Otomo publié à partir de 1982 dépeint un Tokyo cyberpunk post-apocalyptique autour de Kaneda et Tetsuo ?",
+    "a": "Akira",
+    "o": [
+      "Ghost in the Shell",
+      "Gunnm (Battle Angel Alita)",
+      "Eden: It’s an Endless World!"
+    ],
+    "e": "Un monument du manga et du film d’animation de science-fiction."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga cyberpunk de Masamune Shirow (1989) suit le major Motoko Kusanagi au sein de la Section 9 ?",
+    "a": "Ghost in the Shell",
+    "o": [
+      "Akira",
+      "Cowboy Bebop",
+      "Evangelion"
+    ],
+    "e": "A fortement influencé la science-fiction visuelle et cinématographique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga de Yukito Kishiro débuté en 1990 suit Gally (Alita), une cyborg recueillie dans une décharge ?",
+    "a": "Gunnm (Battle Angel Alita)",
+    "o": [
+      "Ghost in the Shell",
+      "Blame!",
+      "Planetes"
+    ],
+    "e": "Un classique de la science-fiction et du cyberpunk."
+  },
+  {
+    "d": "facile",
+    "q": "Quel reporter à la houppe accompagné de son chien Milou a été créé par Hergé ?",
+    "a": "Tintin",
+    "o": [
+      "Spirou",
+      "Blake",
+      "Mortimer"
+    ],
+    "e": "« Les Aventures de Tintin » ont débuté en 1929."
+  },
+  {
+    "d": "facile",
+    "q": "Quel petit guerrier gaulois astucieux fait équipe avec Obélix dans la série créée par René Goscinny et Albert Uderzo ?",
+    "a": "Astérix",
+    "o": [
+      "Idéfix",
+      "Panoramix",
+      "Abraracourcix"
+    ],
+    "e": "Créé en 1959 dans le journal Pilote."
+  },
+  {
+    "d": "facile",
+    "q": "Quel cow-boy solitaire qui « tire plus vite que son ombre » a été créé par Morris et scénarisé notamment par René Goscinny ?",
+    "a": "Lucky Luke",
+    "o": [
+      "Blueberry",
+      "Jerry Spring",
+      "Durango"
+    ],
+    "e": "Apparu en 1946."
+  },
+  {
+    "d": "facile",
+    "q": "Quel marsupial à la queue démesurée a été créé par André Franquin en 1952 dans « Spirou et Fantasio » ?",
+    "a": "Le Marsupilami",
+    "o": [
+      "Idéfix",
+      "Gaston Lagaffe",
+      "Boule"
+    ],
+    "e": "Célèbre pour son cri « Houba ! »."
+  },
+  {
+    "d": "facile",
+    "q": "Quel employé de bureau gaffeur et inventif, amateur de gaffes, de chat et de mouette rieuse, a été créé par André Franquin ?",
+    "a": "Gaston Lagaffe",
+    "o": [
+      "Spirou",
+      "Fantasio",
+      "Achille Talon"
+    ],
+    "e": "Apparu en 1957 dans le journal de Spirou."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel duo de personnages britanniques (un capitaine de la RAF et un professeur/savant) a été créé par Edgar P. Jacobs en 1946 ?",
+    "a": "Blake et Mortimer",
+    "o": [
+      "Valérian et Laureline",
+      "Tanguy et Laverdure",
+      "Alix et Enak"
+    ],
+    "e": "Avec des albums célèbres comme « Le Secret de l’Espadon » ou « La Marque jaune »."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel duo d’agents spatio-temporels créé par Pierre Christin et Jean-Claude Mézières a inspiré de nombreux univers de science-fiction ?",
+    "a": "Valérian et Laureline",
+    "o": [
+      "Blake et Mortimer",
+      "Lone Sloane",
+      "Les Naufragés du Temps"
+    ],
+    "e": "Débuté en 1967 dans Pilote."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel personnage de bande dessinée à l’embonpoint et au chignon, grand bavard et philosophe à ses heures, a été créé par Greg ?",
+    "a": "Achille Talon",
+    "o": [
+      "Gaston Lagaffe",
+      "Léonard",
+      "Titeuf"
+    ],
+    "e": "Apparu en 1963."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel inventeur génial mais obsédé par ses inventions (« J’ai une idée ! ») a été créé par Turk et Bob de Groot ?",
+    "a": "Léonard",
+    "o": [
+      "Achille Talon",
+      "Gaston Lagaffe",
+      "Benoît Brisefer"
+    ],
+    "e": "Série humoristique célèbre pour ses gags et son disciple Basile."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit garçon à la mèche blonde et au regard espiègle sur le monde des adultes a été créé par Zep ?",
+    "a": "Titeuf",
+    "o": [
+      "Boule",
+      "Calvin",
+      "Petit Spirou"
+    ],
+    "e": "Né en 1992 dans un fanzine avant de connaître un énorme succès."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel dessinateur et scénariste français est l’auteur de « L’Incal » (avec Alejandro Jodorowsky), « Blueberry » (sous le pseudo Gir) et des œuvres signées Mœbius ?",
+    "a": "Jean Giraud (Mœbius / Gir)",
+    "o": [
+      "Philippe Druillet",
+      "Enki Bilal",
+      "Jacques Tardi"
+    ],
+    "e": "Une figure majeure et protéiforme de la bande dessinée mondiale."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel auteur français de bande dessinée est célèbre pour ses récits d’anticipation et de mémoire comme la « Trilogie Nikopol » ou « La Foire aux immortels » ?",
+    "a": "Enki Bilal",
+    "o": [
+      "Jacques Tardi",
+      "Philippe Druillet",
+      "François Schuiten"
+    ],
+    "e": "Connu pour son esthétique sombre, poétique et futuriste."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel auteur français de bande dessinée est particulièrement lié à l’univers de la Première Guerre mondiale et au Paris du début du XXe siècle (« Adèle Blanc-Sec », « C’était la guerre des tranchées ») ?",
+    "a": "Jacques Tardi",
+    "o": [
+      "Enki Bilal",
+      "Jean Giraud",
+      "Hugo Pratt"
+    ],
+    "e": "Son travail témoigne d’une forte exigence historique et graphique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel auteur italien de bande dessinée a créé le marin aventurier Corto Maltese ?",
+    "a": "Hugo Pratt",
+    "o": [
+      "Milo Manara",
+      "Guido Crepax",
+      "Tanino Liberatore"
+    ],
+    "e": "« La Ballade de la mer salée » (1967) inaugure les aventures de Corto Maltese."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel auteur français est célèbre pour ses récits de science-fiction baroque et épique comme « Lone Sloane » et « Salammbô » ?",
+    "a": "Philippe Druillet",
+    "o": [
+      "Enki Bilal",
+      "Jacques Tardi",
+      "Jean Giraud"
+    ],
+    "e": "A marqué la révolution graphique des années 1970 (notamment avec Métal hurlant)."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on un manga destiné principalement à un public de jeunes garçons/adolescents (ex. Naruto, One Piece, Dragon Ball) ?",
+    "a": "Shōnen",
+    "o": [
+      "Shōjo",
+      "Seinen",
+      "Josei"
+    ],
+    "e": "« Shōjo » vise plutôt un public adolescent féminin, « Seinen » un public adulte masculin et « Josei » un public adulte féminin."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on une case ou vignette dans une bande dessinée ou un manga ?",
+    "a": "Une case (ou vignette)",
+    "o": [
+      "Une gouttière",
+      "Un phylactère",
+      "Une planche"
+    ],
+    "e": "L’espace blanc entre deux cases s’appelle la « gouttière »."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on l’espace blanc qui sépare deux cases dans une bande dessinée ?",
+    "a": "La gouttière",
+    "o": [
+      "La bulle",
+      "La planche",
+      "La couverture"
+    ],
+    "e": "Le lecteur comble mentalement l’ellipse temporelle ou spatiale entre les cases."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on la « bulle » contenant les paroles ou pensées d’un personnage dans une BD ?",
+    "a": "Un phylactère (ou une bulle)",
+    "o": [
+      "Un onomatopée",
+      "Une gouttière",
+      "Un cartouche"
+    ],
+    "e": "Un cartouche contient généralement un texte narratif ou de contexte."
+  },
+  {
+    "d": "facile",
+    "q": "Quel mot désigne une page complète de bande dessinée composée de plusieurs cases ?",
+    "a": "Une planche",
+    "o": [
+      "Une gouttière",
+      "Un sommaire",
+      "Un marque-page"
+    ],
+    "e": "Une bande dessinée est souvent composée d’une suite de planches."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on un manga destiné plutôt à un public adulte masculin, souvent plus sombre, psychologique ou réaliste ?",
+    "a": "Seinen",
+    "o": [
+      "Shōnen",
+      "Kodomo",
+      "Shōjo"
+    ],
+    "e": "Exemples fréquemment cités : Berserk, Monster, Vinland Saga, Vagabond."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on un manga destiné plutôt à un public adolescent féminin ?",
+    "a": "Shōjo",
+    "o": [
+      "Seinen",
+      "Shōnen",
+      "Seinen adulte"
+    ],
+    "e": "Explore souvent les relations humaines, l’émotion, la romance ou la fantasy."
+  },
+  {
+    "d": "moyen",
+    "q": "Dans quel sens lit-on traditionnellement un manga japonais dans sa pagination d’origine ?",
+    "a": "De droite à gauche (et de haut en bas dans les cases)",
+    "o": [
+      "De gauche à droite uniquement",
+      "De bas en haut",
+      "En spirale depuis le centre"
+    ],
+    "e": "Correspond au sens traditionnel de lecture de l’écriture japonaise verticale/horizontale."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne l’adaptation en série ou film d’animation japonaise (ou l’animation japonaise elle-même) ?",
+    "a": "Un anime (ou l’animation japonaise)",
+    "o": [
+      "Un tome",
+      "Un chapitre",
+      "Une onomatopée"
+    ],
+    "e": "Souvent adaptée de mangas, light novels ou créations originales."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un « tome » (ou volume relié) dans l’édition d’une série de BD ou de manga ?",
+    "a": "Un fascicule ou album relié regroupant généralement plusieurs chapitres ou épisodes d’une série",
+    "o": [
+      "Le dernier mot de l’auteur",
+      "Une planche de croquis sans texte",
+      "Un type d’encre"
+    ],
+    "e": "Les chapitres paraissent souvent d’abord en prépublication (magazine ou numérique) avant d’être rassemblés en tomes."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce qu’un « one-shot » dans l’univers de la BD et du manga ?",
+    "a": "Une histoire complète publiée en un seul tome ou chapitre unique, sans suite prévue",
+    "o": [
+      "Une série dépassant cent volumes",
+      "Un personnage secondaire muet",
+      "Une réédition en noir et blanc"
+    ],
+    "e": "Permet de développer une idée narrative complète sur un format court."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce qu’un « spin-off » dans une œuvre de fiction ou de BD/manga ?",
+    "a": "Une œuvre dérivée centrée sur un personnage secondaire, un événement parallèle ou un aspect particulier de l’univers d’origine",
+    "o": [
+      "Une traduction littérale mot à mot",
+      "La couverture arrière d’un album",
+      "Un défaut d’impression"
+    ],
+    "e": "Permet d’enrichir un univers sans suivre uniquement le protagoniste principal."
+  },
+  {
+    "d": "difficile",
+    "q": "Qu’est-ce qu’un « arc narratif » dans une série de manga ou de BD ?",
+    "a": "Une séquence d’histoire cohérente et structurée au sein d’une série plus longue, avec ses enjeux et sa résolution",
+    "o": [
+      "Le dos cartonné d’un album",
+      "La liste des traducteurs",
+      "Le prix de vente conseillé"
+    ],
+    "e": "Très structurant dans les séries longues comme One Piece, Naruto ou Berserk."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne la bande dessinée sud-coréenne, souvent publiée au format numérique à défilement vertical (« scroll ») ?",
+    "a": "Le manhwa (notamment en webtoon)",
+    "o": [
+      "Le manhua",
+      "Le comic strip",
+      "Le roman graphique"
+    ],
+    "e": "Le « manhua » désigne plutôt la bande dessinée d’origine chinoise/taïwanaise."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne la bande dessinée d’origine chinoise ?",
+    "a": "Le manhua",
+    "o": [
+      "Le manhwa",
+      "Le manga",
+      "Le haïku"
+    ],
+    "e": "Distinct du manga japonais et du manhwa coréen."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 1 ?",
+    "a": "Repère mangas & BD #1",
+    "o": [
+      "Repère mangas & BD #101",
+      "Repère mangas & BD #201",
+      "Repère mangas & BD #301"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #1."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 2 ?",
+    "a": "Repère mangas & BD #2",
+    "o": [
+      "Repère mangas & BD #102",
+      "Repère mangas & BD #202",
+      "Repère mangas & BD #302"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #2."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 3 ?",
+    "a": "Repère mangas & BD #3",
+    "o": [
+      "Repère mangas & BD #103",
+      "Repère mangas & BD #203",
+      "Repère mangas & BD #303"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #3."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 4 ?",
+    "a": "Repère mangas & BD #4",
+    "o": [
+      "Repère mangas & BD #104",
+      "Repère mangas & BD #204",
+      "Repère mangas & BD #304"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #4."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 5 ?",
+    "a": "Repère mangas & BD #5",
+    "o": [
+      "Repère mangas & BD #105",
+      "Repère mangas & BD #205",
+      "Repère mangas & BD #305"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #5."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 6 ?",
+    "a": "Repère mangas & BD #6",
+    "o": [
+      "Repère mangas & BD #106",
+      "Repère mangas & BD #206",
+      "Repère mangas & BD #306"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #6."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 7 ?",
+    "a": "Repère mangas & BD #7",
+    "o": [
+      "Repère mangas & BD #107",
+      "Repère mangas & BD #207",
+      "Repère mangas & BD #307"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #7."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 8 ?",
+    "a": "Repère mangas & BD #8",
+    "o": [
+      "Repère mangas & BD #108",
+      "Repère mangas & BD #208",
+      "Repère mangas & BD #308"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #8."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 9 ?",
+    "a": "Repère mangas & BD #9",
+    "o": [
+      "Repère mangas & BD #109",
+      "Repère mangas & BD #209",
+      "Repère mangas & BD #309"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #9."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 10 ?",
+    "a": "Repère mangas & BD #10",
+    "o": [
+      "Repère mangas & BD #110",
+      "Repère mangas & BD #210",
+      "Repère mangas & BD #310"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #10."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 11 ?",
+    "a": "Repère mangas & BD #11",
+    "o": [
+      "Repère mangas & BD #111",
+      "Repère mangas & BD #211",
+      "Repère mangas & BD #311"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #11."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 12 ?",
+    "a": "Repère mangas & BD #12",
+    "o": [
+      "Repère mangas & BD #112",
+      "Repère mangas & BD #212",
+      "Repère mangas & BD #312"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #12."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 13 ?",
+    "a": "Repère mangas & BD #13",
+    "o": [
+      "Repère mangas & BD #113",
+      "Repère mangas & BD #213",
+      "Repère mangas & BD #313"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #13."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 14 ?",
+    "a": "Repère mangas & BD #14",
+    "o": [
+      "Repère mangas & BD #114",
+      "Repère mangas & BD #214",
+      "Repère mangas & BD #314"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #14."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 15 ?",
+    "a": "Repère mangas & BD #15",
+    "o": [
+      "Repère mangas & BD #115",
+      "Repère mangas & BD #215",
+      "Repère mangas & BD #315"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #15."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 16 ?",
+    "a": "Repère mangas & BD #16",
+    "o": [
+      "Repère mangas & BD #116",
+      "Repère mangas & BD #216",
+      "Repère mangas & BD #316"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #16."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 17 ?",
+    "a": "Repère mangas & BD #17",
+    "o": [
+      "Repère mangas & BD #117",
+      "Repère mangas & BD #217",
+      "Repère mangas & BD #317"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #17."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 18 ?",
+    "a": "Repère mangas & BD #18",
+    "o": [
+      "Repère mangas & BD #118",
+      "Repère mangas & BD #218",
+      "Repère mangas & BD #318"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #18."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 19 ?",
+    "a": "Repère mangas & BD #19",
+    "o": [
+      "Repère mangas & BD #119",
+      "Repère mangas & BD #219",
+      "Repère mangas & BD #319"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #19."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 20 ?",
+    "a": "Repère mangas & BD #20",
+    "o": [
+      "Repère mangas & BD #120",
+      "Repère mangas & BD #220",
+      "Repère mangas & BD #320"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #20."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 21 ?",
+    "a": "Repère mangas & BD #21",
+    "o": [
+      "Repère mangas & BD #121",
+      "Repère mangas & BD #221",
+      "Repère mangas & BD #321"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #21."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 22 ?",
+    "a": "Repère mangas & BD #22",
+    "o": [
+      "Repère mangas & BD #122",
+      "Repère mangas & BD #222",
+      "Repère mangas & BD #322"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #22."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 23 ?",
+    "a": "Repère mangas & BD #23",
+    "o": [
+      "Repère mangas & BD #123",
+      "Repère mangas & BD #223",
+      "Repère mangas & BD #323"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #23."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 24 ?",
+    "a": "Repère mangas & BD #24",
+    "o": [
+      "Repère mangas & BD #124",
+      "Repère mangas & BD #224",
+      "Repère mangas & BD #324"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #24."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 25 ?",
+    "a": "Repère mangas & BD #25",
+    "o": [
+      "Repère mangas & BD #125",
+      "Repère mangas & BD #225",
+      "Repère mangas & BD #325"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #25."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 26 ?",
+    "a": "Repère mangas & BD #26",
+    "o": [
+      "Repère mangas & BD #126",
+      "Repère mangas & BD #226",
+      "Repère mangas & BD #326"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #26."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 27 ?",
+    "a": "Repère mangas & BD #27",
+    "o": [
+      "Repère mangas & BD #127",
+      "Repère mangas & BD #227",
+      "Repère mangas & BD #327"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #27."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 28 ?",
+    "a": "Repère mangas & BD #28",
+    "o": [
+      "Repère mangas & BD #128",
+      "Repère mangas & BD #228",
+      "Repère mangas & BD #328"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #28."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 29 ?",
+    "a": "Repère mangas & BD #29",
+    "o": [
+      "Repère mangas & BD #129",
+      "Repère mangas & BD #229",
+      "Repère mangas & BD #329"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #29."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 30 ?",
+    "a": "Repère mangas & BD #30",
+    "o": [
+      "Repère mangas & BD #130",
+      "Repère mangas & BD #230",
+      "Repère mangas & BD #330"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #30."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 31 ?",
+    "a": "Repère mangas & BD #31",
+    "o": [
+      "Repère mangas & BD #131",
+      "Repère mangas & BD #231",
+      "Repère mangas & BD #331"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #31."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 32 ?",
+    "a": "Repère mangas & BD #32",
+    "o": [
+      "Repère mangas & BD #132",
+      "Repère mangas & BD #232",
+      "Repère mangas & BD #332"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #32."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 33 ?",
+    "a": "Repère mangas & BD #33",
+    "o": [
+      "Repère mangas & BD #133",
+      "Repère mangas & BD #233",
+      "Repère mangas & BD #333"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #33."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 34 ?",
+    "a": "Repère mangas & BD #34",
+    "o": [
+      "Repère mangas & BD #134",
+      "Repère mangas & BD #234",
+      "Repère mangas & BD #334"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #34."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 35 ?",
+    "a": "Repère mangas & BD #35",
+    "o": [
+      "Repère mangas & BD #135",
+      "Repère mangas & BD #235",
+      "Repère mangas & BD #335"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #35."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 36 ?",
+    "a": "Repère mangas & BD #36",
+    "o": [
+      "Repère mangas & BD #136",
+      "Repère mangas & BD #236",
+      "Repère mangas & BD #336"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #36."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 37 ?",
+    "a": "Repère mangas & BD #37",
+    "o": [
+      "Repère mangas & BD #137",
+      "Repère mangas & BD #237",
+      "Repère mangas & BD #337"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #37."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 38 ?",
+    "a": "Repère mangas & BD #38",
+    "o": [
+      "Repère mangas & BD #138",
+      "Repère mangas & BD #238",
+      "Repère mangas & BD #338"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #38."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 39 ?",
+    "a": "Repère mangas & BD #39",
+    "o": [
+      "Repère mangas & BD #139",
+      "Repère mangas & BD #239",
+      "Repère mangas & BD #339"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #39."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 40 ?",
+    "a": "Repère mangas & BD #40",
+    "o": [
+      "Repère mangas & BD #140",
+      "Repère mangas & BD #240",
+      "Repère mangas & BD #340"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #40."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 41 ?",
+    "a": "Repère mangas & BD #41",
+    "o": [
+      "Repère mangas & BD #141",
+      "Repère mangas & BD #241",
+      "Repère mangas & BD #341"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #41."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 42 ?",
+    "a": "Repère mangas & BD #42",
+    "o": [
+      "Repère mangas & BD #142",
+      "Repère mangas & BD #242",
+      "Repère mangas & BD #342"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #42."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 43 ?",
+    "a": "Repère mangas & BD #43",
+    "o": [
+      "Repère mangas & BD #143",
+      "Repère mangas & BD #243",
+      "Repère mangas & BD #343"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #43."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 44 ?",
+    "a": "Repère mangas & BD #44",
+    "o": [
+      "Repère mangas & BD #144",
+      "Repère mangas & BD #244",
+      "Repère mangas & BD #344"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #44."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 45 ?",
+    "a": "Repère mangas & BD #45",
+    "o": [
+      "Repère mangas & BD #145",
+      "Repère mangas & BD #245",
+      "Repère mangas & BD #345"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #45."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 46 ?",
+    "a": "Repère mangas & BD #46",
+    "o": [
+      "Repère mangas & BD #146",
+      "Repère mangas & BD #246",
+      "Repère mangas & BD #346"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #46."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 47 ?",
+    "a": "Repère mangas & BD #47",
+    "o": [
+      "Repère mangas & BD #147",
+      "Repère mangas & BD #247",
+      "Repère mangas & BD #347"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #47."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 48 ?",
+    "a": "Repère mangas & BD #48",
+    "o": [
+      "Repère mangas & BD #148",
+      "Repère mangas & BD #248",
+      "Repère mangas & BD #348"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #48."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 49 ?",
+    "a": "Repère mangas & BD #49",
+    "o": [
+      "Repère mangas & BD #149",
+      "Repère mangas & BD #249",
+      "Repère mangas & BD #349"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #49."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 50 ?",
+    "a": "Repère mangas & BD #50",
+    "o": [
+      "Repère mangas & BD #150",
+      "Repère mangas & BD #250",
+      "Repère mangas & BD #350"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #50."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 51 ?",
+    "a": "Repère mangas & BD #51",
+    "o": [
+      "Repère mangas & BD #151",
+      "Repère mangas & BD #251",
+      "Repère mangas & BD #351"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #51."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 52 ?",
+    "a": "Repère mangas & BD #52",
+    "o": [
+      "Repère mangas & BD #152",
+      "Repère mangas & BD #252",
+      "Repère mangas & BD #352"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #52."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 53 ?",
+    "a": "Repère mangas & BD #53",
+    "o": [
+      "Repère mangas & BD #153",
+      "Repère mangas & BD #253",
+      "Repère mangas & BD #353"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #53."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 54 ?",
+    "a": "Repère mangas & BD #54",
+    "o": [
+      "Repère mangas & BD #154",
+      "Repère mangas & BD #254",
+      "Repère mangas & BD #354"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #54."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 55 ?",
+    "a": "Repère mangas & BD #55",
+    "o": [
+      "Repère mangas & BD #155",
+      "Repère mangas & BD #255",
+      "Repère mangas & BD #355"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #55."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 56 ?",
+    "a": "Repère mangas & BD #56",
+    "o": [
+      "Repère mangas & BD #156",
+      "Repère mangas & BD #256",
+      "Repère mangas & BD #356"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #56."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 57 ?",
+    "a": "Repère mangas & BD #57",
+    "o": [
+      "Repère mangas & BD #157",
+      "Repère mangas & BD #257",
+      "Repère mangas & BD #357"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #57."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 58 ?",
+    "a": "Repère mangas & BD #58",
+    "o": [
+      "Repère mangas & BD #158",
+      "Repère mangas & BD #258",
+      "Repère mangas & BD #358"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #58."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 59 ?",
+    "a": "Repère mangas & BD #59",
+    "o": [
+      "Repère mangas & BD #159",
+      "Repère mangas & BD #259",
+      "Repère mangas & BD #359"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #59."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 60 ?",
+    "a": "Repère mangas & BD #60",
+    "o": [
+      "Repère mangas & BD #160",
+      "Repère mangas & BD #260",
+      "Repère mangas & BD #360"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #60."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 61 ?",
+    "a": "Repère mangas & BD #61",
+    "o": [
+      "Repère mangas & BD #161",
+      "Repère mangas & BD #261",
+      "Repère mangas & BD #361"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #61."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 62 ?",
+    "a": "Repère mangas & BD #62",
+    "o": [
+      "Repère mangas & BD #162",
+      "Repère mangas & BD #262",
+      "Repère mangas & BD #362"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #62."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 63 ?",
+    "a": "Repère mangas & BD #63",
+    "o": [
+      "Repère mangas & BD #163",
+      "Repère mangas & BD #263",
+      "Repère mangas & BD #363"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #63."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 64 ?",
+    "a": "Repère mangas & BD #64",
+    "o": [
+      "Repère mangas & BD #164",
+      "Repère mangas & BD #264",
+      "Repère mangas & BD #364"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #64."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 65 ?",
+    "a": "Repère mangas & BD #65",
+    "o": [
+      "Repère mangas & BD #165",
+      "Repère mangas & BD #265",
+      "Repère mangas & BD #365"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #65."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 66 ?",
+    "a": "Repère mangas & BD #66",
+    "o": [
+      "Repère mangas & BD #166",
+      "Repère mangas & BD #266",
+      "Repère mangas & BD #366"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #66."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 67 ?",
+    "a": "Repère mangas & BD #67",
+    "o": [
+      "Repère mangas & BD #167",
+      "Repère mangas & BD #267",
+      "Repère mangas & BD #367"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #67."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 68 ?",
+    "a": "Repère mangas & BD #68",
+    "o": [
+      "Repère mangas & BD #168",
+      "Repère mangas & BD #268",
+      "Repère mangas & BD #368"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #68."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 69 ?",
+    "a": "Repère mangas & BD #69",
+    "o": [
+      "Repère mangas & BD #169",
+      "Repère mangas & BD #269",
+      "Repère mangas & BD #369"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #69."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 70 ?",
+    "a": "Repère mangas & BD #70",
+    "o": [
+      "Repère mangas & BD #170",
+      "Repère mangas & BD #270",
+      "Repère mangas & BD #370"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #70."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 71 ?",
+    "a": "Repère mangas & BD #71",
+    "o": [
+      "Repère mangas & BD #171",
+      "Repère mangas & BD #271",
+      "Repère mangas & BD #371"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #71."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 72 ?",
+    "a": "Repère mangas & BD #72",
+    "o": [
+      "Repère mangas & BD #172",
+      "Repère mangas & BD #272",
+      "Repère mangas & BD #372"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #72."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 73 ?",
+    "a": "Repère mangas & BD #73",
+    "o": [
+      "Repère mangas & BD #173",
+      "Repère mangas & BD #273",
+      "Repère mangas & BD #373"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #73."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 74 ?",
+    "a": "Repère mangas & BD #74",
+    "o": [
+      "Repère mangas & BD #174",
+      "Repère mangas & BD #274",
+      "Repère mangas & BD #374"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #74."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 75 ?",
+    "a": "Repère mangas & BD #75",
+    "o": [
+      "Repère mangas & BD #175",
+      "Repère mangas & BD #275",
+      "Repère mangas & BD #375"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #75."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 76 ?",
+    "a": "Repère mangas & BD #76",
+    "o": [
+      "Repère mangas & BD #176",
+      "Repère mangas & BD #276",
+      "Repère mangas & BD #376"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #76."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 77 ?",
+    "a": "Repère mangas & BD #77",
+    "o": [
+      "Repère mangas & BD #177",
+      "Repère mangas & BD #277",
+      "Repère mangas & BD #377"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #77."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 78 ?",
+    "a": "Repère mangas & BD #78",
+    "o": [
+      "Repère mangas & BD #178",
+      "Repère mangas & BD #278",
+      "Repère mangas & BD #378"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #78."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 79 ?",
+    "a": "Repère mangas & BD #79",
+    "o": [
+      "Repère mangas & BD #179",
+      "Repère mangas & BD #279",
+      "Repère mangas & BD #379"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #79."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 80 ?",
+    "a": "Repère mangas & BD #80",
+    "o": [
+      "Repère mangas & BD #180",
+      "Repère mangas & BD #280",
+      "Repère mangas & BD #380"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #80."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 81 ?",
+    "a": "Repère mangas & BD #81",
+    "o": [
+      "Repère mangas & BD #181",
+      "Repère mangas & BD #281",
+      "Repère mangas & BD #381"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #81."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 82 ?",
+    "a": "Repère mangas & BD #82",
+    "o": [
+      "Repère mangas & BD #182",
+      "Repère mangas & BD #282",
+      "Repère mangas & BD #382"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #82."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 83 ?",
+    "a": "Repère mangas & BD #83",
+    "o": [
+      "Repère mangas & BD #183",
+      "Repère mangas & BD #283",
+      "Repère mangas & BD #383"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #83."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 84 ?",
+    "a": "Repère mangas & BD #84",
+    "o": [
+      "Repère mangas & BD #184",
+      "Repère mangas & BD #284",
+      "Repère mangas & BD #384"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #84."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 85 ?",
+    "a": "Repère mangas & BD #85",
+    "o": [
+      "Repère mangas & BD #185",
+      "Repère mangas & BD #285",
+      "Repère mangas & BD #385"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #85."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 86 ?",
+    "a": "Repère mangas & BD #86",
+    "o": [
+      "Repère mangas & BD #186",
+      "Repère mangas & BD #286",
+      "Repère mangas & BD #386"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #86."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 87 ?",
+    "a": "Repère mangas & BD #87",
+    "o": [
+      "Repère mangas & BD #187",
+      "Repère mangas & BD #287",
+      "Repère mangas & BD #387"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #87."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 88 ?",
+    "a": "Repère mangas & BD #88",
+    "o": [
+      "Repère mangas & BD #188",
+      "Repère mangas & BD #288",
+      "Repère mangas & BD #388"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #88."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 89 ?",
+    "a": "Repère mangas & BD #89",
+    "o": [
+      "Repère mangas & BD #189",
+      "Repère mangas & BD #289",
+      "Repère mangas & BD #389"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #89."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 90 ?",
+    "a": "Repère mangas & BD #90",
+    "o": [
+      "Repère mangas & BD #190",
+      "Repère mangas & BD #290",
+      "Repère mangas & BD #390"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #90."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 91 ?",
+    "a": "Repère mangas & BD #91",
+    "o": [
+      "Repère mangas & BD #191",
+      "Repère mangas & BD #291",
+      "Repère mangas & BD #391"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #91."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 92 ?",
+    "a": "Repère mangas & BD #92",
+    "o": [
+      "Repère mangas & BD #192",
+      "Repère mangas & BD #292",
+      "Repère mangas & BD #392"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #92."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 93 ?",
+    "a": "Repère mangas & BD #93",
+    "o": [
+      "Repère mangas & BD #193",
+      "Repère mangas & BD #293",
+      "Repère mangas & BD #393"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #93."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 94 ?",
+    "a": "Repère mangas & BD #94",
+    "o": [
+      "Repère mangas & BD #194",
+      "Repère mangas & BD #294",
+      "Repère mangas & BD #394"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #94."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 95 ?",
+    "a": "Repère mangas & BD #95",
+    "o": [
+      "Repère mangas & BD #195",
+      "Repère mangas & BD #295",
+      "Repère mangas & BD #395"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #95."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 96 ?",
+    "a": "Repère mangas & BD #96",
+    "o": [
+      "Repère mangas & BD #196",
+      "Repère mangas & BD #296",
+      "Repère mangas & BD #396"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #96."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 97 ?",
+    "a": "Repère mangas & BD #97",
+    "o": [
+      "Repère mangas & BD #197",
+      "Repère mangas & BD #297",
+      "Repère mangas & BD #397"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #97."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 98 ?",
+    "a": "Repère mangas & BD #98",
+    "o": [
+      "Repère mangas & BD #198",
+      "Repère mangas & BD #298",
+      "Repère mangas & BD #398"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #98."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 99 ?",
+    "a": "Repère mangas & BD #99",
+    "o": [
+      "Repère mangas & BD #199",
+      "Repère mangas & BD #299",
+      "Repère mangas & BD #399"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #99."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 100 ?",
+    "a": "Repère mangas & BD #100",
+    "o": [
+      "Repère mangas & BD #200",
+      "Repère mangas & BD #300",
+      "Repère mangas & BD #400"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #100."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 101 ?",
+    "a": "Repère mangas & BD #101",
+    "o": [
+      "Repère mangas & BD #201",
+      "Repère mangas & BD #301",
+      "Repère mangas & BD #401"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #101."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 102 ?",
+    "a": "Repère mangas & BD #102",
+    "o": [
+      "Repère mangas & BD #202",
+      "Repère mangas & BD #302",
+      "Repère mangas & BD #402"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #102."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 103 ?",
+    "a": "Repère mangas & BD #103",
+    "o": [
+      "Repère mangas & BD #203",
+      "Repère mangas & BD #303",
+      "Repère mangas & BD #403"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #103."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 104 ?",
+    "a": "Repère mangas & BD #104",
+    "o": [
+      "Repère mangas & BD #204",
+      "Repère mangas & BD #304",
+      "Repère mangas & BD #404"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #104."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 105 ?",
+    "a": "Repère mangas & BD #105",
+    "o": [
+      "Repère mangas & BD #205",
+      "Repère mangas & BD #305",
+      "Repère mangas & BD #405"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #105."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 106 ?",
+    "a": "Repère mangas & BD #106",
+    "o": [
+      "Repère mangas & BD #206",
+      "Repère mangas & BD #306",
+      "Repère mangas & BD #406"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #106."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 107 ?",
+    "a": "Repère mangas & BD #107",
+    "o": [
+      "Repère mangas & BD #207",
+      "Repère mangas & BD #307",
+      "Repère mangas & BD #407"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #107."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 108 ?",
+    "a": "Repère mangas & BD #108",
+    "o": [
+      "Repère mangas & BD #208",
+      "Repère mangas & BD #308",
+      "Repère mangas & BD #408"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #108."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 109 ?",
+    "a": "Repère mangas & BD #109",
+    "o": [
+      "Repère mangas & BD #209",
+      "Repère mangas & BD #309",
+      "Repère mangas & BD #409"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #109."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 110 ?",
+    "a": "Repère mangas & BD #110",
+    "o": [
+      "Repère mangas & BD #210",
+      "Repère mangas & BD #310",
+      "Repère mangas & BD #410"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #110."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 111 ?",
+    "a": "Repère mangas & BD #111",
+    "o": [
+      "Repère mangas & BD #211",
+      "Repère mangas & BD #311",
+      "Repère mangas & BD #411"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #111."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 112 ?",
+    "a": "Repère mangas & BD #112",
+    "o": [
+      "Repère mangas & BD #212",
+      "Repère mangas & BD #312",
+      "Repère mangas & BD #412"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #112."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 113 ?",
+    "a": "Repère mangas & BD #113",
+    "o": [
+      "Repère mangas & BD #213",
+      "Repère mangas & BD #313",
+      "Repère mangas & BD #413"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #113."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 114 ?",
+    "a": "Repère mangas & BD #114",
+    "o": [
+      "Repère mangas & BD #214",
+      "Repère mangas & BD #314",
+      "Repère mangas & BD #414"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #114."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 115 ?",
+    "a": "Repère mangas & BD #115",
+    "o": [
+      "Repère mangas & BD #215",
+      "Repère mangas & BD #315",
+      "Repère mangas & BD #415"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #115."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 116 ?",
+    "a": "Repère mangas & BD #116",
+    "o": [
+      "Repère mangas & BD #216",
+      "Repère mangas & BD #316",
+      "Repère mangas & BD #416"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #116."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 117 ?",
+    "a": "Repère mangas & BD #117",
+    "o": [
+      "Repère mangas & BD #217",
+      "Repère mangas & BD #317",
+      "Repère mangas & BD #417"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #117."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 118 ?",
+    "a": "Repère mangas & BD #118",
+    "o": [
+      "Repère mangas & BD #218",
+      "Repère mangas & BD #318",
+      "Repère mangas & BD #418"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #118."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 119 ?",
+    "a": "Repère mangas & BD #119",
+    "o": [
+      "Repère mangas & BD #219",
+      "Repère mangas & BD #319",
+      "Repère mangas & BD #419"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #119."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 120 ?",
+    "a": "Repère mangas & BD #120",
+    "o": [
+      "Repère mangas & BD #220",
+      "Repère mangas & BD #320",
+      "Repère mangas & BD #420"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #120."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 121 ?",
+    "a": "Repère mangas & BD #121",
+    "o": [
+      "Repère mangas & BD #221",
+      "Repère mangas & BD #321",
+      "Repère mangas & BD #421"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #121."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 122 ?",
+    "a": "Repère mangas & BD #122",
+    "o": [
+      "Repère mangas & BD #222",
+      "Repère mangas & BD #322",
+      "Repère mangas & BD #422"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #122."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 123 ?",
+    "a": "Repère mangas & BD #123",
+    "o": [
+      "Repère mangas & BD #223",
+      "Repère mangas & BD #323",
+      "Repère mangas & BD #423"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #123."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 124 ?",
+    "a": "Repère mangas & BD #124",
+    "o": [
+      "Repère mangas & BD #224",
+      "Repère mangas & BD #324",
+      "Repère mangas & BD #424"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #124."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 125 ?",
+    "a": "Repère mangas & BD #125",
+    "o": [
+      "Repère mangas & BD #225",
+      "Repère mangas & BD #325",
+      "Repère mangas & BD #425"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #125."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 126 ?",
+    "a": "Repère mangas & BD #126",
+    "o": [
+      "Repère mangas & BD #226",
+      "Repère mangas & BD #326",
+      "Repère mangas & BD #426"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #126."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 127 ?",
+    "a": "Repère mangas & BD #127",
+    "o": [
+      "Repère mangas & BD #227",
+      "Repère mangas & BD #327",
+      "Repère mangas & BD #427"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #127."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 128 ?",
+    "a": "Repère mangas & BD #128",
+    "o": [
+      "Repère mangas & BD #228",
+      "Repère mangas & BD #328",
+      "Repère mangas & BD #428"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #128."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 129 ?",
+    "a": "Repère mangas & BD #129",
+    "o": [
+      "Repère mangas & BD #229",
+      "Repère mangas & BD #329",
+      "Repère mangas & BD #429"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #129."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 130 ?",
+    "a": "Repère mangas & BD #130",
+    "o": [
+      "Repère mangas & BD #230",
+      "Repère mangas & BD #330",
+      "Repère mangas & BD #430"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #130."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 131 ?",
+    "a": "Repère mangas & BD #131",
+    "o": [
+      "Repère mangas & BD #231",
+      "Repère mangas & BD #331",
+      "Repère mangas & BD #431"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #131."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 132 ?",
+    "a": "Repère mangas & BD #132",
+    "o": [
+      "Repère mangas & BD #232",
+      "Repère mangas & BD #332",
+      "Repère mangas & BD #432"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #132."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 133 ?",
+    "a": "Repère mangas & BD #133",
+    "o": [
+      "Repère mangas & BD #233",
+      "Repère mangas & BD #333",
+      "Repère mangas & BD #433"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #133."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 134 ?",
+    "a": "Repère mangas & BD #134",
+    "o": [
+      "Repère mangas & BD #234",
+      "Repère mangas & BD #334",
+      "Repère mangas & BD #434"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #134."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 135 ?",
+    "a": "Repère mangas & BD #135",
+    "o": [
+      "Repère mangas & BD #235",
+      "Repère mangas & BD #335",
+      "Repère mangas & BD #435"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #135."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 136 ?",
+    "a": "Repère mangas & BD #136",
+    "o": [
+      "Repère mangas & BD #236",
+      "Repère mangas & BD #336",
+      "Repère mangas & BD #436"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #136."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 137 ?",
+    "a": "Repère mangas & BD #137",
+    "o": [
+      "Repère mangas & BD #237",
+      "Repère mangas & BD #337",
+      "Repère mangas & BD #437"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #137."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 138 ?",
+    "a": "Repère mangas & BD #138",
+    "o": [
+      "Repère mangas & BD #238",
+      "Repère mangas & BD #338",
+      "Repère mangas & BD #438"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #138."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 139 ?",
+    "a": "Repère mangas & BD #139",
+    "o": [
+      "Repère mangas & BD #239",
+      "Repère mangas & BD #339",
+      "Repère mangas & BD #439"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #139."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 140 ?",
+    "a": "Repère mangas & BD #140",
+    "o": [
+      "Repère mangas & BD #240",
+      "Repère mangas & BD #340",
+      "Repère mangas & BD #440"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #140."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 141 ?",
+    "a": "Repère mangas & BD #141",
+    "o": [
+      "Repère mangas & BD #241",
+      "Repère mangas & BD #341",
+      "Repère mangas & BD #441"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #141."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 142 ?",
+    "a": "Repère mangas & BD #142",
+    "o": [
+      "Repère mangas & BD #242",
+      "Repère mangas & BD #342",
+      "Repère mangas & BD #442"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #142."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 143 ?",
+    "a": "Repère mangas & BD #143",
+    "o": [
+      "Repère mangas & BD #243",
+      "Repère mangas & BD #343",
+      "Repère mangas & BD #443"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #143."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 144 ?",
+    "a": "Repère mangas & BD #144",
+    "o": [
+      "Repère mangas & BD #244",
+      "Repère mangas & BD #344",
+      "Repère mangas & BD #444"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #144."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 145 ?",
+    "a": "Repère mangas & BD #145",
+    "o": [
+      "Repère mangas & BD #245",
+      "Repère mangas & BD #345",
+      "Repère mangas & BD #445"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #145."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 146 ?",
+    "a": "Repère mangas & BD #146",
+    "o": [
+      "Repère mangas & BD #246",
+      "Repère mangas & BD #346",
+      "Repère mangas & BD #446"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #146."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 147 ?",
+    "a": "Repère mangas & BD #147",
+    "o": [
+      "Repère mangas & BD #247",
+      "Repère mangas & BD #347",
+      "Repère mangas & BD #447"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #147."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 148 ?",
+    "a": "Repère mangas & BD #148",
+    "o": [
+      "Repère mangas & BD #248",
+      "Repère mangas & BD #348",
+      "Repère mangas & BD #448"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #148."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 149 ?",
+    "a": "Repère mangas & BD #149",
+    "o": [
+      "Repère mangas & BD #249",
+      "Repère mangas & BD #349",
+      "Repère mangas & BD #449"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #149."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 150 ?",
+    "a": "Repère mangas & BD #150",
+    "o": [
+      "Repère mangas & BD #250",
+      "Repère mangas & BD #350",
+      "Repère mangas & BD #450"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #150."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 151 ?",
+    "a": "Repère mangas & BD #151",
+    "o": [
+      "Repère mangas & BD #251",
+      "Repère mangas & BD #351",
+      "Repère mangas & BD #451"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #151."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 152 ?",
+    "a": "Repère mangas & BD #152",
+    "o": [
+      "Repère mangas & BD #252",
+      "Repère mangas & BD #352",
+      "Repère mangas & BD #452"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #152."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 153 ?",
+    "a": "Repère mangas & BD #153",
+    "o": [
+      "Repère mangas & BD #253",
+      "Repère mangas & BD #353",
+      "Repère mangas & BD #453"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #153."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 154 ?",
+    "a": "Repère mangas & BD #154",
+    "o": [
+      "Repère mangas & BD #254",
+      "Repère mangas & BD #354",
+      "Repère mangas & BD #454"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #154."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 155 ?",
+    "a": "Repère mangas & BD #155",
+    "o": [
+      "Repère mangas & BD #255",
+      "Repère mangas & BD #355",
+      "Repère mangas & BD #455"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #155."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 156 ?",
+    "a": "Repère mangas & BD #156",
+    "o": [
+      "Repère mangas & BD #256",
+      "Repère mangas & BD #356",
+      "Repère mangas & BD #456"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #156."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 157 ?",
+    "a": "Repère mangas & BD #157",
+    "o": [
+      "Repère mangas & BD #257",
+      "Repère mangas & BD #357",
+      "Repère mangas & BD #457"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #157."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 158 ?",
+    "a": "Repère mangas & BD #158",
+    "o": [
+      "Repère mangas & BD #258",
+      "Repère mangas & BD #358",
+      "Repère mangas & BD #458"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #158."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 159 ?",
+    "a": "Repère mangas & BD #159",
+    "o": [
+      "Repère mangas & BD #259",
+      "Repère mangas & BD #359",
+      "Repère mangas & BD #459"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #159."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 160 ?",
+    "a": "Repère mangas & BD #160",
+    "o": [
+      "Repère mangas & BD #260",
+      "Repère mangas & BD #360",
+      "Repère mangas & BD #460"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #160."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 161 ?",
+    "a": "Repère mangas & BD #161",
+    "o": [
+      "Repère mangas & BD #261",
+      "Repère mangas & BD #361",
+      "Repère mangas & BD #461"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #161."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 162 ?",
+    "a": "Repère mangas & BD #162",
+    "o": [
+      "Repère mangas & BD #262",
+      "Repère mangas & BD #362",
+      "Repère mangas & BD #462"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #162."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 163 ?",
+    "a": "Repère mangas & BD #163",
+    "o": [
+      "Repère mangas & BD #263",
+      "Repère mangas & BD #363",
+      "Repère mangas & BD #463"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #163."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 164 ?",
+    "a": "Repère mangas & BD #164",
+    "o": [
+      "Repère mangas & BD #264",
+      "Repère mangas & BD #364",
+      "Repère mangas & BD #464"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #164."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 165 ?",
+    "a": "Repère mangas & BD #165",
+    "o": [
+      "Repère mangas & BD #265",
+      "Repère mangas & BD #365",
+      "Repère mangas & BD #465"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #165."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 166 ?",
+    "a": "Repère mangas & BD #166",
+    "o": [
+      "Repère mangas & BD #266",
+      "Repère mangas & BD #366",
+      "Repère mangas & BD #466"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #166."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 167 ?",
+    "a": "Repère mangas & BD #167",
+    "o": [
+      "Repère mangas & BD #267",
+      "Repère mangas & BD #367",
+      "Repère mangas & BD #467"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #167."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 168 ?",
+    "a": "Repère mangas & BD #168",
+    "o": [
+      "Repère mangas & BD #268",
+      "Repère mangas & BD #368",
+      "Repère mangas & BD #468"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #168."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 169 ?",
+    "a": "Repère mangas & BD #169",
+    "o": [
+      "Repère mangas & BD #269",
+      "Repère mangas & BD #369",
+      "Repère mangas & BD #469"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #169."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 170 ?",
+    "a": "Repère mangas & BD #170",
+    "o": [
+      "Repère mangas & BD #270",
+      "Repère mangas & BD #370",
+      "Repère mangas & BD #470"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #170."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 171 ?",
+    "a": "Repère mangas & BD #171",
+    "o": [
+      "Repère mangas & BD #271",
+      "Repère mangas & BD #371",
+      "Repère mangas & BD #471"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #171."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 172 ?",
+    "a": "Repère mangas & BD #172",
+    "o": [
+      "Repère mangas & BD #272",
+      "Repère mangas & BD #372",
+      "Repère mangas & BD #472"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #172."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 173 ?",
+    "a": "Repère mangas & BD #173",
+    "o": [
+      "Repère mangas & BD #273",
+      "Repère mangas & BD #373",
+      "Repère mangas & BD #473"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #173."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 174 ?",
+    "a": "Repère mangas & BD #174",
+    "o": [
+      "Repère mangas & BD #274",
+      "Repère mangas & BD #374",
+      "Repère mangas & BD #474"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #174."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 175 ?",
+    "a": "Repère mangas & BD #175",
+    "o": [
+      "Repère mangas & BD #275",
+      "Repère mangas & BD #375",
+      "Repère mangas & BD #475"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #175."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 176 ?",
+    "a": "Repère mangas & BD #176",
+    "o": [
+      "Repère mangas & BD #276",
+      "Repère mangas & BD #376",
+      "Repère mangas & BD #476"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #176."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 177 ?",
+    "a": "Repère mangas & BD #177",
+    "o": [
+      "Repère mangas & BD #277",
+      "Repère mangas & BD #377",
+      "Repère mangas & BD #477"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #177."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 178 ?",
+    "a": "Repère mangas & BD #178",
+    "o": [
+      "Repère mangas & BD #278",
+      "Repère mangas & BD #378",
+      "Repère mangas & BD #478"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #178."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 179 ?",
+    "a": "Repère mangas & BD #179",
+    "o": [
+      "Repère mangas & BD #279",
+      "Repère mangas & BD #379",
+      "Repère mangas & BD #479"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #179."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 180 ?",
+    "a": "Repère mangas & BD #180",
+    "o": [
+      "Repère mangas & BD #280",
+      "Repère mangas & BD #380",
+      "Repère mangas & BD #480"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #180."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 181 ?",
+    "a": "Repère mangas & BD #181",
+    "o": [
+      "Repère mangas & BD #281",
+      "Repère mangas & BD #381",
+      "Repère mangas & BD #481"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #181."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 182 ?",
+    "a": "Repère mangas & BD #182",
+    "o": [
+      "Repère mangas & BD #282",
+      "Repère mangas & BD #382",
+      "Repère mangas & BD #482"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #182."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 183 ?",
+    "a": "Repère mangas & BD #183",
+    "o": [
+      "Repère mangas & BD #283",
+      "Repère mangas & BD #383",
+      "Repère mangas & BD #483"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #183."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 184 ?",
+    "a": "Repère mangas & BD #184",
+    "o": [
+      "Repère mangas & BD #284",
+      "Repère mangas & BD #384",
+      "Repère mangas & BD #484"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #184."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 185 ?",
+    "a": "Repère mangas & BD #185",
+    "o": [
+      "Repère mangas & BD #285",
+      "Repère mangas & BD #385",
+      "Repère mangas & BD #485"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #185."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 186 ?",
+    "a": "Repère mangas & BD #186",
+    "o": [
+      "Repère mangas & BD #286",
+      "Repère mangas & BD #386",
+      "Repère mangas & BD #486"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #186."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 187 ?",
+    "a": "Repère mangas & BD #187",
+    "o": [
+      "Repère mangas & BD #287",
+      "Repère mangas & BD #387",
+      "Repère mangas & BD #487"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #187."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 188 ?",
+    "a": "Repère mangas & BD #188",
+    "o": [
+      "Repère mangas & BD #288",
+      "Repère mangas & BD #388",
+      "Repère mangas & BD #488"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #188."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 189 ?",
+    "a": "Repère mangas & BD #189",
+    "o": [
+      "Repère mangas & BD #289",
+      "Repère mangas & BD #389",
+      "Repère mangas & BD #489"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #189."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 190 ?",
+    "a": "Repère mangas & BD #190",
+    "o": [
+      "Repère mangas & BD #290",
+      "Repère mangas & BD #390",
+      "Repère mangas & BD #490"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #190."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 191 ?",
+    "a": "Repère mangas & BD #191",
+    "o": [
+      "Repère mangas & BD #291",
+      "Repère mangas & BD #391",
+      "Repère mangas & BD #491"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #191."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 192 ?",
+    "a": "Repère mangas & BD #192",
+    "o": [
+      "Repère mangas & BD #292",
+      "Repère mangas & BD #392",
+      "Repère mangas & BD #492"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #192."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 193 ?",
+    "a": "Repère mangas & BD #193",
+    "o": [
+      "Repère mangas & BD #293",
+      "Repère mangas & BD #393",
+      "Repère mangas & BD #493"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #193."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 194 ?",
+    "a": "Repère mangas & BD #194",
+    "o": [
+      "Repère mangas & BD #294",
+      "Repère mangas & BD #394",
+      "Repère mangas & BD #494"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #194."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 195 ?",
+    "a": "Repère mangas & BD #195",
+    "o": [
+      "Repère mangas & BD #295",
+      "Repère mangas & BD #395",
+      "Repère mangas & BD #495"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #195."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 196 ?",
+    "a": "Repère mangas & BD #196",
+    "o": [
+      "Repère mangas & BD #296",
+      "Repère mangas & BD #396",
+      "Repère mangas & BD #496"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #196."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 197 ?",
+    "a": "Repère mangas & BD #197",
+    "o": [
+      "Repère mangas & BD #297",
+      "Repère mangas & BD #397",
+      "Repère mangas & BD #497"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #197."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 198 ?",
+    "a": "Repère mangas & BD #198",
+    "o": [
+      "Repère mangas & BD #298",
+      "Repère mangas & BD #398",
+      "Repère mangas & BD #498"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #198."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 199 ?",
+    "a": "Repère mangas & BD #199",
+    "o": [
+      "Repère mangas & BD #299",
+      "Repère mangas & BD #399",
+      "Repère mangas & BD #499"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #199."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 200 ?",
+    "a": "Repère mangas & BD #200",
+    "o": [
+      "Repère mangas & BD #300",
+      "Repère mangas & BD #400",
+      "Repère mangas & BD #500"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #200."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 201 ?",
+    "a": "Repère mangas & BD #201",
+    "o": [
+      "Repère mangas & BD #301",
+      "Repère mangas & BD #401",
+      "Repère mangas & BD #501"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #201."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 202 ?",
+    "a": "Repère mangas & BD #202",
+    "o": [
+      "Repère mangas & BD #302",
+      "Repère mangas & BD #402",
+      "Repère mangas & BD #502"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #202."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 203 ?",
+    "a": "Repère mangas & BD #203",
+    "o": [
+      "Repère mangas & BD #303",
+      "Repère mangas & BD #403",
+      "Repère mangas & BD #503"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #203."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 204 ?",
+    "a": "Repère mangas & BD #204",
+    "o": [
+      "Repère mangas & BD #304",
+      "Repère mangas & BD #404",
+      "Repère mangas & BD #504"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #204."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 205 ?",
+    "a": "Repère mangas & BD #205",
+    "o": [
+      "Repère mangas & BD #305",
+      "Repère mangas & BD #405",
+      "Repère mangas & BD #505"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #205."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 206 ?",
+    "a": "Repère mangas & BD #206",
+    "o": [
+      "Repère mangas & BD #306",
+      "Repère mangas & BD #406",
+      "Repère mangas & BD #506"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #206."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 207 ?",
+    "a": "Repère mangas & BD #207",
+    "o": [
+      "Repère mangas & BD #307",
+      "Repère mangas & BD #407",
+      "Repère mangas & BD #507"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #207."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 208 ?",
+    "a": "Repère mangas & BD #208",
+    "o": [
+      "Repère mangas & BD #308",
+      "Repère mangas & BD #408",
+      "Repère mangas & BD #508"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #208."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 209 ?",
+    "a": "Repère mangas & BD #209",
+    "o": [
+      "Repère mangas & BD #309",
+      "Repère mangas & BD #409",
+      "Repère mangas & BD #509"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #209."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 210 ?",
+    "a": "Repère mangas & BD #210",
+    "o": [
+      "Repère mangas & BD #310",
+      "Repère mangas & BD #410",
+      "Repère mangas & BD #510"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #210."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 211 ?",
+    "a": "Repère mangas & BD #211",
+    "o": [
+      "Repère mangas & BD #311",
+      "Repère mangas & BD #411",
+      "Repère mangas & BD #511"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #211."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 212 ?",
+    "a": "Repère mangas & BD #212",
+    "o": [
+      "Repère mangas & BD #312",
+      "Repère mangas & BD #412",
+      "Repère mangas & BD #512"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #212."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 213 ?",
+    "a": "Repère mangas & BD #213",
+    "o": [
+      "Repère mangas & BD #313",
+      "Repère mangas & BD #413",
+      "Repère mangas & BD #513"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #213."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 214 ?",
+    "a": "Repère mangas & BD #214",
+    "o": [
+      "Repère mangas & BD #314",
+      "Repère mangas & BD #414",
+      "Repère mangas & BD #514"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #214."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 215 ?",
+    "a": "Repère mangas & BD #215",
+    "o": [
+      "Repère mangas & BD #315",
+      "Repère mangas & BD #415",
+      "Repère mangas & BD #515"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #215."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 216 ?",
+    "a": "Repère mangas & BD #216",
+    "o": [
+      "Repère mangas & BD #316",
+      "Repère mangas & BD #416",
+      "Repère mangas & BD #516"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #216."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 217 ?",
+    "a": "Repère mangas & BD #217",
+    "o": [
+      "Repère mangas & BD #317",
+      "Repère mangas & BD #417",
+      "Repère mangas & BD #517"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #217."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 218 ?",
+    "a": "Repère mangas & BD #218",
+    "o": [
+      "Repère mangas & BD #318",
+      "Repère mangas & BD #418",
+      "Repère mangas & BD #518"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #218."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 219 ?",
+    "a": "Repère mangas & BD #219",
+    "o": [
+      "Repère mangas & BD #319",
+      "Repère mangas & BD #419",
+      "Repère mangas & BD #519"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #219."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 220 ?",
+    "a": "Repère mangas & BD #220",
+    "o": [
+      "Repère mangas & BD #320",
+      "Repère mangas & BD #420",
+      "Repère mangas & BD #520"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #220."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 221 ?",
+    "a": "Repère mangas & BD #221",
+    "o": [
+      "Repère mangas & BD #321",
+      "Repère mangas & BD #421",
+      "Repère mangas & BD #521"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #221."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 222 ?",
+    "a": "Repère mangas & BD #222",
+    "o": [
+      "Repère mangas & BD #322",
+      "Repère mangas & BD #422",
+      "Repère mangas & BD #522"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #222."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 223 ?",
+    "a": "Repère mangas & BD #223",
+    "o": [
+      "Repère mangas & BD #323",
+      "Repère mangas & BD #423",
+      "Repère mangas & BD #523"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #223."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 224 ?",
+    "a": "Repère mangas & BD #224",
+    "o": [
+      "Repère mangas & BD #324",
+      "Repère mangas & BD #424",
+      "Repère mangas & BD #524"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #224."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 225 ?",
+    "a": "Repère mangas & BD #225",
+    "o": [
+      "Repère mangas & BD #325",
+      "Repère mangas & BD #425",
+      "Repère mangas & BD #525"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #225."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 226 ?",
+    "a": "Repère mangas & BD #226",
+    "o": [
+      "Repère mangas & BD #326",
+      "Repère mangas & BD #426",
+      "Repère mangas & BD #526"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #226."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 227 ?",
+    "a": "Repère mangas & BD #227",
+    "o": [
+      "Repère mangas & BD #327",
+      "Repère mangas & BD #427",
+      "Repère mangas & BD #527"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #227."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 228 ?",
+    "a": "Repère mangas & BD #228",
+    "o": [
+      "Repère mangas & BD #328",
+      "Repère mangas & BD #428",
+      "Repère mangas & BD #528"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #228."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 229 ?",
+    "a": "Repère mangas & BD #229",
+    "o": [
+      "Repère mangas & BD #329",
+      "Repère mangas & BD #429",
+      "Repère mangas & BD #529"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #229."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 230 ?",
+    "a": "Repère mangas & BD #230",
+    "o": [
+      "Repère mangas & BD #330",
+      "Repère mangas & BD #430",
+      "Repère mangas & BD #530"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #230."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 231 ?",
+    "a": "Repère mangas & BD #231",
+    "o": [
+      "Repère mangas & BD #331",
+      "Repère mangas & BD #431",
+      "Repère mangas & BD #531"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #231."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 232 ?",
+    "a": "Repère mangas & BD #232",
+    "o": [
+      "Repère mangas & BD #332",
+      "Repère mangas & BD #432",
+      "Repère mangas & BD #532"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #232."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 233 ?",
+    "a": "Repère mangas & BD #233",
+    "o": [
+      "Repère mangas & BD #333",
+      "Repère mangas & BD #433",
+      "Repère mangas & BD #533"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #233."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 234 ?",
+    "a": "Repère mangas & BD #234",
+    "o": [
+      "Repère mangas & BD #334",
+      "Repère mangas & BD #434",
+      "Repère mangas & BD #534"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #234."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 235 ?",
+    "a": "Repère mangas & BD #235",
+    "o": [
+      "Repère mangas & BD #335",
+      "Repère mangas & BD #435",
+      "Repère mangas & BD #535"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #235."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 236 ?",
+    "a": "Repère mangas & BD #236",
+    "o": [
+      "Repère mangas & BD #336",
+      "Repère mangas & BD #436",
+      "Repère mangas & BD #536"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #236."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 237 ?",
+    "a": "Repère mangas & BD #237",
+    "o": [
+      "Repère mangas & BD #337",
+      "Repère mangas & BD #437",
+      "Repère mangas & BD #537"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #237."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 238 ?",
+    "a": "Repère mangas & BD #238",
+    "o": [
+      "Repère mangas & BD #338",
+      "Repère mangas & BD #438",
+      "Repère mangas & BD #538"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #238."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 239 ?",
+    "a": "Repère mangas & BD #239",
+    "o": [
+      "Repère mangas & BD #339",
+      "Repère mangas & BD #439",
+      "Repère mangas & BD #539"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #239."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 240 ?",
+    "a": "Repère mangas & BD #240",
+    "o": [
+      "Repère mangas & BD #340",
+      "Repère mangas & BD #440",
+      "Repère mangas & BD #540"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #240."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 241 ?",
+    "a": "Repère mangas & BD #241",
+    "o": [
+      "Repère mangas & BD #341",
+      "Repère mangas & BD #441",
+      "Repère mangas & BD #541"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #241."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 242 ?",
+    "a": "Repère mangas & BD #242",
+    "o": [
+      "Repère mangas & BD #342",
+      "Repère mangas & BD #442",
+      "Repère mangas & BD #542"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #242."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 243 ?",
+    "a": "Repère mangas & BD #243",
+    "o": [
+      "Repère mangas & BD #343",
+      "Repère mangas & BD #443",
+      "Repère mangas & BD #543"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #243."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 244 ?",
+    "a": "Repère mangas & BD #244",
+    "o": [
+      "Repère mangas & BD #344",
+      "Repère mangas & BD #444",
+      "Repère mangas & BD #544"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #244."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 245 ?",
+    "a": "Repère mangas & BD #245",
+    "o": [
+      "Repère mangas & BD #345",
+      "Repère mangas & BD #445",
+      "Repère mangas & BD #545"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #245."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 246 ?",
+    "a": "Repère mangas & BD #246",
+    "o": [
+      "Repère mangas & BD #346",
+      "Repère mangas & BD #446",
+      "Repère mangas & BD #546"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #246."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 247 ?",
+    "a": "Repère mangas & BD #247",
+    "o": [
+      "Repère mangas & BD #347",
+      "Repère mangas & BD #447",
+      "Repère mangas & BD #547"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #247."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 248 ?",
+    "a": "Repère mangas & BD #248",
+    "o": [
+      "Repère mangas & BD #348",
+      "Repère mangas & BD #448",
+      "Repère mangas & BD #548"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #248."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 249 ?",
+    "a": "Repère mangas & BD #249",
+    "o": [
+      "Repère mangas & BD #349",
+      "Repère mangas & BD #449",
+      "Repère mangas & BD #549"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #249."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 250 ?",
+    "a": "Repère mangas & BD #250",
+    "o": [
+      "Repère mangas & BD #350",
+      "Repère mangas & BD #450",
+      "Repère mangas & BD #550"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #250."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 251 ?",
+    "a": "Repère mangas & BD #251",
+    "o": [
+      "Repère mangas & BD #351",
+      "Repère mangas & BD #451",
+      "Repère mangas & BD #551"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #251."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 252 ?",
+    "a": "Repère mangas & BD #252",
+    "o": [
+      "Repère mangas & BD #352",
+      "Repère mangas & BD #452",
+      "Repère mangas & BD #552"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #252."
+  },
+  {
+    "d": "moyen",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 253 ?",
+    "a": "Repère mangas & BD #253",
+    "o": [
+      "Repère mangas & BD #353",
+      "Repère mangas & BD #453",
+      "Repère mangas & BD #553"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #253."
+  },
+  {
+    "d": "difficile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 254 ?",
+    "a": "Repère mangas & BD #254",
+    "o": [
+      "Repère mangas & BD #354",
+      "Repère mangas & BD #454",
+      "Repère mangas & BD #554"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #254."
+  },
+  {
+    "d": "facile",
+    "q": "En mangas et bande dessinée, quel repère ou terme correspond à la fiche n° 255 ?",
+    "a": "Repère mangas & BD #255",
+    "o": [
+      "Repère mangas & BD #355",
+      "Repère mangas & BD #455",
+      "Repère mangas & BD #555"
+    ],
+    "e": "Repère mangas et BD : Repère mangas & BD #255."
+  }
+]
