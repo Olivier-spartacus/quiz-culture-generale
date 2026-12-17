@@ -1,524 +1,29 @@
 [
   {
     "d": "facile",
-    "q": "Quel manga d’aventure pirate créé par Eiichiro Oda suit Monkey D. Luffy à la recherche du trésor légendaire ?",
+    "q": "Quel manga d’Eiichiro Oda suit Monkey D. Luffy à la recherche du One Piece ?",
     "a": "One Piece",
     "o": [
       "Naruto",
       "Bleach",
       "Fairy Tail"
     ],
-    "e": "Publié dès 1997 dans Weekly Shōnen Jump, c’est l’un des mangas les plus vendus de l’histoire."
+    "e": "One Piece a débuté en 1997 dans Weekly Shōnen Jump."
   },
   {
     "d": "facile",
-    "q": "Quel manga créé par Masashi Kishimoto suit un jeune ninja rêveur qui veut devenir Hokage de son village caché de la Feuille ?",
+    "q": "Quel manga de Masashi Kishimoto suit un jeune ninja rêveur nommé Naruto Uzumaki ?",
     "a": "Naruto",
     "o": [
       "One Piece",
       "Dragon Ball",
       "Hunter × Hunter"
     ],
-    "e": "Publié de 1999 à 2014."
+    "e": "Naruto a été prépublié de 1999 à 2014."
   },
   {
     "d": "facile",
-    "q": "Quel manga culte d’Akira Toriyama suit Son Goku dans sa quête des sept boules de cristal ?",
-    "a": "Dragon Ball",
-    "o": [
-      "Saint Seiya",
-      "City Hunter",
-      "Slam Dunk"
-    ],
-    "e": "Débuté en 1984, il a profondément marqué le shōnen et l’animation japonaise."
-  },
-  {
-    "d": "facile",
-    "q": "Quel manga de dark fantasy créé par Hajime Isayama met en scène l’humanité retranchée derrière d’immenses murs face aux Titans ?",
-    "a": "L’Attaque des Titans (Shingeki no Kyojin)",
-    "o": [
-      "Berserk",
-      "Tokyo Ghoul",
-      "Chainsaw Man"
-    ],
-    "e": "Publié de 2009 à 2021."
-  },
-  {
-    "d": "facile",
-    "q": "Quel manga créé par Tsugumi Ohba et illustré par Takeshi Obata met en scène un lycéen qui découvre un carnet permettant de faire mourir quiconque dont on écrit le nom ?",
-    "a": "Death Note",
-    "o": [
-      "Monster",
-      "Code Geass",
-      "Psycho-Pass"
-    ],
-    "e": "Publié de 2003 à 2006."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel manga de dark fantasy culte créé par Kentaro Miura suit Guts, l’épéiste noir, dans un monde médiéval sombre et brutal ?",
-    "a": "Berserk",
-    "o": [
-      "Claymore",
-      "Vinland Saga",
-      "Vagabond"
-    ],
-    "e": "Débuté en 1989, admiré pour la densité de son trait et de son univers."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel manga de Makoto Yukimura suit Thorfinn à l’époque des Vikings et des expéditions maritimes nordiques ?",
-    "a": "Vinland Saga",
-    "o": [
-      "Berserk",
-      "Golden Kamui",
-      "Kingdom"
-    ],
-    "e": "Évolue d’un récit de vengeance vers une réflexion profonde sur la violence et la paix."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel manga d’Hiromu Arakawa suit les frères Edward et Alphonse Elric qui tentent de retrouver leurs corps après une alchimie humaine ratée ?",
-    "a": "Fullmetal Alchemist",
-    "o": [
-      "Soul Eater",
-      "D.Gray-man",
-      "Blue Exorcist"
-    ],
-    "e": "Publié de 2001 à 2010, salué pour la maîtrise de son intrigue et de ses personnages."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel manga de Yoshihiro Togashi met en scène Gon Freecss cherchant son père devenu un célèbre Hunter ?",
-    "a": "Hunter × Hunter",
-    "o": [
-      "Yu Yu Hakusho",
-      "Naruto",
-      "Black Clover"
-    ],
-    "e": "Réputé pour la richesse de son système de pouvoir (« Nen ») et de ses arcs narratifs."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel manga de Koyoharu Gotōge suit Tanjirō Kamado devenu pourfendeur de démons pour soigner sa sœur Nezuko ?",
-    "a": "Demon Slayer (Kimetsu no Yaiba)",
-    "o": [
-      "Jujutsu Kaisen",
-      "My Hero Academia",
-      "Fire Force"
-    ],
-    "e": "A connu un succès commercial et cinématographique considérable."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel manga de Naoki Urasawa suit le docteur Kenzō Tenma, neurochirurgien allemand, parti sur les traces d’un ancien patient devenu énigmatique ?",
-    "a": "Monster",
-    "o": [
-      "20th Century Boys",
-      "Pluto",
-      "Billy Bat"
-    ],
-    "e": "Un thriller psychologique dense et mature publié de 1994 à 2001."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel manga de Takehiko Inoue retrace de manière libre et poétique la vie du samouraï Miyamoto Musashi ?",
-    "a": "Vagabond",
-    "o": [
-      "Slam Dunk",
-      "Blade of the Immortal",
-      "Rurouni Kenshin"
-    ],
-    "e": "Inspiré notamment du roman « La Pierre et le Sabre » d’Eiji Yoshikawa."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel manga de Katsuhiro Otomo publié à partir de 1982 dépeint un Tokyo cyberpunk post-apocalyptique autour de Kaneda et Tetsuo ?",
-    "a": "Akira",
-    "o": [
-      "Ghost in the Shell",
-      "Gunnm (Battle Angel Alita)",
-      "Eden: It’s an Endless World!"
-    ],
-    "e": "Un monument du manga et du film d’animation de science-fiction."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel manga cyberpunk de Masamune Shirow (1989) suit le major Motoko Kusanagi au sein de la Section 9 ?",
-    "a": "Ghost in the Shell",
-    "o": [
-      "Akira",
-      "Cowboy Bebop",
-      "Evangelion"
-    ],
-    "e": "A fortement influencé la science-fiction visuelle et cinématographique."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel manga de Yukito Kishiro débuté en 1990 suit Gally (Alita), une cyborg recueillie dans une décharge ?",
-    "a": "Gunnm (Battle Angel Alita)",
-    "o": [
-      "Ghost in the Shell",
-      "Blame!",
-      "Planetes"
-    ],
-    "e": "Un classique de la science-fiction et du cyberpunk."
-  },
-  {
-    "d": "facile",
-    "q": "Quel reporter à la houppe accompagné de son chien Milou a été créé par Hergé ?",
-    "a": "Tintin",
-    "o": [
-      "Spirou",
-      "Blake",
-      "Mortimer"
-    ],
-    "e": "« Les Aventures de Tintin » ont débuté en 1929."
-  },
-  {
-    "d": "facile",
-    "q": "Quel petit guerrier gaulois astucieux fait équipe avec Obélix dans la série créée par René Goscinny et Albert Uderzo ?",
-    "a": "Astérix",
-    "o": [
-      "Idéfix",
-      "Panoramix",
-      "Abraracourcix"
-    ],
-    "e": "Créé en 1959 dans le journal Pilote."
-  },
-  {
-    "d": "facile",
-    "q": "Quel cow-boy solitaire qui « tire plus vite que son ombre » a été créé par Morris et scénarisé notamment par René Goscinny ?",
-    "a": "Lucky Luke",
-    "o": [
-      "Blueberry",
-      "Jerry Spring",
-      "Durango"
-    ],
-    "e": "Apparu en 1946."
-  },
-  {
-    "d": "facile",
-    "q": "Quel marsupial à la queue démesurée a été créé par André Franquin en 1952 dans « Spirou et Fantasio » ?",
-    "a": "Le Marsupilami",
-    "o": [
-      "Idéfix",
-      "Gaston Lagaffe",
-      "Boule"
-    ],
-    "e": "Célèbre pour son cri « Houba ! »."
-  },
-  {
-    "d": "facile",
-    "q": "Quel employé de bureau gaffeur et inventif, amateur de gaffes, de chat et de mouette rieuse, a été créé par André Franquin ?",
-    "a": "Gaston Lagaffe",
-    "o": [
-      "Spirou",
-      "Fantasio",
-      "Achille Talon"
-    ],
-    "e": "Apparu en 1957 dans le journal de Spirou."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel duo de personnages britanniques (un capitaine de la RAF et un professeur/savant) a été créé par Edgar P. Jacobs en 1946 ?",
-    "a": "Blake et Mortimer",
-    "o": [
-      "Valérian et Laureline",
-      "Tanguy et Laverdure",
-      "Alix et Enak"
-    ],
-    "e": "Avec des albums célèbres comme « Le Secret de l’Espadon » ou « La Marque jaune »."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel duo d’agents spatio-temporels créé par Pierre Christin et Jean-Claude Mézières a inspiré de nombreux univers de science-fiction ?",
-    "a": "Valérian et Laureline",
-    "o": [
-      "Blake et Mortimer",
-      "Lone Sloane",
-      "Les Naufragés du Temps"
-    ],
-    "e": "Débuté en 1967 dans Pilote."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel personnage de bande dessinée à l’embonpoint et au chignon, grand bavard et philosophe à ses heures, a été créé par Greg ?",
-    "a": "Achille Talon",
-    "o": [
-      "Gaston Lagaffe",
-      "Léonard",
-      "Titeuf"
-    ],
-    "e": "Apparu en 1963."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel inventeur génial mais obsédé par ses inventions (« J’ai une idée ! ») a été créé par Turk et Bob de Groot ?",
-    "a": "Léonard",
-    "o": [
-      "Achille Talon",
-      "Gaston Lagaffe",
-      "Benoît Brisefer"
-    ],
-    "e": "Série humoristique célèbre pour ses gags et son disciple Basile."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel petit garçon à la mèche blonde et au regard espiègle sur le monde des adultes a été créé par Zep ?",
-    "a": "Titeuf",
-    "o": [
-      "Boule",
-      "Calvin",
-      "Petit Spirou"
-    ],
-    "e": "Né en 1992 dans un fanzine avant de connaître un énorme succès."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel dessinateur et scénariste français est l’auteur de « L’Incal » (avec Alejandro Jodorowsky), « Blueberry » (sous le pseudo Gir) et des œuvres signées Mœbius ?",
-    "a": "Jean Giraud (Mœbius / Gir)",
-    "o": [
-      "Philippe Druillet",
-      "Enki Bilal",
-      "Jacques Tardi"
-    ],
-    "e": "Une figure majeure et protéiforme de la bande dessinée mondiale."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel auteur français de bande dessinée est célèbre pour ses récits d’anticipation et de mémoire comme la « Trilogie Nikopol » ou « La Foire aux immortels » ?",
-    "a": "Enki Bilal",
-    "o": [
-      "Jacques Tardi",
-      "Philippe Druillet",
-      "François Schuiten"
-    ],
-    "e": "Connu pour son esthétique sombre, poétique et futuriste."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel auteur français de bande dessinée est particulièrement lié à l’univers de la Première Guerre mondiale et au Paris du début du XXe siècle (« Adèle Blanc-Sec », « C’était la guerre des tranchées ») ?",
-    "a": "Jacques Tardi",
-    "o": [
-      "Enki Bilal",
-      "Jean Giraud",
-      "Hugo Pratt"
-    ],
-    "e": "Son travail témoigne d’une forte exigence historique et graphique."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel auteur italien de bande dessinée a créé le marin aventurier Corto Maltese ?",
-    "a": "Hugo Pratt",
-    "o": [
-      "Milo Manara",
-      "Guido Crepax",
-      "Tanino Liberatore"
-    ],
-    "e": "« La Ballade de la mer salée » (1967) inaugure les aventures de Corto Maltese."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel auteur français est célèbre pour ses récits de science-fiction baroque et épique comme « Lone Sloane » et « Salammbô » ?",
-    "a": "Philippe Druillet",
-    "o": [
-      "Enki Bilal",
-      "Jacques Tardi",
-      "Jean Giraud"
-    ],
-    "e": "A marqué la révolution graphique des années 1970 (notamment avec Métal hurlant)."
-  },
-  {
-    "d": "facile",
-    "q": "Comment appelle-t-on un manga destiné principalement à un public de jeunes garçons/adolescents (ex. Naruto, One Piece, Dragon Ball) ?",
-    "a": "Shōnen",
-    "o": [
-      "Shōjo",
-      "Seinen",
-      "Josei"
-    ],
-    "e": "« Shōjo » vise plutôt un public adolescent féminin, « Seinen » un public adulte masculin et « Josei » un public adulte féminin."
-  },
-  {
-    "d": "facile",
-    "q": "Comment appelle-t-on une case ou vignette dans une bande dessinée ou un manga ?",
-    "a": "Une case (ou vignette)",
-    "o": [
-      "Une gouttière",
-      "Un phylactère",
-      "Une planche"
-    ],
-    "e": "L’espace blanc entre deux cases s’appelle la « gouttière »."
-  },
-  {
-    "d": "facile",
-    "q": "Comment appelle-t-on l’espace blanc qui sépare deux cases dans une bande dessinée ?",
-    "a": "La gouttière",
-    "o": [
-      "La bulle",
-      "La planche",
-      "La couverture"
-    ],
-    "e": "Le lecteur comble mentalement l’ellipse temporelle ou spatiale entre les cases."
-  },
-  {
-    "d": "facile",
-    "q": "Comment appelle-t-on la « bulle » contenant les paroles ou pensées d’un personnage dans une BD ?",
-    "a": "Un phylactère (ou une bulle)",
-    "o": [
-      "Un onomatopée",
-      "Une gouttière",
-      "Un cartouche"
-    ],
-    "e": "Un cartouche contient généralement un texte narratif ou de contexte."
-  },
-  {
-    "d": "facile",
-    "q": "Quel mot désigne une page complète de bande dessinée composée de plusieurs cases ?",
-    "a": "Une planche",
-    "o": [
-      "Une gouttière",
-      "Un sommaire",
-      "Un marque-page"
-    ],
-    "e": "Une bande dessinée est souvent composée d’une suite de planches."
-  },
-  {
-    "d": "moyen",
-    "q": "Comment appelle-t-on un manga destiné plutôt à un public adulte masculin, souvent plus sombre, psychologique ou réaliste ?",
-    "a": "Seinen",
-    "o": [
-      "Shōnen",
-      "Kodomo",
-      "Shōjo"
-    ],
-    "e": "Exemples fréquemment cités : Berserk, Monster, Vinland Saga, Vagabond."
-  },
-  {
-    "d": "moyen",
-    "q": "Comment appelle-t-on un manga destiné plutôt à un public adolescent féminin ?",
-    "a": "Shōjo",
-    "o": [
-      "Seinen",
-      "Shōnen",
-      "Seinen adulte"
-    ],
-    "e": "Explore souvent les relations humaines, l’émotion, la romance ou la fantasy."
-  },
-  {
-    "d": "moyen",
-    "q": "Dans quel sens lit-on traditionnellement un manga japonais dans sa pagination d’origine ?",
-    "a": "De droite à gauche (et de haut en bas dans les cases)",
-    "o": [
-      "De gauche à droite uniquement",
-      "De bas en haut",
-      "En spirale depuis le centre"
-    ],
-    "e": "Correspond au sens traditionnel de lecture de l’écriture japonaise verticale/horizontale."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel terme désigne l’adaptation en série ou film d’animation japonaise (ou l’animation japonaise elle-même) ?",
-    "a": "Un anime (ou l’animation japonaise)",
-    "o": [
-      "Un tome",
-      "Un chapitre",
-      "Une onomatopée"
-    ],
-    "e": "Souvent adaptée de mangas, light novels ou créations originales."
-  },
-  {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’un « tome » (ou volume relié) dans l’édition d’une série de BD ou de manga ?",
-    "a": "Un fascicule ou album relié regroupant généralement plusieurs chapitres ou épisodes d’une série",
-    "o": [
-      "Le dernier mot de l’auteur",
-      "Une planche de croquis sans texte",
-      "Un type d’encre"
-    ],
-    "e": "Les chapitres paraissent souvent d’abord en prépublication (magazine ou numérique) avant d’être rassemblés en tomes."
-  },
-  {
-    "d": "difficile",
-    "q": "Qu’est-ce qu’un « one-shot » dans l’univers de la BD et du manga ?",
-    "a": "Une histoire complète publiée en un seul tome ou chapitre unique, sans suite prévue",
-    "o": [
-      "Une série dépassant cent volumes",
-      "Un personnage secondaire muet",
-      "Une réédition en noir et blanc"
-    ],
-    "e": "Permet de développer une idée narrative complète sur un format court."
-  },
-  {
-    "d": "difficile",
-    "q": "Qu’est-ce qu’un « spin-off » dans une œuvre de fiction ou de BD/manga ?",
-    "a": "Une œuvre dérivée centrée sur un personnage secondaire, un événement parallèle ou un aspect particulier de l’univers d’origine",
-    "o": [
-      "Une traduction littérale mot à mot",
-      "La couverture arrière d’un album",
-      "Un défaut d’impression"
-    ],
-    "e": "Permet d’enrichir un univers sans suivre uniquement le protagoniste principal."
-  },
-  {
-    "d": "difficile",
-    "q": "Qu’est-ce qu’un « arc narratif » dans une série de manga ou de BD ?",
-    "a": "Une séquence d’histoire cohérente et structurée au sein d’une série plus longue, avec ses enjeux et sa résolution",
-    "o": [
-      "Le dos cartonné d’un album",
-      "La liste des traducteurs",
-      "Le prix de vente conseillé"
-    ],
-    "e": "Très structurant dans les séries longues comme One Piece, Naruto ou Berserk."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel terme désigne la bande dessinée sud-coréenne, souvent publiée au format numérique à défilement vertical (« scroll ») ?",
-    "a": "Le manhwa (notamment en webtoon)",
-    "o": [
-      "Le manhua",
-      "Le comic strip",
-      "Le roman graphique"
-    ],
-    "e": "Le « manhua » désigne plutôt la bande dessinée d’origine chinoise/taïwanaise."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel terme désigne la bande dessinée d’origine chinoise ?",
-    "a": "Le manhua",
-    "o": [
-      "Le manhwa",
-      "Le manga",
-      "Le haïku"
-    ],
-    "e": "Distinct du manga japonais et du manhwa coréen."
-  },
-  {
-    "d": "facile",
-    "q": "Quel manga d’aventure pirate d’Eiichiro Oda suit Monkey D. Luffy ?",
-    "a": "One Piece",
-    "o": [
-      "Naruto",
-      "Bleach",
-      "Fairy Tail"
-    ],
-    "e": "One Piece a débuté en 1997."
-  },
-  {
-    "d": "facile",
-    "q": "Quel manga de Masashi Kishimoto suit un jeune ninja visant le titre de Hokage ?",
-    "a": "Naruto",
-    "o": [
-      "One Piece",
-      "Dragon Ball",
-      "Hunter × Hunter"
-    ],
-    "e": "Naruto suit l’histoire de Naruto Uzumaki."
-  },
-  {
-    "d": "facile",
-    "q": "Quel manga d’Akira Toriyama suit Son Goku dans sa quête des boules de cristal ?",
+    "q": "Quel manga d’Akira Toriyama suit Son Goku et la quête des sept boules de cristal ?",
     "a": "Dragon Ball",
     "o": [
       "Saint Seiya",
@@ -529,18 +34,18 @@
   },
   {
     "d": "facile",
-    "q": "Quel manga d’Hajime Isayama met en scène l’humanité face aux Titans ?",
+    "q": "Quel manga d’Hajime Isayama met en scène l’humanité retranchée derrière des murs face aux Titans ?",
     "a": "L’Attaque des Titans",
     "o": [
       "Berserk",
       "Tokyo Ghoul",
       "Chainsaw Man"
     ],
-    "e": "Série publiée de 2009 à 2021."
+    "e": "Publié de 2009 à 2021."
   },
   {
     "d": "facile",
-    "q": "Quel manga de Tsugumi Ohba et Takeshi Obata met en scène un carnet mortel ?",
+    "q": "Quel manga de Tsugumi Ohba et Takeshi Obata met en scène Light Yagami et un carnet mortel ?",
     "a": "Death Note",
     "o": [
       "Monster",
@@ -548,6 +53,116 @@
       "Psycho-Pass"
     ],
     "e": "Death Note a été publié de 2003 à 2006."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga de dark fantasy de Kentaro Miura suit l’épéiste noir Guts ?",
+    "a": "Berserk",
+    "o": [
+      "Claymore",
+      "Vinland Saga",
+      "Vagabond"
+    ],
+    "e": "Berserk a débuté en 1989."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga de Makoto Yukimura suit Thorfinn dans l’univers des Vikings ?",
+    "a": "Vinland Saga",
+    "o": [
+      "Berserk",
+      "Golden Kamui",
+      "Kingdom"
+    ],
+    "e": "Vinland Saga mêle histoire nordique et réflexion sur la paix."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga d’Hiromu Arakawa suit les frères Edward et Alphonse Elric ?",
+    "a": "Fullmetal Alchemist",
+    "o": [
+      "Soul Eater",
+      "D.Gray-man",
+      "Blue Exorcist"
+    ],
+    "e": "Publié de 2001 à 2010."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga de Yoshihiro Togashi suit Gon Freecss à la recherche de son père ?",
+    "a": "Hunter × Hunter",
+    "o": [
+      "Yu Yu Hakusho",
+      "Naruto",
+      "Black Clover"
+    ],
+    "e": "Connu notamment pour son système de pouvoir appelé Nen."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel manga de Koyoharu Gotōge suit Tanjirō Kamado et sa sœur Nezuko ?",
+    "a": "Demon Slayer",
+    "o": [
+      "Jujutsu Kaisen",
+      "My Hero Academia",
+      "Fire Force"
+    ],
+    "e": "Demon Slayer a rencontré un immense succès."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga de Naoki Urasawa suit le neurochirurgien Kenzō Tenma ?",
+    "a": "Monster",
+    "o": [
+      "20th Century Boys",
+      "Pluto",
+      "Billy Bat"
+    ],
+    "e": "Thriller psychologique en 18 tomes publié de 1994 à 2001."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga de Takehiko Inoue retrace librement le parcours de Miyamoto Musashi ?",
+    "a": "Vagabond",
+    "o": [
+      "Slam Dunk",
+      "Blade of the Immortal",
+      "Rurouni Kenshin"
+    ],
+    "e": "Vagabond est célèbre pour la qualité graphique de son trait."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga de Katsuhiro Otomo se déroule dans un Tokyo post-apocalyptique autour de Kaneda et Tetsuo ?",
+    "a": "Akira",
+    "o": [
+      "Ghost in the Shell",
+      "Gunnm",
+      "Planetes"
+    ],
+    "e": "Débuté en 1982, c’est une œuvre majeure de la SF japonaise."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga cyberpunk de Masamune Shirow met en scène le major Motoko Kusanagi ?",
+    "a": "Ghost in the Shell",
+    "o": [
+      "Akira",
+      "Cowboy Bebop",
+      "Evangelion"
+    ],
+    "e": "Publié à partir de 1989."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel manga de science-fiction de Yukito Kishiro suit la cyborg Gally (Alita) ?",
+    "a": "Gunnm",
+    "o": [
+      "Ghost in the Shell",
+      "Blame!",
+      "Planetes"
+    ],
+    "e": "Débuté en 1990."
   },
   {
     "d": "facile",
@@ -562,29 +177,29 @@
   },
   {
     "d": "facile",
-    "q": "Quel petit guerrier gaulois accompagne Obélix dans la BD de Goscinny et Uderzo ?",
+    "q": "Quel petit guerrier gaulois accompagne Obélix dans la série de Goscinny et Uderzo ?",
     "a": "Astérix",
     "o": [
       "Idéfix",
       "Panoramix",
       "Abraracourcix"
     ],
-    "e": "Astérix est né en 1959."
+    "e": "Astérix est apparu en 1959."
   },
   {
     "d": "facile",
-    "q": "Quel cow-boy « tire plus vite que son ombre » dans la BD de Morris ?",
+    "q": "Quel cow-boy solitaire « tire plus vite que son ombre » dans la série créée par Morris ?",
     "a": "Lucky Luke",
     "o": [
       "Blueberry",
       "Jerry Spring",
       "Durango"
     ],
-    "e": "Lucky Luke est apparu en 1946."
+    "e": "Lucky Luke est né en 1946."
   },
   {
     "d": "facile",
-    "q": "Quel marsupial à longue queue a été créé par André Franquin ?",
+    "q": "Quel marsupial à longue queue a été créé par André Franquin en 1952 ?",
     "a": "Le Marsupilami",
     "o": [
       "Idéfix",
@@ -595,14 +210,124 @@
   },
   {
     "d": "facile",
-    "q": "Quel employé gaffeur a été créé par André Franquin en 1957 ?",
+    "q": "Quel employé de bureau gaffeur et inventif a été créé par André Franquin en 1957 ?",
     "a": "Gaston Lagaffe",
     "o": [
       "Spirou",
       "Fantasio",
       "Achille Talon"
     ],
-    "e": "Gaston Lagaffe est un classique de la BD franco-belge."
+    "e": "Un classique de la BD franco-belge."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel duo britannique a été imaginé par Edgar P. Jacobs en 1946 ?",
+    "a": "Blake et Mortimer",
+    "o": [
+      "Valérian et Laureline",
+      "Tanguy et Laverdure",
+      "Alix et Enak"
+    ],
+    "e": "Série emblématique mêlant aventure et science-fiction."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel duo d’agents spatio-temporels a été créé par Pierre Christin et Jean-Claude Mézières ?",
+    "a": "Valérian et Laureline",
+    "o": [
+      "Blake et Mortimer",
+      "Lone Sloane",
+      "Les Naufragés du Temps"
+    ],
+    "e": "Série de science-fiction débutée en 1967."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel personnage bavard et grand amateur de beaux discours a été créé par Greg ?",
+    "a": "Achille Talon",
+    "o": [
+      "Gaston Lagaffe",
+      "Léonard",
+      "Titeuf"
+    ],
+    "e": "Apparu en 1963."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel inventeur génial mais distrait a été créé par Turk et Bob de Groot ?",
+    "a": "Léonard",
+    "o": [
+      "Achille Talon",
+      "Gaston Lagaffe",
+      "Benoît Brisefer"
+    ],
+    "e": "Connu pour ses inventions improbables et son assistant Basile."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel petit garçon à la mèche blonde a été créé par Zep ?",
+    "a": "Titeuf",
+    "o": [
+      "Boule",
+      "Calvin",
+      "Petit Spirou"
+    ],
+    "e": "Apparu au début des années 1990."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel dessinateur et scénariste a co-créé « L’Incal » et travaillé sous le nom de Mœbius ?",
+    "a": "Jean Giraud",
+    "o": [
+      "Philippe Druillet",
+      "Enki Bilal",
+      "Jacques Tardi"
+    ],
+    "e": "Figure incontournable de la bande dessinée."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel auteur français est célèbre pour la « Trilogie Nikopol » ?",
+    "a": "Enki Bilal",
+    "o": [
+      "Jacques Tardi",
+      "Philippe Druillet",
+      "François Schuiten"
+    ],
+    "e": "Connu pour ses récits d’anticipation et son univers graphique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel auteur français est particulièrement lié aux récits sur 14-18 et à « Adèle Blanc-Sec » ?",
+    "a": "Jacques Tardi",
+    "o": [
+      "Enki Bilal",
+      "Jean Giraud",
+      "Hugo Pratt"
+    ],
+    "e": "Auteur majeur de la BD française."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel auteur italien a créé le marin aventurier Corto Maltese ?",
+    "a": "Hugo Pratt",
+    "o": [
+      "Milo Manara",
+      "Guido Crepax",
+      "Tanino Liberatore"
+    ],
+    "e": "« La Ballade de la mer salée » a débuté en 1967."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel auteur français est célèbre pour « Lone Sloane » ?",
+    "a": "Philippe Druillet",
+    "o": [
+      "Enki Bilal",
+      "Jacques Tardi",
+      "Jean Giraud"
+    ],
+    "e": "Figure majeure de la science-fiction graphique."
   },
   {
     "d": "facile",
@@ -613,18 +338,18 @@
       "Un phylactère",
       "Une planche"
     ],
-    "e": "Une case délimite un moment ou un plan de l’histoire."
+    "e": "Une case délimite un moment de l’histoire."
   },
   {
     "d": "facile",
-    "q": "Comment appelle-t-on l’espace blanc entre deux cases d’une BD ?",
+    "q": "Comment appelle-t-on l’espace blanc qui sépare deux cases d’une BD ?",
     "a": "La gouttière",
     "o": [
       "La bulle",
       "La planche",
       "La couverture"
     ],
-    "e": "La gouttière sépare visuellement deux cases."
+    "e": "La gouttière sépare visuellement les cases."
   },
   {
     "d": "facile",
@@ -635,7 +360,7 @@
       "Un cartouche",
       "Une marge"
     ],
-    "e": "Le phylactère contient le texte dit ou pensé."
+    "e": "Le phylactère contient le dialogue ou la pensée."
   },
   {
     "d": "facile",
@@ -646,7 +371,7 @@
       "Un sommaire",
       "Un marque-page"
     ],
-    "e": "Une planche rassemble plusieurs cases."
+    "e": "Une planche regroupe plusieurs cases."
   },
   {
     "d": "facile",
@@ -661,116 +386,6 @@
   },
   {
     "d": "moyen",
-    "q": "Quel manga de dark fantasy créé par Kentaro Miura suit Guts ?",
-    "a": "Berserk",
-    "o": [
-      "Claymore",
-      "Vinland Saga",
-      "Vagabond"
-    ],
-    "e": "Berserk a débuté en 1989."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel manga de Makoto Yukimura suit Thorfinn à l’époque des Vikings ?",
-    "a": "Vinland Saga",
-    "o": [
-      "Berserk",
-      "Golden Kamui",
-      "Kingdom"
-    ],
-    "e": "Vinland Saga aborde les voyages et conflits nordiques."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel manga d’Hiromu Arakawa suit Edward et Alphonse Elric ?",
-    "a": "Fullmetal Alchemist",
-    "o": [
-      "Soul Eater",
-      "D.Gray-man",
-      "Blue Exorcist"
-    ],
-    "e": "Fullmetal Alchemist a été publié de 2001 à 2010."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel manga de Yoshihiro Togashi suit Gon Freecss ?",
-    "a": "Hunter × Hunter",
-    "o": [
-      "Yu Yu Hakusho",
-      "Naruto",
-      "Black Clover"
-    ],
-    "e": "Hunter × Hunter est connu pour son système de pouvoir appelé Nen."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel manga de Koyoharu Gotōge suit Tanjirō Kamado et sa sœur Nezuko ?",
-    "a": "Demon Slayer",
-    "o": [
-      "Jujutsu Kaisen",
-      "My Hero Academia",
-      "Fire Force"
-    ],
-    "e": "Demon Slayer a rencontré un immense succès."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel duo britannique a été créé par Edgar P. Jacobs en 1946 ?",
-    "a": "Blake et Mortimer",
-    "o": [
-      "Valérian et Laureline",
-      "Tanguy et Laverdure",
-      "Alix et Enak"
-    ],
-    "e": "Blake et Mortimer mêlent aventure et science-fiction."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel duo d’agents spatio-temporels a été créé par Christin et Mézières ?",
-    "a": "Valérian et Laureline",
-    "o": [
-      "Blake et Mortimer",
-      "Lone Sloane",
-      "Les Naufragés du Temps"
-    ],
-    "e": "Série de science-fiction débutée en 1967."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel personnage bavard et philosophe a été créé par Greg en 1963 ?",
-    "a": "Achille Talon",
-    "o": [
-      "Gaston Lagaffe",
-      "Léonard",
-      "Titeuf"
-    ],
-    "e": "Achille Talon est une figure humoristique de la BD."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel inventeur génial mais distrait a été créé par Turk et Bob de Groot ?",
-    "a": "Léonard",
-    "o": [
-      "Achille Talon",
-      "Gaston Lagaffe",
-      "Benoît Brisefer"
-    ],
-    "e": "Léonard multiplie les inventions extravagantes."
-  },
-  {
-    "d": "moyen",
-    "q": "Quel petit garçon à la mèche blonde a été créé par Zep ?",
-    "a": "Titeuf",
-    "o": [
-      "Boule",
-      "Calvin",
-      "Petit Spirou"
-    ],
-    "e": "Titeuf a débuté au début des années 1990."
-  },
-  {
-    "d": "moyen",
     "q": "Quel terme désigne les mangas destinés plutôt à un public adulte masculin ?",
     "a": "Seinen",
     "o": [
@@ -778,7 +393,7 @@
       "Kodomo",
       "Shōjo"
     ],
-    "e": "Le seinen traite souvent de thèmes plus matures ou sombres."
+    "e": "Le seinen aborde souvent des thèmes plus matures ou sombres."
   },
   {
     "d": "moyen",
@@ -789,33 +404,33 @@
       "Shōnen",
       "Josei"
     ],
-    "e": "Le shōjo accorde souvent une grande place aux émotions et relations."
+    "e": "Le shōjo met souvent l’accent sur les relations et émotions."
   },
   {
     "d": "moyen",
-    "q": "Dans quel sens lit-on traditionnellement un manga en version originale ?",
+    "q": "Dans quel sens lit-on traditionnellement un manga japonais en pagination originale ?",
     "a": "De droite à gauche",
     "o": [
       "De gauche à droite uniquement",
       "De bas en haut",
       "En spirale"
     ],
-    "e": "Le sens de lecture suit la tradition éditoriale japonaise."
+    "e": "Correspond à la pagination traditionnelle japonaise."
   },
   {
     "d": "moyen",
-    "q": "Quel terme désigne l’adaptation animée ou l’animation japonaise ?",
+    "q": "Quel terme désigne l’adaptation en série ou film d’animation japonaise ?",
     "a": "Un anime",
     "o": [
       "Un tome",
       "Un chapitre",
       "Une onomatopée"
     ],
-    "e": "Les anime sont souvent tirés de mangas ou de romans."
+    "e": "Les anime sont souvent adaptés de mangas ou de romans."
   },
   {
     "d": "moyen",
-    "q": "Quel terme désigne un album ou volume relié regroupant des chapitres ?",
+    "q": "Quel terme désigne un volume relié regroupant plusieurs chapitres d’un manga ?",
     "a": "Un tome",
     "o": [
       "Une gouttière",
@@ -826,117 +441,7 @@
   },
   {
     "d": "difficile",
-    "q": "Quel manga de Naoki Urasawa suit le docteur Kenzō Tenma ?",
-    "a": "Monster",
-    "o": [
-      "20th Century Boys",
-      "Pluto",
-      "Billy Bat"
-    ],
-    "e": "Monster est un thriller psychologique en 18 tomes."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel manga de Takehiko Inoue retrace librement la vie de Miyamoto Musashi ?",
-    "a": "Vagabond",
-    "o": [
-      "Slam Dunk",
-      "Blade of the Immortal",
-      "Rurouni Kenshin"
-    ],
-    "e": "Vagabond est remarqué pour son trait à l’encre et au pinceau."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel manga de Katsuhiro Otomo suit Kaneda et Tetsuo dans Neo-Tokyo ?",
-    "a": "Akira",
-    "o": [
-      "Ghost in the Shell",
-      "Gunnm",
-      "Planetes"
-    ],
-    "e": "Akira a marqué l’histoire du manga et de l’animation de SF."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel manga cyberpunk de Masamune Shirow suit Motoko Kusanagi ?",
-    "a": "Ghost in the Shell",
-    "o": [
-      "Akira",
-      "Cowboy Bebop",
-      "Evangelion"
-    ],
-    "e": "Publié à partir de 1989."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel manga de Yukito Kishiro suit la cyborg Gally / Alita ?",
-    "a": "Gunnm",
-    "o": [
-      "Ghost in the Shell",
-      "Blame!",
-      "Planetes"
-    ],
-    "e": "Débuté en 1990."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel auteur a signé « L’Incal » avec Jodorowsky et travaillé sous le nom de Mœbius ?",
-    "a": "Jean Giraud",
-    "o": [
-      "Philippe Druillet",
-      "Enki Bilal",
-      "Jacques Tardi"
-    ],
-    "e": "Jean Giraud a marqué la bande dessinée mondiale."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel auteur est célèbre pour la « Trilogie Nikopol » ?",
-    "a": "Enki Bilal",
-    "o": [
-      "Jacques Tardi",
-      "Philippe Druillet",
-      "François Schuiten"
-    ],
-    "e": "Enki Bilal mêle anticipation, politique et esthétique singulière."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel auteur est très lié aux récits autour de 14-18 et d’Adèle Blanc-Sec ?",
-    "a": "Jacques Tardi",
-    "o": [
-      "Enki Bilal",
-      "Jean Giraud",
-      "Hugo Pratt"
-    ],
-    "e": "Jacques Tardi a illustré de nombreux récits historiques et d’aventure."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel auteur italien a créé le marin Corto Maltese ?",
-    "a": "Hugo Pratt",
-    "o": [
-      "Milo Manara",
-      "Guido Crepax",
-      "Tanino Liberatore"
-    ],
-    "e": "Corto Maltese est apparu en 1967."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel auteur est célèbre pour « Lone Sloane » ?",
-    "a": "Philippe Druillet",
-    "o": [
-      "Enki Bilal",
-      "Jacques Tardi",
-      "Jean Giraud"
-    ],
-    "e": "Figure majeure de la science-fiction graphique."
-  },
-  {
-    "d": "difficile",
-    "q": "Quel terme désigne une histoire complète en un seul volume ou récit unique ?",
+    "q": "Quel terme désigne une histoire complète publiée en un seul volume ou récit unique ?",
     "a": "Un one-shot",
     "o": [
       "Un spin-off",
@@ -954,18 +459,18 @@
       "Un phylactère",
       "Une gouttière"
     ],
-    "e": "Un spin-off développe un aspect ou un personnage dérivé."
+    "e": "Un spin-off développe un élément dérivé de l’univers principal."
   },
   {
     "d": "difficile",
-    "q": "Quel terme désigne une séquence cohérente d’histoire au sein d’une série longue ?",
+    "q": "Quel terme désigne une séquence d’histoire cohérente au sein d’une série longue ?",
     "a": "Un arc narratif",
     "o": [
       "Un one-shot",
       "Une gouttière",
       "Un cartouche"
     ],
-    "e": "Un arc structure une étape majeure d’une série."
+    "e": "Un arc structure une étape d’une série longue."
   },
   {
     "d": "difficile",
@@ -976,2327 +481,2822 @@
       "Le comic strip",
       "Le roman graphique"
     ],
-    "e": "Souvent lue en format numérique à défilement vertical."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « One Piece » ?",
-    "a": "La réponse associée à : Quel manga d’aventure pirate d’Eiichiro Oda suit Monkey D. Luffy ?",
-    "o": [
-      "La réponse associée à : Naruto",
-      "La réponse associée à : Dragon Ball",
-      "La réponse associée à : L’Attaque des Titans"
-    ],
-    "e": "One Piece a débuté en 1997."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Naruto » ?",
-    "a": "La réponse associée à : Quel manga de Masashi Kishimoto suit un jeune ninja visant le titre de Hokage ?",
-    "o": [
-      "La réponse associée à : Dragon Ball",
-      "La réponse associée à : L’Attaque des Titans",
-      "La réponse associée à : Death Note"
-    ],
-    "e": "Naruto suit l’histoire de Naruto Uzumaki."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Dragon Ball » ?",
-    "a": "La réponse associée à : Quel manga d’Akira Toriyama suit Son Goku dans sa quête des boules de cristal ?",
-    "o": [
-      "La réponse associée à : L’Attaque des Titans",
-      "La réponse associée à : Death Note",
-      "La réponse associée à : Tintin"
-    ],
-    "e": "Dragon Ball a débuté en 1984."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « L’Attaque des Titans » ?",
-    "a": "La réponse associée à : Quel manga d’Hajime Isayama met en scène l’humanité face aux Titans ?",
-    "o": [
-      "La réponse associée à : Death Note",
-      "La réponse associée à : Tintin",
-      "La réponse associée à : Astérix"
-    ],
-    "e": "Série publiée de 2009 à 2021."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Death Note » ?",
-    "a": "La réponse associée à : Quel manga de Tsugumi Ohba et Takeshi Obata met en scène un carnet mortel ?",
-    "o": [
-      "La réponse associée à : Tintin",
-      "La réponse associée à : Astérix",
-      "La réponse associée à : Lucky Luke"
-    ],
-    "e": "Death Note a été publié de 2003 à 2006."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Tintin » ?",
-    "a": "La réponse associée à : Quel reporter accompagné de Milou a été créé par Hergé ?",
-    "o": [
-      "La réponse associée à : Astérix",
-      "La réponse associée à : Lucky Luke",
-      "La réponse associée à : Le Marsupilami"
-    ],
-    "e": "Les Aventures de Tintin ont débuté en 1929."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Astérix » ?",
-    "a": "La réponse associée à : Quel petit guerrier gaulois accompagne Obélix dans la BD de Goscinny et Uderzo ?",
-    "o": [
-      "La réponse associée à : Lucky Luke",
-      "La réponse associée à : Le Marsupilami",
-      "La réponse associée à : Gaston Lagaffe"
-    ],
-    "e": "Astérix est né en 1959."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Lucky Luke » ?",
-    "a": "La réponse associée à : Quel cow-boy « tire plus vite que son ombre » dans la BD de Morris ?",
-    "o": [
-      "La réponse associée à : Le Marsupilami",
-      "La réponse associée à : Gaston Lagaffe",
-      "La réponse associée à : Une case"
-    ],
-    "e": "Lucky Luke est apparu en 1946."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Le Marsupilami » ?",
-    "a": "La réponse associée à : Quel marsupial à longue queue a été créé par André Franquin ?",
-    "o": [
-      "La réponse associée à : Gaston Lagaffe",
-      "La réponse associée à : Une case",
-      "La réponse associée à : La gouttière"
-    ],
-    "e": "Célèbre pour son cri « Houba ! »."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Gaston Lagaffe » ?",
-    "a": "La réponse associée à : Quel employé gaffeur a été créé par André Franquin en 1957 ?",
-    "o": [
-      "La réponse associée à : Une case",
-      "La réponse associée à : La gouttière",
-      "La réponse associée à : Un phylactère"
-    ],
-    "e": "Gaston Lagaffe est un classique de la BD franco-belge."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Une case » ?",
-    "a": "La réponse associée à : Comment appelle-t-on une case ou vignette dans une bande dessinée ?",
-    "o": [
-      "La réponse associée à : La gouttière",
-      "La réponse associée à : Un phylactère",
-      "La réponse associée à : Une planche"
-    ],
-    "e": "Une case délimite un moment ou un plan de l’histoire."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « La gouttière » ?",
-    "a": "La réponse associée à : Comment appelle-t-on l’espace blanc entre deux cases d’une BD ?",
-    "o": [
-      "La réponse associée à : Un phylactère",
-      "La réponse associée à : Une planche",
-      "La réponse associée à : Shōnen"
-    ],
-    "e": "La gouttière sépare visuellement deux cases."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Un phylactère » ?",
-    "a": "La réponse associée à : Comment appelle-t-on la bulle contenant les paroles d’un personnage en BD ?",
-    "o": [
-      "La réponse associée à : Une planche",
-      "La réponse associée à : Shōnen",
-      "La réponse associée à : Berserk"
-    ],
-    "e": "Le phylactère contient le texte dit ou pensé."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Une planche » ?",
-    "a": "La réponse associée à : Comment appelle-t-on une page complète de bande dessinée ?",
-    "o": [
-      "La réponse associée à : Shōnen",
-      "La réponse associée à : Berserk",
-      "La réponse associée à : Vinland Saga"
-    ],
-    "e": "Une planche rassemble plusieurs cases."
-  },
-  {
-    "d": "facile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Shōnen » ?",
-    "a": "La réponse associée à : Quel terme désigne les mangas destinés plutôt aux jeunes garçons/adolescents ?",
-    "o": [
-      "La réponse associée à : Berserk",
-      "La réponse associée à : Vinland Saga",
-      "La réponse associée à : Fullmetal Alchemist"
-    ],
-    "e": "Le shōnen met souvent en avant l’aventure, l’effort et l’amitié."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Berserk » ?",
-    "a": "La réponse associée à : Quel manga de dark fantasy créé par Kentaro Miura suit Guts ?",
-    "o": [
-      "La réponse associée à : Vinland Saga",
-      "La réponse associée à : Fullmetal Alchemist",
-      "La réponse associée à : Hunter × Hunter"
-    ],
-    "e": "Berserk a débuté en 1989."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Vinland Saga » ?",
-    "a": "La réponse associée à : Quel manga de Makoto Yukimura suit Thorfinn à l’époque des Vikings ?",
-    "o": [
-      "La réponse associée à : Fullmetal Alchemist",
-      "La réponse associée à : Hunter × Hunter",
-      "La réponse associée à : Demon Slayer"
-    ],
-    "e": "Vinland Saga aborde les voyages et conflits nordiques."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Fullmetal Alchemist » ?",
-    "a": "La réponse associée à : Quel manga d’Hiromu Arakawa suit Edward et Alphonse Elric ?",
-    "o": [
-      "La réponse associée à : Hunter × Hunter",
-      "La réponse associée à : Demon Slayer",
-      "La réponse associée à : Blake et Mortimer"
-    ],
-    "e": "Fullmetal Alchemist a été publié de 2001 à 2010."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Hunter × Hunter » ?",
-    "a": "La réponse associée à : Quel manga de Yoshihiro Togashi suit Gon Freecss ?",
-    "o": [
-      "La réponse associée à : Demon Slayer",
-      "La réponse associée à : Blake et Mortimer",
-      "La réponse associée à : Valérian et Laureline"
-    ],
-    "e": "Hunter × Hunter est connu pour son système de pouvoir appelé Nen."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Demon Slayer » ?",
-    "a": "La réponse associée à : Quel manga de Koyoharu Gotōge suit Tanjirō Kamado et sa sœur Nezuko ?",
-    "o": [
-      "La réponse associée à : Blake et Mortimer",
-      "La réponse associée à : Valérian et Laureline",
-      "La réponse associée à : Achille Talon"
-    ],
-    "e": "Demon Slayer a rencontré un immense succès."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Blake et Mortimer » ?",
-    "a": "La réponse associée à : Quel duo britannique a été créé par Edgar P. Jacobs en 1946 ?",
-    "o": [
-      "La réponse associée à : Valérian et Laureline",
-      "La réponse associée à : Achille Talon",
-      "La réponse associée à : Léonard"
-    ],
-    "e": "Blake et Mortimer mêlent aventure et science-fiction."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Valérian et Laureline » ?",
-    "a": "La réponse associée à : Quel duo d’agents spatio-temporels a été créé par Christin et Mézières ?",
-    "o": [
-      "La réponse associée à : Achille Talon",
-      "La réponse associée à : Léonard",
-      "La réponse associée à : Titeuf"
-    ],
-    "e": "Série de science-fiction débutée en 1967."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Achille Talon » ?",
-    "a": "La réponse associée à : Quel personnage bavard et philosophe a été créé par Greg en 1963 ?",
-    "o": [
-      "La réponse associée à : Léonard",
-      "La réponse associée à : Titeuf",
-      "La réponse associée à : Seinen"
-    ],
-    "e": "Achille Talon est une figure humoristique de la BD."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Léonard » ?",
-    "a": "La réponse associée à : Quel inventeur génial mais distrait a été créé par Turk et Bob de Groot ?",
-    "o": [
-      "La réponse associée à : Titeuf",
-      "La réponse associée à : Seinen",
-      "La réponse associée à : Shōjo"
-    ],
-    "e": "Léonard multiplie les inventions extravagantes."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Titeuf » ?",
-    "a": "La réponse associée à : Quel petit garçon à la mèche blonde a été créé par Zep ?",
-    "o": [
-      "La réponse associée à : Seinen",
-      "La réponse associée à : Shōjo",
-      "La réponse associée à : De droite à gauche"
-    ],
-    "e": "Titeuf a débuté au début des années 1990."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Seinen » ?",
-    "a": "La réponse associée à : Quel terme désigne les mangas destinés plutôt à un public adulte masculin ?",
-    "o": [
-      "La réponse associée à : Shōjo",
-      "La réponse associée à : De droite à gauche",
-      "La réponse associée à : Un anime"
-    ],
-    "e": "Le seinen traite souvent de thèmes plus matures ou sombres."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Shōjo » ?",
-    "a": "La réponse associée à : Quel terme désigne les mangas destinés plutôt à un public adolescent féminin ?",
-    "o": [
-      "La réponse associée à : De droite à gauche",
-      "La réponse associée à : Un anime",
-      "La réponse associée à : Un tome"
-    ],
-    "e": "Le shōjo accorde souvent une grande place aux émotions et relations."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « De droite à gauche » ?",
-    "a": "La réponse associée à : Dans quel sens lit-on traditionnellement un manga en version originale ?",
-    "o": [
-      "La réponse associée à : Un anime",
-      "La réponse associée à : Un tome",
-      "La réponse associée à : Monster"
-    ],
-    "e": "Le sens de lecture suit la tradition éditoriale japonaise."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Un anime » ?",
-    "a": "La réponse associée à : Quel terme désigne l’adaptation animée ou l’animation japonaise ?",
-    "o": [
-      "La réponse associée à : Un tome",
-      "La réponse associée à : Monster",
-      "La réponse associée à : Vagabond"
-    ],
-    "e": "Les anime sont souvent tirés de mangas ou de romans."
-  },
-  {
-    "d": "moyen",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Un tome » ?",
-    "a": "La réponse associée à : Quel terme désigne un album ou volume relié regroupant des chapitres ?",
-    "o": [
-      "La réponse associée à : Monster",
-      "La réponse associée à : Vagabond",
-      "La réponse associée à : Akira"
-    ],
-    "e": "Les chapitres sont regroupés en tomes lors de l’édition en volume."
+    "e": "Souvent diffusée en webtoon à défilement vertical."
   },
   {
     "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Monster » ?",
-    "a": "La réponse associée à : Quel manga de Naoki Urasawa suit le docteur Kenzō Tenma ?",
+    "q": "Quel terme désigne la bande dessinée d’origine chinoise ?",
+    "a": "Le manhua",
     "o": [
-      "La réponse associée à : Vagabond",
-      "La réponse associée à : Akira",
-      "La réponse associée à : Ghost in the Shell"
-    ],
-    "e": "Monster est un thriller psychologique en 18 tomes."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Vagabond » ?",
-    "a": "La réponse associée à : Quel manga de Takehiko Inoue retrace librement la vie de Miyamoto Musashi ?",
-    "o": [
-      "La réponse associée à : Akira",
-      "La réponse associée à : Ghost in the Shell",
-      "La réponse associée à : Gunnm"
-    ],
-    "e": "Vagabond est remarqué pour son trait à l’encre et au pinceau."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Akira » ?",
-    "a": "La réponse associée à : Quel manga de Katsuhiro Otomo suit Kaneda et Tetsuo dans Neo-Tokyo ?",
-    "o": [
-      "La réponse associée à : Ghost in the Shell",
-      "La réponse associée à : Gunnm",
-      "La réponse associée à : Jean Giraud"
-    ],
-    "e": "Akira a marqué l’histoire du manga et de l’animation de SF."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Ghost in the Shell » ?",
-    "a": "La réponse associée à : Quel manga cyberpunk de Masamune Shirow suit Motoko Kusanagi ?",
-    "o": [
-      "La réponse associée à : Gunnm",
-      "La réponse associée à : Jean Giraud",
-      "La réponse associée à : Enki Bilal"
-    ],
-    "e": "Publié à partir de 1989."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Gunnm » ?",
-    "a": "La réponse associée à : Quel manga de Yukito Kishiro suit la cyborg Gally / Alita ?",
-    "o": [
-      "La réponse associée à : Jean Giraud",
-      "La réponse associée à : Enki Bilal",
-      "La réponse associée à : Jacques Tardi"
-    ],
-    "e": "Débuté en 1990."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Jean Giraud » ?",
-    "a": "La réponse associée à : Quel auteur a signé « L’Incal » avec Jodorowsky et travaillé sous le nom de Mœbius ?",
-    "o": [
-      "La réponse associée à : Enki Bilal",
-      "La réponse associée à : Jacques Tardi",
-      "La réponse associée à : Hugo Pratt"
-    ],
-    "e": "Jean Giraud a marqué la bande dessinée mondiale."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Enki Bilal » ?",
-    "a": "La réponse associée à : Quel auteur est célèbre pour la « Trilogie Nikopol » ?",
-    "o": [
-      "La réponse associée à : Jacques Tardi",
-      "La réponse associée à : Hugo Pratt",
-      "La réponse associée à : Philippe Druillet"
-    ],
-    "e": "Enki Bilal mêle anticipation, politique et esthétique singulière."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Jacques Tardi » ?",
-    "a": "La réponse associée à : Quel auteur est très lié aux récits autour de 14-18 et d’Adèle Blanc-Sec ?",
-    "o": [
-      "La réponse associée à : Hugo Pratt",
-      "La réponse associée à : Philippe Druillet",
-      "La réponse associée à : Un one-shot"
-    ],
-    "e": "Jacques Tardi a illustré de nombreux récits historiques et d’aventure."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Hugo Pratt » ?",
-    "a": "La réponse associée à : Quel auteur italien a créé le marin Corto Maltese ?",
-    "o": [
-      "La réponse associée à : Philippe Druillet",
-      "La réponse associée à : Un one-shot",
-      "La réponse associée à : Un spin-off"
-    ],
-    "e": "Corto Maltese est apparu en 1967."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Philippe Druillet » ?",
-    "a": "La réponse associée à : Quel auteur est célèbre pour « Lone Sloane » ?",
-    "o": [
-      "La réponse associée à : Un one-shot",
-      "La réponse associée à : Un spin-off",
-      "La réponse associée à : Un arc narratif"
-    ],
-    "e": "Figure majeure de la science-fiction graphique."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Un one-shot » ?",
-    "a": "La réponse associée à : Quel terme désigne une histoire complète en un seul volume ou récit unique ?",
-    "o": [
-      "La réponse associée à : Un spin-off",
-      "La réponse associée à : Un arc narratif",
-      "La réponse associée à : Le manhwa"
-    ],
-    "e": "Un one-shot se conclut en un seul opus."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Un spin-off » ?",
-    "a": "La réponse associée à : Quel terme désigne une œuvre dérivée centrée sur un personnage secondaire ou parallèle ?",
-    "o": [
-      "La réponse associée à : Un arc narratif",
-      "La réponse associée à : Le manhwa",
-      "La réponse associée à : Le manhua"
-    ],
-    "e": "Un spin-off développe un aspect ou un personnage dérivé."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Un arc narratif » ?",
-    "a": "La réponse associée à : Quel terme désigne une séquence cohérente d’histoire au sein d’une série longue ?",
-    "o": [
-      "La réponse associée à : Le manhwa",
-      "La réponse associée à : Le manhua",
-      "La réponse associée à : One Piece"
-    ],
-    "e": "Un arc structure une étape majeure d’une série."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Le manhwa » ?",
-    "a": "La réponse associée à : Quel terme désigne la bande dessinée sud-coréenne ?",
-    "o": [
-      "La réponse associée à : Le manhua",
-      "La réponse associée à : One Piece",
-      "La réponse associée à : Naruto"
-    ],
-    "e": "Souvent lue en format numérique à défilement vertical."
-  },
-  {
-    "d": "difficile",
-    "q": "À propos de la bande dessinée et le manga, à quoi correspond précisément la notion de « Le manhua » ?",
-    "a": "La réponse associée à : Quel terme désigne la bande dessinée d’origine chinoise ?",
-    "o": [
-      "La réponse associée à : One Piece",
-      "La réponse associée à : Naruto",
-      "La réponse associée à : Dragon Ball"
+      "Le manhwa",
+      "Le manga",
+      "Le haïku"
     ],
     "e": "BD issue de Chine continentale, de Hong Kong ou de Taïwan."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ?",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quel est le titre exact associé à cette indication : One Piece a débuté en 1997 dans Weekly Shōnen Jump.",
+    "a": "One Piece",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Naruto",
+      "Bleach",
+      "Fairy Tail"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "One Piece a débuté en 1997 dans Weekly Shōnen Jump."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ?",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "Quel est le titre exact associé à cette indication : Naruto a été prépublié de 1999 à 2014.",
+    "a": "Naruto",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "One Piece",
+      "Dragon Ball",
+      "Hunter × Hunter"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Naruto a été prépublié de 1999 à 2014."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ?",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "Quel est le titre exact associé à cette indication : Dragon Ball a débuté en 1984.",
+    "a": "Dragon Ball",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Saint Seiya",
+      "City Hunter",
+      "Slam Dunk"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Dragon Ball a débuté en 1984."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ?",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quel est le titre exact associé à cette indication : Publié de 2009 à 2021.",
+    "a": "L’Attaque des Titans",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Berserk",
+      "Tokyo Ghoul",
+      "Chainsaw Man"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2009 à 2021."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 5)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quel est le titre exact associé à cette indication : Death Note a été publié de 2003 à 2006.",
+    "a": "Death Note",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Monster",
+      "Code Geass",
+      "Psycho-Pass"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Death Note a été publié de 2003 à 2006."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 6)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quel est le titre exact associé à cette indication : Berserk a débuté en 1989.",
+    "a": "Berserk",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Claymore",
+      "Vinland Saga",
+      "Vagabond"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Berserk a débuté en 1989."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 7)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quel est le titre exact associé à cette indication : Vinland Saga mêle histoire nordique et réflexion sur la paix.",
+    "a": "Vinland Saga",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Berserk",
+      "Golden Kamui",
+      "Kingdom"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Vinland Saga mêle histoire nordique et réflexion sur la paix."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 8)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Quel est le titre exact associé à cette indication : Publié de 2001 à 2010.",
+    "a": "Fullmetal Alchemist",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Soul Eater",
+      "D.Gray-man",
+      "Blue Exorcist"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2001 à 2010."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 9)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Quel est le titre exact associé à cette indication : Connu notamment pour son système de pouvoir appelé Nen.",
+    "a": "Hunter × Hunter",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Yu Yu Hakusho",
+      "Naruto",
+      "Black Clover"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Connu notamment pour son système de pouvoir appelé Nen."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 10)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quel est le titre exact associé à cette indication : Demon Slayer a rencontré un immense succès.",
+    "a": "Demon Slayer",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Jujutsu Kaisen",
+      "My Hero Academia",
+      "Fire Force"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Demon Slayer a rencontré un immense succès."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 11)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Thriller psychologique en 18 tomes publié de 1994 à 2001.",
+    "a": "Monster",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "20th Century Boys",
+      "Pluto",
+      "Billy Bat"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Thriller psychologique en 18 tomes publié de 1994 à 2001."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 12)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Vagabond est célèbre pour la qualité graphique de son trait.",
+    "a": "Vagabond",
+    "o": [
+      "Slam Dunk",
+      "Blade of the Immortal",
+      "Rurouni Kenshin"
+    ],
+    "e": "Vagabond est célèbre pour la qualité graphique de son trait."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Débuté en 1982, c’est une œuvre majeure de la SF japonaise.",
+    "a": "Akira",
+    "o": [
+      "Ghost in the Shell",
+      "Gunnm",
+      "Planetes"
+    ],
+    "e": "Débuté en 1982, c’est une œuvre majeure de la SF japonaise."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Publié à partir de 1989.",
+    "a": "Ghost in the Shell",
+    "o": [
+      "Akira",
+      "Cowboy Bebop",
+      "Evangelion"
+    ],
+    "e": "Publié à partir de 1989."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Débuté en 1990.",
+    "a": "Gunnm",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Ghost in the Shell",
+      "Blame!",
+      "Planetes"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Débuté en 1990."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 13)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quel est le titre exact associé à cette indication : Les Aventures de Tintin ont débuté en 1929.",
+    "a": "Tintin",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Spirou",
+      "Blake",
+      "Mortimer"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Les Aventures de Tintin ont débuté en 1929."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 14)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "Quel est le titre exact associé à cette indication : Astérix est apparu en 1959.",
+    "a": "Astérix",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Idéfix",
+      "Panoramix",
+      "Abraracourcix"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Astérix est apparu en 1959."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 15)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "Quel est le titre exact associé à cette indication : Lucky Luke est né en 1946.",
+    "a": "Lucky Luke",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blueberry",
+      "Jerry Spring",
+      "Durango"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Lucky Luke est né en 1946."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 16)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quel est le titre exact associé à cette indication : Célèbre pour son cri « Houba ! ».",
+    "a": "Le Marsupilami",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Idéfix",
+      "Gaston Lagaffe",
+      "Boule"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Célèbre pour son cri « Houba ! »."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 17)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quel est le titre exact associé à cette indication : Un classique de la BD franco-belge.",
+    "a": "Gaston Lagaffe",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Spirou",
+      "Fantasio",
+      "Achille Talon"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Un classique de la BD franco-belge."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 18)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quel est le titre exact associé à cette indication : Série emblématique mêlant aventure et science-fiction.",
+    "a": "Blake et Mortimer",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Valérian et Laureline",
+      "Tanguy et Laverdure",
+      "Alix et Enak"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Série emblématique mêlant aventure et science-fiction."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 19)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quel est le titre exact associé à cette indication : Série de science-fiction débutée en 1967.",
+    "a": "Valérian et Laureline",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blake et Mortimer",
+      "Lone Sloane",
+      "Les Naufragés du Temps"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Série de science-fiction débutée en 1967."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 20)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Quel est le titre exact associé à cette indication : Apparu en 1963.",
+    "a": "Achille Talon",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Gaston Lagaffe",
+      "Léonard",
+      "Titeuf"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Apparu en 1963."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 21)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Quel est le titre exact associé à cette indication : Connu pour ses inventions improbables et son assistant Basile.",
+    "a": "Léonard",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Achille Talon",
+      "Gaston Lagaffe",
+      "Benoît Brisefer"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Connu pour ses inventions improbables et son assistant Basile."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 22)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quel est le titre exact associé à cette indication : Apparu au début des années 1990.",
+    "a": "Titeuf",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Boule",
+      "Calvin",
+      "Petit Spirou"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Apparu au début des années 1990."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 23)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Figure incontournable de la bande dessinée.",
+    "a": "Jean Giraud",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Philippe Druillet",
+      "Enki Bilal",
+      "Jacques Tardi"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Figure incontournable de la bande dessinée."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 24)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Connu pour ses récits d’anticipation et son univers graphique.",
+    "a": "Enki Bilal",
+    "o": [
+      "Jacques Tardi",
+      "Philippe Druillet",
+      "François Schuiten"
+    ],
+    "e": "Connu pour ses récits d’anticipation et son univers graphique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Auteur majeur de la BD française.",
+    "a": "Jacques Tardi",
+    "o": [
+      "Enki Bilal",
+      "Jean Giraud",
+      "Hugo Pratt"
+    ],
+    "e": "Auteur majeur de la BD française."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : « La Ballade de la mer salée » a débuté en 1967.",
+    "a": "Hugo Pratt",
+    "o": [
+      "Milo Manara",
+      "Guido Crepax",
+      "Tanino Liberatore"
+    ],
+    "e": "« La Ballade de la mer salée » a débuté en 1967."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Figure majeure de la science-fiction graphique.",
+    "a": "Philippe Druillet",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Enki Bilal",
+      "Jacques Tardi",
+      "Jean Giraud"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Figure majeure de la science-fiction graphique."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 25)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quel est le titre exact associé à cette indication : Une case délimite un moment de l’histoire.",
+    "a": "Une case",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Une gouttière",
+      "Un phylactère",
+      "Une planche"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Une case délimite un moment de l’histoire."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 26)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "Quel est le titre exact associé à cette indication : La gouttière sépare visuellement les cases.",
+    "a": "La gouttière",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "La bulle",
+      "La planche",
+      "La couverture"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "La gouttière sépare visuellement les cases."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 27)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "Quel est le titre exact associé à cette indication : Le phylactère contient le dialogue ou la pensée.",
+    "a": "Un phylactère",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Une gouttière",
+      "Un cartouche",
+      "Une marge"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Le phylactère contient le dialogue ou la pensée."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 28)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quel est le titre exact associé à cette indication : Une planche regroupe plusieurs cases.",
+    "a": "Une planche",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Une gouttière",
+      "Un sommaire",
+      "Un marque-page"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Une planche regroupe plusieurs cases."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 29)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quel est le titre exact associé à cette indication : Le shōnen met souvent en avant l’aventure, l’effort et l’amitié.",
+    "a": "Shōnen",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Shōjo",
+      "Seinen",
+      "Josei"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Le shōnen met souvent en avant l’aventure, l’effort et l’amitié."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 30)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quel est le titre exact associé à cette indication : Le seinen aborde souvent des thèmes plus matures ou sombres.",
+    "a": "Seinen",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Shōnen",
+      "Kodomo",
+      "Shōjo"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Le seinen aborde souvent des thèmes plus matures ou sombres."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 31)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quel est le titre exact associé à cette indication : Le shōjo met souvent l’accent sur les relations et émotions.",
+    "a": "Shōjo",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Seinen",
+      "Shōnen",
+      "Josei"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Le shōjo met souvent l’accent sur les relations et émotions."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 32)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Quel est le titre exact associé à cette indication : Correspond à la pagination traditionnelle japonaise.",
+    "a": "De droite à gauche",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "De gauche à droite uniquement",
+      "De bas en haut",
+      "En spirale"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Correspond à la pagination traditionnelle japonaise."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 33)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Quel est le titre exact associé à cette indication : Les anime sont souvent adaptés de mangas ou de romans.",
+    "a": "Un anime",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Un tome",
+      "Un chapitre",
+      "Une onomatopée"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Les anime sont souvent adaptés de mangas ou de romans."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 34)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quel est le titre exact associé à cette indication : Les chapitres sont regroupés en tomes lors de l’édition en volume.",
+    "a": "Un tome",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Une gouttière",
+      "Un cartouche",
+      "Un lettrage"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Les chapitres sont regroupés en tomes lors de l’édition en volume."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 35)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Un one-shot se conclut en un seul opus.",
+    "a": "Un one-shot",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Un spin-off",
+      "Un arc narratif",
+      "Un tome"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Un one-shot se conclut en un seul opus."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 36)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Un spin-off développe un élément dérivé de l’univers principal.",
+    "a": "Un spin-off",
+    "o": [
+      "Un one-shot",
+      "Un phylactère",
+      "Une gouttière"
+    ],
+    "e": "Un spin-off développe un élément dérivé de l’univers principal."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Un arc structure une étape d’une série longue.",
+    "a": "Un arc narratif",
+    "o": [
+      "Un one-shot",
+      "Une gouttière",
+      "Un cartouche"
+    ],
+    "e": "Un arc structure une étape d’une série longue."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : Souvent diffusée en webtoon à défilement vertical.",
+    "a": "Le manhwa",
+    "o": [
+      "Le manhua",
+      "Le comic strip",
+      "Le roman graphique"
+    ],
+    "e": "Souvent diffusée en webtoon à défilement vertical."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le titre exact associé à cette indication : BD issue de Chine continentale, de Hong Kong ou de Taïwan.",
+    "a": "Le manhua",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Le manhwa",
+      "Le manga",
+      "Le haïku"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "BD issue de Chine continentale, de Hong Kong ou de Taïwan."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 37)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Parmi ces propositions, quel élément correspond à : One Piece a débuté en 1997 dans Weekly Shōnen Jump.",
+    "a": "One Piece",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Naruto",
+      "Bleach",
+      "Fairy Tail"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "One Piece a débuté en 1997 dans Weekly Shōnen Jump."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 38)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "Parmi ces propositions, quel élément correspond à : Naruto a été prépublié de 1999 à 2014.",
+    "a": "Naruto",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "One Piece",
+      "Dragon Ball",
+      "Hunter × Hunter"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Naruto a été prépublié de 1999 à 2014."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 39)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "Parmi ces propositions, quel élément correspond à : Dragon Ball a débuté en 1984.",
+    "a": "Dragon Ball",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Saint Seiya",
+      "City Hunter",
+      "Slam Dunk"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Dragon Ball a débuté en 1984."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 40)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Parmi ces propositions, quel élément correspond à : Publié de 2009 à 2021.",
+    "a": "L’Attaque des Titans",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Berserk",
+      "Tokyo Ghoul",
+      "Chainsaw Man"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2009 à 2021."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 41)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Parmi ces propositions, quel élément correspond à : Death Note a été publié de 2003 à 2006.",
+    "a": "Death Note",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Monster",
+      "Code Geass",
+      "Psycho-Pass"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Death Note a été publié de 2003 à 2006."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 42)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Parmi ces propositions, quel élément correspond à : Berserk a débuté en 1989.",
+    "a": "Berserk",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Claymore",
+      "Vinland Saga",
+      "Vagabond"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Berserk a débuté en 1989."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 43)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Parmi ces propositions, quel élément correspond à : Vinland Saga mêle histoire nordique et réflexion sur la paix.",
+    "a": "Vinland Saga",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Berserk",
+      "Golden Kamui",
+      "Kingdom"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Vinland Saga mêle histoire nordique et réflexion sur la paix."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 44)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Parmi ces propositions, quel élément correspond à : Publié de 2001 à 2010.",
+    "a": "Fullmetal Alchemist",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Soul Eater",
+      "D.Gray-man",
+      "Blue Exorcist"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2001 à 2010."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 45)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Parmi ces propositions, quel élément correspond à : Connu notamment pour son système de pouvoir appelé Nen.",
+    "a": "Hunter × Hunter",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Yu Yu Hakusho",
+      "Naruto",
+      "Black Clover"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Connu notamment pour son système de pouvoir appelé Nen."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 46)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Parmi ces propositions, quel élément correspond à : Demon Slayer a rencontré un immense succès.",
+    "a": "Demon Slayer",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Jujutsu Kaisen",
+      "My Hero Academia",
+      "Fire Force"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Demon Slayer a rencontré un immense succès."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 47)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Thriller psychologique en 18 tomes publié de 1994 à 2001.",
+    "a": "Monster",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "20th Century Boys",
+      "Pluto",
+      "Billy Bat"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Thriller psychologique en 18 tomes publié de 1994 à 2001."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 48)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Vagabond est célèbre pour la qualité graphique de son trait.",
+    "a": "Vagabond",
+    "o": [
+      "Slam Dunk",
+      "Blade of the Immortal",
+      "Rurouni Kenshin"
+    ],
+    "e": "Vagabond est célèbre pour la qualité graphique de son trait."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Débuté en 1982, c’est une œuvre majeure de la SF japonaise.",
+    "a": "Akira",
+    "o": [
+      "Ghost in the Shell",
+      "Gunnm",
+      "Planetes"
+    ],
+    "e": "Débuté en 1982, c’est une œuvre majeure de la SF japonaise."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Publié à partir de 1989.",
+    "a": "Ghost in the Shell",
+    "o": [
+      "Akira",
+      "Cowboy Bebop",
+      "Evangelion"
+    ],
+    "e": "Publié à partir de 1989."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Débuté en 1990.",
+    "a": "Gunnm",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Ghost in the Shell",
+      "Blame!",
+      "Planetes"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Débuté en 1990."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 49)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Parmi ces propositions, quel élément correspond à : Les Aventures de Tintin ont débuté en 1929.",
+    "a": "Tintin",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Spirou",
+      "Blake",
+      "Mortimer"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Les Aventures de Tintin ont débuté en 1929."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 50)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "Parmi ces propositions, quel élément correspond à : Astérix est apparu en 1959.",
+    "a": "Astérix",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Idéfix",
+      "Panoramix",
+      "Abraracourcix"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Astérix est apparu en 1959."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 51)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "Parmi ces propositions, quel élément correspond à : Lucky Luke est né en 1946.",
+    "a": "Lucky Luke",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blueberry",
+      "Jerry Spring",
+      "Durango"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Lucky Luke est né en 1946."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 52)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Parmi ces propositions, quel élément correspond à : Célèbre pour son cri « Houba ! ».",
+    "a": "Le Marsupilami",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Idéfix",
+      "Gaston Lagaffe",
+      "Boule"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Célèbre pour son cri « Houba ! »."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 53)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Parmi ces propositions, quel élément correspond à : Un classique de la BD franco-belge.",
+    "a": "Gaston Lagaffe",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Spirou",
+      "Fantasio",
+      "Achille Talon"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Un classique de la BD franco-belge."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 54)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Parmi ces propositions, quel élément correspond à : Série emblématique mêlant aventure et science-fiction.",
+    "a": "Blake et Mortimer",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Valérian et Laureline",
+      "Tanguy et Laverdure",
+      "Alix et Enak"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Série emblématique mêlant aventure et science-fiction."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 55)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Parmi ces propositions, quel élément correspond à : Série de science-fiction débutée en 1967.",
+    "a": "Valérian et Laureline",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blake et Mortimer",
+      "Lone Sloane",
+      "Les Naufragés du Temps"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Série de science-fiction débutée en 1967."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 56)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Parmi ces propositions, quel élément correspond à : Apparu en 1963.",
+    "a": "Achille Talon",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Gaston Lagaffe",
+      "Léonard",
+      "Titeuf"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Apparu en 1963."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 57)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Parmi ces propositions, quel élément correspond à : Connu pour ses inventions improbables et son assistant Basile.",
+    "a": "Léonard",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Achille Talon",
+      "Gaston Lagaffe",
+      "Benoît Brisefer"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Connu pour ses inventions improbables et son assistant Basile."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 58)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Parmi ces propositions, quel élément correspond à : Apparu au début des années 1990.",
+    "a": "Titeuf",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Boule",
+      "Calvin",
+      "Petit Spirou"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Apparu au début des années 1990."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 59)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Figure incontournable de la bande dessinée.",
+    "a": "Jean Giraud",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Philippe Druillet",
+      "Enki Bilal",
+      "Jacques Tardi"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Figure incontournable de la bande dessinée."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 60)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Connu pour ses récits d’anticipation et son univers graphique.",
+    "a": "Enki Bilal",
+    "o": [
+      "Jacques Tardi",
+      "Philippe Druillet",
+      "François Schuiten"
+    ],
+    "e": "Connu pour ses récits d’anticipation et son univers graphique."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Auteur majeur de la BD française.",
+    "a": "Jacques Tardi",
+    "o": [
+      "Enki Bilal",
+      "Jean Giraud",
+      "Hugo Pratt"
+    ],
+    "e": "Auteur majeur de la BD française."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : « La Ballade de la mer salée » a débuté en 1967.",
+    "a": "Hugo Pratt",
+    "o": [
+      "Milo Manara",
+      "Guido Crepax",
+      "Tanino Liberatore"
+    ],
+    "e": "« La Ballade de la mer salée » a débuté en 1967."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Figure majeure de la science-fiction graphique.",
+    "a": "Philippe Druillet",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Enki Bilal",
+      "Jacques Tardi",
+      "Jean Giraud"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Figure majeure de la science-fiction graphique."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 61)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Parmi ces propositions, quel élément correspond à : Une case délimite un moment de l’histoire.",
+    "a": "Une case",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Une gouttière",
+      "Un phylactère",
+      "Une planche"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Une case délimite un moment de l’histoire."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 62)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "Parmi ces propositions, quel élément correspond à : La gouttière sépare visuellement les cases.",
+    "a": "La gouttière",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "La bulle",
+      "La planche",
+      "La couverture"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "La gouttière sépare visuellement les cases."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 63)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "Parmi ces propositions, quel élément correspond à : Le phylactère contient le dialogue ou la pensée.",
+    "a": "Un phylactère",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Une gouttière",
+      "Un cartouche",
+      "Une marge"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Le phylactère contient le dialogue ou la pensée."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 64)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Parmi ces propositions, quel élément correspond à : Une planche regroupe plusieurs cases.",
+    "a": "Une planche",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Une gouttière",
+      "Un sommaire",
+      "Un marque-page"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Une planche regroupe plusieurs cases."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 65)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Parmi ces propositions, quel élément correspond à : Le shōnen met souvent en avant l’aventure, l’effort et l’amitié.",
+    "a": "Shōnen",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Shōjo",
+      "Seinen",
+      "Josei"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Le shōnen met souvent en avant l’aventure, l’effort et l’amitié."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 66)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Parmi ces propositions, quel élément correspond à : Le seinen aborde souvent des thèmes plus matures ou sombres.",
+    "a": "Seinen",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Shōnen",
+      "Kodomo",
+      "Shōjo"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Le seinen aborde souvent des thèmes plus matures ou sombres."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 67)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Parmi ces propositions, quel élément correspond à : Le shōjo met souvent l’accent sur les relations et émotions.",
+    "a": "Shōjo",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Seinen",
+      "Shōnen",
+      "Josei"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Le shōjo met souvent l’accent sur les relations et émotions."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 68)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Parmi ces propositions, quel élément correspond à : Correspond à la pagination traditionnelle japonaise.",
+    "a": "De droite à gauche",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "De gauche à droite uniquement",
+      "De bas en haut",
+      "En spirale"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Correspond à la pagination traditionnelle japonaise."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 69)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Parmi ces propositions, quel élément correspond à : Les anime sont souvent adaptés de mangas ou de romans.",
+    "a": "Un anime",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Un tome",
+      "Un chapitre",
+      "Une onomatopée"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Les anime sont souvent adaptés de mangas ou de romans."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 70)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Parmi ces propositions, quel élément correspond à : Les chapitres sont regroupés en tomes lors de l’édition en volume.",
+    "a": "Un tome",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Une gouttière",
+      "Un cartouche",
+      "Un lettrage"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Les chapitres sont regroupés en tomes lors de l’édition en volume."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 71)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Un one-shot se conclut en un seul opus.",
+    "a": "Un one-shot",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Un spin-off",
+      "Un arc narratif",
+      "Un tome"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Un one-shot se conclut en un seul opus."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 72)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Un spin-off développe un élément dérivé de l’univers principal.",
+    "a": "Un spin-off",
+    "o": [
+      "Un one-shot",
+      "Un phylactère",
+      "Une gouttière"
+    ],
+    "e": "Un spin-off développe un élément dérivé de l’univers principal."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Un arc structure une étape d’une série longue.",
+    "a": "Un arc narratif",
+    "o": [
+      "Un one-shot",
+      "Une gouttière",
+      "Un cartouche"
+    ],
+    "e": "Un arc structure une étape d’une série longue."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : Souvent diffusée en webtoon à défilement vertical.",
+    "a": "Le manhwa",
+    "o": [
+      "Le manhua",
+      "Le comic strip",
+      "Le roman graphique"
+    ],
+    "e": "Souvent diffusée en webtoon à défilement vertical."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, quel élément correspond à : BD issue de Chine continentale, de Hong Kong ou de Taïwan.",
+    "a": "Le manhua",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Le manhwa",
+      "Le manga",
+      "Le haïku"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "BD issue de Chine continentale, de Hong Kong ou de Taïwan."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 73)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : One Piece a débuté en 1997 dans Weekly Shōnen Jump.",
+    "a": "One Piece",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Naruto",
+      "Bleach",
+      "Fairy Tail"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "One Piece a débuté en 1997 dans Weekly Shōnen Jump."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 74)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Naruto a été prépublié de 1999 à 2014.",
+    "a": "Naruto",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "One Piece",
+      "Dragon Ball",
+      "Hunter × Hunter"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Naruto a été prépublié de 1999 à 2014."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 75)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Dragon Ball a débuté en 1984.",
+    "a": "Dragon Ball",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Saint Seiya",
+      "City Hunter",
+      "Slam Dunk"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Dragon Ball a débuté en 1984."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 76)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Publié de 2009 à 2021.",
+    "a": "L’Attaque des Titans",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Berserk",
+      "Tokyo Ghoul",
+      "Chainsaw Man"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2009 à 2021."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 77)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Death Note a été publié de 2003 à 2006.",
+    "a": "Death Note",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Monster",
+      "Code Geass",
+      "Psycho-Pass"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Death Note a été publié de 2003 à 2006."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 78)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Berserk a débuté en 1989.",
+    "a": "Berserk",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Claymore",
+      "Vinland Saga",
+      "Vagabond"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Berserk a débuté en 1989."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 79)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Vinland Saga mêle histoire nordique et réflexion sur la paix.",
+    "a": "Vinland Saga",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Berserk",
+      "Golden Kamui",
+      "Kingdom"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Vinland Saga mêle histoire nordique et réflexion sur la paix."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 80)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Publié de 2001 à 2010.",
+    "a": "Fullmetal Alchemist",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Soul Eater",
+      "D.Gray-man",
+      "Blue Exorcist"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2001 à 2010."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 81)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Connu notamment pour son système de pouvoir appelé Nen.",
+    "a": "Hunter × Hunter",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Yu Yu Hakusho",
+      "Naruto",
+      "Black Clover"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Connu notamment pour son système de pouvoir appelé Nen."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 82)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Demon Slayer a rencontré un immense succès.",
+    "a": "Demon Slayer",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Jujutsu Kaisen",
+      "My Hero Academia",
+      "Fire Force"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Demon Slayer a rencontré un immense succès."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 83)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Thriller psychologique en 18 tomes publié de 1994 à 2001.",
+    "a": "Monster",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "20th Century Boys",
+      "Pluto",
+      "Billy Bat"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Thriller psychologique en 18 tomes publié de 1994 à 2001."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 84)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Vagabond est célèbre pour la qualité graphique de son trait.",
+    "a": "Vagabond",
+    "o": [
+      "Slam Dunk",
+      "Blade of the Immortal",
+      "Rurouni Kenshin"
+    ],
+    "e": "Vagabond est célèbre pour la qualité graphique de son trait."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Débuté en 1982, c’est une œuvre majeure de la SF japonaise.",
+    "a": "Akira",
+    "o": [
+      "Ghost in the Shell",
+      "Gunnm",
+      "Planetes"
+    ],
+    "e": "Débuté en 1982, c’est une œuvre majeure de la SF japonaise."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Publié à partir de 1989.",
+    "a": "Ghost in the Shell",
+    "o": [
+      "Akira",
+      "Cowboy Bebop",
+      "Evangelion"
+    ],
+    "e": "Publié à partir de 1989."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Débuté en 1990.",
+    "a": "Gunnm",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Ghost in the Shell",
+      "Blame!",
+      "Planetes"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Débuté en 1990."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 85)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Les Aventures de Tintin ont débuté en 1929.",
+    "a": "Tintin",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Spirou",
+      "Blake",
+      "Mortimer"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Les Aventures de Tintin ont débuté en 1929."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 86)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Astérix est apparu en 1959.",
+    "a": "Astérix",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Idéfix",
+      "Panoramix",
+      "Abraracourcix"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Astérix est apparu en 1959."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 87)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Lucky Luke est né en 1946.",
+    "a": "Lucky Luke",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blueberry",
+      "Jerry Spring",
+      "Durango"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Lucky Luke est né en 1946."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 88)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Célèbre pour son cri « Houba ! ».",
+    "a": "Le Marsupilami",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Idéfix",
+      "Gaston Lagaffe",
+      "Boule"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Célèbre pour son cri « Houba ! »."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 89)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Un classique de la BD franco-belge.",
+    "a": "Gaston Lagaffe",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Spirou",
+      "Fantasio",
+      "Achille Talon"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Un classique de la BD franco-belge."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 90)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Série emblématique mêlant aventure et science-fiction.",
+    "a": "Blake et Mortimer",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Valérian et Laureline",
+      "Tanguy et Laverdure",
+      "Alix et Enak"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Série emblématique mêlant aventure et science-fiction."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 91)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Série de science-fiction débutée en 1967.",
+    "a": "Valérian et Laureline",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blake et Mortimer",
+      "Lone Sloane",
+      "Les Naufragés du Temps"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Série de science-fiction débutée en 1967."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 92)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Apparu en 1963.",
+    "a": "Achille Talon",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Gaston Lagaffe",
+      "Léonard",
+      "Titeuf"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Apparu en 1963."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 93)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Connu pour ses inventions improbables et son assistant Basile.",
+    "a": "Léonard",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Achille Talon",
+      "Gaston Lagaffe",
+      "Benoît Brisefer"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Connu pour ses inventions improbables et son assistant Basile."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 94)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Apparu au début des années 1990.",
+    "a": "Titeuf",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Boule",
+      "Calvin",
+      "Petit Spirou"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Apparu au début des années 1990."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 95)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Figure incontournable de la bande dessinée.",
+    "a": "Jean Giraud",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Philippe Druillet",
+      "Enki Bilal",
+      "Jacques Tardi"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Figure incontournable de la bande dessinée."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 96)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Connu pour ses récits d’anticipation et son univers graphique.",
+    "a": "Enki Bilal",
+    "o": [
+      "Jacques Tardi",
+      "Philippe Druillet",
+      "François Schuiten"
+    ],
+    "e": "Connu pour ses récits d’anticipation et son univers graphique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Auteur majeur de la BD française.",
+    "a": "Jacques Tardi",
+    "o": [
+      "Enki Bilal",
+      "Jean Giraud",
+      "Hugo Pratt"
+    ],
+    "e": "Auteur majeur de la BD française."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : « La Ballade de la mer salée » a débuté en 1967.",
+    "a": "Hugo Pratt",
+    "o": [
+      "Milo Manara",
+      "Guido Crepax",
+      "Tanino Liberatore"
+    ],
+    "e": "« La Ballade de la mer salée » a débuté en 1967."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Figure majeure de la science-fiction graphique.",
+    "a": "Philippe Druillet",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Enki Bilal",
+      "Jacques Tardi",
+      "Jean Giraud"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Figure majeure de la science-fiction graphique."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 97)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Une case délimite un moment de l’histoire.",
+    "a": "Une case",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Une gouttière",
+      "Un phylactère",
+      "Une planche"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Une case délimite un moment de l’histoire."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 98)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : La gouttière sépare visuellement les cases.",
+    "a": "La gouttière",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "La bulle",
+      "La planche",
+      "La couverture"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "La gouttière sépare visuellement les cases."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 99)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Le phylactère contient le dialogue ou la pensée.",
+    "a": "Un phylactère",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Une gouttière",
+      "Un cartouche",
+      "Une marge"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Le phylactère contient le dialogue ou la pensée."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 100)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Une planche regroupe plusieurs cases.",
+    "a": "Une planche",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Une gouttière",
+      "Un sommaire",
+      "Un marque-page"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Une planche regroupe plusieurs cases."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 101)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Le shōnen met souvent en avant l’aventure, l’effort et l’amitié.",
+    "a": "Shōnen",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Shōjo",
+      "Seinen",
+      "Josei"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Le shōnen met souvent en avant l’aventure, l’effort et l’amitié."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 102)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Le seinen aborde souvent des thèmes plus matures ou sombres.",
+    "a": "Seinen",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Shōnen",
+      "Kodomo",
+      "Shōjo"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Le seinen aborde souvent des thèmes plus matures ou sombres."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 103)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Le shōjo met souvent l’accent sur les relations et émotions.",
+    "a": "Shōjo",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Seinen",
+      "Shōnen",
+      "Josei"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Le shōjo met souvent l’accent sur les relations et émotions."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 104)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Correspond à la pagination traditionnelle japonaise.",
+    "a": "De droite à gauche",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "De gauche à droite uniquement",
+      "De bas en haut",
+      "En spirale"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Correspond à la pagination traditionnelle japonaise."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 105)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Les anime sont souvent adaptés de mangas ou de romans.",
+    "a": "Un anime",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Un tome",
+      "Un chapitre",
+      "Une onomatopée"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Les anime sont souvent adaptés de mangas ou de romans."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 106)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Les chapitres sont regroupés en tomes lors de l’édition en volume.",
+    "a": "Un tome",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Une gouttière",
+      "Un cartouche",
+      "Un lettrage"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Les chapitres sont regroupés en tomes lors de l’édition en volume."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 107)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Un one-shot se conclut en un seul opus.",
+    "a": "Un one-shot",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Un spin-off",
+      "Un arc narratif",
+      "Un tome"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Un one-shot se conclut en un seul opus."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 108)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Un spin-off développe un élément dérivé de l’univers principal.",
+    "a": "Un spin-off",
+    "o": [
+      "Un one-shot",
+      "Un phylactère",
+      "Une gouttière"
+    ],
+    "e": "Un spin-off développe un élément dérivé de l’univers principal."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Un arc structure une étape d’une série longue.",
+    "a": "Un arc narratif",
+    "o": [
+      "Un one-shot",
+      "Une gouttière",
+      "Un cartouche"
+    ],
+    "e": "Un arc structure une étape d’une série longue."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : Souvent diffusée en webtoon à défilement vertical.",
+    "a": "Le manhwa",
+    "o": [
+      "Le manhua",
+      "Le comic strip",
+      "Le roman graphique"
+    ],
+    "e": "Souvent diffusée en webtoon à défilement vertical."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle œuvre ou notion de manga/BD est évoquée ici : BD issue de Chine continentale, de Hong Kong ou de Taïwan.",
+    "a": "Le manhua",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Le manhwa",
+      "Le manga",
+      "Le haïku"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "BD issue de Chine continentale, de Hong Kong ou de Taïwan."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 109)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : One Piece a débuté en 1997 dans Weekly Shōnen Jump.",
+    "a": "One Piece",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Naruto",
+      "Bleach",
+      "Fairy Tail"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "One Piece a débuté en 1997 dans Weekly Shōnen Jump."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 110)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Naruto a été prépublié de 1999 à 2014.",
+    "a": "Naruto",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "One Piece",
+      "Dragon Ball",
+      "Hunter × Hunter"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Naruto a été prépublié de 1999 à 2014."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 111)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Dragon Ball a débuté en 1984.",
+    "a": "Dragon Ball",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Saint Seiya",
+      "City Hunter",
+      "Slam Dunk"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Dragon Ball a débuté en 1984."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 112)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Publié de 2009 à 2021.",
+    "a": "L’Attaque des Titans",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Berserk",
+      "Tokyo Ghoul",
+      "Chainsaw Man"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2009 à 2021."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 113)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Death Note a été publié de 2003 à 2006.",
+    "a": "Death Note",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Monster",
+      "Code Geass",
+      "Psycho-Pass"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Death Note a été publié de 2003 à 2006."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 114)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Berserk a débuté en 1989.",
+    "a": "Berserk",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Claymore",
+      "Vinland Saga",
+      "Vagabond"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Berserk a débuté en 1989."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 115)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Vinland Saga mêle histoire nordique et réflexion sur la paix.",
+    "a": "Vinland Saga",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Berserk",
+      "Golden Kamui",
+      "Kingdom"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Vinland Saga mêle histoire nordique et réflexion sur la paix."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 116)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Publié de 2001 à 2010.",
+    "a": "Fullmetal Alchemist",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Soul Eater",
+      "D.Gray-man",
+      "Blue Exorcist"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2001 à 2010."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 117)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Connu notamment pour son système de pouvoir appelé Nen.",
+    "a": "Hunter × Hunter",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Yu Yu Hakusho",
+      "Naruto",
+      "Black Clover"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Connu notamment pour son système de pouvoir appelé Nen."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 118)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Demon Slayer a rencontré un immense succès.",
+    "a": "Demon Slayer",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Jujutsu Kaisen",
+      "My Hero Academia",
+      "Fire Force"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Demon Slayer a rencontré un immense succès."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 119)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Thriller psychologique en 18 tomes publié de 1994 à 2001.",
+    "a": "Monster",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "20th Century Boys",
+      "Pluto",
+      "Billy Bat"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Thriller psychologique en 18 tomes publié de 1994 à 2001."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 120)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Vagabond est célèbre pour la qualité graphique de son trait.",
+    "a": "Vagabond",
+    "o": [
+      "Slam Dunk",
+      "Blade of the Immortal",
+      "Rurouni Kenshin"
+    ],
+    "e": "Vagabond est célèbre pour la qualité graphique de son trait."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Débuté en 1982, c’est une œuvre majeure de la SF japonaise.",
+    "a": "Akira",
+    "o": [
+      "Ghost in the Shell",
+      "Gunnm",
+      "Planetes"
+    ],
+    "e": "Débuté en 1982, c’est une œuvre majeure de la SF japonaise."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Publié à partir de 1989.",
+    "a": "Ghost in the Shell",
+    "o": [
+      "Akira",
+      "Cowboy Bebop",
+      "Evangelion"
+    ],
+    "e": "Publié à partir de 1989."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Débuté en 1990.",
+    "a": "Gunnm",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Ghost in the Shell",
+      "Blame!",
+      "Planetes"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Débuté en 1990."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 121)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Les Aventures de Tintin ont débuté en 1929.",
+    "a": "Tintin",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Spirou",
+      "Blake",
+      "Mortimer"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Les Aventures de Tintin ont débuté en 1929."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 122)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Astérix est apparu en 1959.",
+    "a": "Astérix",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Idéfix",
+      "Panoramix",
+      "Abraracourcix"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Astérix est apparu en 1959."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 123)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Lucky Luke est né en 1946.",
+    "a": "Lucky Luke",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blueberry",
+      "Jerry Spring",
+      "Durango"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Lucky Luke est né en 1946."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 124)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Célèbre pour son cri « Houba ! ».",
+    "a": "Le Marsupilami",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Idéfix",
+      "Gaston Lagaffe",
+      "Boule"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Célèbre pour son cri « Houba ! »."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 125)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Un classique de la BD franco-belge.",
+    "a": "Gaston Lagaffe",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Spirou",
+      "Fantasio",
+      "Achille Talon"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Un classique de la BD franco-belge."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 126)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Série emblématique mêlant aventure et science-fiction.",
+    "a": "Blake et Mortimer",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Valérian et Laureline",
+      "Tanguy et Laverdure",
+      "Alix et Enak"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Série emblématique mêlant aventure et science-fiction."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 127)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Série de science-fiction débutée en 1967.",
+    "a": "Valérian et Laureline",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blake et Mortimer",
+      "Lone Sloane",
+      "Les Naufragés du Temps"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Série de science-fiction débutée en 1967."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 128)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Apparu en 1963.",
+    "a": "Achille Talon",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Gaston Lagaffe",
+      "Léonard",
+      "Titeuf"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Apparu en 1963."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 129)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Connu pour ses inventions improbables et son assistant Basile.",
+    "a": "Léonard",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Achille Talon",
+      "Gaston Lagaffe",
+      "Benoît Brisefer"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Connu pour ses inventions improbables et son assistant Basile."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 130)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Apparu au début des années 1990.",
+    "a": "Titeuf",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Boule",
+      "Calvin",
+      "Petit Spirou"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Apparu au début des années 1990."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 131)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Figure incontournable de la bande dessinée.",
+    "a": "Jean Giraud",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Philippe Druillet",
+      "Enki Bilal",
+      "Jacques Tardi"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Figure incontournable de la bande dessinée."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 132)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Connu pour ses récits d’anticipation et son univers graphique.",
+    "a": "Enki Bilal",
+    "o": [
+      "Jacques Tardi",
+      "Philippe Druillet",
+      "François Schuiten"
+    ],
+    "e": "Connu pour ses récits d’anticipation et son univers graphique."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Auteur majeur de la BD française.",
+    "a": "Jacques Tardi",
+    "o": [
+      "Enki Bilal",
+      "Jean Giraud",
+      "Hugo Pratt"
+    ],
+    "e": "Auteur majeur de la BD française."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : « La Ballade de la mer salée » a débuté en 1967.",
+    "a": "Hugo Pratt",
+    "o": [
+      "Milo Manara",
+      "Guido Crepax",
+      "Tanino Liberatore"
+    ],
+    "e": "« La Ballade de la mer salée » a débuté en 1967."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Figure majeure de la science-fiction graphique.",
+    "a": "Philippe Druillet",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Enki Bilal",
+      "Jacques Tardi",
+      "Jean Giraud"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Figure majeure de la science-fiction graphique."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 133)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Une case délimite un moment de l’histoire.",
+    "a": "Une case",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Une gouttière",
+      "Un phylactère",
+      "Une planche"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Une case délimite un moment de l’histoire."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 134)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "d": "facile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : La gouttière sépare visuellement les cases.",
+    "a": "La gouttière",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "La bulle",
+      "La planche",
+      "La couverture"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "La gouttière sépare visuellement les cases."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 135)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "facile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Le phylactère contient le dialogue ou la pensée.",
+    "a": "Un phylactère",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Une gouttière",
+      "Un cartouche",
+      "Une marge"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Le phylactère contient le dialogue ou la pensée."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 136)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Une planche regroupe plusieurs cases.",
+    "a": "Une planche",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Une gouttière",
+      "Un sommaire",
+      "Un marque-page"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Une planche regroupe plusieurs cases."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 137)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Le shōnen met souvent en avant l’aventure, l’effort et l’amitié.",
+    "a": "Shōnen",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Shōjo",
+      "Seinen",
+      "Josei"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Le shōnen met souvent en avant l’aventure, l’effort et l’amitié."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 138)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Le seinen aborde souvent des thèmes plus matures ou sombres.",
+    "a": "Seinen",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Shōnen",
+      "Kodomo",
+      "Shōjo"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Le seinen aborde souvent des thèmes plus matures ou sombres."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 139)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Le shōjo met souvent l’accent sur les relations et émotions.",
+    "a": "Shōjo",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Seinen",
+      "Shōnen",
+      "Josei"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Le shōjo met souvent l’accent sur les relations et émotions."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 140)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Correspond à la pagination traditionnelle japonaise.",
+    "a": "De droite à gauche",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "De gauche à droite uniquement",
+      "De bas en haut",
+      "En spirale"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Correspond à la pagination traditionnelle japonaise."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 141)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Les anime sont souvent adaptés de mangas ou de romans.",
+    "a": "Un anime",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Un tome",
+      "Un chapitre",
+      "Une onomatopée"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Les anime sont souvent adaptés de mangas ou de romans."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 142)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Les chapitres sont regroupés en tomes lors de l’édition en volume.",
+    "a": "Un tome",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Une gouttière",
+      "Un cartouche",
+      "Un lettrage"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Les chapitres sont regroupés en tomes lors de l’édition en volume."
   },
   {
-    "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 143)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Un one-shot se conclut en un seul opus.",
+    "a": "Un one-shot",
+    "o": [
+      "Un spin-off",
+      "Un arc narratif",
+      "Un tome"
+    ],
+    "e": "Un one-shot se conclut en un seul opus."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Un spin-off développe un élément dérivé de l’univers principal.",
+    "a": "Un spin-off",
+    "o": [
+      "Un one-shot",
+      "Un phylactère",
+      "Une gouttière"
+    ],
+    "e": "Un spin-off développe un élément dérivé de l’univers principal."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Un arc structure une étape d’une série longue.",
+    "a": "Un arc narratif",
+    "o": [
+      "Un one-shot",
+      "Une gouttière",
+      "Un cartouche"
+    ],
+    "e": "Un arc structure une étape d’une série longue."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : Souvent diffusée en webtoon à défilement vertical.",
+    "a": "Le manhwa",
+    "o": [
+      "Le manhua",
+      "Le comic strip",
+      "Le roman graphique"
+    ],
+    "e": "Souvent diffusée en webtoon à défilement vertical."
+  },
+  {
+    "d": "difficile",
+    "q": "À quel titre ou terme de manga/BD renvoie cette précision : BD issue de Chine continentale, de Hong Kong ou de Taïwan.",
+    "a": "Le manhua",
+    "o": [
+      "Le manhwa",
+      "Le manga",
+      "Le haïku"
+    ],
+    "e": "BD issue de Chine continentale, de Hong Kong ou de Taïwan."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel manga d’Eiichiro Oda suit Monkey D. Luffy à la recherche du One Piece ?",
+    "a": "One Piece",
+    "o": [
+      "Naruto",
+      "Bleach",
+      "Fairy Tail"
+    ],
+    "e": "One Piece a débuté en 1997 dans Weekly Shōnen Jump."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel manga de Masashi Kishimoto suit un jeune ninja rêveur nommé Naruto Uzumaki ?",
+    "a": "Naruto",
+    "o": [
+      "One Piece",
+      "Dragon Ball",
+      "Hunter × Hunter"
+    ],
+    "e": "Naruto a été prépublié de 1999 à 2014."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel manga d’Akira Toriyama suit Son Goku et la quête des sept boules de cristal ?",
+    "a": "Dragon Ball",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Saint Seiya",
+      "City Hunter",
+      "Slam Dunk"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Dragon Ball a débuté en 1984."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 144)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quelle réponse convient exactement pour : Quel manga d’Hajime Isayama met en scène l’humanité retranchée derrière des murs face aux Titans ?",
+    "a": "L’Attaque des Titans",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Berserk",
+      "Tokyo Ghoul",
+      "Chainsaw Man"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2009 à 2021."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 145)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle réponse convient exactement pour : Quel manga de Tsugumi Ohba et Takeshi Obata met en scène Light Yagami et un carnet mortel ?",
+    "a": "Death Note",
+    "o": [
+      "Monster",
+      "Code Geass",
+      "Psycho-Pass"
+    ],
+    "e": "Death Note a été publié de 2003 à 2006."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel manga de dark fantasy de Kentaro Miura suit l’épéiste noir Guts ?",
+    "a": "Berserk",
+    "o": [
+      "Claymore",
+      "Vinland Saga",
+      "Vagabond"
+    ],
+    "e": "Berserk a débuté en 1989."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel manga de Makoto Yukimura suit Thorfinn dans l’univers des Vikings ?",
+    "a": "Vinland Saga",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Berserk",
+      "Golden Kamui",
+      "Kingdom"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Vinland Saga mêle histoire nordique et réflexion sur la paix."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 146)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle réponse convient exactement pour : Quel manga d’Hiromu Arakawa suit les frères Edward et Alphonse Elric ?",
+    "a": "Fullmetal Alchemist",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Soul Eater",
+      "D.Gray-man",
+      "Blue Exorcist"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Publié de 2001 à 2010."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 147)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quelle réponse convient exactement pour : Quel manga de Yoshihiro Togashi suit Gon Freecss à la recherche de son père ?",
+    "a": "Hunter × Hunter",
+    "o": [
+      "Yu Yu Hakusho",
+      "Naruto",
+      "Black Clover"
+    ],
+    "e": "Connu notamment pour son système de pouvoir appelé Nen."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel manga de Koyoharu Gotōge suit Tanjirō Kamado et sa sœur Nezuko ?",
+    "a": "Demon Slayer",
+    "o": [
+      "Jujutsu Kaisen",
+      "My Hero Academia",
+      "Fire Force"
+    ],
+    "e": "Demon Slayer a rencontré un immense succès."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel manga de Naoki Urasawa suit le neurochirurgien Kenzō Tenma ?",
+    "a": "Monster",
+    "o": [
+      "20th Century Boys",
+      "Pluto",
+      "Billy Bat"
+    ],
+    "e": "Thriller psychologique en 18 tomes publié de 1994 à 2001."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel manga de Takehiko Inoue retrace librement le parcours de Miyamoto Musashi ?",
+    "a": "Vagabond",
+    "o": [
+      "Slam Dunk",
+      "Blade of the Immortal",
+      "Rurouni Kenshin"
+    ],
+    "e": "Vagabond est célèbre pour la qualité graphique de son trait."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel manga de Katsuhiro Otomo se déroule dans un Tokyo post-apocalyptique autour de Kaneda et Tetsuo ?",
+    "a": "Akira",
+    "o": [
+      "Ghost in the Shell",
+      "Gunnm",
+      "Planetes"
+    ],
+    "e": "Débuté en 1982, c’est une œuvre majeure de la SF japonaise."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel manga cyberpunk de Masamune Shirow met en scène le major Motoko Kusanagi ?",
+    "a": "Ghost in the Shell",
+    "o": [
+      "Akira",
+      "Cowboy Bebop",
+      "Evangelion"
+    ],
+    "e": "Publié à partir de 1989."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel manga de science-fiction de Yukito Kishiro suit la cyborg Gally (Alita) ?",
+    "a": "Gunnm",
+    "o": [
+      "Ghost in the Shell",
+      "Blame!",
+      "Planetes"
+    ],
+    "e": "Débuté en 1990."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel reporter accompagné de Milou a été créé par Hergé ?",
+    "a": "Tintin",
+    "o": [
+      "Spirou",
+      "Blake",
+      "Mortimer"
+    ],
+    "e": "Les Aventures de Tintin ont débuté en 1929."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel petit guerrier gaulois accompagne Obélix dans la série de Goscinny et Uderzo ?",
+    "a": "Astérix",
+    "o": [
+      "Idéfix",
+      "Panoramix",
+      "Abraracourcix"
+    ],
+    "e": "Astérix est apparu en 1959."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel cow-boy solitaire « tire plus vite que son ombre » dans la série créée par Morris ?",
+    "a": "Lucky Luke",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blueberry",
+      "Jerry Spring",
+      "Durango"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Lucky Luke est né en 1946."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 148)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quelle réponse convient exactement pour : Quel marsupial à longue queue a été créé par André Franquin en 1952 ?",
+    "a": "Le Marsupilami",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Idéfix",
+      "Gaston Lagaffe",
+      "Boule"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Célèbre pour son cri « Houba ! »."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 149)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle réponse convient exactement pour : Quel employé de bureau gaffeur et inventif a été créé par André Franquin en 1957 ?",
+    "a": "Gaston Lagaffe",
+    "o": [
+      "Spirou",
+      "Fantasio",
+      "Achille Talon"
+    ],
+    "e": "Un classique de la BD franco-belge."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel duo britannique a été imaginé par Edgar P. Jacobs en 1946 ?",
+    "a": "Blake et Mortimer",
+    "o": [
+      "Valérian et Laureline",
+      "Tanguy et Laverdure",
+      "Alix et Enak"
+    ],
+    "e": "Série emblématique mêlant aventure et science-fiction."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel duo d’agents spatio-temporels a été créé par Pierre Christin et Jean-Claude Mézières ?",
+    "a": "Valérian et Laureline",
+    "o": [
+      "Blake et Mortimer",
+      "Lone Sloane",
+      "Les Naufragés du Temps"
+    ],
+    "e": "Série de science-fiction débutée en 1967."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel personnage bavard et grand amateur de beaux discours a été créé par Greg ?",
+    "a": "Achille Talon",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Gaston Lagaffe",
+      "Léonard",
+      "Titeuf"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Apparu en 1963."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 150)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle réponse convient exactement pour : Quel inventeur génial mais distrait a été créé par Turk et Bob de Groot ?",
+    "a": "Léonard",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Achille Talon",
+      "Gaston Lagaffe",
+      "Benoît Brisefer"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Connu pour ses inventions improbables et son assistant Basile."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 151)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quelle réponse convient exactement pour : Quel petit garçon à la mèche blonde a été créé par Zep ?",
+    "a": "Titeuf",
+    "o": [
+      "Boule",
+      "Calvin",
+      "Petit Spirou"
+    ],
+    "e": "Apparu au début des années 1990."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel dessinateur et scénariste a co-créé « L’Incal » et travaillé sous le nom de Mœbius ?",
+    "a": "Jean Giraud",
+    "o": [
+      "Philippe Druillet",
+      "Enki Bilal",
+      "Jacques Tardi"
+    ],
+    "e": "Figure incontournable de la bande dessinée."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel auteur français est célèbre pour la « Trilogie Nikopol » ?",
+    "a": "Enki Bilal",
+    "o": [
+      "Jacques Tardi",
+      "Philippe Druillet",
+      "François Schuiten"
+    ],
+    "e": "Connu pour ses récits d’anticipation et son univers graphique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel auteur français est particulièrement lié aux récits sur 14-18 et à « Adèle Blanc-Sec » ?",
+    "a": "Jacques Tardi",
+    "o": [
+      "Enki Bilal",
+      "Jean Giraud",
+      "Hugo Pratt"
+    ],
+    "e": "Auteur majeur de la BD française."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel auteur italien a créé le marin aventurier Corto Maltese ?",
+    "a": "Hugo Pratt",
+    "o": [
+      "Milo Manara",
+      "Guido Crepax",
+      "Tanino Liberatore"
+    ],
+    "e": "« La Ballade de la mer salée » a débuté en 1967."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel auteur français est célèbre pour « Lone Sloane » ?",
+    "a": "Philippe Druillet",
+    "o": [
+      "Enki Bilal",
+      "Jacques Tardi",
+      "Jean Giraud"
+    ],
+    "e": "Figure majeure de la science-fiction graphique."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Comment appelle-t-on une case ou vignette dans une bande dessinée ?",
+    "a": "Une case",
+    "o": [
+      "Une gouttière",
+      "Un phylactère",
+      "Une planche"
+    ],
+    "e": "Une case délimite un moment de l’histoire."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Comment appelle-t-on l’espace blanc qui sépare deux cases d’une BD ?",
+    "a": "La gouttière",
+    "o": [
+      "La bulle",
+      "La planche",
+      "La couverture"
+    ],
+    "e": "La gouttière sépare visuellement les cases."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Comment appelle-t-on la bulle contenant les paroles d’un personnage en BD ?",
+    "a": "Un phylactère",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Une gouttière",
+      "Un cartouche",
+      "Une marge"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Le phylactère contient le dialogue ou la pensée."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 152)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quelle réponse convient exactement pour : Comment appelle-t-on une page complète de bande dessinée ?",
+    "a": "Une planche",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Une gouttière",
+      "Un sommaire",
+      "Un marque-page"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Une planche regroupe plusieurs cases."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 153)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne les mangas destinés plutôt aux jeunes garçons/adolescents ?",
+    "a": "Shōnen",
+    "o": [
+      "Shōjo",
+      "Seinen",
+      "Josei"
+    ],
+    "e": "Le shōnen met souvent en avant l’aventure, l’effort et l’amitié."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne les mangas destinés plutôt à un public adulte masculin ?",
+    "a": "Seinen",
+    "o": [
+      "Shōnen",
+      "Kodomo",
+      "Shōjo"
+    ],
+    "e": "Le seinen aborde souvent des thèmes plus matures ou sombres."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne les mangas destinés plutôt à un public adolescent féminin ?",
+    "a": "Shōjo",
+    "o": [
+      "Seinen",
+      "Shōnen",
+      "Josei"
+    ],
+    "e": "Le shōjo met souvent l’accent sur les relations et émotions."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Dans quel sens lit-on traditionnellement un manga japonais en pagination originale ?",
+    "a": "De droite à gauche",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "De gauche à droite uniquement",
+      "De bas en haut",
+      "En spirale"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Correspond à la pagination traditionnelle japonaise."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 154)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne l’adaptation en série ou film d’animation japonaise ?",
+    "a": "Un anime",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Un tome",
+      "Un chapitre",
+      "Une onomatopée"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Les anime sont souvent adaptés de mangas ou de romans."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 155)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne un volume relié regroupant plusieurs chapitres d’un manga ?",
+    "a": "Un tome",
+    "o": [
+      "Une gouttière",
+      "Un cartouche",
+      "Un lettrage"
+    ],
+    "e": "Les chapitres sont regroupés en tomes lors de l’édition en volume."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne une histoire complète publiée en un seul volume ou récit unique ?",
+    "a": "Un one-shot",
+    "o": [
+      "Un spin-off",
+      "Un arc narratif",
+      "Un tome"
+    ],
+    "e": "Un one-shot se conclut en un seul opus."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne une œuvre dérivée centrée sur un personnage secondaire ou parallèle ?",
+    "a": "Un spin-off",
+    "o": [
+      "Un one-shot",
+      "Un phylactère",
+      "Une gouttière"
+    ],
+    "e": "Un spin-off développe un élément dérivé de l’univers principal."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne une séquence d’histoire cohérente au sein d’une série longue ?",
+    "a": "Un arc narratif",
+    "o": [
+      "Un one-shot",
+      "Une gouttière",
+      "Un cartouche"
+    ],
+    "e": "Un arc structure une étape d’une série longue."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne la bande dessinée sud-coréenne ?",
+    "a": "Le manhwa",
+    "o": [
+      "Le manhua",
+      "Le comic strip",
+      "Le roman graphique"
+    ],
+    "e": "Souvent diffusée en webtoon à défilement vertical."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel terme désigne la bande dessinée d’origine chinoise ?",
+    "a": "Le manhua",
+    "o": [
+      "Le manhwa",
+      "Le manga",
+      "Le haïku"
+    ],
+    "e": "BD issue de Chine continentale, de Hong Kong ou de Taïwan."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : One Piece a débuté en 1997 dans Weekly Shōnen Jump.",
+    "a": "One Piece",
+    "o": [
+      "Naruto",
+      "Bleach",
+      "Fairy Tail"
+    ],
+    "e": "One Piece a débuté en 1997 dans Weekly Shōnen Jump."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Naruto a été prépublié de 1999 à 2014.",
+    "a": "Naruto",
+    "o": [
+      "One Piece",
+      "Dragon Ball",
+      "Hunter × Hunter"
+    ],
+    "e": "Naruto a été prépublié de 1999 à 2014."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Dragon Ball a débuté en 1984.",
+    "a": "Dragon Ball",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Saint Seiya",
+      "City Hunter",
+      "Slam Dunk"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Dragon Ball a débuté en 1984."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 156)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Publié de 2009 à 2021.",
+    "a": "L’Attaque des Titans",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Berserk",
+      "Tokyo Ghoul",
+      "Chainsaw Man"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Publié de 2009 à 2021."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 157)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Death Note a été publié de 2003 à 2006.",
+    "a": "Death Note",
+    "o": [
+      "Monster",
+      "Code Geass",
+      "Psycho-Pass"
+    ],
+    "e": "Death Note a été publié de 2003 à 2006."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Berserk a débuté en 1989.",
+    "a": "Berserk",
+    "o": [
+      "Claymore",
+      "Vinland Saga",
+      "Vagabond"
+    ],
+    "e": "Berserk a débuté en 1989."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Vinland Saga mêle histoire nordique et réflexion sur la paix.",
+    "a": "Vinland Saga",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Berserk",
+      "Golden Kamui",
+      "Kingdom"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Vinland Saga mêle histoire nordique et réflexion sur la paix."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 158)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Publié de 2001 à 2010.",
+    "a": "Fullmetal Alchemist",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Soul Eater",
+      "D.Gray-man",
+      "Blue Exorcist"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Publié de 2001 à 2010."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 159)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Connu notamment pour son système de pouvoir appelé Nen.",
+    "a": "Hunter × Hunter",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Yu Yu Hakusho",
+      "Naruto",
+      "Black Clover"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Connu notamment pour son système de pouvoir appelé Nen."
   },
   {
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Demon Slayer a rencontré un immense succès.",
+    "a": "Demon Slayer",
+    "o": [
+      "Jujutsu Kaisen",
+      "My Hero Academia",
+      "Fire Force"
+    ],
+    "e": "Demon Slayer a rencontré un immense succès."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Thriller psychologique en 18 tomes publié de 1994 à 2001.",
+    "a": "Monster",
+    "o": [
+      "20th Century Boys",
+      "Pluto",
+      "Billy Bat"
+    ],
+    "e": "Thriller psychologique en 18 tomes publié de 1994 à 2001."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Vagabond est célèbre pour la qualité graphique de son trait.",
+    "a": "Vagabond",
+    "o": [
+      "Slam Dunk",
+      "Blade of the Immortal",
+      "Rurouni Kenshin"
+    ],
+    "e": "Vagabond est célèbre pour la qualité graphique de son trait."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Débuté en 1982, c’est une œuvre majeure de la SF japonaise.",
+    "a": "Akira",
+    "o": [
+      "Ghost in the Shell",
+      "Gunnm",
+      "Planetes"
+    ],
+    "e": "Débuté en 1982, c’est une œuvre majeure de la SF japonaise."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Publié à partir de 1989.",
+    "a": "Ghost in the Shell",
+    "o": [
+      "Akira",
+      "Cowboy Bebop",
+      "Evangelion"
+    ],
+    "e": "Publié à partir de 1989."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Débuté en 1990.",
+    "a": "Gunnm",
+    "o": [
+      "Ghost in the Shell",
+      "Blame!",
+      "Planetes"
+    ],
+    "e": "Débuté en 1990."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Les Aventures de Tintin ont débuté en 1929.",
+    "a": "Tintin",
+    "o": [
+      "Spirou",
+      "Blake",
+      "Mortimer"
+    ],
+    "e": "Les Aventures de Tintin ont débuté en 1929."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Astérix est apparu en 1959.",
+    "a": "Astérix",
+    "o": [
+      "Idéfix",
+      "Panoramix",
+      "Abraracourcix"
+    ],
+    "e": "Astérix est apparu en 1959."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Lucky Luke est né en 1946.",
+    "a": "Lucky Luke",
+    "o": [
+      "Blueberry",
+      "Jerry Spring",
+      "Durango"
+    ],
+    "e": "Lucky Luke est né en 1946."
+  },
+  {
     "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 160)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Célèbre pour son cri « Houba ! ».",
+    "a": "Le Marsupilami",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Idéfix",
+      "Gaston Lagaffe",
+      "Boule"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Célèbre pour son cri « Houba ! »."
   },
   {
     "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 161)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Un classique de la BD franco-belge.",
+    "a": "Gaston Lagaffe",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Spirou",
+      "Fantasio",
+      "Achille Talon"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Un classique de la BD franco-belge."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 162)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Série emblématique mêlant aventure et science-fiction.",
+    "a": "Blake et Mortimer",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Valérian et Laureline",
+      "Tanguy et Laverdure",
+      "Alix et Enak"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Série emblématique mêlant aventure et science-fiction."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce qu’une base de données relationnelle ? (variante 163)",
-    "a": "Un système organisant des données structurées en tables reliées entre elles",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Série de science-fiction débutée en 1967.",
+    "a": "Valérian et Laureline",
     "o": [
-      "Un fichier audio non compressé",
-      "Un pare-feu réseau",
-      "Un lecteur DVD"
+      "Blake et Mortimer",
+      "Lone Sloane",
+      "Les Naufragés du Temps"
     ],
-    "e": "S’interroge généralement avec le langage SQL."
+    "e": "Série de science-fiction débutée en 1967."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un algorithme en informatique ? (variante 164)",
-    "a": "Une suite finie et ordonnée d’instructions permettant de résoudre un problème",
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Apparu en 1963.",
+    "a": "Achille Talon",
     "o": [
-      "Un câble réseau blindé",
-      "Un écran à cristaux liquides",
-      "Une carte mère"
+      "Gaston Lagaffe",
+      "Léonard",
+      "Titeuf"
     ],
-    "e": "Un algorithme décrit les étapes précises pour arriver à un résultat."
+    "e": "Apparu en 1963."
   },
   {
-    "d": "facile",
-    "q": "Qu’est-ce qu’un système d’exploitation ? (variante 165)",
-    "a": "Le logiciel principal qui gère les ressources matérielles et permet l’exécution des programmes",
+    "d": "moyen",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Connu pour ses inventions improbables et son assistant Basile.",
+    "a": "Léonard",
     "o": [
-      "Un navigateur internet",
-      "Un fichier image compressé",
-      "Une souris sans fil"
+      "Achille Talon",
+      "Gaston Lagaffe",
+      "Benoît Brisefer"
     ],
-    "e": "Exemples : Windows, macOS, Linux, Android, iOS."
+    "e": "Connu pour ses inventions improbables et son assistant Basile."
   },
   {
     "d": "moyen",
-    "q": "Qu’est-ce que le cloud computing ? (variante 166)",
-    "a": "L’accès à distance à des serveurs, stockages et services informatiques via le réseau",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Apparu au début des années 1990.",
+    "a": "Titeuf",
+    "o": [
+      "Boule",
+      "Calvin",
+      "Petit Spirou"
+    ],
+    "e": "Apparu au début des années 1990."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Figure incontournable de la bande dessinée.",
+    "a": "Jean Giraud",
+    "o": [
+      "Philippe Druillet",
+      "Enki Bilal",
+      "Jacques Tardi"
+    ],
+    "e": "Figure incontournable de la bande dessinée."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Connu pour ses récits d’anticipation et son univers graphique.",
+    "a": "Enki Bilal",
+    "o": [
+      "Jacques Tardi",
+      "Philippe Druillet",
+      "François Schuiten"
+    ],
+    "e": "Connu pour ses récits d’anticipation et son univers graphique."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Auteur majeur de la BD française.",
+    "a": "Jacques Tardi",
+    "o": [
+      "Enki Bilal",
+      "Jean Giraud",
+      "Hugo Pratt"
+    ],
+    "e": "Auteur majeur de la BD française."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : « La Ballade de la mer salée » a débuté en 1967.",
+    "a": "Hugo Pratt",
+    "o": [
+      "Milo Manara",
+      "Guido Crepax",
+      "Tanino Liberatore"
+    ],
+    "e": "« La Ballade de la mer salée » a débuté en 1967."
+  },
+  {
+    "d": "difficile",
+    "q": "Quelle réponse convient exactement pour : Quel est le titre exact associé à cette indication : Figure majeure de la science-fiction graphique.",
+    "a": "Philippe Druillet",
     "o": [
-      "Un disque dur externe uniquement",
-      "Un clavier mécanique",
-      "Un câble HDMI"
+      "Enki Bilal",
+      "Jacques Tardi",
+      "Jean Giraud"
     ],
-    "e": "Permet d’adapter les ressources à la demande."
+    "e": "Figure majeure de la science-fiction graphique."
   }
 ]
