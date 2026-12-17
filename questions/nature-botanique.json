@@ -1,0 +1,3302 @@
+[
+  {
+    "d": "facile",
+    "q": "Quel processus biologique permet aux plantes vertes de produire leur matière organique et du dioxygène à partir de lumière, d’eau et de dioxyde de carbone ?",
+    "a": "La photosynthèse",
+    "o": [
+      "La respiration cellulaire",
+      "La germination",
+      "La transpiration"
+    ],
+    "e": "Elle s’effectue principalement dans les chloroplastes grâce à la chlorophylle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel pigment vert donne sa couleur aux feuilles des plantes et capte la lumière pour la photosynthèse ?",
+    "a": "La chlorophylle",
+    "o": [
+      "La mélanine",
+      "L’hémoglobine",
+      "Le carotène"
+    ],
+    "e": "La chlorophylle absorbe surtout les longueurs d’onde bleues et rouges du spectre lumineux."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle partie d’une plante s’enfonce généralement dans le sol pour absorber l’eau et les sels minéraux tout en ancrant la plante ?",
+    "a": "La racine",
+    "o": [
+      "La tige",
+      "La feuille",
+      "Le pétale"
+    ],
+    "e": "Les poils absorbants situés près de l’extrémité des racines augmentent la surface d’échange avec le sol."
+  },
+  {
+    "d": "facile",
+    "q": "Quel organe reproducteur des plantes à fleurs contient souvent les pétales, les étamines et le pistil ?",
+    "a": "La fleur",
+    "o": [
+      "La racine",
+      "Le bulbe",
+      "Le rhizome"
+    ],
+    "e": "Les étamines produisent le pollen (organes mâles) et le pistil abrite l’ovaire et les ovules (organe femelle)."
+  },
+  {
+    "d": "facile",
+    "q": "Comment appelle-t-on le transfert du pollen des étamines vers le pistil d’une fleur ?",
+    "a": "La pollinisation",
+    "o": [
+      "La photosynthèse",
+      "La défoliation",
+      "La greffe"
+    ],
+    "e": "Elle peut être assurée par les insectes (entomophilie), le vent (anémophilie), l’eau ou certains animaux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre à feuilles caduques et glands est très répandu dans les forêts tempérées d’Europe ?",
+    "a": "Le chêne",
+    "o": [
+      "Le sapin",
+      "Le palmier",
+      "L’eucalyptus"
+    ],
+    "e": "Le gland est le fruit du chêne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre à feuilles caduques à l’écorce blanche caractéristique est très reconnaissable dans les forêts tempérées et boréales ?",
+    "a": "Le bouleau",
+    "o": [
+      "Le châtaignier",
+      "Le hêtre",
+      "Le cèdre"
+    ],
+    "e": "Son écorce blanche se desquame souvent en fines lamelles horizontales."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre forestier d’Europe à l’écorce grise et lisse est connu pour ses feuilles ovales à bord ondulé et ses faînes ?",
+    "a": "Le hêtre",
+    "o": [
+      "Le mélèze",
+      "Le pin maritime",
+      "Le cyprès"
+    ],
+    "e": "Le fruit du hêtre est la faîne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel conifère à feuilles persistantes en aiguilles est très utilisé comme arbre de Noël ?",
+    "a": "Le sapin (ou l’épicéa)",
+    "o": [
+      "Le saule pleureur",
+      "Le figuier",
+      "L’olivier"
+    ],
+    "e": "Les aiguilles de sapin sont généralement plates et non piquantes, contrairement à celles de l’épicéa."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre méditerranéen emblématique produit des olives ?",
+    "a": "L’olivier",
+    "o": [
+      "Le bouleau",
+      "L’érable",
+      "Le mélèze"
+    ],
+    "e": "Arbre rustique et très résistant à la sécheresse estivale méditerranéenne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le seul conifère européen courant qui perd ses aiguilles chaque automne (à feuilles caduques) ?",
+    "a": "Le mélèze",
+    "o": [
+      "L’épicéa",
+      "Le pin sylvestre",
+      "L’if"
+    ],
+    "e": "En automne, les aiguilles du mélèze jaunissent et tombent avant l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une tige souterraine horizontale, souvent charnue et vivace, qui produit des racines et des pousses (comme chez l’iris ou le gingembre) ?",
+    "a": "Un rhizome",
+    "o": [
+      "Un pétale",
+      "Un sépale",
+      "Un calice"
+    ],
+    "e": "Permet à la plante de se multiplier végétativement et de stocker des réserves."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on un organe souterrain de réserve formé de feuilles épaisses et charnues entourant un bourgeon central (comme chez l’oignon ou la tulipe) ?",
+    "a": "Un bulbe",
+    "o": [
+      "Une écorce",
+      "Une vrille",
+      "Une cime"
+    ],
+    "e": "Protège la jeune pousse pendant la dormance ou l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on de petits pores microscopiques situés principalement sur la face inférieure des feuilles et régulant les échanges gazeux et la transpiration ?",
+    "a": "Les stomates",
+    "o": [
+      "Les bourgeons",
+      "Les nœuds",
+      "Les sépales"
+    ],
+    "e": "Chaque stomate est bordé par deux cellules de garde qui contrôlent son ouverture et sa fermeture."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la sève qui transporte principalement l’eau et les sels minéraux des racines vers les feuilles ?",
+    "a": "La sève brute",
+    "o": [
+      "La sève élaborée",
+      "Le nectar",
+      "La résine"
+    ],
+    "e": "La sève élaborée, riche en sucres produits par photosynthèse, circule ensuite vers les organes de la plante."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on la sève enrichie en sucres issue de la photosynthèse et distribuée aux différents organes de la plante ?",
+    "a": "La sève élaborée",
+    "o": [
+      "La sève brute",
+      "La rosée",
+      "La sève dormante"
+    ],
+    "e": "Circule notamment via le phloème."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme botanique désigne l’ensemble des sépales d’une fleur ?",
+    "a": "Le calice",
+    "o": [
+      "La corolle",
+      "Le pistil",
+      "L’étamine"
+    ],
+    "e": "La corolle désigne l’ensemble des pétales."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme botanique désigne l’ensemble des pétales d’une fleur ?",
+    "a": "La corolle",
+    "o": [
+      "Le calice",
+      "Le pédoncule",
+      "Le rhizome"
+    ],
+    "e": "Souvent colorée ou parfumée pour attirer les pollinisateurs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel arbre de la famille des Fagacées produit des châtaignes entourées d’une bogue piquante ?",
+    "a": "Le châtaignier",
+    "o": [
+      "Le platane",
+      "Le tilleul",
+      "Le peuplier"
+    ],
+    "e": "À ne pas confondre avec le marron d’Inde (produit par le marronnier), qui n’est pas comestible."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel arbre très présent le long des cours d’eau et des zones humides a des rameaux souples et parfois retombants ?",
+    "a": "Le saule",
+    "o": [
+      "Le cèdre de l’Atlas",
+      "Le chêne vert",
+      "Le baobab"
+    ],
+    "e": "L’écorce du saule contient de la salicine, molécule parente de l’aspirine."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on une plante qui complète tout son cycle de vie (germination, croissance, floraison, production de graines, mort) en une seule saison ou année ?",
+    "a": "Une plante annuelle",
+    "o": [
+      "Une plante vivace (pérenne)",
+      "Une plante épiphyte",
+      "Une plante ligneuse arborescente"
+    ],
+    "e": "Une plante bisannuelle met deux ans pour accomplir son cycle complet ; une vivace vit plusieurs années."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on une plante qui pousse sur une autre plante (comme une branche d’arbre) sans être parasite de celle-ci ?",
+    "a": "Une plante épiphyte",
+    "o": [
+      "Une plante carnivore",
+      "Une plante aquatique submergée uniquement",
+      "Une algue brune"
+    ],
+    "e": "De nombreuses orchidées ou broméliacées tropicales sont épiphytes : elles utilisent le support pour accéder à la lumière."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel tissu conducteur chez les plantes vasculaires transporte principalement l’eau et les sels minéraux des racines vers les parties aériennes ?",
+    "a": "Le xylème",
+    "o": [
+      "Le phloème",
+      "L’épiderme cuticulaire",
+      "Le méristème apical"
+    ],
+    "e": "Le phloème transporte surtout la sève élaborée (sucres)."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on chez les plantes les tissus de cellules indifférenciées capables de se diviser activement pour assurer la croissance ?",
+    "a": "Les méristèmes",
+    "o": [
+      "Les stomates",
+      "Les cotylédons",
+      "Les stipules"
+    ],
+    "e": "Situés notamment à l’extrémité des racines et des tiges (méristèmes apicaux) ou dans le cambium."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la première ou les premières feuilles qui apparaissent lors de la germination d’une graine ?",
+    "a": "Les cotylédons",
+    "o": [
+      "Les bractées",
+      "Les vrilles",
+      "Les épines"
+    ],
+    "e": "On distingue les plantes monocotylédones (un cotylédon, comme les graminées) et dicotylédones (deux cotylédons)."
+  },
+  {
+    "d": "facile",
+    "q": "Dans un écosystème, quel rôle jouent les plantes vertes chlorophylliennes vis-à-vis de la matière organique ?",
+    "a": "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+    "o": [
+      "Décomposeurs uniquement",
+      "Carnivores superprédateurs",
+      "Parasites obligatoires"
+    ],
+    "e": "Elles forment la base de la plupart des chaînes alimentaires terrestres."
+  },
+  {
+    "d": "facile",
+    "q": "Quel règne du vivant distinct des animaux et des plantes regroupe des organismes comme les levures, moisissures et champignons à chapeau ?",
+    "a": "Les champignons (Mycètes / Fungi)",
+    "o": [
+      "Les minéraux",
+      "Les bactéries uniquement",
+      "Les virus"
+    ],
+    "e": "Ils ne réalisent pas la photosynthèse et se nourrissent par absorption de matière organique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel écosystème forestier dense et humide abrite une très grande richesse d’espèces végétales et animales près de l’équateur ?",
+    "a": "La forêt tropicale humide (forêt équatoriale)",
+    "o": [
+      "La banquise polaire",
+      "Le désert de sel",
+      "La toundra glacée"
+    ],
+    "e": "Essentielle pour la biodiversité et le cycle du carbone."
+  },
+  {
+    "d": "facile",
+    "q": "Quel type d’arbre ou d’arbuste pousse dans les zones côtières tropicales et subtropicales avec des racines adaptées aux sols vaseux et salés ?",
+    "a": "La mangrove (palétuviers)",
+    "o": [
+      "Le mélèze alpin",
+      "Le bouleau boréal",
+      "Le genévrier"
+    ],
+    "e": "Les mangroves protègent les littoraux contre l’érosion et abritent de nombreuses espèces marines."
+  },
+  {
+    "d": "facile",
+    "q": "Quel terme désigne l’étude des interactions entre les êtres vivants et leur environnement ?",
+    "a": "L’écologie",
+    "o": [
+      "La botanique seule",
+      "L’astronomie",
+      "La géomorphologie"
+    ],
+    "e": "Science biologique étudiant les populations, communautés, écosystèmes et la biosphère."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel rôle écologique essentiel jouent les champignons saprotrophes, bactéries et détritivores dans un sol forestier ?",
+    "a": "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+    "o": [
+      "La production d’énergie solaire directe",
+      "La fabrication de roches volcaniques",
+      "La régulation des marées"
+    ],
+    "e": "Sans décomposeurs, la matière organique morte s’accumulerait et les nutriments des sols s’épuiseraient."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’une mycorhize ?",
+    "a": "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+    "o": [
+      "Une maladie foliaire mortelle",
+      "Un type de graine ailée",
+      "Un engrais chimique"
+    ],
+    "e": "Le champignon aide souvent la plante à absorber l’eau et les minéraux (comme le phosphore) et reçoit en échange des sucres."
+  },
+  {
+    "d": "moyen",
+    "q": "Qu’est-ce qu’un lichen ?",
+    "a": "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+    "o": [
+      "Une mousse sans chlorophylle",
+      "Un insecte xylophage",
+      "Un fruit sec à coque"
+    ],
+    "e": "Les lichens colonisent des milieux extrêmes (rochers, écorces, toundra) et sont sensibles à la pollution atmosphérique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne une espèce qui n’existe naturellement que dans une région ou un milieu géographique délimité ?",
+    "a": "Une espèce endémique",
+    "o": [
+      "Une espèce cosmopolite",
+      "Une espèce domestiquée",
+      "Une espèce fossile"
+    ],
+    "e": "Par exemple, de nombreuses espèces végétales ou animales sont endémiques d’îles comme Madagascar ou la Nouvelle-Calédonie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne une espèce introduite hors de son aire naturelle qui s’installe, prolifère et menace les écosystèmes locaux ou la biodiversité ?",
+    "a": "Une espèce exotique envahissante (invasive)",
+    "o": [
+      "Une espèce endémique",
+      "Une espèce climax",
+      "Une espèce symbiotique"
+    ],
+    "e": "Peut perturber les équilibres écologiques en entrant en compétition avec des espèces indigènes."
+  },
+  {
+    "d": "difficile",
+    "q": "En écologie, qu’est-ce qu’une « espèce clé de voûte » (keystone species) ?",
+    "a": "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+    "o": [
+      "L’espèce la plus nombreuse en biomasse dans tous les cas",
+      "Une espèce vivant uniquement dans les grottes",
+      "Une plante cultivée en serre"
+    ],
+    "e": "Sa disparition peut entraîner une réorganisation profonde de tout l’écosystème."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la succession écologique aboutissant à un état d’équilibre relativement stable d’une communauté végétale dans des conditions climatiques et édaphiques données ?",
+    "a": "Le climax (ou stade climacique)",
+    "o": [
+      "La photosynthèse",
+      "La pollinisation croisée",
+      "La germination"
+    ],
+    "e": "Les écologistes nuancent aujourd’hui cette notion selon la dynamique et les perturbations naturelles des milieux."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne la lisière ou zone de transition entre deux écosystèmes différents (par exemple entre une forêt et une prairie) ?",
+    "a": "Un écotone",
+    "o": [
+      "Un aquifère",
+      "Un tropisme",
+      "Un cotylédon"
+    ],
+    "e": "Les écotones présentent souvent une diversité biologique ou des espèces propres à ces zones de transition."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on l’orientation ou la croissance d’une plante en réponse à un stimulus directionnel (comme la lumière pour le phototropisme ou la gravité pour le gravitropisme) ?",
+    "a": "Le tropisme",
+    "o": [
+      "La dormance",
+      "La vernalisation",
+      "La sénescence"
+    ],
+    "e": "La tige présente généralement un phototropisme positif (vers la lumière) et la racine un gravitropisme positif (vers le bas)."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la période de repos physiologique (ralentissement métabolique) permettant à une graine ou un bourgeon de survivre à des conditions défavorables ?",
+    "a": "La dormance",
+    "o": [
+      "La pollinisation",
+      "La transpiration",
+      "La ramification"
+    ],
+    "e": "La levée de dormance peut nécessiter le froid hivernal, l’humidité ou d’autres signaux environnementaux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel organe de la plante porte généralement les feuilles et les fleurs ?",
+    "a": "La tige",
+    "o": [
+      "La racine",
+      "Le bulbe",
+      "Le rhizome"
+    ],
+    "e": "La tige soutient les organes aériens et assure le transport de la sève."
+  },
+  {
+    "d": "facile",
+    "q": "Quel terme désigne l’ensemble des feuilles d’un arbre ou d’une plante ?",
+    "a": "Le feuillage",
+    "o": [
+      "L’écorce",
+      "L’aubier",
+      "Le tronc"
+    ],
+    "e": "Le feuillage capte la lumière pour la photosynthèse."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle enveloppe externe protège le tronc et les branches d’un arbre ?",
+    "a": "L’écorce",
+    "o": [
+      "La sève",
+      "Le pétale",
+      "Le pollen"
+    ],
+    "e": "L’écorce protège les tissus vivants sous-jacents contre les agressions."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fruit sec à coque dure est produit par le noisetier ?",
+    "a": "La noisette",
+    "o": [
+      "Le gland",
+      "La châtaigne",
+      "La pomme de pin"
+    ],
+    "e": "La noisette est un fruit à coque."
+  },
+  {
+    "d": "facile",
+    "q": "Quel fruit produit le pommier ?",
+    "a": "La pomme",
+    "o": [
+      "La poire",
+      "La pêche",
+      "La prune"
+    ],
+    "e": "Fruit à pépins cultivé dans les régions tempérées."
+  },
+  {
+    "d": "facile",
+    "q": "Quel légume racine orange est riche en bêta-carotène ?",
+    "a": "La carotte",
+    "o": [
+      "Le radis",
+      "Le poireau",
+      "L’artichaut"
+    ],
+    "e": "La carotte est une racine pivotante comestible."
+  },
+  {
+    "d": "facile",
+    "q": "Quel légume tige blanc et vert est très utilisé dans la cuisine française ?",
+    "a": "Le poireau",
+    "o": [
+      "La citrouille",
+      "L’aubergine",
+      "La courgette"
+    ],
+    "e": "Le poireau fait partie de la famille des Amaryllidacées."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre à aiguilles persistantes est très commun sur le littoral atlantique et méditerranéen ?",
+    "a": "Le pin",
+    "o": [
+      "Le bouleau",
+      "Le hêtre",
+      "Le peuplier"
+    ],
+    "e": "Les pins portent des aiguilles groupées par faisceaux et des cônes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel arbre à grandes feuilles palmées est célèbre pour ses couleurs d’automne et sa sève sucrée en Amérique du Nord ?",
+    "a": "L’érable",
+    "o": [
+      "Le sapin",
+      "L’olivier",
+      "Le cyprès"
+    ],
+    "e": "L’érable à sucre est notamment connu pour le sirop d’érable."
+  },
+  {
+    "d": "facile",
+    "q": "Quelle plante grimpante ligneuse produit du raisin ?",
+    "a": "La vigne",
+    "o": [
+      "Le lierre",
+      "Le rosier",
+      "La fougère"
+    ],
+    "e": "La vigne est cultivée en viticulture."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne une plante qui ne produit pas de fleurs ni de graines et se reproduit notamment par spores (comme la fougère) ?",
+    "a": "Une plante à spores",
+    "o": [
+      "Un arbre fruitier",
+      "Une plante grasse",
+      "Une graminée"
+    ],
+    "e": "Les fougères et mousses se reproduisent par spores."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne les plantes grasses capables de stocker l’eau dans leurs tissus charnus (comme les cactus) ?",
+    "a": "Les plantes succulentes",
+    "o": [
+      "Les plantes aquatiques",
+      "Les plantes carnivores",
+      "Les conifères"
+    ],
+    "e": "Adaptation aux milieux secs ou arides."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on une plante qui capture et digère des insectes ou petits organismes (comme la dionée) ?",
+    "a": "Une plante carnivore",
+    "o": [
+      "Une plante épiphyte",
+      "Une plante grimpante",
+      "Un arbre caduc"
+    ],
+    "e": "Souvent présente sur des sols pauvres en azote."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne l’arbre ou la plante qui perd ses feuilles à la mauvaise saison ?",
+    "a": "Caduc",
+    "o": [
+      "Persistant",
+      "Sempervirent",
+      "Épiphyte"
+    ],
+    "e": "Par opposition aux plantes à feuillage persistant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel terme désigne une plante conservant son feuillage vert toute l’année ?",
+    "a": "Persistant",
+    "o": [
+      "Caduc",
+      "Annuel",
+      "Bisannuel"
+    ],
+    "e": "Permet de poursuivre la photosynthèse dès que les conditions le permettent."
+  },
+  {
+    "d": "moyen",
+    "q": "Comment appelle-t-on l’enveloppe protectrice d’une graine ?",
+    "a": "Le tégument",
+    "o": [
+      "Le pétale",
+      "Le calice",
+      "L’anthère"
+    ],
+    "e": "Protège l’embryon et les réserves nutritives de la graine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle partie de l’étamine produit et libère le pollen ?",
+    "a": "L’anthère",
+    "o": [
+      "Le stigmate",
+      "Le style",
+      "L’ovaire"
+    ],
+    "e": "L’anthère est portée par le filet de l’étamine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quelle partie supérieure du pistil reçoit les grains de pollen ?",
+    "a": "Le stigmate",
+    "o": [
+      "L’anthère",
+      "Le sépale",
+      "La racine"
+    ],
+    "e": "Souvent collant ou plumeux pour retenir le pollen."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel tissu conducteur transporte principalement la sève élaborée riche en sucres ?",
+    "a": "Le phloème",
+    "o": [
+      "Le xylème",
+      "L’écorce externe",
+      "Le liège"
+    ],
+    "e": "Le phloème distribue les sucres produits dans les feuilles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel processus correspond à l’éveil et au développement de la plantule à partir de la graine ?",
+    "a": "La germination",
+    "o": [
+      "La pollinisation",
+      "La défoliation",
+      "La sénescence"
+    ],
+    "e": "Nécessite généralement de l’eau, une température adaptée et de l’oxygène."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel phénomène désigne la croissance des plantes en épaisseur grâce au cambium ?",
+    "a": "La croissance secondaire",
+    "o": [
+      "La pollinisation",
+      "La transpiration",
+      "La dormance"
+    ],
+    "e": "Permet notamment aux arbres d’épaissir leur tronc et leurs branches."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la courbe d’une plante vers la gravité (racines vers le bas) ?",
+    "a": "Le gravitropisme",
+    "o": [
+      "Le phototropisme",
+      "L’hydrotropisme",
+      "Le thigmotropisme"
+    ],
+    "e": "Les racines présentent un gravitropisme positif."
+  },
+  {
+    "d": "difficile",
+    "q": "Comment appelle-t-on la réaction d’une plante au contact physique (comme une vrille s’enroulant autour d’un support) ?",
+    "a": "Le thigmotropisme",
+    "o": [
+      "Le phototropisme",
+      "Le gravitropisme",
+      "La dormance"
+    ],
+    "e": "Fréquent chez les plantes grimpantes à vrilles."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne l’ensemble des végétaux d’une région ou d’une époque donnée ?",
+    "a": "La flore",
+    "o": [
+      "La faune",
+      "Le biome",
+      "L’habitat"
+    ],
+    "e": "La flore désigne les espèces végétales."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel terme désigne l’ensemble des animaux d’une région ou d’une époque donnée ?",
+    "a": "La faune",
+    "o": [
+      "La flore",
+      "Le sol",
+      "La canopée"
+    ],
+    "e": "La faune désigne les espèces animales."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel processus biologique permet aux plantes vertes de produire leur matière organique et du dioxygène à partir de lumière, d’eau et de dioxyde de carbone ? » ?",
+    "a": "La photosynthèse",
+    "o": [
+      "La chlorophylle",
+      "La racine",
+      "La fleur"
+    ],
+    "e": "Elle s’effectue principalement dans les chloroplastes grâce à la chlorophylle."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel pigment vert donne sa couleur aux feuilles des plantes et capte la lumière pour la photosynthèse ? » ?",
+    "a": "La chlorophylle",
+    "o": [
+      "La racine",
+      "La fleur",
+      "La pollinisation"
+    ],
+    "e": "La chlorophylle absorbe surtout les longueurs d’onde bleues et rouges du spectre lumineux."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quelle partie d’une plante s’enfonce généralement dans le sol pour absorber l’eau et les sels minéraux tout en ancrant la plante ? » ?",
+    "a": "La racine",
+    "o": [
+      "La fleur",
+      "La pollinisation",
+      "Le chêne"
+    ],
+    "e": "Les poils absorbants situés près de l’extrémité des racines augmentent la surface d’échange avec le sol."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel organe reproducteur des plantes à fleurs contient souvent les pétales, les étamines et le pistil ? » ?",
+    "a": "La fleur",
+    "o": [
+      "La pollinisation",
+      "Le chêne",
+      "Le bouleau"
+    ],
+    "e": "Les étamines produisent le pollen (organes mâles) et le pistil abrite l’ovaire et les ovules (organe femelle)."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on le transfert du pollen des étamines vers le pistil d’une fleur ? » ?",
+    "a": "La pollinisation",
+    "o": [
+      "Le chêne",
+      "Le bouleau",
+      "Le hêtre"
+    ],
+    "e": "Elle peut être assurée par les insectes (entomophilie), le vent (anémophilie), l’eau ou certains animaux."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel arbre à feuilles caduques et glands est très répandu dans les forêts tempérées d’Europe ? » ?",
+    "a": "Le chêne",
+    "o": [
+      "Le bouleau",
+      "Le hêtre",
+      "Le sapin (ou l’épicéa)"
+    ],
+    "e": "Le gland est le fruit du chêne."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel arbre à feuilles caduques à l’écorce blanche caractéristique est très reconnaissable dans les forêts tempérées et boréales ? » ?",
+    "a": "Le bouleau",
+    "o": [
+      "Le hêtre",
+      "Le sapin (ou l’épicéa)",
+      "L’olivier"
+    ],
+    "e": "Son écorce blanche se desquame souvent en fines lamelles horizontales."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel arbre forestier d’Europe à l’écorce grise et lisse est connu pour ses feuilles ovales à bord ondulé et ses faînes ? » ?",
+    "a": "Le hêtre",
+    "o": [
+      "Le sapin (ou l’épicéa)",
+      "L’olivier",
+      "Le mélèze"
+    ],
+    "e": "Le fruit du hêtre est la faîne."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel conifère à feuilles persistantes en aiguilles est très utilisé comme arbre de Noël ? » ?",
+    "a": "Le sapin (ou l’épicéa)",
+    "o": [
+      "L’olivier",
+      "Le mélèze",
+      "Un rhizome"
+    ],
+    "e": "Les aiguilles de sapin sont généralement plates et non piquantes, contrairement à celles de l’épicéa."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel arbre méditerranéen emblématique produit des olives ? » ?",
+    "a": "L’olivier",
+    "o": [
+      "Le mélèze",
+      "Un rhizome",
+      "Un bulbe"
+    ],
+    "e": "Arbre rustique et très résistant à la sécheresse estivale méditerranéenne."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel est le seul conifère européen courant qui perd ses aiguilles chaque automne (à feuilles caduques) ? » ?",
+    "a": "Le mélèze",
+    "o": [
+      "Un rhizome",
+      "Un bulbe",
+      "Les stomates"
+    ],
+    "e": "En automne, les aiguilles du mélèze jaunissent et tombent avant l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on une tige souterraine horizontale, souvent charnue et vivace, qui produit des racines et des pousses (comme chez l’iris ou le gingembre) ? » ?",
+    "a": "Un rhizome",
+    "o": [
+      "Un bulbe",
+      "Les stomates",
+      "La sève brute"
+    ],
+    "e": "Permet à la plante de se multiplier végétativement et de stocker des réserves."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on un organe souterrain de réserve formé de feuilles épaisses et charnues entourant un bourgeon central (comme chez l’oignon ou la tulipe) ? » ?",
+    "a": "Un bulbe",
+    "o": [
+      "Les stomates",
+      "La sève brute",
+      "La sève élaborée"
+    ],
+    "e": "Protège la jeune pousse pendant la dormance ou l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on de petits pores microscopiques situés principalement sur la face inférieure des feuilles et régulant les échanges gazeux et la transpiration ? » ?",
+    "a": "Les stomates",
+    "o": [
+      "La sève brute",
+      "La sève élaborée",
+      "Le calice"
+    ],
+    "e": "Chaque stomate est bordé par deux cellules de garde qui contrôlent son ouverture et sa fermeture."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on la sève qui transporte principalement l’eau et les sels minéraux des racines vers les feuilles ? » ?",
+    "a": "La sève brute",
+    "o": [
+      "La sève élaborée",
+      "Le calice",
+      "La corolle"
+    ],
+    "e": "La sève élaborée, riche en sucres produits par photosynthèse, circule ensuite vers les organes de la plante."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on la sève enrichie en sucres issue de la photosynthèse et distribuée aux différents organes de la plante ? » ?",
+    "a": "La sève élaborée",
+    "o": [
+      "Le calice",
+      "La corolle",
+      "Le châtaignier"
+    ],
+    "e": "Circule notamment via le phloème."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme botanique désigne l’ensemble des sépales d’une fleur ? » ?",
+    "a": "Le calice",
+    "o": [
+      "La corolle",
+      "Le châtaignier",
+      "Le saule"
+    ],
+    "e": "La corolle désigne l’ensemble des pétales."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme botanique désigne l’ensemble des pétales d’une fleur ? » ?",
+    "a": "La corolle",
+    "o": [
+      "Le châtaignier",
+      "Le saule",
+      "Une plante annuelle"
+    ],
+    "e": "Souvent colorée ou parfumée pour attirer les pollinisateurs."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel arbre de la famille des Fagacées produit des châtaignes entourées d’une bogue piquante ? » ?",
+    "a": "Le châtaignier",
+    "o": [
+      "Le saule",
+      "Une plante annuelle",
+      "Une plante épiphyte"
+    ],
+    "e": "À ne pas confondre avec le marron d’Inde (produit par le marronnier), qui n’est pas comestible."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel arbre très présent le long des cours d’eau et des zones humides a des rameaux souples et parfois retombants ? » ?",
+    "a": "Le saule",
+    "o": [
+      "Une plante annuelle",
+      "Une plante épiphyte",
+      "Le xylème"
+    ],
+    "e": "L’écorce du saule contient de la salicine, molécule parente de l’aspirine."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on une plante qui complète tout son cycle de vie (germination, croissance, floraison, production de graines, mort) en une seule saison ou année ? » ?",
+    "a": "Une plante annuelle",
+    "o": [
+      "Une plante épiphyte",
+      "Le xylème",
+      "Les méristèmes"
+    ],
+    "e": "Une plante bisannuelle met deux ans pour accomplir son cycle complet ; une vivace vit plusieurs années."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on une plante qui pousse sur une autre plante (comme une branche d’arbre) sans être parasite de celle-ci ? » ?",
+    "a": "Une plante épiphyte",
+    "o": [
+      "Le xylème",
+      "Les méristèmes",
+      "Les cotylédons"
+    ],
+    "e": "De nombreuses orchidées ou broméliacées tropicales sont épiphytes : elles utilisent le support pour accéder à la lumière."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel tissu conducteur chez les plantes vasculaires transporte principalement l’eau et les sels minéraux des racines vers les parties aériennes ? » ?",
+    "a": "Le xylème",
+    "o": [
+      "Les méristèmes",
+      "Les cotylédons",
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)"
+    ],
+    "e": "Le phloème transporte surtout la sève élaborée (sucres)."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on chez les plantes les tissus de cellules indifférenciées capables de se diviser activement pour assurer la croissance ? » ?",
+    "a": "Les méristèmes",
+    "o": [
+      "Les cotylédons",
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+      "Les champignons (Mycètes / Fungi)"
+    ],
+    "e": "Situés notamment à l’extrémité des racines et des tiges (méristèmes apicaux) ou dans le cambium."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on la première ou les premières feuilles qui apparaissent lors de la germination d’une graine ? » ?",
+    "a": "Les cotylédons",
+    "o": [
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+      "Les champignons (Mycètes / Fungi)",
+      "La forêt tropicale humide (forêt équatoriale)"
+    ],
+    "e": "On distingue les plantes monocotylédones (un cotylédon, comme les graminées) et dicotylédones (deux cotylédons)."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Dans un écosystème, quel rôle jouent les plantes vertes chlorophylliennes vis-à-vis de la matière organique ? » ?",
+    "a": "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+    "o": [
+      "Les champignons (Mycètes / Fungi)",
+      "La forêt tropicale humide (forêt équatoriale)",
+      "La mangrove (palétuviers)"
+    ],
+    "e": "Elles forment la base de la plupart des chaînes alimentaires terrestres."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel règne du vivant distinct des animaux et des plantes regroupe des organismes comme les levures, moisissures et champignons à chapeau ? » ?",
+    "a": "Les champignons (Mycètes / Fungi)",
+    "o": [
+      "La forêt tropicale humide (forêt équatoriale)",
+      "La mangrove (palétuviers)",
+      "L’écologie"
+    ],
+    "e": "Ils ne réalisent pas la photosynthèse et se nourrissent par absorption de matière organique."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel écosystème forestier dense et humide abrite une très grande richesse d’espèces végétales et animales près de l’équateur ? » ?",
+    "a": "La forêt tropicale humide (forêt équatoriale)",
+    "o": [
+      "La mangrove (palétuviers)",
+      "L’écologie",
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables"
+    ],
+    "e": "Essentielle pour la biodiversité et le cycle du carbone."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel type d’arbre ou d’arbuste pousse dans les zones côtières tropicales et subtropicales avec des racines adaptées aux sols vaseux et salés ? » ?",
+    "a": "La mangrove (palétuviers)",
+    "o": [
+      "L’écologie",
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol"
+    ],
+    "e": "Les mangroves protègent les littoraux contre l’érosion et abritent de nombreuses espèces marines."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne l’étude des interactions entre les êtres vivants et leur environnement ? » ?",
+    "a": "L’écologie",
+    "o": [
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)"
+    ],
+    "e": "Science biologique étudiant les populations, communautés, écosystèmes et la biosphère."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel rôle écologique essentiel jouent les champignons saprotrophes, bactéries et détritivores dans un sol forestier ? » ?",
+    "a": "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+    "o": [
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+      "Une espèce endémique"
+    ],
+    "e": "Sans décomposeurs, la matière organique morte s’accumulerait et les nutriments des sols s’épuiseraient."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Qu’est-ce qu’une mycorhize ? » ?",
+    "a": "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+    "o": [
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+      "Une espèce endémique",
+      "Une espèce exotique envahissante (invasive)"
+    ],
+    "e": "Le champignon aide souvent la plante à absorber l’eau et les minéraux (comme le phosphore) et reçoit en échange des sucres."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Qu’est-ce qu’un lichen ? » ?",
+    "a": "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+    "o": [
+      "Une espèce endémique",
+      "Une espèce exotique envahissante (invasive)",
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique"
+    ],
+    "e": "Les lichens colonisent des milieux extrêmes (rochers, écorces, toundra) et sont sensibles à la pollution atmosphérique."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne une espèce qui n’existe naturellement que dans une région ou un milieu géographique délimité ? » ?",
+    "a": "Une espèce endémique",
+    "o": [
+      "Une espèce exotique envahissante (invasive)",
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+      "Le climax (ou stade climacique)"
+    ],
+    "e": "Par exemple, de nombreuses espèces végétales ou animales sont endémiques d’îles comme Madagascar ou la Nouvelle-Calédonie."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne une espèce introduite hors de son aire naturelle qui s’installe, prolifère et menace les écosystèmes locaux ou la biodiversité ? » ?",
+    "a": "Une espèce exotique envahissante (invasive)",
+    "o": [
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+      "Le climax (ou stade climacique)",
+      "Un écotone"
+    ],
+    "e": "Peut perturber les équilibres écologiques en entrant en compétition avec des espèces indigènes."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « En écologie, qu’est-ce qu’une « espèce clé de voûte » (keystone species) ? » ?",
+    "a": "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+    "o": [
+      "Le climax (ou stade climacique)",
+      "Un écotone",
+      "Le tropisme"
+    ],
+    "e": "Sa disparition peut entraîner une réorganisation profonde de tout l’écosystème."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on la succession écologique aboutissant à un état d’équilibre relativement stable d’une communauté végétale dans des conditions climatiques et édaphiques données ? » ?",
+    "a": "Le climax (ou stade climacique)",
+    "o": [
+      "Un écotone",
+      "Le tropisme",
+      "La dormance"
+    ],
+    "e": "Les écologistes nuancent aujourd’hui cette notion selon la dynamique et les perturbations naturelles des milieux."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne la lisière ou zone de transition entre deux écosystèmes différents (par exemple entre une forêt et une prairie) ? » ?",
+    "a": "Un écotone",
+    "o": [
+      "Le tropisme",
+      "La dormance",
+      "La tige"
+    ],
+    "e": "Les écotones présentent souvent une diversité biologique ou des espèces propres à ces zones de transition."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on l’orientation ou la croissance d’une plante en réponse à un stimulus directionnel (comme la lumière pour le phototropisme ou la gravité pour le gravitropisme) ? » ?",
+    "a": "Le tropisme",
+    "o": [
+      "La dormance",
+      "La tige",
+      "Le feuillage"
+    ],
+    "e": "La tige présente généralement un phototropisme positif (vers la lumière) et la racine un gravitropisme positif (vers le bas)."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on la période de repos physiologique (ralentissement métabolique) permettant à une graine ou un bourgeon de survivre à des conditions défavorables ? » ?",
+    "a": "La dormance",
+    "o": [
+      "La tige",
+      "Le feuillage",
+      "L’écorce"
+    ],
+    "e": "La levée de dormance peut nécessiter le froid hivernal, l’humidité ou d’autres signaux environnementaux."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel organe de la plante porte généralement les feuilles et les fleurs ? » ?",
+    "a": "La tige",
+    "o": [
+      "Le feuillage",
+      "L’écorce",
+      "La noisette"
+    ],
+    "e": "La tige soutient les organes aériens et assure le transport de la sève."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne l’ensemble des feuilles d’un arbre ou d’une plante ? » ?",
+    "a": "Le feuillage",
+    "o": [
+      "L’écorce",
+      "La noisette",
+      "La pomme"
+    ],
+    "e": "Le feuillage capte la lumière pour la photosynthèse."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quelle enveloppe externe protège le tronc et les branches d’un arbre ? » ?",
+    "a": "L’écorce",
+    "o": [
+      "La noisette",
+      "La pomme",
+      "La carotte"
+    ],
+    "e": "L’écorce protège les tissus vivants sous-jacents contre les agressions."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel fruit sec à coque dure est produit par le noisetier ? » ?",
+    "a": "La noisette",
+    "o": [
+      "La pomme",
+      "La carotte",
+      "Le poireau"
+    ],
+    "e": "La noisette est un fruit à coque."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel fruit produit le pommier ? » ?",
+    "a": "La pomme",
+    "o": [
+      "La carotte",
+      "Le poireau",
+      "Le pin"
+    ],
+    "e": "Fruit à pépins cultivé dans les régions tempérées."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel légume racine orange est riche en bêta-carotène ? » ?",
+    "a": "La carotte",
+    "o": [
+      "Le poireau",
+      "Le pin",
+      "L’érable"
+    ],
+    "e": "La carotte est une racine pivotante comestible."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel légume tige blanc et vert est très utilisé dans la cuisine française ? » ?",
+    "a": "Le poireau",
+    "o": [
+      "Le pin",
+      "L’érable",
+      "La vigne"
+    ],
+    "e": "Le poireau fait partie de la famille des Amaryllidacées."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel arbre à aiguilles persistantes est très commun sur le littoral atlantique et méditerranéen ? » ?",
+    "a": "Le pin",
+    "o": [
+      "L’érable",
+      "La vigne",
+      "Une plante à spores"
+    ],
+    "e": "Les pins portent des aiguilles groupées par faisceaux et des cônes."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel arbre à grandes feuilles palmées est célèbre pour ses couleurs d’automne et sa sève sucrée en Amérique du Nord ? » ?",
+    "a": "L’érable",
+    "o": [
+      "La vigne",
+      "Une plante à spores",
+      "Les plantes succulentes"
+    ],
+    "e": "L’érable à sucre est notamment connu pour le sirop d’érable."
+  },
+  {
+    "d": "facile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quelle plante grimpante ligneuse produit du raisin ? » ?",
+    "a": "La vigne",
+    "o": [
+      "Une plante à spores",
+      "Les plantes succulentes",
+      "Une plante carnivore"
+    ],
+    "e": "La vigne est cultivée en viticulture."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne une plante qui ne produit pas de fleurs ni de graines et se reproduit notamment par spores (comme la fougère) ? » ?",
+    "a": "Une plante à spores",
+    "o": [
+      "Les plantes succulentes",
+      "Une plante carnivore",
+      "Caduc"
+    ],
+    "e": "Les fougères et mousses se reproduisent par spores."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne les plantes grasses capables de stocker l’eau dans leurs tissus charnus (comme les cactus) ? » ?",
+    "a": "Les plantes succulentes",
+    "o": [
+      "Une plante carnivore",
+      "Caduc",
+      "Persistant"
+    ],
+    "e": "Adaptation aux milieux secs ou arides."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on une plante qui capture et digère des insectes ou petits organismes (comme la dionée) ? » ?",
+    "a": "Une plante carnivore",
+    "o": [
+      "Caduc",
+      "Persistant",
+      "Le tégument"
+    ],
+    "e": "Souvent présente sur des sols pauvres en azote."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne l’arbre ou la plante qui perd ses feuilles à la mauvaise saison ? » ?",
+    "a": "Caduc",
+    "o": [
+      "Persistant",
+      "Le tégument",
+      "L’anthère"
+    ],
+    "e": "Par opposition aux plantes à feuillage persistant."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne une plante conservant son feuillage vert toute l’année ? » ?",
+    "a": "Persistant",
+    "o": [
+      "Le tégument",
+      "L’anthère",
+      "Le stigmate"
+    ],
+    "e": "Permet de poursuivre la photosynthèse dès que les conditions le permettent."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on l’enveloppe protectrice d’une graine ? » ?",
+    "a": "Le tégument",
+    "o": [
+      "L’anthère",
+      "Le stigmate",
+      "Le phloème"
+    ],
+    "e": "Protège l’embryon et les réserves nutritives de la graine."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quelle partie de l’étamine produit et libère le pollen ? » ?",
+    "a": "L’anthère",
+    "o": [
+      "Le stigmate",
+      "Le phloème",
+      "La germination"
+    ],
+    "e": "L’anthère est portée par le filet de l’étamine."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quelle partie supérieure du pistil reçoit les grains de pollen ? » ?",
+    "a": "Le stigmate",
+    "o": [
+      "Le phloème",
+      "La germination",
+      "La croissance secondaire"
+    ],
+    "e": "Souvent collant ou plumeux pour retenir le pollen."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel tissu conducteur transporte principalement la sève élaborée riche en sucres ? » ?",
+    "a": "Le phloème",
+    "o": [
+      "La germination",
+      "La croissance secondaire",
+      "Le gravitropisme"
+    ],
+    "e": "Le phloème distribue les sucres produits dans les feuilles."
+  },
+  {
+    "d": "moyen",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel processus correspond à l’éveil et au développement de la plantule à partir de la graine ? » ?",
+    "a": "La germination",
+    "o": [
+      "La croissance secondaire",
+      "Le gravitropisme",
+      "Le thigmotropisme"
+    ],
+    "e": "Nécessite généralement de l’eau, une température adaptée et de l’oxygène."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel phénomène désigne la croissance des plantes en épaisseur grâce au cambium ? » ?",
+    "a": "La croissance secondaire",
+    "o": [
+      "Le gravitropisme",
+      "Le thigmotropisme",
+      "La flore"
+    ],
+    "e": "Permet notamment aux arbres d’épaissir leur tronc et leurs branches."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on la courbe d’une plante vers la gravité (racines vers le bas) ? » ?",
+    "a": "Le gravitropisme",
+    "o": [
+      "Le thigmotropisme",
+      "La flore",
+      "La faune"
+    ],
+    "e": "Les racines présentent un gravitropisme positif."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Comment appelle-t-on la réaction d’une plante au contact physique (comme une vrille s’enroulant autour d’un support) ? » ?",
+    "a": "Le thigmotropisme",
+    "o": [
+      "La flore",
+      "La faune",
+      "La photosynthèse"
+    ],
+    "e": "Fréquent chez les plantes grimpantes à vrilles."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne l’ensemble des végétaux d’une région ou d’une époque donnée ? » ?",
+    "a": "La flore",
+    "o": [
+      "La faune",
+      "La photosynthèse",
+      "La chlorophylle"
+    ],
+    "e": "La flore désigne les espèces végétales."
+  },
+  {
+    "d": "difficile",
+    "q": "En botanique et écologie, quel terme désigne ce que décrit : « Quel terme désigne l’ensemble des animaux d’une région ou d’une époque donnée ? » ?",
+    "a": "La faune",
+    "o": [
+      "La photosynthèse",
+      "La chlorophylle",
+      "La racine"
+    ],
+    "e": "La faune désigne les espèces animales."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Elle s’effectue principalement dans les chloroplastes grâce à la chlorophylle.",
+    "a": "La photosynthèse",
+    "o": [
+      "La chlorophylle",
+      "La racine",
+      "La fleur"
+    ],
+    "e": "Elle s’effectue principalement dans les chloroplastes grâce à la chlorophylle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La chlorophylle absorbe surtout les longueurs d’onde bleues et rouges du spectre lumineux.",
+    "a": "La chlorophylle",
+    "o": [
+      "La racine",
+      "La fleur",
+      "La pollinisation"
+    ],
+    "e": "La chlorophylle absorbe surtout les longueurs d’onde bleues et rouges du spectre lumineux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les poils absorbants situés près de l’extrémité des racines augmentent la surface d’échange avec le sol.",
+    "a": "La racine",
+    "o": [
+      "La fleur",
+      "La pollinisation",
+      "Le chêne"
+    ],
+    "e": "Les poils absorbants situés près de l’extrémité des racines augmentent la surface d’échange avec le sol."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les étamines produisent le pollen (organes mâles) et le pistil abrite l’ovaire et les ovules (organe femelle).",
+    "a": "La fleur",
+    "o": [
+      "La pollinisation",
+      "Le chêne",
+      "Le bouleau"
+    ],
+    "e": "Les étamines produisent le pollen (organes mâles) et le pistil abrite l’ovaire et les ovules (organe femelle)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Elle peut être assurée par les insectes (entomophilie), le vent (anémophilie), l’eau ou certains animaux.",
+    "a": "La pollinisation",
+    "o": [
+      "Le chêne",
+      "Le bouleau",
+      "Le hêtre"
+    ],
+    "e": "Elle peut être assurée par les insectes (entomophilie), le vent (anémophilie), l’eau ou certains animaux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Le gland est le fruit du chêne.",
+    "a": "Le chêne",
+    "o": [
+      "Le bouleau",
+      "Le hêtre",
+      "Le sapin (ou l’épicéa)"
+    ],
+    "e": "Le gland est le fruit du chêne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Son écorce blanche se desquame souvent en fines lamelles horizontales.",
+    "a": "Le bouleau",
+    "o": [
+      "Le hêtre",
+      "Le sapin (ou l’épicéa)",
+      "L’olivier"
+    ],
+    "e": "Son écorce blanche se desquame souvent en fines lamelles horizontales."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Le fruit du hêtre est la faîne.",
+    "a": "Le hêtre",
+    "o": [
+      "Le sapin (ou l’épicéa)",
+      "L’olivier",
+      "Le mélèze"
+    ],
+    "e": "Le fruit du hêtre est la faîne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les aiguilles de sapin sont généralement plates et non piquantes, contrairement à celles de l’épicéa.",
+    "a": "Le sapin (ou l’épicéa)",
+    "o": [
+      "L’olivier",
+      "Le mélèze",
+      "Un rhizome"
+    ],
+    "e": "Les aiguilles de sapin sont généralement plates et non piquantes, contrairement à celles de l’épicéa."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Arbre rustique et très résistant à la sécheresse estivale méditerranéenne.",
+    "a": "L’olivier",
+    "o": [
+      "Le mélèze",
+      "Un rhizome",
+      "Un bulbe"
+    ],
+    "e": "Arbre rustique et très résistant à la sécheresse estivale méditerranéenne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : En automne, les aiguilles du mélèze jaunissent et tombent avant l’hiver.",
+    "a": "Le mélèze",
+    "o": [
+      "Un rhizome",
+      "Un bulbe",
+      "Les stomates"
+    ],
+    "e": "En automne, les aiguilles du mélèze jaunissent et tombent avant l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Permet à la plante de se multiplier végétativement et de stocker des réserves.",
+    "a": "Un rhizome",
+    "o": [
+      "Un bulbe",
+      "Les stomates",
+      "La sève brute"
+    ],
+    "e": "Permet à la plante de se multiplier végétativement et de stocker des réserves."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Protège la jeune pousse pendant la dormance ou l’hiver.",
+    "a": "Un bulbe",
+    "o": [
+      "Les stomates",
+      "La sève brute",
+      "La sève élaborée"
+    ],
+    "e": "Protège la jeune pousse pendant la dormance ou l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Chaque stomate est bordé par deux cellules de garde qui contrôlent son ouverture et sa fermeture.",
+    "a": "Les stomates",
+    "o": [
+      "La sève brute",
+      "La sève élaborée",
+      "Le calice"
+    ],
+    "e": "Chaque stomate est bordé par deux cellules de garde qui contrôlent son ouverture et sa fermeture."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La sève élaborée, riche en sucres produits par photosynthèse, circule ensuite vers les organes de la plante.",
+    "a": "La sève brute",
+    "o": [
+      "La sève élaborée",
+      "Le calice",
+      "La corolle"
+    ],
+    "e": "La sève élaborée, riche en sucres produits par photosynthèse, circule ensuite vers les organes de la plante."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Circule notamment via le phloème.",
+    "a": "La sève élaborée",
+    "o": [
+      "Le calice",
+      "La corolle",
+      "Le châtaignier"
+    ],
+    "e": "Circule notamment via le phloème."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La corolle désigne l’ensemble des pétales.",
+    "a": "Le calice",
+    "o": [
+      "La corolle",
+      "Le châtaignier",
+      "Le saule"
+    ],
+    "e": "La corolle désigne l’ensemble des pétales."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Souvent colorée ou parfumée pour attirer les pollinisateurs.",
+    "a": "La corolle",
+    "o": [
+      "Le châtaignier",
+      "Le saule",
+      "Une plante annuelle"
+    ],
+    "e": "Souvent colorée ou parfumée pour attirer les pollinisateurs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : À ne pas confondre avec le marron d’Inde (produit par le marronnier), qui n’est pas comestible.",
+    "a": "Le châtaignier",
+    "o": [
+      "Le saule",
+      "Une plante annuelle",
+      "Une plante épiphyte"
+    ],
+    "e": "À ne pas confondre avec le marron d’Inde (produit par le marronnier), qui n’est pas comestible."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : L’écorce du saule contient de la salicine, molécule parente de l’aspirine.",
+    "a": "Le saule",
+    "o": [
+      "Une plante annuelle",
+      "Une plante épiphyte",
+      "Le xylème"
+    ],
+    "e": "L’écorce du saule contient de la salicine, molécule parente de l’aspirine."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Une plante bisannuelle met deux ans pour accomplir son cycle complet ; une vivace vit plusieurs années.",
+    "a": "Une plante annuelle",
+    "o": [
+      "Une plante épiphyte",
+      "Le xylème",
+      "Les méristèmes"
+    ],
+    "e": "Une plante bisannuelle met deux ans pour accomplir son cycle complet ; une vivace vit plusieurs années."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : De nombreuses orchidées ou broméliacées tropicales sont épiphytes : elles utilisent le support pour accéder à la lumière.",
+    "a": "Une plante épiphyte",
+    "o": [
+      "Le xylème",
+      "Les méristèmes",
+      "Les cotylédons"
+    ],
+    "e": "De nombreuses orchidées ou broméliacées tropicales sont épiphytes : elles utilisent le support pour accéder à la lumière."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Le phloème transporte surtout la sève élaborée (sucres).",
+    "a": "Le xylème",
+    "o": [
+      "Les méristèmes",
+      "Les cotylédons",
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)"
+    ],
+    "e": "Le phloème transporte surtout la sève élaborée (sucres)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Situés notamment à l’extrémité des racines et des tiges (méristèmes apicaux) ou dans le cambium.",
+    "a": "Les méristèmes",
+    "o": [
+      "Les cotylédons",
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+      "Les champignons (Mycètes / Fungi)"
+    ],
+    "e": "Situés notamment à l’extrémité des racines et des tiges (méristèmes apicaux) ou dans le cambium."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : On distingue les plantes monocotylédones (un cotylédon, comme les graminées) et dicotylédones (deux cotylédons).",
+    "a": "Les cotylédons",
+    "o": [
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+      "Les champignons (Mycètes / Fungi)",
+      "La forêt tropicale humide (forêt équatoriale)"
+    ],
+    "e": "On distingue les plantes monocotylédones (un cotylédon, comme les graminées) et dicotylédones (deux cotylédons)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Elles forment la base de la plupart des chaînes alimentaires terrestres.",
+    "a": "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+    "o": [
+      "Les champignons (Mycètes / Fungi)",
+      "La forêt tropicale humide (forêt équatoriale)",
+      "La mangrove (palétuviers)"
+    ],
+    "e": "Elles forment la base de la plupart des chaînes alimentaires terrestres."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Ils ne réalisent pas la photosynthèse et se nourrissent par absorption de matière organique.",
+    "a": "Les champignons (Mycètes / Fungi)",
+    "o": [
+      "La forêt tropicale humide (forêt équatoriale)",
+      "La mangrove (palétuviers)",
+      "L’écologie"
+    ],
+    "e": "Ils ne réalisent pas la photosynthèse et se nourrissent par absorption de matière organique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Essentielle pour la biodiversité et le cycle du carbone.",
+    "a": "La forêt tropicale humide (forêt équatoriale)",
+    "o": [
+      "La mangrove (palétuviers)",
+      "L’écologie",
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables"
+    ],
+    "e": "Essentielle pour la biodiversité et le cycle du carbone."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les mangroves protègent les littoraux contre l’érosion et abritent de nombreuses espèces marines.",
+    "a": "La mangrove (palétuviers)",
+    "o": [
+      "L’écologie",
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol"
+    ],
+    "e": "Les mangroves protègent les littoraux contre l’érosion et abritent de nombreuses espèces marines."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Science biologique étudiant les populations, communautés, écosystèmes et la biosphère.",
+    "a": "L’écologie",
+    "o": [
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)"
+    ],
+    "e": "Science biologique étudiant les populations, communautés, écosystèmes et la biosphère."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Sans décomposeurs, la matière organique morte s’accumulerait et les nutriments des sols s’épuiseraient.",
+    "a": "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+    "o": [
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+      "Une espèce endémique"
+    ],
+    "e": "Sans décomposeurs, la matière organique morte s’accumulerait et les nutriments des sols s’épuiseraient."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Le champignon aide souvent la plante à absorber l’eau et les minéraux (comme le phosphore) et reçoit en échange des sucres.",
+    "a": "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+    "o": [
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+      "Une espèce endémique",
+      "Une espèce exotique envahissante (invasive)"
+    ],
+    "e": "Le champignon aide souvent la plante à absorber l’eau et les minéraux (comme le phosphore) et reçoit en échange des sucres."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les lichens colonisent des milieux extrêmes (rochers, écorces, toundra) et sont sensibles à la pollution atmosphérique.",
+    "a": "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+    "o": [
+      "Une espèce endémique",
+      "Une espèce exotique envahissante (invasive)",
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique"
+    ],
+    "e": "Les lichens colonisent des milieux extrêmes (rochers, écorces, toundra) et sont sensibles à la pollution atmosphérique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Par exemple, de nombreuses espèces végétales ou animales sont endémiques d’îles comme Madagascar ou la Nouvelle-Calédonie.",
+    "a": "Une espèce endémique",
+    "o": [
+      "Une espèce exotique envahissante (invasive)",
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+      "Le climax (ou stade climacique)"
+    ],
+    "e": "Par exemple, de nombreuses espèces végétales ou animales sont endémiques d’îles comme Madagascar ou la Nouvelle-Calédonie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Peut perturber les équilibres écologiques en entrant en compétition avec des espèces indigènes.",
+    "a": "Une espèce exotique envahissante (invasive)",
+    "o": [
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+      "Le climax (ou stade climacique)",
+      "Un écotone"
+    ],
+    "e": "Peut perturber les équilibres écologiques en entrant en compétition avec des espèces indigènes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Sa disparition peut entraîner une réorganisation profonde de tout l’écosystème.",
+    "a": "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+    "o": [
+      "Le climax (ou stade climacique)",
+      "Un écotone",
+      "Le tropisme"
+    ],
+    "e": "Sa disparition peut entraîner une réorganisation profonde de tout l’écosystème."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les écologistes nuancent aujourd’hui cette notion selon la dynamique et les perturbations naturelles des milieux.",
+    "a": "Le climax (ou stade climacique)",
+    "o": [
+      "Un écotone",
+      "Le tropisme",
+      "La dormance"
+    ],
+    "e": "Les écologistes nuancent aujourd’hui cette notion selon la dynamique et les perturbations naturelles des milieux."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les écotones présentent souvent une diversité biologique ou des espèces propres à ces zones de transition.",
+    "a": "Un écotone",
+    "o": [
+      "Le tropisme",
+      "La dormance",
+      "La tige"
+    ],
+    "e": "Les écotones présentent souvent une diversité biologique ou des espèces propres à ces zones de transition."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La tige présente généralement un phototropisme positif (vers la lumière) et la racine un gravitropisme positif (vers le bas).",
+    "a": "Le tropisme",
+    "o": [
+      "La dormance",
+      "La tige",
+      "Le feuillage"
+    ],
+    "e": "La tige présente généralement un phototropisme positif (vers la lumière) et la racine un gravitropisme positif (vers le bas)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La levée de dormance peut nécessiter le froid hivernal, l’humidité ou d’autres signaux environnementaux.",
+    "a": "La dormance",
+    "o": [
+      "La tige",
+      "Le feuillage",
+      "L’écorce"
+    ],
+    "e": "La levée de dormance peut nécessiter le froid hivernal, l’humidité ou d’autres signaux environnementaux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La tige soutient les organes aériens et assure le transport de la sève.",
+    "a": "La tige",
+    "o": [
+      "Le feuillage",
+      "L’écorce",
+      "La noisette"
+    ],
+    "e": "La tige soutient les organes aériens et assure le transport de la sève."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Le feuillage capte la lumière pour la photosynthèse.",
+    "a": "Le feuillage",
+    "o": [
+      "L’écorce",
+      "La noisette",
+      "La pomme"
+    ],
+    "e": "Le feuillage capte la lumière pour la photosynthèse."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : L’écorce protège les tissus vivants sous-jacents contre les agressions.",
+    "a": "L’écorce",
+    "o": [
+      "La noisette",
+      "La pomme",
+      "La carotte"
+    ],
+    "e": "L’écorce protège les tissus vivants sous-jacents contre les agressions."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La noisette est un fruit à coque.",
+    "a": "La noisette",
+    "o": [
+      "La pomme",
+      "La carotte",
+      "Le poireau"
+    ],
+    "e": "La noisette est un fruit à coque."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Fruit à pépins cultivé dans les régions tempérées.",
+    "a": "La pomme",
+    "o": [
+      "La carotte",
+      "Le poireau",
+      "Le pin"
+    ],
+    "e": "Fruit à pépins cultivé dans les régions tempérées."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La carotte est une racine pivotante comestible.",
+    "a": "La carotte",
+    "o": [
+      "Le poireau",
+      "Le pin",
+      "L’érable"
+    ],
+    "e": "La carotte est une racine pivotante comestible."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Le poireau fait partie de la famille des Amaryllidacées.",
+    "a": "Le poireau",
+    "o": [
+      "Le pin",
+      "L’érable",
+      "La vigne"
+    ],
+    "e": "Le poireau fait partie de la famille des Amaryllidacées."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les pins portent des aiguilles groupées par faisceaux et des cônes.",
+    "a": "Le pin",
+    "o": [
+      "L’érable",
+      "La vigne",
+      "Une plante à spores"
+    ],
+    "e": "Les pins portent des aiguilles groupées par faisceaux et des cônes."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : L’érable à sucre est notamment connu pour le sirop d’érable.",
+    "a": "L’érable",
+    "o": [
+      "La vigne",
+      "Une plante à spores",
+      "Les plantes succulentes"
+    ],
+    "e": "L’érable à sucre est notamment connu pour le sirop d’érable."
+  },
+  {
+    "d": "facile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La vigne est cultivée en viticulture.",
+    "a": "La vigne",
+    "o": [
+      "Une plante à spores",
+      "Les plantes succulentes",
+      "Une plante carnivore"
+    ],
+    "e": "La vigne est cultivée en viticulture."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les fougères et mousses se reproduisent par spores.",
+    "a": "Une plante à spores",
+    "o": [
+      "Les plantes succulentes",
+      "Une plante carnivore",
+      "Caduc"
+    ],
+    "e": "Les fougères et mousses se reproduisent par spores."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Adaptation aux milieux secs ou arides.",
+    "a": "Les plantes succulentes",
+    "o": [
+      "Une plante carnivore",
+      "Caduc",
+      "Persistant"
+    ],
+    "e": "Adaptation aux milieux secs ou arides."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Souvent présente sur des sols pauvres en azote.",
+    "a": "Une plante carnivore",
+    "o": [
+      "Caduc",
+      "Persistant",
+      "Le tégument"
+    ],
+    "e": "Souvent présente sur des sols pauvres en azote."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Par opposition aux plantes à feuillage persistant.",
+    "a": "Caduc",
+    "o": [
+      "Persistant",
+      "Le tégument",
+      "L’anthère"
+    ],
+    "e": "Par opposition aux plantes à feuillage persistant."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Permet de poursuivre la photosynthèse dès que les conditions le permettent.",
+    "a": "Persistant",
+    "o": [
+      "Le tégument",
+      "L’anthère",
+      "Le stigmate"
+    ],
+    "e": "Permet de poursuivre la photosynthèse dès que les conditions le permettent."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Protège l’embryon et les réserves nutritives de la graine.",
+    "a": "Le tégument",
+    "o": [
+      "L’anthère",
+      "Le stigmate",
+      "Le phloème"
+    ],
+    "e": "Protège l’embryon et les réserves nutritives de la graine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : L’anthère est portée par le filet de l’étamine.",
+    "a": "L’anthère",
+    "o": [
+      "Le stigmate",
+      "Le phloème",
+      "La germination"
+    ],
+    "e": "L’anthère est portée par le filet de l’étamine."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Souvent collant ou plumeux pour retenir le pollen.",
+    "a": "Le stigmate",
+    "o": [
+      "Le phloème",
+      "La germination",
+      "La croissance secondaire"
+    ],
+    "e": "Souvent collant ou plumeux pour retenir le pollen."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Le phloème distribue les sucres produits dans les feuilles.",
+    "a": "Le phloème",
+    "o": [
+      "La germination",
+      "La croissance secondaire",
+      "Le gravitropisme"
+    ],
+    "e": "Le phloème distribue les sucres produits dans les feuilles."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Nécessite généralement de l’eau, une température adaptée et de l’oxygène.",
+    "a": "La germination",
+    "o": [
+      "La croissance secondaire",
+      "Le gravitropisme",
+      "Le thigmotropisme"
+    ],
+    "e": "Nécessite généralement de l’eau, une température adaptée et de l’oxygène."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Permet notamment aux arbres d’épaissir leur tronc et leurs branches.",
+    "a": "La croissance secondaire",
+    "o": [
+      "Le gravitropisme",
+      "Le thigmotropisme",
+      "La flore"
+    ],
+    "e": "Permet notamment aux arbres d’épaissir leur tronc et leurs branches."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Les racines présentent un gravitropisme positif.",
+    "a": "Le gravitropisme",
+    "o": [
+      "Le thigmotropisme",
+      "La flore",
+      "La faune"
+    ],
+    "e": "Les racines présentent un gravitropisme positif."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : Fréquent chez les plantes grimpantes à vrilles.",
+    "a": "Le thigmotropisme",
+    "o": [
+      "La flore",
+      "La faune",
+      "La photosynthèse"
+    ],
+    "e": "Fréquent chez les plantes grimpantes à vrilles."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La flore désigne les espèces végétales.",
+    "a": "La flore",
+    "o": [
+      "La faune",
+      "La photosynthèse",
+      "La chlorophylle"
+    ],
+    "e": "La flore désigne les espèces végétales."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel est le bon terme naturaliste correspondant à cette définition : La faune désigne les espèces animales.",
+    "a": "La faune",
+    "o": [
+      "La photosynthèse",
+      "La chlorophylle",
+      "La racine"
+    ],
+    "e": "La faune désigne les espèces animales."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La photosynthèse » dans le domaine de la nature et de la botanique ?",
+    "a": "La photosynthèse",
+    "o": [
+      "La chlorophylle",
+      "La racine",
+      "La fleur"
+    ],
+    "e": "Elle s’effectue principalement dans les chloroplastes grâce à la chlorophylle."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La chlorophylle » dans le domaine de la nature et de la botanique ?",
+    "a": "La chlorophylle",
+    "o": [
+      "La racine",
+      "La fleur",
+      "La pollinisation"
+    ],
+    "e": "La chlorophylle absorbe surtout les longueurs d’onde bleues et rouges du spectre lumineux."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La racine » dans le domaine de la nature et de la botanique ?",
+    "a": "La racine",
+    "o": [
+      "La fleur",
+      "La pollinisation",
+      "Le chêne"
+    ],
+    "e": "Les poils absorbants situés près de l’extrémité des racines augmentent la surface d’échange avec le sol."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La fleur » dans le domaine de la nature et de la botanique ?",
+    "a": "La fleur",
+    "o": [
+      "La pollinisation",
+      "Le chêne",
+      "Le bouleau"
+    ],
+    "e": "Les étamines produisent le pollen (organes mâles) et le pistil abrite l’ovaire et les ovules (organe femelle)."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La pollinisation » dans le domaine de la nature et de la botanique ?",
+    "a": "La pollinisation",
+    "o": [
+      "Le chêne",
+      "Le bouleau",
+      "Le hêtre"
+    ],
+    "e": "Elle peut être assurée par les insectes (entomophilie), le vent (anémophilie), l’eau ou certains animaux."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le chêne » dans le domaine de la nature et de la botanique ?",
+    "a": "Le chêne",
+    "o": [
+      "Le bouleau",
+      "Le hêtre",
+      "Le sapin (ou l’épicéa)"
+    ],
+    "e": "Le gland est le fruit du chêne."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le bouleau » dans le domaine de la nature et de la botanique ?",
+    "a": "Le bouleau",
+    "o": [
+      "Le hêtre",
+      "Le sapin (ou l’épicéa)",
+      "L’olivier"
+    ],
+    "e": "Son écorce blanche se desquame souvent en fines lamelles horizontales."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le hêtre » dans le domaine de la nature et de la botanique ?",
+    "a": "Le hêtre",
+    "o": [
+      "Le sapin (ou l’épicéa)",
+      "L’olivier",
+      "Le mélèze"
+    ],
+    "e": "Le fruit du hêtre est la faîne."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le sapin (ou l’épicéa) » dans le domaine de la nature et de la botanique ?",
+    "a": "Le sapin (ou l’épicéa)",
+    "o": [
+      "L’olivier",
+      "Le mélèze",
+      "Un rhizome"
+    ],
+    "e": "Les aiguilles de sapin sont généralement plates et non piquantes, contrairement à celles de l’épicéa."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « L’olivier » dans le domaine de la nature et de la botanique ?",
+    "a": "L’olivier",
+    "o": [
+      "Le mélèze",
+      "Un rhizome",
+      "Un bulbe"
+    ],
+    "e": "Arbre rustique et très résistant à la sécheresse estivale méditerranéenne."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Le mélèze » dans le domaine de la nature et de la botanique ?",
+    "a": "Le mélèze",
+    "o": [
+      "Un rhizome",
+      "Un bulbe",
+      "Les stomates"
+    ],
+    "e": "En automne, les aiguilles du mélèze jaunissent et tombent avant l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Un rhizome » dans le domaine de la nature et de la botanique ?",
+    "a": "Un rhizome",
+    "o": [
+      "Un bulbe",
+      "Les stomates",
+      "La sève brute"
+    ],
+    "e": "Permet à la plante de se multiplier végétativement et de stocker des réserves."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Un bulbe » dans le domaine de la nature et de la botanique ?",
+    "a": "Un bulbe",
+    "o": [
+      "Les stomates",
+      "La sève brute",
+      "La sève élaborée"
+    ],
+    "e": "Protège la jeune pousse pendant la dormance ou l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Les stomates » dans le domaine de la nature et de la botanique ?",
+    "a": "Les stomates",
+    "o": [
+      "La sève brute",
+      "La sève élaborée",
+      "Le calice"
+    ],
+    "e": "Chaque stomate est bordé par deux cellules de garde qui contrôlent son ouverture et sa fermeture."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « La sève brute » dans le domaine de la nature et de la botanique ?",
+    "a": "La sève brute",
+    "o": [
+      "La sève élaborée",
+      "Le calice",
+      "La corolle"
+    ],
+    "e": "La sève élaborée, riche en sucres produits par photosynthèse, circule ensuite vers les organes de la plante."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « La sève élaborée » dans le domaine de la nature et de la botanique ?",
+    "a": "La sève élaborée",
+    "o": [
+      "Le calice",
+      "La corolle",
+      "Le châtaignier"
+    ],
+    "e": "Circule notamment via le phloème."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Le calice » dans le domaine de la nature et de la botanique ?",
+    "a": "Le calice",
+    "o": [
+      "La corolle",
+      "Le châtaignier",
+      "Le saule"
+    ],
+    "e": "La corolle désigne l’ensemble des pétales."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « La corolle » dans le domaine de la nature et de la botanique ?",
+    "a": "La corolle",
+    "o": [
+      "Le châtaignier",
+      "Le saule",
+      "Une plante annuelle"
+    ],
+    "e": "Souvent colorée ou parfumée pour attirer les pollinisateurs."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Le châtaignier » dans le domaine de la nature et de la botanique ?",
+    "a": "Le châtaignier",
+    "o": [
+      "Le saule",
+      "Une plante annuelle",
+      "Une plante épiphyte"
+    ],
+    "e": "À ne pas confondre avec le marron d’Inde (produit par le marronnier), qui n’est pas comestible."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Le saule » dans le domaine de la nature et de la botanique ?",
+    "a": "Le saule",
+    "o": [
+      "Une plante annuelle",
+      "Une plante épiphyte",
+      "Le xylème"
+    ],
+    "e": "L’écorce du saule contient de la salicine, molécule parente de l’aspirine."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Une plante annuelle » dans le domaine de la nature et de la botanique ?",
+    "a": "Une plante annuelle",
+    "o": [
+      "Une plante épiphyte",
+      "Le xylème",
+      "Les méristèmes"
+    ],
+    "e": "Une plante bisannuelle met deux ans pour accomplir son cycle complet ; une vivace vit plusieurs années."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Une plante épiphyte » dans le domaine de la nature et de la botanique ?",
+    "a": "Une plante épiphyte",
+    "o": [
+      "Le xylème",
+      "Les méristèmes",
+      "Les cotylédons"
+    ],
+    "e": "De nombreuses orchidées ou broméliacées tropicales sont épiphytes : elles utilisent le support pour accéder à la lumière."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le xylème » dans le domaine de la nature et de la botanique ?",
+    "a": "Le xylème",
+    "o": [
+      "Les méristèmes",
+      "Les cotylédons",
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)"
+    ],
+    "e": "Le phloème transporte surtout la sève élaborée (sucres)."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Les méristèmes » dans le domaine de la nature et de la botanique ?",
+    "a": "Les méristèmes",
+    "o": [
+      "Les cotylédons",
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+      "Les champignons (Mycètes / Fungi)"
+    ],
+    "e": "Situés notamment à l’extrémité des racines et des tiges (méristèmes apicaux) ou dans le cambium."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Les cotylédons » dans le domaine de la nature et de la botanique ?",
+    "a": "Les cotylédons",
+    "o": [
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+      "Les champignons (Mycètes / Fungi)",
+      "La forêt tropicale humide (forêt équatoriale)"
+    ],
+    "e": "On distingue les plantes monocotylédones (un cotylédon, comme les graminées) et dicotylédones (deux cotylédons)."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière) » dans le domaine de la nature et de la botanique ?",
+    "a": "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+    "o": [
+      "Les champignons (Mycètes / Fungi)",
+      "La forêt tropicale humide (forêt équatoriale)",
+      "La mangrove (palétuviers)"
+    ],
+    "e": "Elles forment la base de la plupart des chaînes alimentaires terrestres."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « Les champignons (Mycètes / Fungi) » dans le domaine de la nature et de la botanique ?",
+    "a": "Les champignons (Mycètes / Fungi)",
+    "o": [
+      "La forêt tropicale humide (forêt équatoriale)",
+      "La mangrove (palétuviers)",
+      "L’écologie"
+    ],
+    "e": "Ils ne réalisent pas la photosynthèse et se nourrissent par absorption de matière organique."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La forêt tropicale humide (forêt équatoriale) » dans le domaine de la nature et de la botanique ?",
+    "a": "La forêt tropicale humide (forêt équatoriale)",
+    "o": [
+      "La mangrove (palétuviers)",
+      "L’écologie",
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables"
+    ],
+    "e": "Essentielle pour la biodiversité et le cycle du carbone."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La mangrove (palétuviers) » dans le domaine de la nature et de la botanique ?",
+    "a": "La mangrove (palétuviers)",
+    "o": [
+      "L’écologie",
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol"
+    ],
+    "e": "Les mangroves protègent les littoraux contre l’érosion et abritent de nombreuses espèces marines."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « L’écologie » dans le domaine de la nature et de la botanique ?",
+    "a": "L’écologie",
+    "o": [
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)"
+    ],
+    "e": "Science biologique étudiant les populations, communautés, écosystèmes et la biosphère."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables » dans le domaine de la nature et de la botanique ?",
+    "a": "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+    "o": [
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+      "Une espèce endémique"
+    ],
+    "e": "Sans décomposeurs, la matière organique morte s’accumulerait et les nutriments des sols s’épuiseraient."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol » dans le domaine de la nature et de la botanique ?",
+    "a": "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+    "o": [
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+      "Une espèce endémique",
+      "Une espèce exotique envahissante (invasive)"
+    ],
+    "e": "Le champignon aide souvent la plante à absorber l’eau et les minéraux (comme le phosphore) et reçoit en échange des sucres."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie) » dans le domaine de la nature et de la botanique ?",
+    "a": "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+    "o": [
+      "Une espèce endémique",
+      "Une espèce exotique envahissante (invasive)",
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique"
+    ],
+    "e": "Les lichens colonisent des milieux extrêmes (rochers, écorces, toundra) et sont sensibles à la pollution atmosphérique."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Une espèce endémique » dans le domaine de la nature et de la botanique ?",
+    "a": "Une espèce endémique",
+    "o": [
+      "Une espèce exotique envahissante (invasive)",
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+      "Le climax (ou stade climacique)"
+    ],
+    "e": "Par exemple, de nombreuses espèces végétales ou animales sont endémiques d’îles comme Madagascar ou la Nouvelle-Calédonie."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Une espèce exotique envahissante (invasive) » dans le domaine de la nature et de la botanique ?",
+    "a": "Une espèce exotique envahissante (invasive)",
+    "o": [
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+      "Le climax (ou stade climacique)",
+      "Un écotone"
+    ],
+    "e": "Peut perturber les équilibres écologiques en entrant en compétition avec des espèces indigènes."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique » dans le domaine de la nature et de la botanique ?",
+    "a": "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+    "o": [
+      "Le climax (ou stade climacique)",
+      "Un écotone",
+      "Le tropisme"
+    ],
+    "e": "Sa disparition peut entraîner une réorganisation profonde de tout l’écosystème."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le climax (ou stade climacique) » dans le domaine de la nature et de la botanique ?",
+    "a": "Le climax (ou stade climacique)",
+    "o": [
+      "Un écotone",
+      "Le tropisme",
+      "La dormance"
+    ],
+    "e": "Les écologistes nuancent aujourd’hui cette notion selon la dynamique et les perturbations naturelles des milieux."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Un écotone » dans le domaine de la nature et de la botanique ?",
+    "a": "Un écotone",
+    "o": [
+      "Le tropisme",
+      "La dormance",
+      "La tige"
+    ],
+    "e": "Les écotones présentent souvent une diversité biologique ou des espèces propres à ces zones de transition."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le tropisme » dans le domaine de la nature et de la botanique ?",
+    "a": "Le tropisme",
+    "o": [
+      "La dormance",
+      "La tige",
+      "Le feuillage"
+    ],
+    "e": "La tige présente généralement un phototropisme positif (vers la lumière) et la racine un gravitropisme positif (vers le bas)."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « La dormance » dans le domaine de la nature et de la botanique ?",
+    "a": "La dormance",
+    "o": [
+      "La tige",
+      "Le feuillage",
+      "L’écorce"
+    ],
+    "e": "La levée de dormance peut nécessiter le froid hivernal, l’humidité ou d’autres signaux environnementaux."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La tige » dans le domaine de la nature et de la botanique ?",
+    "a": "La tige",
+    "o": [
+      "Le feuillage",
+      "L’écorce",
+      "La noisette"
+    ],
+    "e": "La tige soutient les organes aériens et assure le transport de la sève."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le feuillage » dans le domaine de la nature et de la botanique ?",
+    "a": "Le feuillage",
+    "o": [
+      "L’écorce",
+      "La noisette",
+      "La pomme"
+    ],
+    "e": "Le feuillage capte la lumière pour la photosynthèse."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « L’écorce » dans le domaine de la nature et de la botanique ?",
+    "a": "L’écorce",
+    "o": [
+      "La noisette",
+      "La pomme",
+      "La carotte"
+    ],
+    "e": "L’écorce protège les tissus vivants sous-jacents contre les agressions."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La noisette » dans le domaine de la nature et de la botanique ?",
+    "a": "La noisette",
+    "o": [
+      "La pomme",
+      "La carotte",
+      "Le poireau"
+    ],
+    "e": "La noisette est un fruit à coque."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La pomme » dans le domaine de la nature et de la botanique ?",
+    "a": "La pomme",
+    "o": [
+      "La carotte",
+      "Le poireau",
+      "Le pin"
+    ],
+    "e": "Fruit à pépins cultivé dans les régions tempérées."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La carotte » dans le domaine de la nature et de la botanique ?",
+    "a": "La carotte",
+    "o": [
+      "Le poireau",
+      "Le pin",
+      "L’érable"
+    ],
+    "e": "La carotte est une racine pivotante comestible."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le poireau » dans le domaine de la nature et de la botanique ?",
+    "a": "Le poireau",
+    "o": [
+      "Le pin",
+      "L’érable",
+      "La vigne"
+    ],
+    "e": "Le poireau fait partie de la famille des Amaryllidacées."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le pin » dans le domaine de la nature et de la botanique ?",
+    "a": "Le pin",
+    "o": [
+      "L’érable",
+      "La vigne",
+      "Une plante à spores"
+    ],
+    "e": "Les pins portent des aiguilles groupées par faisceaux et des cônes."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « L’érable » dans le domaine de la nature et de la botanique ?",
+    "a": "L’érable",
+    "o": [
+      "La vigne",
+      "Une plante à spores",
+      "Les plantes succulentes"
+    ],
+    "e": "L’érable à sucre est notamment connu pour le sirop d’érable."
+  },
+  {
+    "d": "facile",
+    "q": "Parmi ces propositions, laquelle correspond à « La vigne » dans le domaine de la nature et de la botanique ?",
+    "a": "La vigne",
+    "o": [
+      "Une plante à spores",
+      "Les plantes succulentes",
+      "Une plante carnivore"
+    ],
+    "e": "La vigne est cultivée en viticulture."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Une plante à spores » dans le domaine de la nature et de la botanique ?",
+    "a": "Une plante à spores",
+    "o": [
+      "Les plantes succulentes",
+      "Une plante carnivore",
+      "Caduc"
+    ],
+    "e": "Les fougères et mousses se reproduisent par spores."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Les plantes succulentes » dans le domaine de la nature et de la botanique ?",
+    "a": "Les plantes succulentes",
+    "o": [
+      "Une plante carnivore",
+      "Caduc",
+      "Persistant"
+    ],
+    "e": "Adaptation aux milieux secs ou arides."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Une plante carnivore » dans le domaine de la nature et de la botanique ?",
+    "a": "Une plante carnivore",
+    "o": [
+      "Caduc",
+      "Persistant",
+      "Le tégument"
+    ],
+    "e": "Souvent présente sur des sols pauvres en azote."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Caduc » dans le domaine de la nature et de la botanique ?",
+    "a": "Caduc",
+    "o": [
+      "Persistant",
+      "Le tégument",
+      "L’anthère"
+    ],
+    "e": "Par opposition aux plantes à feuillage persistant."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Persistant » dans le domaine de la nature et de la botanique ?",
+    "a": "Persistant",
+    "o": [
+      "Le tégument",
+      "L’anthère",
+      "Le stigmate"
+    ],
+    "e": "Permet de poursuivre la photosynthèse dès que les conditions le permettent."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Le tégument » dans le domaine de la nature et de la botanique ?",
+    "a": "Le tégument",
+    "o": [
+      "L’anthère",
+      "Le stigmate",
+      "Le phloème"
+    ],
+    "e": "Protège l’embryon et les réserves nutritives de la graine."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « L’anthère » dans le domaine de la nature et de la botanique ?",
+    "a": "L’anthère",
+    "o": [
+      "Le stigmate",
+      "Le phloème",
+      "La germination"
+    ],
+    "e": "L’anthère est portée par le filet de l’étamine."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Le stigmate » dans le domaine de la nature et de la botanique ?",
+    "a": "Le stigmate",
+    "o": [
+      "Le phloème",
+      "La germination",
+      "La croissance secondaire"
+    ],
+    "e": "Souvent collant ou plumeux pour retenir le pollen."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « Le phloème » dans le domaine de la nature et de la botanique ?",
+    "a": "Le phloème",
+    "o": [
+      "La germination",
+      "La croissance secondaire",
+      "Le gravitropisme"
+    ],
+    "e": "Le phloème distribue les sucres produits dans les feuilles."
+  },
+  {
+    "d": "moyen",
+    "q": "Parmi ces propositions, laquelle correspond à « La germination » dans le domaine de la nature et de la botanique ?",
+    "a": "La germination",
+    "o": [
+      "La croissance secondaire",
+      "Le gravitropisme",
+      "Le thigmotropisme"
+    ],
+    "e": "Nécessite généralement de l’eau, une température adaptée et de l’oxygène."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « La croissance secondaire » dans le domaine de la nature et de la botanique ?",
+    "a": "La croissance secondaire",
+    "o": [
+      "Le gravitropisme",
+      "Le thigmotropisme",
+      "La flore"
+    ],
+    "e": "Permet notamment aux arbres d’épaissir leur tronc et leurs branches."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le gravitropisme » dans le domaine de la nature et de la botanique ?",
+    "a": "Le gravitropisme",
+    "o": [
+      "Le thigmotropisme",
+      "La flore",
+      "La faune"
+    ],
+    "e": "Les racines présentent un gravitropisme positif."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « Le thigmotropisme » dans le domaine de la nature et de la botanique ?",
+    "a": "Le thigmotropisme",
+    "o": [
+      "La flore",
+      "La faune",
+      "La photosynthèse"
+    ],
+    "e": "Fréquent chez les plantes grimpantes à vrilles."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « La flore » dans le domaine de la nature et de la botanique ?",
+    "a": "La flore",
+    "o": [
+      "La faune",
+      "La photosynthèse",
+      "La chlorophylle"
+    ],
+    "e": "La flore désigne les espèces végétales."
+  },
+  {
+    "d": "difficile",
+    "q": "Parmi ces propositions, laquelle correspond à « La faune » dans le domaine de la nature et de la botanique ?",
+    "a": "La faune",
+    "o": [
+      "La photosynthèse",
+      "La chlorophylle",
+      "La racine"
+    ],
+    "e": "La faune désigne les espèces animales."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La photosynthèse » ?",
+    "a": "La photosynthèse",
+    "o": [
+      "La chlorophylle",
+      "La racine",
+      "La fleur"
+    ],
+    "e": "Elle s’effectue principalement dans les chloroplastes grâce à la chlorophylle."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La chlorophylle » ?",
+    "a": "La chlorophylle",
+    "o": [
+      "La racine",
+      "La fleur",
+      "La pollinisation"
+    ],
+    "e": "La chlorophylle absorbe surtout les longueurs d’onde bleues et rouges du spectre lumineux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La racine » ?",
+    "a": "La racine",
+    "o": [
+      "La fleur",
+      "La pollinisation",
+      "Le chêne"
+    ],
+    "e": "Les poils absorbants situés près de l’extrémité des racines augmentent la surface d’échange avec le sol."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La fleur » ?",
+    "a": "La fleur",
+    "o": [
+      "La pollinisation",
+      "Le chêne",
+      "Le bouleau"
+    ],
+    "e": "Les étamines produisent le pollen (organes mâles) et le pistil abrite l’ovaire et les ovules (organe femelle)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La pollinisation » ?",
+    "a": "La pollinisation",
+    "o": [
+      "Le chêne",
+      "Le bouleau",
+      "Le hêtre"
+    ],
+    "e": "Elle peut être assurée par les insectes (entomophilie), le vent (anémophilie), l’eau ou certains animaux."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le chêne » ?",
+    "a": "Le chêne",
+    "o": [
+      "Le bouleau",
+      "Le hêtre",
+      "Le sapin (ou l’épicéa)"
+    ],
+    "e": "Le gland est le fruit du chêne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le bouleau » ?",
+    "a": "Le bouleau",
+    "o": [
+      "Le hêtre",
+      "Le sapin (ou l’épicéa)",
+      "L’olivier"
+    ],
+    "e": "Son écorce blanche se desquame souvent en fines lamelles horizontales."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le hêtre » ?",
+    "a": "Le hêtre",
+    "o": [
+      "Le sapin (ou l’épicéa)",
+      "L’olivier",
+      "Le mélèze"
+    ],
+    "e": "Le fruit du hêtre est la faîne."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le sapin (ou l’épicéa) » ?",
+    "a": "Le sapin (ou l’épicéa)",
+    "o": [
+      "L’olivier",
+      "Le mélèze",
+      "Un rhizome"
+    ],
+    "e": "Les aiguilles de sapin sont généralement plates et non piquantes, contrairement à celles de l’épicéa."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « L’olivier » ?",
+    "a": "L’olivier",
+    "o": [
+      "Le mélèze",
+      "Un rhizome",
+      "Un bulbe"
+    ],
+    "e": "Arbre rustique et très résistant à la sécheresse estivale méditerranéenne."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le mélèze » ?",
+    "a": "Le mélèze",
+    "o": [
+      "Un rhizome",
+      "Un bulbe",
+      "Les stomates"
+    ],
+    "e": "En automne, les aiguilles du mélèze jaunissent et tombent avant l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Un rhizome » ?",
+    "a": "Un rhizome",
+    "o": [
+      "Un bulbe",
+      "Les stomates",
+      "La sève brute"
+    ],
+    "e": "Permet à la plante de se multiplier végétativement et de stocker des réserves."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Un bulbe » ?",
+    "a": "Un bulbe",
+    "o": [
+      "Les stomates",
+      "La sève brute",
+      "La sève élaborée"
+    ],
+    "e": "Protège la jeune pousse pendant la dormance ou l’hiver."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Les stomates » ?",
+    "a": "Les stomates",
+    "o": [
+      "La sève brute",
+      "La sève élaborée",
+      "Le calice"
+    ],
+    "e": "Chaque stomate est bordé par deux cellules de garde qui contrôlent son ouverture et sa fermeture."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La sève brute » ?",
+    "a": "La sève brute",
+    "o": [
+      "La sève élaborée",
+      "Le calice",
+      "La corolle"
+    ],
+    "e": "La sève élaborée, riche en sucres produits par photosynthèse, circule ensuite vers les organes de la plante."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La sève élaborée » ?",
+    "a": "La sève élaborée",
+    "o": [
+      "Le calice",
+      "La corolle",
+      "Le châtaignier"
+    ],
+    "e": "Circule notamment via le phloème."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le calice » ?",
+    "a": "Le calice",
+    "o": [
+      "La corolle",
+      "Le châtaignier",
+      "Le saule"
+    ],
+    "e": "La corolle désigne l’ensemble des pétales."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La corolle » ?",
+    "a": "La corolle",
+    "o": [
+      "Le châtaignier",
+      "Le saule",
+      "Une plante annuelle"
+    ],
+    "e": "Souvent colorée ou parfumée pour attirer les pollinisateurs."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le châtaignier » ?",
+    "a": "Le châtaignier",
+    "o": [
+      "Le saule",
+      "Une plante annuelle",
+      "Une plante épiphyte"
+    ],
+    "e": "À ne pas confondre avec le marron d’Inde (produit par le marronnier), qui n’est pas comestible."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le saule » ?",
+    "a": "Le saule",
+    "o": [
+      "Une plante annuelle",
+      "Une plante épiphyte",
+      "Le xylème"
+    ],
+    "e": "L’écorce du saule contient de la salicine, molécule parente de l’aspirine."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Une plante annuelle » ?",
+    "a": "Une plante annuelle",
+    "o": [
+      "Une plante épiphyte",
+      "Le xylème",
+      "Les méristèmes"
+    ],
+    "e": "Une plante bisannuelle met deux ans pour accomplir son cycle complet ; une vivace vit plusieurs années."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Une plante épiphyte » ?",
+    "a": "Une plante épiphyte",
+    "o": [
+      "Le xylème",
+      "Les méristèmes",
+      "Les cotylédons"
+    ],
+    "e": "De nombreuses orchidées ou broméliacées tropicales sont épiphytes : elles utilisent le support pour accéder à la lumière."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le xylème » ?",
+    "a": "Le xylème",
+    "o": [
+      "Les méristèmes",
+      "Les cotylédons",
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)"
+    ],
+    "e": "Le phloème transporte surtout la sève élaborée (sucres)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Les méristèmes » ?",
+    "a": "Les méristèmes",
+    "o": [
+      "Les cotylédons",
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+      "Les champignons (Mycètes / Fungi)"
+    ],
+    "e": "Situés notamment à l’extrémité des racines et des tiges (méristèmes apicaux) ou dans le cambium."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Les cotylédons » ?",
+    "a": "Les cotylédons",
+    "o": [
+      "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+      "Les champignons (Mycètes / Fungi)",
+      "La forêt tropicale humide (forêt équatoriale)"
+    ],
+    "e": "On distingue les plantes monocotylédones (un cotylédon, comme les graminées) et dicotylédones (deux cotylédons)."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière) » ?",
+    "a": "Producteurs primaires (elles fabriquent de la matière organique à partir d’éléments minéraux et de lumière)",
+    "o": [
+      "Les champignons (Mycètes / Fungi)",
+      "La forêt tropicale humide (forêt équatoriale)",
+      "La mangrove (palétuviers)"
+    ],
+    "e": "Elles forment la base de la plupart des chaînes alimentaires terrestres."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Les champignons (Mycètes / Fungi) » ?",
+    "a": "Les champignons (Mycètes / Fungi)",
+    "o": [
+      "La forêt tropicale humide (forêt équatoriale)",
+      "La mangrove (palétuviers)",
+      "L’écologie"
+    ],
+    "e": "Ils ne réalisent pas la photosynthèse et se nourrissent par absorption de matière organique."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La forêt tropicale humide (forêt équatoriale) » ?",
+    "a": "La forêt tropicale humide (forêt équatoriale)",
+    "o": [
+      "La mangrove (palétuviers)",
+      "L’écologie",
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables"
+    ],
+    "e": "Essentielle pour la biodiversité et le cycle du carbone."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La mangrove (palétuviers) » ?",
+    "a": "La mangrove (palétuviers)",
+    "o": [
+      "L’écologie",
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol"
+    ],
+    "e": "Les mangroves protègent les littoraux contre l’érosion et abritent de nombreuses espèces marines."
+  },
+  {
+    "d": "facile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « L’écologie » ?",
+    "a": "L’écologie",
+    "o": [
+      "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)"
+    ],
+    "e": "Science biologique étudiant les populations, communautés, écosystèmes et la biosphère."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables » ?",
+    "a": "La décomposition et le recyclage de la matière organique en éléments minéraux réutilisables",
+    "o": [
+      "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+      "Une espèce endémique"
+    ],
+    "e": "Sans décomposeurs, la matière organique morte s’accumulerait et les nutriments des sols s’épuiseraient."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol » ?",
+    "a": "Une association symbiotique bénéfique entre les racines d’une plante et un champignon du sol",
+    "o": [
+      "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+      "Une espèce endémique",
+      "Une espèce exotique envahissante (invasive)"
+    ],
+    "e": "Le champignon aide souvent la plante à absorber l’eau et les minéraux (comme le phosphore) et reçoit en échange des sucres."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie) » ?",
+    "a": "Une association symbiotique durable entre un champignon (mycobionte) et un partenaire photosynthétique (algue verte et/ou cyanobactérie)",
+    "o": [
+      "Une espèce endémique",
+      "Une espèce exotique envahissante (invasive)",
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique"
+    ],
+    "e": "Les lichens colonisent des milieux extrêmes (rochers, écorces, toundra) et sont sensibles à la pollution atmosphérique."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Une espèce endémique » ?",
+    "a": "Une espèce endémique",
+    "o": [
+      "Une espèce exotique envahissante (invasive)",
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+      "Le climax (ou stade climacique)"
+    ],
+    "e": "Par exemple, de nombreuses espèces végétales ou animales sont endémiques d’îles comme Madagascar ou la Nouvelle-Calédonie."
+  },
+  {
+    "d": "moyen",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Une espèce exotique envahissante (invasive) » ?",
+    "a": "Une espèce exotique envahissante (invasive)",
+    "o": [
+      "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+      "Le climax (ou stade climacique)",
+      "Un écotone"
+    ],
+    "e": "Peut perturber les équilibres écologiques en entrant en compétition avec des espèces indigènes."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique » ?",
+    "a": "Une espèce dont l’impact sur l’écosystème et les autres espèces est disproportionné par rapport à son abondance numérique",
+    "o": [
+      "Le climax (ou stade climacique)",
+      "Un écotone",
+      "Le tropisme"
+    ],
+    "e": "Sa disparition peut entraîner une réorganisation profonde de tout l’écosystème."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le climax (ou stade climacique) » ?",
+    "a": "Le climax (ou stade climacique)",
+    "o": [
+      "Un écotone",
+      "Le tropisme",
+      "La dormance"
+    ],
+    "e": "Les écologistes nuancent aujourd’hui cette notion selon la dynamique et les perturbations naturelles des milieux."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Un écotone » ?",
+    "a": "Un écotone",
+    "o": [
+      "Le tropisme",
+      "La dormance",
+      "La tige"
+    ],
+    "e": "Les écotones présentent souvent une diversité biologique ou des espèces propres à ces zones de transition."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « Le tropisme » ?",
+    "a": "Le tropisme",
+    "o": [
+      "La dormance",
+      "La tige",
+      "Le feuillage"
+    ],
+    "e": "La tige présente généralement un phototropisme positif (vers la lumière) et la racine un gravitropisme positif (vers le bas)."
+  },
+  {
+    "d": "difficile",
+    "q": "Quel concept de botanique ou d’écologie est illustré par : « La dormance » ?",
+    "a": "La dormance",
+    "o": [
+      "La tige",
+      "Le feuillage",
+      "L’écorce"
+    ],
+    "e": "La levée de dormance peut nécessiter le froid hivernal, l’humidité ou d’autres signaux environnementaux."
+  }
+]
